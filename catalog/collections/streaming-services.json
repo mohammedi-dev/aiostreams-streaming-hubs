@@ -1,0 +1,95 @@
+{
+    "metas":  [
+                  {
+                      "id":  "sh_netflix",
+                      "type":  "collections",
+                      "name":  "Netflix",
+                      "description":  "Browse trending movies, shows, and Global Top 10 on Netflix.",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-bg.png",
+                      "posterShape":  "landscape",
+                      "collection":  {
+
+                                     }
+                  },
+                  {
+                      "id":  "sh_crunchyroll",
+                      "type":  "collections",
+                      "name":  "Crunchyroll",
+                      "description":  "Browse popular anime series and movies on Crunchyroll.",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll-bg.png",
+                      "posterShape":  "landscape",
+                      "collection":  {
+
+                                     }
+                  },
+                  {
+                      "id":  "sh_disneyplus",
+                      "type":  "collections",
+                      "name":  "Disney+",
+                      "description":  "Browse movies and series on Disney+.",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-bg.png",
+                      "posterShape":  "landscape",
+                      "collection":  {
+
+                                     }
+                  },
+                  {
+                      "id":  "sh_hbomax",
+                      "type":  "collections",
+                      "name":  "HBO Max",
+                      "description":  "Browse movies and series on HBO Max.",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax.png",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax.png",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax-bg.png",
+                      "posterShape":  "landscape",
+                      "collection":  {
+
+                                     }
+                  },
+                  {
+                      "id":  "sh_primevideo",
+                      "type":  "collections",
+                      "name":  "Prime Video",
+                      "description":  "Browse movies and series on Amazon Prime Video.",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-bg.png",
+                      "posterShape":  "landscape",
+                      "collection":  {
+
+                                     }
+                  },
+                  {
+                      "id":  "sh_appletv",
+                      "type":  "collections",
+                      "name":  "Apple TV+",
+                      "description":  "Browse Apple Originals movies and shows on Apple TV+.",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv-bg.png",
+                      "posterShape":  "landscape",
+                      "collection":  {
+
+                                     }
+                  },
+                  {
+                      "id":  "sh_hulu",
+                      "type":  "collections",
+                      "name":  "Hulu",
+                      "description":  "Browse movies and shows on Hulu.",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu-bg.png",
+                      "posterShape":  "landscape",
+                      "collection":  {
+
+                                     }
+                  }
+              ]
+}

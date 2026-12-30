@@ -1,0 +1,30 @@
+{
+    "meta":  {
+                 "id":  "sh_hulu",
+                 "type":  "collections",
+                 "name":  "Hulu",
+                 "description":  "Browse movies and shows on Hulu.",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu-bg.png",
+                 "posterShape":  "landscape",
+                 "collection":  {
+                                    "layout":  "rows",
+                                    "showAll":  false,
+                                    "sources":  [
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "hlu",
+                                                        "name":  "Hulu Movies",
+                                                        "type":  "movie"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "hlu",
+                                                        "name":  "Hulu Shows",
+                                                        "type":  "series"
+                                                    }
+                                                ]
+                                }
+             }
+}

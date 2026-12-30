@@ -1,0 +1,30 @@
+{
+    "meta":  {
+                 "id":  "sh_appletv",
+                 "type":  "collections",
+                 "name":  "Apple TV+",
+                 "description":  "Browse Apple Originals movies and shows on Apple TV+.",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv-bg.png",
+                 "posterShape":  "landscape",
+                 "collection":  {
+                                    "layout":  "rows",
+                                    "showAll":  false,
+                                    "sources":  [
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "atp",
+                                                        "name":  "Apple TV+ Movies",
+                                                        "type":  "movie"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "atp",
+                                                        "name":  "Apple TV+ Shows",
+                                                        "type":  "series"
+                                                    }
+                                                ]
+                                }
+             }
+}

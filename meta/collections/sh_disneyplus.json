@@ -1,0 +1,30 @@
+{
+    "meta":  {
+                 "id":  "sh_disneyplus",
+                 "type":  "collections",
+                 "name":  "Disney+",
+                 "description":  "Browse movies and series on Disney+.",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-bg.png",
+                 "posterShape":  "landscape",
+                 "collection":  {
+                                    "layout":  "rows",
+                                    "showAll":  false,
+                                    "sources":  [
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "dnp",
+                                                        "name":  "Disney+ Movies",
+                                                        "type":  "movie"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "dnp",
+                                                        "name":  "Disney+ Shows",
+                                                        "type":  "series"
+                                                    }
+                                                ]
+                                }
+             }
+}

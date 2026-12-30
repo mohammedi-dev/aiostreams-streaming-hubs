@@ -1,0 +1,30 @@
+{
+    "meta":  {
+                 "id":  "sh_hbomax",
+                 "type":  "collections",
+                 "name":  "HBO Max",
+                 "description":  "Browse movies and series on HBO Max.",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax.png",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax.png",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax-bg.png",
+                 "posterShape":  "landscape",
+                 "collection":  {
+                                    "layout":  "rows",
+                                    "showAll":  false,
+                                    "sources":  [
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "hbm",
+                                                        "name":  "HBO Max Movies",
+                                                        "type":  "movie"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "hbm",
+                                                        "name":  "HBO Max Shows",
+                                                        "type":  "series"
+                                                    }
+                                                ]
+                                }
+             }
+}

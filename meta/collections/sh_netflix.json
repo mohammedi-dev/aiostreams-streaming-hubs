@@ -1,0 +1,42 @@
+{
+    "meta":  {
+                 "id":  "sh_netflix",
+                 "type":  "collections",
+                 "name":  "Netflix",
+                 "description":  "Browse trending movies, shows, and Global Top 10 on Netflix.",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-bg.png",
+                 "posterShape":  "landscape",
+                 "collection":  {
+                                    "layout":  "rows",
+                                    "showAll":  false,
+                                    "sources":  [
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "nfx",
+                                                        "name":  "Netflix Movies",
+                                                        "type":  "movie"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "nfx",
+                                                        "name":  "Netflix Shows",
+                                                        "type":  "series"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "netflix-top10-global",
+                                                        "name":  "Top 10 Movies",
+                                                        "type":  "movie"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "netflix-top10-global",
+                                                        "name":  "Top 10 Shows",
+                                                        "type":  "series"
+                                                    }
+                                                ]
+                                }
+             }
+}

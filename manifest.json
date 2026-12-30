@@ -1,0 +1,24 @@
+{
+    "id":  "dev.mohammedi.streaming-hubs",
+    "version":  "1.0.0",
+    "name":  "Streaming Services",
+    "description":  "Clickable Streaming Service hubs (Netflix, Crunchyroll, Disney+, HBO Max, Prime Video, Apple TV+, Hulu) for AIOStreams Collections.",
+    "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/addon-logo.png",
+    "resources":  [
+                      "catalog",
+                      "meta"
+                  ],
+    "types":  [
+                  "collections"
+              ],
+    "idPrefixes":  [
+                       "sh_"
+                   ],
+    "catalogs":  [
+                     {
+                         "type":  "collections",
+                         "id":  "streaming-services",
+                         "name":  "Streaming Services"
+                     }
+                 ]
+}

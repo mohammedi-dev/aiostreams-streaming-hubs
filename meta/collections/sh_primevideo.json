@@ -1,0 +1,30 @@
+{
+    "meta":  {
+                 "id":  "sh_primevideo",
+                 "type":  "collections",
+                 "name":  "Prime Video",
+                 "description":  "Browse movies and series on Amazon Prime Video.",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-bg.png",
+                 "posterShape":  "landscape",
+                 "collection":  {
+                                    "layout":  "rows",
+                                    "showAll":  false,
+                                    "sources":  [
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "amp",
+                                                        "name":  "Prime Video Movies",
+                                                        "type":  "movie"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "amp",
+                                                        "name":  "Prime Video Shows",
+                                                        "type":  "series"
+                                                    }
+                                                ]
+                                }
+             }
+}

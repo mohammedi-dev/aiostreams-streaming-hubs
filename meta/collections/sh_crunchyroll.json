@@ -1,0 +1,30 @@
+{
+    "meta":  {
+                 "id":  "sh_crunchyroll",
+                 "type":  "collections",
+                 "name":  "Crunchyroll",
+                 "description":  "Browse popular anime series and movies on Crunchyroll.",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll-bg.png",
+                 "posterShape":  "landscape",
+                 "collection":  {
+                                    "layout":  "rows",
+                                    "showAll":  false,
+                                    "sources":  [
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "cru",
+                                                        "name":  "Anime Shows",
+                                                        "type":  "series"
+                                                    },
+                                                    {
+                                                        "addonId":  "pw.ers.netflix-catalog",
+                                                        "catalogId":  "cru",
+                                                        "name":  "Anime Movies",
+                                                        "type":  "movie"
+                                                    }
+                                                ]
+                                }
+             }
+}
