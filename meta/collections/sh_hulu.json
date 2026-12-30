@@ -4,9 +4,10 @@
                  "type":  "collections",
                  "name":  "Hulu",
                  "description":  "Browse movies and shows on Hulu.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu-bg.png",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png?v=2",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png?v=2",
+                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu-logo.png?v=2",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu-bg.png?v=2",
                  "posterShape":  "landscape",
                  "collection":  {
                                     "layout":  "rows",

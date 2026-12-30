@@ -4,9 +4,10 @@
                  "type":  "collections",
                  "name":  "Netflix",
                  "description":  "Browse trending movies, shows, and Global Top 10 on Netflix.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-bg.png",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png?v=2",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png?v=2",
+                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-logo.png?v=2",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-bg.png?v=2",
                  "posterShape":  "landscape",
                  "collection":  {
                                     "layout":  "rows",

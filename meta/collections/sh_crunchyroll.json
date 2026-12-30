@@ -4,9 +4,10 @@
                  "type":  "collections",
                  "name":  "Crunchyroll",
                  "description":  "Browse popular anime series and movies on Crunchyroll.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll-bg.png",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png?v=2",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png?v=2",
+                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll-logo.png?v=2",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll-bg.png?v=2",
                  "posterShape":  "landscape",
                  "collection":  {
                                     "layout":  "rows",

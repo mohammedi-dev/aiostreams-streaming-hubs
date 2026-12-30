@@ -4,9 +4,10 @@
                  "type":  "collections",
                  "name":  "Disney+",
                  "description":  "Browse movies and series on Disney+.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-bg.png",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png?v=2",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png?v=2",
+                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-logo.png?v=2",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-bg.png?v=2",
                  "posterShape":  "landscape",
                  "collection":  {
                                     "layout":  "rows",

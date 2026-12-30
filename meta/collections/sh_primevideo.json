@@ -4,9 +4,10 @@
                  "type":  "collections",
                  "name":  "Prime Video",
                  "description":  "Browse movies and series on Amazon Prime Video.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-bg.png",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png?v=2",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png?v=2",
+                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-logo.png?v=2",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-bg.png?v=2",
                  "posterShape":  "landscape",
                  "collection":  {
                                     "layout":  "rows",

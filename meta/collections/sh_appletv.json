@@ -4,9 +4,10 @@
                  "type":  "collections",
                  "name":  "Apple TV+",
                  "description":  "Browse Apple Originals movies and shows on Apple TV+.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv-bg.png",
+                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png?v=2",
+                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png?v=2",
+                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv-logo.png?v=2",
+                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv-bg.png?v=2",
                  "posterShape":  "landscape",
                  "collection":  {
                                     "layout":  "rows",

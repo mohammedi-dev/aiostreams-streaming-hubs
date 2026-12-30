@@ -5,12 +5,40 @@
                       "type":  "collections",
                       "name":  "Netflix",
                       "description":  "Browse trending movies, shows, and Global Top 10 on Netflix.",
-                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png",
-                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png",
-                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-bg.png",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png?v=2",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png?v=2",
+                      "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-logo.png?v=2",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-bg.png?v=2",
                       "posterShape":  "landscape",
                       "collection":  {
-
+                                         "layout":  "rows",
+                                         "showAll":  false,
+                                         "sources":  [
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "nfx",
+                                                             "name":  "Netflix Movies",
+                                                             "type":  "movie"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "nfx",
+                                                             "name":  "Netflix Shows",
+                                                             "type":  "series"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "netflix-top10-global",
+                                                             "name":  "Top 10 Movies",
+                                                             "type":  "movie"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "netflix-top10-global",
+                                                             "name":  "Top 10 Shows",
+                                                             "type":  "series"
+                                                         }
+                                                     ]
                                      }
                   },
                   {
@@ -18,12 +46,28 @@
                       "type":  "collections",
                       "name":  "Crunchyroll",
                       "description":  "Browse popular anime series and movies on Crunchyroll.",
-                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png",
-                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png",
-                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll-bg.png",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png?v=2",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll.png?v=2",
+                      "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll-logo.png?v=2",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/crunchyroll-bg.png?v=2",
                       "posterShape":  "landscape",
                       "collection":  {
-
+                                         "layout":  "rows",
+                                         "showAll":  false,
+                                         "sources":  [
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "cru",
+                                                             "name":  "Anime Shows",
+                                                             "type":  "series"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "cru",
+                                                             "name":  "Anime Movies",
+                                                             "type":  "movie"
+                                                         }
+                                                     ]
                                      }
                   },
                   {
@@ -31,12 +75,28 @@
                       "type":  "collections",
                       "name":  "Disney+",
                       "description":  "Browse movies and series on Disney+.",
-                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png",
-                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png",
-                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-bg.png",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png?v=2",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png?v=2",
+                      "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-logo.png?v=2",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-bg.png?v=2",
                       "posterShape":  "landscape",
                       "collection":  {
-
+                                         "layout":  "rows",
+                                         "showAll":  false,
+                                         "sources":  [
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "dnp",
+                                                             "name":  "Disney+ Movies",
+                                                             "type":  "movie"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "dnp",
+                                                             "name":  "Disney+ Shows",
+                                                             "type":  "series"
+                                                         }
+                                                     ]
                                      }
                   },
                   {
@@ -44,12 +104,28 @@
                       "type":  "collections",
                       "name":  "HBO Max",
                       "description":  "Browse movies and series on HBO Max.",
-                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax.png",
-                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax.png",
-                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax-bg.png",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax.png?v=2",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax.png?v=2",
+                      "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax-logo.png?v=2",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hbomax-bg.png?v=2",
                       "posterShape":  "landscape",
                       "collection":  {
-
+                                         "layout":  "rows",
+                                         "showAll":  false,
+                                         "sources":  [
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "hbm",
+                                                             "name":  "HBO Max Movies",
+                                                             "type":  "movie"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "hbm",
+                                                             "name":  "HBO Max Shows",
+                                                             "type":  "series"
+                                                         }
+                                                     ]
                                      }
                   },
                   {
@@ -57,12 +133,28 @@
                       "type":  "collections",
                       "name":  "Prime Video",
                       "description":  "Browse movies and series on Amazon Prime Video.",
-                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png",
-                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png",
-                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-bg.png",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png?v=2",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png?v=2",
+                      "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-logo.png?v=2",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-bg.png?v=2",
                       "posterShape":  "landscape",
                       "collection":  {
-
+                                         "layout":  "rows",
+                                         "showAll":  false,
+                                         "sources":  [
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "amp",
+                                                             "name":  "Prime Video Movies",
+                                                             "type":  "movie"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "amp",
+                                                             "name":  "Prime Video Shows",
+                                                             "type":  "series"
+                                                         }
+                                                     ]
                                      }
                   },
                   {
@@ -70,12 +162,28 @@
                       "type":  "collections",
                       "name":  "Apple TV+",
                       "description":  "Browse Apple Originals movies and shows on Apple TV+.",
-                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png",
-                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png",
-                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv-bg.png",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png?v=2",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv.png?v=2",
+                      "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv-logo.png?v=2",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/appletv-bg.png?v=2",
                       "posterShape":  "landscape",
                       "collection":  {
-
+                                         "layout":  "rows",
+                                         "showAll":  false,
+                                         "sources":  [
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "atp",
+                                                             "name":  "Apple TV+ Movies",
+                                                             "type":  "movie"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "atp",
+                                                             "name":  "Apple TV+ Shows",
+                                                             "type":  "series"
+                                                         }
+                                                     ]
                                      }
                   },
                   {
@@ -83,12 +191,28 @@
                       "type":  "collections",
                       "name":  "Hulu",
                       "description":  "Browse movies and shows on Hulu.",
-                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png",
-                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png",
-                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu-bg.png",
+                      "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png?v=2",
+                      "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu.png?v=2",
+                      "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu-logo.png?v=2",
+                      "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/hulu-bg.png?v=2",
                       "posterShape":  "landscape",
                       "collection":  {
-
+                                         "layout":  "rows",
+                                         "showAll":  false,
+                                         "sources":  [
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "hlu",
+                                                             "name":  "Hulu Movies",
+                                                             "type":  "movie"
+                                                         },
+                                                         {
+                                                             "addonId":  "pw.ers.netflix-catalog",
+                                                             "catalogId":  "hlu",
+                                                             "name":  "Hulu Shows",
+                                                             "type":  "series"
+                                                         }
+                                                     ]
                                      }
                   }
               ]
