@@ -551,6 +551,16 @@
       "description": "Upon arriving at the Digital World after the \"reboot\", the Digidestined are hunted by a new villain. Meanwhile, Sora is troubled by her partner Digimon's indifference towards her."
     },
     {
+      "id": "tt0443771",
+      "type": "movie",
+      "name": "Robotech: The Shadow Chronicles",
+      "poster": "https://images.metahub.space/poster/medium/tt0443771/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "6.3",
+      "description": "In the year 2044 AD, the human race has amped-up its space exploration and reached out to the stars through the miracle of ROBOTECHNOLOGY, but not without bringing intergalactic war upon the Earth itself. Heroes will die and allegiances will shift. But in the midst of combat, perhaps peace will spring up through the charred remains of battered history. One of the greatest science fiction sagas of all time continues..."
+    },
+    {
       "id": "tt5544384",
       "type": "movie",
       "name": "Sword Art Online the Movie: Ordinal Scale",
@@ -789,16 +799,6 @@
       "releaseInfo": "2020",
       "imdbRating": "7.7",
       "description": "With dreams of diving abroad, Tsuneo gets a job assisting Josee, an artist whose imagination takes her far beyond her wheelchair. But when the tide turns against them, they push each other to places they never thought possible, and inspire a love fit for a storybook."
-    },
-    {
-      "id": "tt1125254",
-      "type": "movie",
-      "name": "Dragon Ball Z: Cooler's Revenge",
-      "poster": "https://images.metahub.space/poster/medium/tt1125254/img",
-      "posterShape": "poster",
-      "releaseInfo": "1991",
-      "imdbRating": "7.0",
-      "description": "After defeating Frieza, Goku returns to Earth and goes on a camping trip with Gohan and Krillin. Everything is normal until Cooler - Frieza's brother - sends three henchmen after Goku. A long fight ensues between our heroes and Cooler, in which he transforms into the fourth stage of his evolution and has the edge in the fight... until Goku transforms into a Super Saiyan."
     }
   ]
 }

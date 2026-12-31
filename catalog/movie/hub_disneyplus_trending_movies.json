@@ -1,14 +1,14 @@
 {
   "metas": [
     {
-      "id": "tt0095016",
+      "id": "tt2283362",
       "type": "movie",
-      "name": "Die Hard",
-      "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+      "name": "Jumanji: Welcome to the Jungle",
+      "poster": "https://images.metahub.space/poster/medium/tt2283362/img",
       "posterShape": "poster",
-      "releaseInfo": "1988",
-      "imdbRating": "8.2",
-      "description": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got."
+      "releaseInfo": "2017",
+      "imdbRating": "6.9",
+      "description": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!"
     },
     {
       "id": "tt0099785",
@@ -31,16 +31,6 @@
       "description": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas."
     },
     {
-      "id": "tt2283362",
-      "type": "movie",
-      "name": "Jumanji: Welcome to the Jungle",
-      "poster": "https://images.metahub.space/poster/medium/tt2283362/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.9",
-      "description": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!"
-    },
-    {
       "id": "tt7975244",
       "type": "movie",
       "name": "Jumanji: The Next Level",
@@ -61,26 +51,6 @@
       "description": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve."
     },
     {
-      "id": "tt0039628",
-      "type": "movie",
-      "name": "Miracle on 34th Street",
-      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
-      "posterShape": "poster",
-      "releaseInfo": "1947",
-      "imdbRating": "7.9",
-      "description": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
-    },
-    {
-      "id": "tt0111070",
-      "type": "movie",
-      "name": "The Santa Clause",
-      "poster": "https://images.metahub.space/poster/medium/tt0111070/img",
-      "posterShape": "poster",
-      "releaseInfo": "1994",
-      "imdbRating": "6.6",
-      "description": "On Christmas Eve, divorced dad Scott Calvin and his son discover Santa Claus has fallen off their roof. When Scott takes the reins of the magical sleigh, he finds he is now the new Santa, and must convince a world of disbelievers, including himself."
-    },
-    {
       "id": "tt0110527",
       "type": "movie",
       "name": "Miracle on 34th Street",
@@ -89,56 +59,6 @@
       "releaseInfo": "1994",
       "imdbRating": "6.7",
       "description": "Six-year-old Susan Walker has doubts about childhood's most enduring miracle—Santa Claus. Her mother told her the secret about Santa a long time ago, but, after meeting a special department store Santa who's convinced he's the real thing, Susan is given the most precious gift of all—something to believe in."
-    },
-    {
-      "id": "tt0116705",
-      "type": "movie",
-      "name": "Jingle All the Way",
-      "poster": "https://images.metahub.space/poster/medium/tt0116705/img",
-      "posterShape": "poster",
-      "releaseInfo": "1996",
-      "imdbRating": "5.8",
-      "description": "Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure."
-    },
-    {
-      "id": "tt0107688",
-      "type": "movie",
-      "name": "The Nightmare Before Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
-      "posterShape": "poster",
-      "releaseInfo": "1993",
-      "imdbRating": "7.9",
-      "description": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans."
-    },
-    {
-      "id": "tt0093779",
-      "type": "movie",
-      "name": "The Princess Bride",
-      "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
-      "posterShape": "poster",
-      "releaseInfo": "1987",
-      "imdbRating": "8.0",
-      "description": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing."
-    },
-    {
-      "id": "tt0059742",
-      "type": "movie",
-      "name": "The Sound of Music",
-      "poster": "https://images.metahub.space/poster/medium/tt0059742/img",
-      "posterShape": "poster",
-      "releaseInfo": "1965",
-      "imdbRating": "8.1",
-      "description": "In the years before World War II, a tomboyish postulant at an Austrian abbey is hired as a governess in the home of a widowed naval captain with seven children and brings a new love of life and music into the home."
-    },
-    {
-      "id": "tt20969586",
-      "type": "movie",
-      "name": "Thunderbolts*",
-      "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts."
     },
     {
       "id": "tt10872600",
@@ -151,6 +71,36 @@
       "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man."
     },
     {
+      "id": "tt20969586",
+      "type": "movie",
+      "name": "Thunderbolts*",
+      "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts."
+    },
+    {
+      "id": "tt0039628",
+      "type": "movie",
+      "name": "Miracle on 34th Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
+      "posterShape": "poster",
+      "releaseInfo": "1947",
+      "imdbRating": "7.9",
+      "description": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
+    },
+    {
+      "id": "tt0093779",
+      "type": "movie",
+      "name": "The Princess Bride",
+      "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "8.0",
+      "description": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing."
+    },
+    {
       "id": "tt29355505",
       "type": "movie",
       "name": "Toy Story 5",
@@ -159,16 +109,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.3",
       "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
-    },
-    {
-      "id": "tt1067106",
-      "type": "movie",
-      "name": "A Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt1067106/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "6.8",
-      "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
     },
     {
       "id": "tt33978029",
@@ -181,14 +121,24 @@
       "description": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all."
     },
     {
-      "id": "tt42221705",
+      "id": "tt0059742",
       "type": "movie",
-      "name": "Cardboard Wars",
-      "poster": "https://images.metahub.space/poster/medium/tt42221705/img",
+      "name": "The Sound of Music",
+      "poster": "https://images.metahub.space/poster/medium/tt0059742/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
+      "releaseInfo": "1965",
       "imdbRating": "8.1",
-      "description": "Star Wars is remade by Zach Kings' friends and family out of cardboard."
+      "description": "In the years before World War II, a tomboyish postulant at an Austrian abbey is hired as a governess in the home of a widowed naval captain with seven children and brings a new love of life and music into the home."
+    },
+    {
+      "id": "tt0107688",
+      "type": "movie",
+      "name": "The Nightmare Before Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0107688/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "7.9",
+      "description": "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts to children on Christmas morning in his place. But, as the holiday approaches, Jack's rag-doll girlfriend Sally tries to foil his well-meaning yet misguided plans."
     },
     {
       "id": "tt9362722",
@@ -201,64 +151,14 @@
       "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
     },
     {
-      "id": "tt0432283",
+      "id": "tt1067106",
       "type": "movie",
-      "name": "Fantastic Mr. Fox",
-      "poster": "https://images.metahub.space/poster/medium/tt0432283/img",
+      "name": "A Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt1067106/img",
       "posterShape": "poster",
       "releaseInfo": "2009",
-      "imdbRating": "7.9",
-      "description": "The Fantastic Mr. Fox, bored with his current life, plans a heist against the three local farmers. The farmers, tired of sharing their chickens with the sly fox, seek revenge against him and his family."
-    },
-    {
-      "id": "tt0080319",
-      "type": "movie",
-      "name": "Nine to Five",
-      "poster": "https://images.metahub.space/poster/medium/tt0080319/img",
-      "posterShape": "poster",
-      "releaseInfo": "1980",
-      "imdbRating": "7.0",
-      "description": "Three female employees of a sexist, egotistical, lying, hypocritical bigot find a way to turn the tables on him."
-    },
-    {
-      "id": "tt0371746",
-      "type": "movie",
-      "name": "Iron Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0371746/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
-      "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
-    },
-    {
-      "id": "tt26443616",
-      "type": "movie",
-      "name": "Hoppers",
-      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined."
-    },
-    {
-      "id": "tt53055982",
-      "type": "movie",
-      "name": "Avengers vs Doctor Doom",
-      "poster": "https://images.metahub.space/poster/medium/tt53055982/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "3.7",
-      "description": "Doctor Doom has captured Reed, and the Fantastic Four are ready to fight back. With the Avengers joining the battle, can they rescue their friend and stop Doom before it's too late?"
-    },
-    {
-      "id": "tt0147800",
-      "type": "movie",
-      "name": "10 Things I Hate About You",
-      "poster": "https://images.metahub.space/poster/medium/tt0147800/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "7.4",
-      "description": "A high-school boy, Cameron, cannot date Bianca until her anti-social older sister, Kat, has a boyfriend. So, Cameron pays a mysterious boy, Patrick, to charm Kat."
+      "imdbRating": "6.8",
+      "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
     },
     {
       "id": "tt2250912",
@@ -271,34 +171,64 @@
       "description": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges."
     },
     {
-      "id": "tt1757678",
+      "id": "tt0080319",
       "type": "movie",
-      "name": "Avatar: Fire and Ash",
-      "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
+      "name": "Nine to Five",
+      "poster": "https://images.metahub.space/poster/medium/tt0080319/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
+      "releaseInfo": "1980",
+      "imdbRating": "7.0",
+      "description": "Three female employees of a sexist, egotistical, lying, hypocritical bigot find a way to turn the tables on him."
     },
     {
-      "id": "tt0085936",
+      "id": "tt42221705",
       "type": "movie",
-      "name": "Mickey's Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0085936/img",
+      "name": "Cardboard Wars",
+      "poster": "https://images.metahub.space/poster/medium/tt42221705/img",
       "posterShape": "poster",
-      "releaseInfo": "1983",
-      "imdbRating": "8.0",
-      "description": "Ebenezer Scrooge is far too greedy to understand that Christmas is a time for kindness and generosity. But with the guidance of some new found friends, Scrooge learns to embrace the spirit of the season. A retelling of the classic Dickens tale with Disney's classic characters."
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "Star Wars is remade by Zach Kings' friends and family out of cardboard."
     },
     {
-      "id": "tt0120645",
+      "id": "tt26443616",
       "type": "movie",
-      "name": "Meet the Deedles",
-      "poster": "https://images.metahub.space/poster/medium/tt0120645/img",
+      "name": "Hoppers",
+      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
       "posterShape": "poster",
-      "releaseInfo": "1998",
-      "imdbRating": "4.1",
-      "description": "Two surfers end up as Yellowstone park rangers and have to stop a former ranger who is out for revenge."
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined."
+    },
+    {
+      "id": "tt0371746",
+      "type": "movie",
+      "name": "Iron Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0371746/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
+    },
+    {
+      "id": "tt0147800",
+      "type": "movie",
+      "name": "10 Things I Hate About You",
+      "poster": "https://images.metahub.space/poster/medium/tt0147800/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "7.4",
+      "description": "A high-school boy, Cameron, cannot date Bianca until her anti-social older sister, Kat, has a boyfriend. So, Cameron pays a mysterious boy, Patrick, to charm Kat."
+    },
+    {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "The Mandalorian and Grogu",
+      "poster": "https://images.metahub.space/poster/medium/tt30825738/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Once a lone bounty hunter, Mandalorian Din Djarin and his apprentice Grogu embark on an exciting new Star Wars adventure."
     },
     {
       "id": "tt0363771",
@@ -311,74 +241,24 @@
       "description": "Four kids travel through a wardrobe to the land of Narnia and learn of their destiny to free it with the guidance of a mystical lion."
     },
     {
-      "id": "tt27552099",
+      "id": "tt0432283",
       "type": "movie",
-      "name": "Mike & Nick & Nick & Alice",
-      "poster": "https://images.metahub.space/poster/medium/tt27552099/img",
+      "name": "Fantastic Mr. Fox",
+      "poster": "https://images.metahub.space/poster/medium/tt0432283/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine."
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "description": "The Fantastic Mr. Fox, bored with his current life, plans a heist against the three local farmers. The farmers, tired of sharing their chickens with the sly fox, seek revenge against him and his family."
     },
     {
-      "id": "tt0304669",
+      "id": "tt0311289",
       "type": "movie",
-      "name": "The Santa Clause 2",
-      "poster": "https://images.metahub.space/poster/medium/tt0304669/img",
+      "name": "Holes",
+      "poster": "https://images.metahub.space/poster/medium/tt0311289/img",
       "posterShape": "poster",
-      "releaseInfo": "2002",
-      "imdbRating": "5.8",
-      "description": "Better watch out! The big guy in red is coming to town once again. This time, Scott Calvin -- also known as Santa Claus -- finds out there's an obscure clause in his contract requiring him to take on a wife. He has to leave the North Pole to fulfill his obligations, or else he'll be forced to give up his Yuletide gig."
-    },
-    {
-      "id": "tt0173886",
-      "type": "movie",
-      "name": "Halloweentown",
-      "poster": "https://images.metahub.space/poster/medium/tt0173886/img",
-      "posterShape": "poster",
-      "releaseInfo": "1998",
-      "imdbRating": "6.5",
-      "description": "On her 13th birthday, Marnie learns she's a witch, discovers a secret portal, and is transported to Halloweentown — a magical place where ghosts and ghouls, witches and werewolves live apart from the human world. But she soon finds herself battling wicked warlocks, evil curses, and endless surprises."
-    },
-    {
-      "id": "tt0145487",
-      "type": "movie",
-      "name": "Spider-Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0145487/img",
-      "posterShape": "poster",
-      "releaseInfo": "2002",
-      "imdbRating": "7.5",
-      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
-    },
-    {
-      "id": "tt0396652",
-      "type": "movie",
-      "name": "Ice Princess",
-      "poster": "https://images.metahub.space/poster/medium/tt0396652/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "6.1",
-      "description": "With the help of her coach, her mom, and the boy who drives the Zamboni, nothing can stop Casey Carlyle from realizing her dream to be a champion figure skater."
-    },
-    {
-      "id": "tt0099487",
-      "type": "movie",
-      "name": "Edward Scissorhands",
-      "poster": "https://images.metahub.space/poster/medium/tt0099487/img",
-      "posterShape": "poster",
-      "releaseInfo": "1990",
-      "imdbRating": "7.8",
-      "description": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward."
-    },
-    {
-      "id": "tt0108037",
-      "type": "movie",
-      "name": "The Sandlot",
-      "poster": "https://images.metahub.space/poster/medium/tt0108037/img",
-      "posterShape": "poster",
-      "releaseInfo": "1993",
-      "imdbRating": "7.8",
-      "description": "During a summer of friendship and adventure, one boy becomes a part of the gang, nine boys become a team and their leader becomes a legend by confronting the terrifying mystery beyond the right field wall."
+      "releaseInfo": "2003",
+      "imdbRating": "7.1",
+      "description": "After being wrongfully convicted for stealing a pair of shoes, Stanley Yelnats is sent away to Camp Green Lake, a boys detention facility where inmates are forced to dig holes all day in the hot desert sun as a form of character building. As he endures the brutal routine, Stanley begins to uncover a hidden truth behind the camp, one that connects to a dangerous secret—and possibly Stanley’s family itself."
     },
     {
       "id": "tt6320628",
@@ -391,14 +271,134 @@
       "description": "Peter Parker heads to Europe hoping for a normal summer, but elemental attacks and a mysterious new hero pull him back into a dangerous fight he isn't ready to embrace."
     },
     {
-      "id": "tt37232950",
+      "id": "tt6263850",
       "type": "movie",
-      "name": "Dasher",
-      "poster": "https://images.metahub.space/poster/medium/tt37232950/img",
+      "name": "Deadpool & Wolverine",
+      "poster": "https://images.metahub.space/poster/medium/tt6263850/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
+    },
+    {
+      "id": "tt1757678",
+      "type": "movie",
+      "name": "Avatar: Fire and Ash",
+      "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
+    },
+    {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0145487/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
+      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
+    },
+    {
+      "id": "tt53055982",
+      "type": "movie",
+      "name": "Avengers vs Doctor Doom",
+      "poster": "https://images.metahub.space/poster/medium/tt53055982/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "description": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer."
+      "imdbRating": "3.7",
+      "description": "Doctor Doom has captured Reed, and the Fantastic Four are ready to fight back. With the Avengers joining the battle, can they rescue their friend and stop Doom before it's too late?"
+    },
+    {
+      "id": "tt0120645",
+      "type": "movie",
+      "name": "Meet the Deedles",
+      "poster": "https://images.metahub.space/poster/medium/tt0120645/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "4.1",
+      "description": "Two surfers end up as Yellowstone park rangers and have to stop a former ranger who is out for revenge."
+    },
+    {
+      "id": "tt0085936",
+      "type": "movie",
+      "name": "Mickey's Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0085936/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "8.0",
+      "description": "Ebenezer Scrooge is far too greedy to understand that Christmas is a time for kindness and generosity. But with the guidance of some new found friends, Scrooge learns to embrace the spirit of the season. A retelling of the classic Dickens tale with Disney's classic characters."
+    },
+    {
+      "id": "tt27552099",
+      "type": "movie",
+      "name": "Mike & Nick & Nick & Alice",
+      "poster": "https://images.metahub.space/poster/medium/tt27552099/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine."
+    },
+    {
+      "id": "tt0173886",
+      "type": "movie",
+      "name": "Halloweentown",
+      "poster": "https://images.metahub.space/poster/medium/tt0173886/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "6.5",
+      "description": "On her 13th birthday, Marnie learns she's a witch, discovers a secret portal, and is transported to Halloweentown — a magical place where ghosts and ghouls, witches and werewolves live apart from the human world. But she soon finds herself battling wicked warlocks, evil curses, and endless surprises."
+    },
+    {
+      "id": "tt0304669",
+      "type": "movie",
+      "name": "The Santa Clause 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0304669/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "5.8",
+      "description": "Better watch out! The big guy in red is coming to town once again. This time, Scott Calvin -- also known as Santa Claus -- finds out there's an obscure clause in his contract requiring him to take on a wife. He has to leave the North Pole to fulfill his obligations, or else he'll be forced to give up his Yuletide gig."
+    },
+    {
+      "id": "tt0396652",
+      "type": "movie",
+      "name": "Ice Princess",
+      "poster": "https://images.metahub.space/poster/medium/tt0396652/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "6.1",
+      "description": "With the help of her coach, her mom, and the boy who drives the Zamboni, nothing can stop Casey Carlyle from realizing her dream to be a champion figure skater."
+    },
+    {
+      "id": "tt0116705",
+      "type": "movie",
+      "name": "Jingle All the Way",
+      "poster": "https://images.metahub.space/poster/medium/tt0116705/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "5.8",
+      "description": "Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure."
+    },
+    {
+      "id": "tt0099487",
+      "type": "movie",
+      "name": "Edward Scissorhands",
+      "poster": "https://images.metahub.space/poster/medium/tt0099487/img",
+      "posterShape": "poster",
+      "releaseInfo": "1990",
+      "imdbRating": "7.8",
+      "description": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward."
+    },
+    {
+      "id": "tt6743524",
+      "type": "movie",
+      "name": "Camp Rock 3",
+      "poster": "https://images.metahub.space/poster/medium/tt6743524/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.1",
+      "description": "When pop group Connect 3 returns to Camp Rock to search for an opening act for their reunion tour, rising tensions and fierce competition among campers test old friendships and spark unexpected romances."
     }
   ]
 }

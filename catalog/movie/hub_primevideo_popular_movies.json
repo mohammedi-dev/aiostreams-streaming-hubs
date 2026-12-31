@@ -131,16 +131,6 @@
       "description": "Frank Cross is a wildly successful television executive whose cold ambition and curmudgeonly nature has driven away the love of his life. But after firing a staff member on Christmas Eve, Frank is visited by a series of ghosts who give him a chance to re-evaluate his actions and right the wrongs of his past."
     },
     {
-      "id": "tt0356680",
-      "type": "movie",
-      "name": "The Family Stone",
-      "poster": "https://images.metahub.space/poster/medium/tt0356680/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "6.3",
-      "description": "An uptight, conservative businesswoman accompanies her boyfriend to his eccentric and outgoing family's annual Christmas celebration and finds that she's a fish out of water in their free-spirited way of life."
-    },
-    {
       "id": "tt0307987",
       "type": "movie",
       "name": "Bad Santa",
@@ -149,6 +139,16 @@
       "releaseInfo": "2003",
       "imdbRating": "7.0",
       "description": "You'd better watch out - Willie T. Soke is coming to town, and he doesn't care if you've been naughty or nice. Willie's favorite holiday tradition is to fill his sacks with loot lifted from shopping malls across the country. But this year his plot gets derailed by a wisecracking store detective, a sexy bartender, and a kid who's convinced Willie is the real Santa Claus."
+    },
+    {
+      "id": "tt0356680",
+      "type": "movie",
+      "name": "The Family Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt0356680/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "6.3",
+      "description": "An uptight, conservative businesswoman accompanies her boyfriend to his eccentric and outgoing family's annual Christmas celebration and finds that she's a fish out of water in their free-spirited way of life."
     },
     {
       "id": "tt0116705",
@@ -241,16 +241,6 @@
       "description": "A cat burglar is forced to take a bickering, dysfunctional family hostage on Christmas Eve."
     },
     {
-      "id": "tt0216621",
-      "type": "movie",
-      "name": "A Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0216621/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "7.4",
-      "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
-    },
-    {
       "id": "tt0113277",
       "type": "movie",
       "name": "Heat",
@@ -261,14 +251,14 @@
       "description": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence."
     },
     {
-      "id": "tt0120655",
+      "id": "tt0216621",
       "type": "movie",
-      "name": "Dogma",
-      "poster": "https://images.metahub.space/poster/medium/tt0120655/img",
+      "name": "A Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0216621/img",
       "posterShape": "poster",
       "releaseInfo": "1999",
-      "imdbRating": "7.3",
-      "description": "An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven."
+      "imdbRating": "7.4",
+      "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
     },
     {
       "id": "tt0037595",
@@ -281,6 +271,16 @@
       "description": "While recovering in a hospital, war hero Jefferson Jones grows familiar with the \"Diary of a Housewife\" column written by Elizabeth Lane. Jeff's nurse arranges with Elizabeth's publisher, Alexander Yardley, for Jeff to spend the holiday at Elizabeth's bucolic Connecticut farm with her husband and child. But the column is a sham, so Elizabeth and her editor, Dudley Beecham, in fear of losing their jobs, hasten to set up the single, childless and entirely  nondomestic Elizabeth on a country farm."
     },
     {
+      "id": "tt0120655",
+      "type": "movie",
+      "name": "Dogma",
+      "poster": "https://images.metahub.space/poster/medium/tt0120655/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "7.3",
+      "description": "An abortion clinic worker with a special heritage is called upon to save the existence of humanity from being negated by two renegade angels trying to exploit a loophole and re-enter Heaven."
+    },
+    {
       "id": "tt39316936",
       "type": "movie",
       "name": "Clashing Through the Snow",
@@ -291,16 +291,6 @@
       "description": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected."
     },
     {
-      "id": "tt0071222",
-      "type": "movie",
-      "name": "Black Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0071222/img",
-      "posterShape": "poster",
-      "releaseInfo": "1974",
-      "imdbRating": "7.1",
-      "description": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls."
-    },
-    {
       "id": "tt34379307",
       "type": "movie",
       "name": "Is God Is",
@@ -309,6 +299,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.5",
       "description": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths."
+    },
+    {
+      "id": "tt0071222",
+      "type": "movie",
+      "name": "Black Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0071222/img",
+      "posterShape": "poster",
+      "releaseInfo": "1974",
+      "imdbRating": "7.1",
+      "description": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls."
     },
     {
       "id": "tt33763941",
@@ -331,24 +331,14 @@
       "description": "After witnessing his parents' brutal murder on Christmas Eve, Billy transforms into a Killer Santa, delivering a yearly spree of calculated, chilling violence. This year, his blood-soaked mission collides with love, as a young woman challenges him to confront his darkness."
     },
     {
-      "id": "tt24818230",
+      "id": "tt0053604",
       "type": "movie",
-      "name": "Madden",
-      "poster": "https://images.metahub.space/poster/medium/tt24818230/img",
+      "name": "The Apartment",
+      "poster": "https://images.metahub.space/poster/medium/tt0053604/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.5",
-      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
-    },
-    {
-      "id": "tt0034862",
-      "type": "movie",
-      "name": "Holiday Inn",
-      "poster": "https://images.metahub.space/poster/medium/tt0034862/img",
-      "posterShape": "poster",
-      "releaseInfo": "1942",
-      "imdbRating": "7.3",
-      "description": "Lovely Linda Mason has crooner Jim Hardy head over heels, but suave stepper Ted Hanover wants her for his new dance partner after fickle Lila Dixon gives him the brush. Jim's supper club, Holiday Inn, is the setting for the chase by Hanover and his manager."
+      "releaseInfo": "1960",
+      "imdbRating": "8.3",
+      "description": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
     },
     {
       "id": "tt9362722",
@@ -361,14 +351,24 @@
       "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
     },
     {
-      "id": "tt0053604",
+      "id": "tt0034862",
       "type": "movie",
-      "name": "The Apartment",
-      "poster": "https://images.metahub.space/poster/medium/tt0053604/img",
+      "name": "Holiday Inn",
+      "poster": "https://images.metahub.space/poster/medium/tt0034862/img",
       "posterShape": "poster",
-      "releaseInfo": "1960",
-      "imdbRating": "8.3",
-      "description": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
+      "releaseInfo": "1942",
+      "imdbRating": "7.3",
+      "description": "Lovely Linda Mason has crooner Jim Hardy head over heels, but suave stepper Ted Hanover wants her for his new dance partner after fickle Lila Dixon gives him the brush. Jim's supper club, Holiday Inn, is the setting for the chase by Hanover and his manager."
+    },
+    {
+      "id": "tt24818230",
+      "type": "movie",
+      "name": "Madden",
+      "poster": "https://images.metahub.space/poster/medium/tt24818230/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.5",
+      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
     },
     {
       "id": "tt32430579",
@@ -379,16 +379,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.8",
       "description": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher."
-    },
-    {
-      "id": "tt5618318",
-      "type": "movie",
-      "name": "Fiddlin'",
-      "poster": "https://images.metahub.space/poster/medium/tt5618318/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.0",
-      "description": "Winning over 20 awards on the festival circuit, FIDDLIN' had a nationwide U.S. theatrical event tour playing upwards of 50 markets and rocketed to the top of the iTunes Doc Charts upon release. Set in the Appalachian Mountains, FIDDLIN' is a foot-stomping celebration of true Americana profiling the birthplace of Bluegrass and Old-Time music. This hopeful, inspiring documentary shines a light on what is best about America. Filmed at the World's Oldest Fiddler's Convention, Fiddlin' shows the uplifting and healing power of music. With multi-generations jamming together and kids holding instruments instead of phones, it feels like taking a step back in time as we witness some off-the-charts pickin' and fiddlin'. There is an abundance of raw talent in FIDDLIN', with most talent playing by ear and certainly a number of stars in the making. Wayne Henderson, a world-renowned luthier known as the \"guitar god,\" is a master craftsman and enthralling storyteller. Wayne's friendship with 11-year-old guitar prodigy, Presley Barker, shows how closely knit a community of musicians can be as even mentor and student compete against one another for that coveted blue ribbon. Phenomenal female talents, including Dori Freeman, Martha Spencer, Ivy Phillips and Kitty Amaral are all making their mark. They reveal the difficulties of women breaking into the bluegrass world. Karen Carr describes how music helped her overcome mental illness and saved her life. Sensational flat-foot dancing and some of the last known footage of Doc Watson visiting Wayne Henderson in his guitar shop are but a few topics in this rollicking documentary. Eddie Bond and Jon Lohman share little known history of the music origins and Jake Krack electrifies with his fiddle. These mountain musicians are determined to pass on their music and traditions with most claiming they will \"play till the day they die\". When the top 10 finalists are announced in the ultra-competitive guitar, we're in for an exciting finale. Sister filmmakers, Julie Simone and Vicki Vlasic, returned to their Appalachian roots to film FIDDLIN' at the Old Fiddlers' Convention for the first time in its 80 year history."
     },
     {
       "id": "tt0075988",
@@ -411,16 +401,6 @@
       "description": "The discovery that she has a terminal illness prompts introverted department store saleswoman Georgia Byrd to reflect on what she realizes has been an overly cautious life. With weeks to live, she withdraws her life savings, sells all her possessions and jets off to Europe where she lives it up at a posh hotel. Upbeat and passionate, Georgia charms everybody she meets, including renowned Chef Didier. The only one missing from her new life is her longtime crush Sean Williams."
     },
     {
-      "id": "tt0381061",
-      "type": "movie",
-      "name": "Casino Royale",
-      "poster": "https://images.metahub.space/poster/medium/tt0381061/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.0",
-      "description": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market. M sends Bond—on his maiden mission as a 00 Agent—to attend this game and prevent Le Chiffre from winning. With the help of Vesper Lynd and Felix Leiter, Bond enters the most important poker game in his already dangerous career."
-    },
-    {
       "id": "tt0039190",
       "type": "movie",
       "name": "The Bishop's Wife",
@@ -431,14 +411,14 @@
       "description": "An Episcopal Bishop, Henry Brougham, has been working for months on the plans for an elaborate new cathedral which he hopes will be paid for primarily by a wealthy, stubborn widow. He is losing sight of his family and of why he became a churchman in the first place. Enter Dudley, an angel sent to help him. Dudley does help everyone he meets, but not necessarily in the way they would have preferred. With the exception of Henry, everyone loves him, but Henry begins to believe that Dudley is there to replace him, both at work and in his family's affections, as Christmas approaches."
     },
     {
-      "id": "tt2402927",
+      "id": "tt0381061",
       "type": "movie",
-      "name": "Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt2402927/img",
+      "name": "Casino Royale",
+      "poster": "https://images.metahub.space/poster/medium/tt0381061/img",
       "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.3",
-      "description": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman."
+      "releaseInfo": "2006",
+      "imdbRating": "8.0",
+      "description": "Le Chiffre, a banker to the world's terrorists, is scheduled to participate in a high-stakes poker game in Montenegro, where he intends to use his winnings to establish his financial grip on the terrorist market. M sends Bond—on his maiden mission as a 00 Agent—to attend this game and prevent Le Chiffre from winning. With the help of Vesper Lynd and Felix Leiter, Bond enters the most important poker game in his already dangerous career."
     },
     {
       "id": "tt0427340",
@@ -451,14 +431,34 @@
       "description": "A young man on Earth discovers a fabulous secret legacy as the prince of an alien planet, and must recover a magic sword and return home to protect his kingdom."
     },
     {
-      "id": "tt1067106",
+      "id": "tt2402927",
       "type": "movie",
-      "name": "A Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt1067106/img",
+      "name": "Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt2402927/img",
       "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "6.8",
-      "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
+      "releaseInfo": "2015",
+      "imdbRating": "7.3",
+      "description": "In 1950s New York, a department-store clerk who dreams of a better life falls for an older, married woman."
+    },
+    {
+      "id": "tt3908142",
+      "type": "movie",
+      "name": "The Love Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt3908142/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.2",
+      "description": "A modern-day witch uses spells and magic to get men to fall in love with her, with deadly consequences."
+    },
+    {
+      "id": "tt3236120",
+      "type": "movie",
+      "name": "I'll See You in My Dreams",
+      "poster": "https://images.metahub.space/poster/medium/tt3236120/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.7",
+      "description": "A sudden loss disrupts Carol’s orderly life, propelling her into the dating world for the first time in 20 years. Finally living in the present tense, she finds herself swept up in not one, but two unexpected relationships that challenge her assumptions about what it means to grow old."
     },
     {
       "id": "tt0119217",
@@ -471,16 +471,6 @@
       "description": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life. After one too many run-ins with the law, Will's last chance is a psychology professor, who might be the only man who can reach him."
     },
     {
-      "id": "tt0387808",
-      "type": "movie",
-      "name": "Idiocracy",
-      "poster": "https://images.metahub.space/poster/medium/tt0387808/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "6.5",
-      "description": "To test its top-secret Human Hibernation Project, the Pentagon picks the most average European-Americans it can find - an Army private and a prostitute - and sends them to the year 2505 after a series of freak events. But when they arrive, they find a civilization so dumbed-down that they're the smartest people around."
-    },
-    {
       "id": "tt4712810",
       "type": "movie",
       "name": "Now You See Me: Now You Don't",
@@ -491,14 +481,14 @@
       "description": "The Four Horsemen reunite and team up with a new generation of young illusionists to expose a diamond heiress's global money laundering scheme for criminals."
     },
     {
-      "id": "tt4443658",
+      "id": "tt1067106",
       "type": "movie",
-      "name": "Better Watch Out",
-      "poster": "https://images.metahub.space/poster/medium/tt4443658/img",
+      "name": "A Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt1067106/img",
       "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.5",
-      "description": "On a quiet suburban street tucked within a 'safe neighborhood', a babysitter must defend a twelve-year-old boy from strangers breaking into the house, only to discover that this is far from a normal home invasion."
+      "releaseInfo": "2009",
+      "imdbRating": "6.8",
+      "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
     },
     {
       "id": "tt8511466",
@@ -511,14 +501,14 @@
       "description": "Since losing her husband, Sophie has struggled to manage grief, a full-time job, and parenting her devastated daughter, but when a former physicist reveals a secret time-bending machine, Sophie will be faced with an impossible choice."
     },
     {
-      "id": "tt0118884",
+      "id": "tt0387808",
       "type": "movie",
-      "name": "Contact",
-      "poster": "https://images.metahub.space/poster/medium/tt0118884/img",
+      "name": "Idiocracy",
+      "poster": "https://images.metahub.space/poster/medium/tt0387808/img",
       "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "7.5",
-      "description": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to decipher the message and decide upon a course of action, she must make some difficult decisions between her beliefs, the truth, and reality."
+      "releaseInfo": "2006",
+      "imdbRating": "6.5",
+      "description": "To test its top-secret Human Hibernation Project, the Pentagon picks the most average European-Americans it can find - an Army private and a prostitute - and sends them to the year 2505 after a series of freak events. But when they arrive, they find a civilization so dumbed-down that they're the smartest people around."
     },
     {
       "id": "tt15314262",
@@ -531,14 +521,44 @@
       "description": "One man's campaign for vengeance takes on national stakes after he is revealed to be a former operative of a powerful and clandestine organization known as Beekeepers."
     },
     {
-      "id": "tt3236120",
+      "id": "tt4443658",
       "type": "movie",
-      "name": "I'll See You in My Dreams",
-      "poster": "https://images.metahub.space/poster/medium/tt3236120/img",
+      "name": "Better Watch Out",
+      "poster": "https://images.metahub.space/poster/medium/tt4443658/img",
       "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "6.7",
-      "description": "A sudden loss disrupts Carol’s orderly life, propelling her into the dating world for the first time in 20 years. Finally living in the present tense, she finds herself swept up in not one, but two unexpected relationships that challenge her assumptions about what it means to grow old."
+      "releaseInfo": "2017",
+      "imdbRating": "6.5",
+      "description": "On a quiet suburban street tucked within a 'safe neighborhood', a babysitter must defend a twelve-year-old boy from strangers breaking into the house, only to discover that this is far from a normal home invasion."
+    },
+    {
+      "id": "tt0118884",
+      "type": "movie",
+      "name": "Contact",
+      "poster": "https://images.metahub.space/poster/medium/tt0118884/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "7.5",
+      "description": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to decipher the message and decide upon a course of action, she must make some difficult decisions between her beliefs, the truth, and reality."
+    },
+    {
+      "id": "tt5618318",
+      "type": "movie",
+      "name": "Fiddlin'",
+      "poster": "https://images.metahub.space/poster/medium/tt5618318/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.0",
+      "description": "Winning over 20 awards on the festival circuit, FIDDLIN' had a nationwide U.S. theatrical event tour playing upwards of 50 markets and rocketed to the top of the iTunes Doc Charts upon release. Set in the Appalachian Mountains, FIDDLIN' is a foot-stomping celebration of true Americana profiling the birthplace of Bluegrass and Old-Time music. This hopeful, inspiring documentary shines a light on what is best about America. Filmed at the World's Oldest Fiddler's Convention, Fiddlin' shows the uplifting and healing power of music. With multi-generations jamming together and kids holding instruments instead of phones, it feels like taking a step back in time as we witness some off-the-charts pickin' and fiddlin'. There is an abundance of raw talent in FIDDLIN', with most talent playing by ear and certainly a number of stars in the making. Wayne Henderson, a world-renowned luthier known as the \"guitar god,\" is a master craftsman and enthralling storyteller. Wayne's friendship with 11-year-old guitar prodigy, Presley Barker, shows how closely knit a community of musicians can be as even mentor and student compete against one another for that coveted blue ribbon. Phenomenal female talents, including Dori Freeman, Martha Spencer, Ivy Phillips and Kitty Amaral are all making their mark. They reveal the difficulties of women breaking into the bluegrass world. Karen Carr describes how music helped her overcome mental illness and saved her life. Sensational flat-foot dancing and some of the last known footage of Doc Watson visiting Wayne Henderson in his guitar shop are but a few topics in this rollicking documentary. Eddie Bond and Jon Lohman share little known history of the music origins and Jake Krack electrifies with his fiddle. These mountain musicians are determined to pass on their music and traditions with most claiming they will \"play till the day they die\". When the top 10 finalists are announced in the ultra-competitive guitar, we're in for an exciting finale. Sister filmmakers, Julie Simone and Vicki Vlasic, returned to their Appalachian roots to film FIDDLIN' at the Old Fiddlers' Convention for the first time in its 80 year history."
+    },
+    {
+      "id": "tt0482629",
+      "type": "movie",
+      "name": "The Ultimate Gift",
+      "poster": "https://images.metahub.space/poster/medium/tt0482629/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.3",
+      "description": "When his wealthy grandfather finally dies, Jason Stevens fully expects to benefit when it comes to the reading of the will. But instead of a sizable inheritance, Jason receives a test, a series of tasks he must complete before he can get any money."
     },
     {
       "id": "tt6433880",
@@ -561,36 +581,6 @@
       "description": "A New Yorker hobo moves into a mansion and along the way he gathers friends to live in the house with him. Before he knows it, he is living with the actual home owners."
     },
     {
-      "id": "tt2866360",
-      "type": "movie",
-      "name": "Coherence",
-      "poster": "https://images.metahub.space/poster/medium/tt2866360/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "7.1",
-      "description": "Four couples gather for dinner the night a mysterious and powerful comet passes overhead."
-    },
-    {
-      "id": "tt0482629",
-      "type": "movie",
-      "name": "The Ultimate Gift",
-      "poster": "https://images.metahub.space/poster/medium/tt0482629/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "7.3",
-      "description": "When his wealthy grandfather finally dies, Jason Stevens fully expects to benefit when it comes to the reading of the will. But instead of a sizable inheritance, Jason receives a test, a series of tasks he must complete before he can get any money."
-    },
-    {
-      "id": "tt0112641",
-      "type": "movie",
-      "name": "Casino",
-      "poster": "https://images.metahub.space/poster/medium/tt0112641/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "8.2",
-      "description": "In Las Vegas, two best friends—a casino executive and a Mafia enforcer—compete for a gambling empire and a fast-living, fast-loving socialite."
-    },
-    {
       "id": "tt0209144",
       "type": "movie",
       "name": "Memento",
@@ -601,14 +591,14 @@
       "description": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why."
     },
     {
-      "id": "tt14827638",
+      "id": "tt17490712",
       "type": "movie",
-      "name": "The Retirement Plan",
-      "poster": "https://images.metahub.space/poster/medium/tt14827638/img",
+      "name": "Mortal Kombat II",
+      "poster": "https://images.metahub.space/poster/medium/tt17490712/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "5.1",
-      "description": "When Ashley and her young daughter Sarah get caught up in a criminal enterprise that puts their lives at risk, she turns to the only person who can help: her estranged father Matt, currently living the life of a retired beach bum in the Cayman Islands. Their reunion is fleeting as they are soon tracked down on the island by crime boss Donnie and his lieutenant Bobo. As Ashley, Sarah, and Matt become entangled in an increasingly dangerous web, Ashley quickly learns her father had a secret past that she knew nothing about and that there is more to her father than meets the eye."
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
     },
     {
       "id": "tt0050083",
@@ -631,14 +621,44 @@
       "description": "Eight years after her sudden disappearance in Egypt, a severely traumatized teenager is returned to her shattered family in New Mexico, triggering a visceral nightmare as they realize she is hosting an ancient, demonic parasite."
     },
     {
-      "id": "tt17490712",
+      "id": "tt2866360",
       "type": "movie",
-      "name": "Mortal Kombat II",
-      "poster": "https://images.metahub.space/poster/medium/tt17490712/img",
+      "name": "Coherence",
+      "poster": "https://images.metahub.space/poster/medium/tt2866360/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.1",
+      "description": "Four couples gather for dinner the night a mysterious and powerful comet passes overhead."
+    },
+    {
+      "id": "tt14827638",
+      "type": "movie",
+      "name": "The Retirement Plan",
+      "poster": "https://images.metahub.space/poster/medium/tt14827638/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "5.1",
+      "description": "When Ashley and her young daughter Sarah get caught up in a criminal enterprise that puts their lives at risk, she turns to the only person who can help: her estranged father Matt, currently living the life of a retired beach bum in the Cayman Islands. Their reunion is fleeting as they are soon tracked down on the island by crime boss Donnie and his lieutenant Bobo. As Ashley, Sarah, and Matt become entangled in an increasingly dangerous web, Ashley quickly learns her father had a secret past that she knew nothing about and that there is more to her father than meets the eye."
+    },
+    {
+      "id": "tt32897959",
+      "type": "movie",
+      "name": "Wuthering Heights",
+      "poster": "https://images.metahub.space/poster/medium/tt32897959/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
+      "imdbRating": "6.1",
+      "description": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England."
+    },
+    {
+      "id": "tt31728330",
+      "type": "movie",
+      "name": "They Will Kill You",
+      "poster": "https://images.metahub.space/poster/medium/tt31728330/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult."
     },
     {
       "id": "tt11358166",
@@ -671,14 +691,14 @@
       "description": "Likeable 6th grader Liam writes to Santa asking him to prove that he's real. But Liam is dyslexic and accidentally sends his letter to Satan instead, who shows up at Liam's house, excited to have his first fanboy letter and wanting a little of Liam's soul."
     },
     {
-      "id": "tt32897959",
+      "id": "tt0041473",
       "type": "movie",
-      "name": "Wuthering Heights",
-      "poster": "https://images.metahub.space/poster/medium/tt32897959/img",
+      "name": "Holiday Affair",
+      "poster": "https://images.metahub.space/poster/medium/tt0041473/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "description": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England."
+      "releaseInfo": "1949",
+      "imdbRating": "7.2",
+      "description": "Just before Christmas, department store clerk Steve Mason meets big spending customer Connie Ennis, who's actually a comparison shopper sent by another store. Steve lets her go, which gets him fired. They spend the afternoon together, which doesn't sit well with Connie's steady suitor, Carl, when he finds out, but delights her young son Timmy, who quickly takes to Steve."
     },
     {
       "id": "tt1615147",
@@ -691,46 +711,6 @@
       "description": "Set in the high-stakes world of the financial industry, involving the key players at an investment firm during one perilous 24-hour period in the early stages of the 2008 financial crisis. An entry-level analyst unlocks information that could prove to be the downfall of the firm."
     },
     {
-      "id": "tt31728330",
-      "type": "movie",
-      "name": "They Will Kill You",
-      "poster": "https://images.metahub.space/poster/medium/tt31728330/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult."
-    },
-    {
-      "id": "tt0041473",
-      "type": "movie",
-      "name": "Holiday Affair",
-      "poster": "https://images.metahub.space/poster/medium/tt0041473/img",
-      "posterShape": "poster",
-      "releaseInfo": "1949",
-      "imdbRating": "7.2",
-      "description": "Just before Christmas, department store clerk Steve Mason meets big spending customer Connie Ennis, who's actually a comparison shopper sent by another store. Steve lets her go, which gets him fired. They spend the afternoon together, which doesn't sit well with Connie's steady suitor, Carl, when he finds out, but delights her young son Timmy, who quickly takes to Steve."
-    },
-    {
-      "id": "tt0032981",
-      "type": "movie",
-      "name": "Remember the Night",
-      "poster": "https://images.metahub.space/poster/medium/tt0032981/img",
-      "posterShape": "poster",
-      "releaseInfo": "1940",
-      "imdbRating": "7.5",
-      "description": "Unexpected love blossoms when an assistant district attorney agrees to take a recidivist shoplifter home so she doesn't have to spend Christmas alone in jail."
-    },
-    {
-      "id": "tt10310140",
-      "type": "movie",
-      "name": "Fatman",
-      "poster": "https://images.metahub.space/poster/medium/tt10310140/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "5.9",
-      "description": "A rowdy, unorthodox Santa Claus is fighting to save his declining business. Meanwhile, Billy, a neglected and precocious 12 year old, hires a hit man to kill Santa after receiving a lump of coal in his stocking."
-    },
-    {
       "id": "tt15682498",
       "type": "movie",
       "name": "The Last Stand of Ellen Cole",
@@ -739,36 +719,6 @@
       "releaseInfo": "2024",
       "imdbRating": "6.4",
       "description": "When an evil contractor goes to extreme measures to evict a testy tenant who is standing in the way of his new project, he fails to take into account that this seemingly harmless old woman is a trained killer and will do anything to protect her beloved home."
-    },
-    {
-      "id": "tt0448134",
-      "type": "movie",
-      "name": "Sunshine",
-      "poster": "https://images.metahub.space/poster/medium/tt0448134/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "7.2",
-      "description": "Fifty years into the future, the sun is dying, and Earth is threatened by arctic temperatures. A team of astronauts is sent to revive the Sun — but the mission fails. Seven years later, a new team is sent to finish the mission as mankind’s last hope."
-    },
-    {
-      "id": "tt34494076",
-      "type": "movie",
-      "name": "Hungry",
-      "poster": "https://images.metahub.space/poster/medium/tt34494076/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "description": "A group of holidaymakers must fight for their lives against a rampaging hippo on the loose after becoming lost in the Louisiana swamplands."
-    },
-    {
-      "id": "tt0377092",
-      "type": "movie",
-      "name": "Mean Girls",
-      "poster": "https://images.metahub.space/poster/medium/tt0377092/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "7.1",
-      "description": "Cady Heron is a hit with The Plastics, the A-list girl clique at her new school, until she makes the mistake of falling for Aaron Samuels, the ex-boyfriend of alpha Plastic Regina George."
     },
     {
       "id": "tt12593682",
@@ -781,14 +731,44 @@
       "description": "Unlucky assassin Ladybug is determined to do his job peacefully after one too many gigs gone off the rails. Fate, however, may have other plans, as Ladybug's latest mission puts him on a collision course with lethal adversaries from around the globe—all with connected, yet conflicting, objectives—on the world's fastest train."
     },
     {
-      "id": "tt0190590",
+      "id": "tt0448134",
       "type": "movie",
-      "name": "O Brother, Where Art Thou?",
-      "poster": "https://images.metahub.space/poster/medium/tt0190590/img",
+      "name": "Sunshine",
+      "poster": "https://images.metahub.space/poster/medium/tt0448134/img",
       "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "7.7",
-      "description": "In the deep south during the 1930s, three escaped convicts search for hidden treasure while a relentless lawman pursues them."
+      "releaseInfo": "2007",
+      "imdbRating": "7.2",
+      "description": "Fifty years into the future, the sun is dying, and Earth is threatened by arctic temperatures. A team of astronauts is sent to revive the Sun — but the mission fails. Seven years later, a new team is sent to finish the mission as mankind’s last hope."
+    },
+    {
+      "id": "tt0032981",
+      "type": "movie",
+      "name": "Remember the Night",
+      "poster": "https://images.metahub.space/poster/medium/tt0032981/img",
+      "posterShape": "poster",
+      "releaseInfo": "1940",
+      "imdbRating": "7.5",
+      "description": "Unexpected love blossoms when an assistant district attorney agrees to take a recidivist shoplifter home so she doesn't have to spend Christmas alone in jail."
+    },
+    {
+      "id": "tt34494076",
+      "type": "movie",
+      "name": "Hungry",
+      "poster": "https://images.metahub.space/poster/medium/tt34494076/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "description": "A group of holidaymakers must fight for their lives against a rampaging hippo on the loose after becoming lost in the Louisiana swamplands."
+    },
+    {
+      "id": "tt10310140",
+      "type": "movie",
+      "name": "Fatman",
+      "poster": "https://images.metahub.space/poster/medium/tt10310140/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "5.9",
+      "description": "A rowdy, unorthodox Santa Claus is fighting to save his declining business. Meanwhile, Billy, a neglected and precocious 12 year old, hires a hit man to kill Santa after receiving a lump of coal in his stocking."
     },
     {
       "id": "tt1621039",
@@ -799,6 +779,26 @@
       "releaseInfo": "2013",
       "imdbRating": "5.8",
       "description": "Two turkeys from opposite sides of the tracks must put aside their differences and team up to travel back in time to change the course of history—and get turkey off the holiday menu for good."
+    },
+    {
+      "id": "tt0190590",
+      "type": "movie",
+      "name": "O Brother, Where Art Thou?",
+      "poster": "https://images.metahub.space/poster/medium/tt0190590/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "7.7",
+      "description": "In the deep south during the 1930s, three escaped convicts search for hidden treasure while a relentless lawman pursues them."
+    },
+    {
+      "id": "tt0377092",
+      "type": "movie",
+      "name": "Mean Girls",
+      "poster": "https://images.metahub.space/poster/medium/tt0377092/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.1",
+      "description": "Cady Heron is a hit with The Plastics, the A-list girl clique at her new school, until she makes the mistake of falling for Aaron Samuels, the ex-boyfriend of alpha Plastic Regina George."
     }
   ]
 }

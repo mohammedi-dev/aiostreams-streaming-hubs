@@ -91,16 +91,6 @@
       "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures."
     },
     {
-      "id": "tt4834232",
-      "type": "series",
-      "name": "Critical Role",
-      "poster": "https://images.metahub.space/poster/medium/tt4834232/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "9.0",
-      "description": "Critical Role is a weekly actual play series that uses tabletop role-playing game mechanics as a means to explore and develop stories from the vast fantasy worlds of Exandria, Aramán, and beyond, with sweeping narratives intricately woven through collaboration between Game Masters and players."
-    },
-    {
       "id": "tt11126994",
       "type": "series",
       "name": "Arcane: League of Legends",
@@ -109,6 +99,16 @@
       "releaseInfo": "2021",
       "imdbRating": "9.0",
       "description": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions."
+    },
+    {
+      "id": "tt4834232",
+      "type": "series",
+      "name": "Critical Role",
+      "poster": "https://images.metahub.space/poster/medium/tt4834232/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "9.0",
+      "description": "Critical Role is a weekly actual play series that uses tabletop role-playing game mechanics as a means to explore and develop stories from the vast fantasy worlds of Exandria, Aramán, and beyond, with sweeping narratives intricately woven through collaboration between Game Masters and players."
     },
     {
       "id": "tt0388629",
@@ -321,16 +321,6 @@
       "description": "Set in the early 1900s, this drama tells the story of a young man from Korea who grows up in the United States. When he returns to Korea as a US Marine Corps officer, he meets and falls in love with a noblewoman who is fighting for Korean independence. Their romance is complicated by social class and political ideology."
     },
     {
-      "id": "tt0407362",
-      "type": "series",
-      "name": "Battlestar Galactica",
-      "poster": "https://images.metahub.space/poster/medium/tt0407362/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "When an old enemy, the Cylons, resurface and obliterate the 12 colonies, the crew of the aged Galactica protect a small civilian fleet - the last of humanity - as they journey toward the fabled 13th colony, Earth."
-    },
-    {
       "id": "tt0994314",
       "type": "series",
       "name": "Code Geass: Lelouch of the Rebellion",
@@ -341,14 +331,14 @@
       "description": "Japan has been invaded and conquered by the Britannian Empire. Japan is now known as Area 11 and its citizens known as Elevens. The Britannian Empire takes away Japan's autonomous power and imposes its rule through the use of Knightmares. The Empire's rule has never faltered, but cracks have begun to show..."
     },
     {
-      "id": "tt0384766",
+      "id": "tt0407362",
       "type": "series",
-      "name": "Rome",
-      "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+      "name": "Battlestar Galactica",
+      "poster": "https://images.metahub.space/poster/medium/tt0407362/img",
       "posterShape": "poster",
-      "releaseInfo": "2005",
+      "releaseInfo": "2004",
       "imdbRating": "8.7",
-      "description": "A down-to-earth account of the lives of both illustrious and ordinary Romans set in the last days of the Roman Republic."
+      "description": "When an old enemy, the Cylons, resurface and obliterate the 12 colonies, the crew of the aged Galactica protect a small civilian fleet - the last of humanity - as they journey toward the fabled 13th colony, Earth."
     },
     {
       "id": "tt0092455",
@@ -361,6 +351,16 @@
       "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds."
     },
     {
+      "id": "tt0384766",
+      "type": "series",
+      "name": "Rome",
+      "poster": "https://images.metahub.space/poster/medium/tt0384766/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.7",
+      "description": "A down-to-earth account of the lives of both illustrious and ordinary Romans set in the last days of the Roman Republic."
+    },
+    {
       "id": "tt20859920",
       "type": "series",
       "name": "Alchemy of Souls",
@@ -371,16 +371,6 @@
       "description": "Elite assassin Naksu has her soul trapped in the physically frail body of servant Mu-deok, who becomes the secret master-teacher to noble troublemaker Jang Uk as he tries to change his fate."
     },
     {
-      "id": "tt6025022",
-      "type": "series",
-      "name": "Justice League Unlimited",
-      "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "The galaxy's most powerful superheroes return to battle the allied villains and criminal plots that endanger the universe."
-    },
-    {
       "id": "tt0988818",
       "type": "series",
       "name": "Gintama",
@@ -389,6 +379,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.7",
       "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions."
+    },
+    {
+      "id": "tt6025022",
+      "type": "series",
+      "name": "Justice League Unlimited",
+      "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "The galaxy's most powerful superheroes return to battle the allied villains and criminal plots that endanger the universe."
     },
     {
       "id": "tt10554898",
@@ -471,16 +471,6 @@
       "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
     },
     {
-      "id": "tt1641384",
-      "type": "series",
-      "name": "Young Justice",
-      "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6",
-      "description": "Teenage superheroes strive to prove themselves as members of the Justice League."
-    },
-    {
       "id": "tt0090509",
       "type": "series",
       "name": "The Return of Sherlock Holmes",
@@ -489,6 +479,16 @@
       "releaseInfo": "1986",
       "imdbRating": "8.6",
       "description": "In the second series of the widely celebrated ITV detective programme, Dr John Watson finds a mystery in an empty house, while Holmes and he later solve the mysteries of an abbey grange, the Musgrave ritual, a second stain, a man with a twisted lip, the priory school, and a half-dozen plaster busts of Bonaparte."
+    },
+    {
+      "id": "tt1641384",
+      "type": "series",
+      "name": "Young Justice",
+      "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
+      "description": "Teenage superheroes strive to prove themselves as members of the Justice League."
     },
     {
       "id": "tt8111088",
@@ -541,6 +541,16 @@
       "description": "Hunter × Hunter is a 1999 television series and is part of the Hunter × Hunter media franchise. The story focuses on a young boy named Gon Freecss, who one day discovers that the father he had always been told was dead is in fact alive and well. He learns that his father, Ging, is a famous &#34;Hunter&#34;: an individual who has proven themself an elite member of humanity. Despite the fact that Ging left his son with his relatives in order to pursue his own dreams, Gon becomes determined to follow in his father&#39;s footsteps, pass the rigorous &#34;Hunter Examination&#34;, and eventually find his father to become a Hunter in his own right.\n\nHunter × Hunter was produced by Nippon Animation and directed by Kazuhiro Furuhashi. A total of 62 episodes were broadcast on Fuji Television from October 16, 1999 to March 31, 2001. The series has additionally aired on the satellite television station Animax. Marvelous Entertainment has released all episodes of the series in Japan on DVD in 13 separate volumes between September 20, 2000 and September 19, 2001.\n\nViz Media licensed the Hunter × Hunter anime for distribution in the Region 1 market, where it was released across four DVD boxed-sets. The first set was released on December 9, 2008 and the final was released on December 1, 2009. Starting with the second volume, Viz partnered with Warner Home Video in distributing the DVDs. Hunter × Hunter began airing in the United States on the Funimation Channel in the spring of 2009."
     },
     {
+      "id": "tt21056886",
+      "type": "series",
+      "name": "Scavengers Reign",
+      "poster": "https://images.metahub.space/poster/medium/tt21056886/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued."
+    },
+    {
       "id": "tt1486217",
       "type": "series",
       "name": "Archer",
@@ -551,14 +561,14 @@
       "description": "Suave, confident and devastatingly handsome Sterling Archer, the world's greatest spy, and his misguided cohorts navigate the spy world."
     },
     {
-      "id": "tt21056886",
+      "id": "tt15248880",
       "type": "series",
-      "name": "Scavengers Reign",
-      "poster": "https://images.metahub.space/poster/medium/tt21056886/img",
+      "name": "Adventure Time: Fionna and Cake",
+      "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
       "posterShape": "poster",
       "releaseInfo": "2023",
       "imdbRating": "8.6",
-      "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued."
+      "description": "Fionna and Cake – with the help of the former Ice King, Simon Petrikov - embark on a multiverse-hopping adventure and journey of self-discovery. All the while a powerful new antagonist determined to track them down and erase them from existence, lurks in the shadows."
     },
     {
       "id": "tt0417373",
@@ -589,16 +599,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.6",
       "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
-    },
-    {
-      "id": "tt9544034",
-      "type": "series",
-      "name": "The Family Man",
-      "poster": "https://images.metahub.space/poster/medium/tt9544034/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.6",
-      "description": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job."
     }
   ]
 }

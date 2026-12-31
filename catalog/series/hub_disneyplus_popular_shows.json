@@ -171,16 +171,6 @@
       "description": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road."
     },
     {
-      "id": "tt1327801",
-      "type": "series",
-      "name": "Glee",
-      "poster": "https://images.metahub.space/poster/medium/tt1327801/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "6.8",
-      "description": "In this musical comedy, optimistic high school teacher Will Schuester tries to refuel his own passion while reinventing the high school's glee club and challenging a group of outcasts to realize their star potential as they strive to outshine their singing competition while navigating the cruel halls of McKinley High."
-    },
-    {
       "id": "tt2580046",
       "type": "series",
       "name": "Miraculous: Les aventures de Ladybug et Chat Noir",
@@ -201,14 +191,14 @@
       "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter."
     },
     {
-      "id": "tt3322312",
+      "id": "tt1327801",
       "type": "series",
-      "name": "Marvel's Daredevil",
-      "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+      "name": "Glee",
+      "poster": "https://images.metahub.space/poster/medium/tt1327801/img",
       "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.6",
-      "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil."
+      "releaseInfo": "2009",
+      "imdbRating": "6.8",
+      "description": "In this musical comedy, optimistic high school teacher Will Schuester tries to refuel his own passion while reinventing the high school's glee club and challenging a group of outcasts to realize their star potential as they strive to outshine their singing competition while navigating the cruel halls of McKinley High."
     },
     {
       "id": "tt0437741",
@@ -219,6 +209,16 @@
       "releaseInfo": "2004",
       "imdbRating": "7.4",
       "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel."
+    },
+    {
+      "id": "tt3322312",
+      "type": "series",
+      "name": "Marvel's Daredevil",
+      "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.6",
+      "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil."
     },
     {
       "id": "tt2364582",
@@ -361,6 +361,16 @@
       "description": "Danny Rand resurfaces 15 years after being presumed dead. Now, with the power of the Iron Fist, he seeks to reclaim his past and fulfill his destiny."
     },
     {
+      "id": "tt50930548",
+      "type": "series",
+      "name": "Animal Oddballs",
+      "poster": "https://images.metahub.space/poster/medium/tt50930548/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
+    },
+    {
       "id": "tt13623126",
       "type": "series",
       "name": "Ironheart",
@@ -379,16 +389,6 @@
       "releaseInfo": "2025",
       "imdbRating": "6.4",
       "description": "Headstrong widower Matt owns a classic car workshop. When his separated daughter and her teenage children arrive at his house, the real restoration begins."
-    },
-    {
-      "id": "tt50930548",
-      "type": "series",
-      "name": "Animal Oddballs",
-      "poster": "https://images.metahub.space/poster/medium/tt50930548/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
     },
     {
       "id": "tt43337681",
@@ -511,16 +511,6 @@
       "description": "When their convenience store-magnate father suddenly dies, a pair of pampered Pakistani American brothers lose everything and are forced to reckon with their Baba's secret life of crime as they attempt to take up his mantle in the underworld."
     },
     {
-      "id": "tt6135682",
-      "type": "series",
-      "name": "Marvel's Spider-Man",
-      "poster": "https://images.metahub.space/poster/medium/tt6135682/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.2",
-      "description": "An insecure but courageous and intelligent teen named Peter Parker, a new student of Midtown High, is bitten by a radioactive spider and given powers. He becomes a hero named Spider-Man after the death of his uncle and he must adapt to this new way of life."
-    },
-    {
       "id": "tt0074028",
       "type": "series",
       "name": "The Muppet Show",
@@ -529,6 +519,16 @@
       "releaseInfo": "1976",
       "imdbRating": "8.4",
       "description": "Kermit the Frog and his fellow Muppets put on a vaudeville show at their theatre, bringing in a famous celebrity to help out for each episode."
+    },
+    {
+      "id": "tt6135682",
+      "type": "series",
+      "name": "Marvel's Spider-Man",
+      "poster": "https://images.metahub.space/poster/medium/tt6135682/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.2",
+      "description": "An insecure but courageous and intelligent teen named Peter Parker, a new student of Midtown High, is bitten by a radioactive spider and given powers. He becomes a hero named Spider-Man after the death of his uncle and he must adapt to this new way of life."
     },
     {
       "id": "tt17720272",
@@ -561,16 +561,6 @@
       "description": "Traveling aboard the OceanXplorer, OceanX's state-of-the-art scientific research and exploration vessel, to investigate the farthest frontiers of the world's oceans, 80% of which are entirely unknown.  Armed with advanced technology, a hand-picked team of intrepid explorers and scientists, National Geographic Explorers and other ocean experts embark on a global odyssey to solve some of the ocean's greatest mysteries through the lives of its animals and their ecosystems."
     },
     {
-      "id": "tt31867798",
-      "type": "series",
-      "name": "Wizards Beyond Waverly Place",
-      "poster": "https://images.metahub.space/poster/medium/tt31867798/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.5",
-      "description": "Justin Russo has chosen to lead a normal, mortal life with his family, Giada, Roman and Milo. But when Justin's sister Alex brings Billie to his home seeking help, Justin realizes he must dust off his magical skills to mentor the wizard-in-training while also juggling his everyday responsibilities — and safeguarding the future of the Wizard World."
-    },
-    {
       "id": "tt0312081",
       "type": "series",
       "name": "8 Simple Rules",
@@ -579,6 +569,16 @@
       "releaseInfo": "2002",
       "imdbRating": "7.0",
       "description": "Paul and Cate are raising their three children -- Bridget, Kerry and Rory -- which is no easy task. Oldest daughter Bridget is traversing the dating scene. Kerry is cute and smart, but she has a hard time getting in touch with her true feelings because of her lack of self-confidence. The youngest of the three children, and only boy, Rory is beginning to discover one of life's greatest mysteries -- girls."
+    },
+    {
+      "id": "tt31867798",
+      "type": "series",
+      "name": "Wizards Beyond Waverly Place",
+      "poster": "https://images.metahub.space/poster/medium/tt31867798/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.5",
+      "description": "Justin Russo has chosen to lead a normal, mortal life with his family, Giada, Roman and Milo. But when Justin's sister Alex brings Billie to his home seeking help, Justin realizes he must dust off his magical skills to mentor the wizard-in-training while also juggling his everyday responsibilities — and safeguarding the future of the Wizard World."
     },
     {
       "id": "tt0122815",
@@ -701,10 +701,10 @@
       "description": "The crew of the spaceship Ghost defends those who cannot fight for themselves against the Empire, providing the spark for a rebellion."
     },
     {
-      "id": "tt39150449",
+      "id": "tt0111893",
       "type": "series",
       "name": "The Beatles Anthology",
-      "poster": "https://images.metahub.space/poster/medium/tt39150449/img",
+      "poster": "https://images.metahub.space/poster/medium/tt0111893/img",
       "posterShape": "poster",
       "releaseInfo": "1995",
       "imdbRating": "9.1",
@@ -771,16 +771,6 @@
       "description": "After 10 years together, Seventeen look back at where they've been to uncover where they'll go next."
     },
     {
-      "id": "tt38514634",
-      "type": "series",
-      "name": "Armorsaurs",
-      "poster": "https://images.metahub.space/poster/medium/tt38514634/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.3",
-      "description": "Armored dinosaurs and their skilled pilots defend Earth against hostile alien forces threatening global destruction."
-    },
-    {
       "id": "tt3602560",
       "type": "series",
       "name": "The Evermoor Chronicles",
@@ -789,6 +779,16 @@
       "releaseInfo": "2014",
       "imdbRating": "6.3",
       "description": "A young girl and her blended family move to the small cottage town of Evermoor. All is well until sinister things start to happen, magic tapestries, an enchanted typewriter. Only a few of the strange things found in the town of Evermoor."
+    },
+    {
+      "id": "tt38514634",
+      "type": "series",
+      "name": "Armorsaurs",
+      "poster": "https://images.metahub.space/poster/medium/tt38514634/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.3",
+      "description": "Armored dinosaurs and their skilled pilots defend Earth against hostile alien forces threatening global destruction."
     },
     {
       "id": "tt13668894",

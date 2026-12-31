@@ -80,11 +80,6 @@
             "name": "Popular Horror — Series"
           },
           {
-            "type": "movie",
-            "catalogId": "hub_genre-horror_top_movies",
-            "name": "Top Rated Horror — Movies"
-          },
-          {
             "type": "series",
             "catalogId": "hub_genre-horror_top_shows",
             "name": "Top Rated Horror — Series"
@@ -104,38 +99,7 @@
       "collection": {
         "layout": "rows",
         "showAll": false,
-        "sources": [
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-scifi_trending_movies",
-            "name": "Trending Sci-Fi — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-scifi_trending_shows",
-            "name": "Trending Sci-Fi — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-scifi_popular_movies",
-            "name": "Popular Sci-Fi — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-scifi_popular_shows",
-            "name": "Popular Sci-Fi — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-scifi_top_movies",
-            "name": "Top Rated Sci-Fi — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-scifi_top_shows",
-            "name": "Top Rated Sci-Fi — Series"
-          }
-        ]
+        "sources": []
       }
     },
     {
@@ -150,38 +114,7 @@
       "collection": {
         "layout": "rows",
         "showAll": false,
-        "sources": [
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-thriller_trending_movies",
-            "name": "Trending Thriller — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-thriller_trending_shows",
-            "name": "Trending Thriller — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-thriller_popular_movies",
-            "name": "Popular Thriller — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-thriller_popular_shows",
-            "name": "Popular Thriller — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-thriller_top_movies",
-            "name": "Top Rated Thriller — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-thriller_top_shows",
-            "name": "Top Rated Thriller — Series"
-          }
-        ]
+        "sources": []
       }
     },
     {
@@ -196,38 +129,7 @@
       "collection": {
         "layout": "rows",
         "showAll": false,
-        "sources": [
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-comedy_trending_movies",
-            "name": "Trending Comedy — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-comedy_trending_shows",
-            "name": "Trending Comedy — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-comedy_popular_movies",
-            "name": "Popular Comedy — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-comedy_popular_shows",
-            "name": "Popular Comedy — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-comedy_top_movies",
-            "name": "Top Rated Comedy — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-comedy_top_shows",
-            "name": "Top Rated Comedy — Series"
-          }
-        ]
+        "sources": []
       }
     },
     {
@@ -242,38 +144,7 @@
       "collection": {
         "layout": "rows",
         "showAll": false,
-        "sources": [
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-animation_trending_movies",
-            "name": "Trending Animation — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-animation_trending_shows",
-            "name": "Trending Animation — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-animation_popular_movies",
-            "name": "Popular Animation — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-animation_popular_shows",
-            "name": "Popular Animation — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-animation_top_movies",
-            "name": "Top Rated Animation — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-animation_top_shows",
-            "name": "Top Rated Animation — Series"
-          }
-        ]
+        "sources": []
       }
     },
     {
@@ -288,38 +159,7 @@
       "collection": {
         "layout": "rows",
         "showAll": false,
-        "sources": [
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-drama_trending_movies",
-            "name": "Trending Drama — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-drama_trending_shows",
-            "name": "Trending Drama — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-drama_popular_movies",
-            "name": "Popular Drama — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-drama_popular_shows",
-            "name": "Popular Drama — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-drama_top_movies",
-            "name": "Top Rated Drama — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-drama_top_shows",
-            "name": "Top Rated Drama — Series"
-          }
-        ]
+        "sources": []
       }
     },
     {
@@ -334,38 +174,7 @@
       "collection": {
         "layout": "rows",
         "showAll": false,
-        "sources": [
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-fantasy_trending_movies",
-            "name": "Trending Fantasy — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-fantasy_trending_shows",
-            "name": "Trending Fantasy — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-fantasy_popular_movies",
-            "name": "Popular Fantasy — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-fantasy_popular_shows",
-            "name": "Popular Fantasy — Series"
-          },
-          {
-            "type": "movie",
-            "catalogId": "hub_genre-fantasy_top_movies",
-            "name": "Top Rated Fantasy — Movies"
-          },
-          {
-            "type": "series",
-            "catalogId": "hub_genre-fantasy_top_shows",
-            "name": "Top Rated Fantasy — Series"
-          }
-        ]
+        "sources": []
       }
     }
   ]

@@ -171,16 +171,6 @@
       "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
     },
     {
-      "id": "tt32612507",
-      "type": "movie",
-      "name": "Lee Cronin's the Mummy",
-      "poster": "https://images.metahub.space/poster/medium/tt32612507/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "description": "Eight years after her sudden disappearance in Egypt, a severely traumatized teenager is returned to her shattered family in New Mexico, triggering a visceral nightmare as they realize she is hosting an ancient, demonic parasite."
-    },
-    {
       "id": "tt17490712",
       "type": "movie",
       "name": "Mortal Kombat II",
@@ -189,6 +179,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.2",
       "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
+    },
+    {
+      "id": "tt32612507",
+      "type": "movie",
+      "name": "Lee Cronin's the Mummy",
+      "poster": "https://images.metahub.space/poster/medium/tt32612507/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "Eight years after her sudden disappearance in Egypt, a severely traumatized teenager is returned to her shattered family in New Mexico, triggering a visceral nightmare as they realize she is hosting an ancient, demonic parasite."
     },
     {
       "id": "tt27200708",
@@ -231,6 +231,16 @@
       "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet."
     },
     {
+      "id": "tt32321317",
+      "type": "movie",
+      "name": "Pillion",
+      "poster": "https://images.metahub.space/poster/medium/tt32321317/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "description": "A directionless man is swept off his feet when an enigmatic, impossibly handsome biker takes him on as his submissive."
+    },
+    {
       "id": "tt31195136",
       "type": "movie",
       "name": "Normal",
@@ -249,16 +259,6 @@
       "releaseInfo": "2025",
       "imdbRating": "6.6",
       "description": "In a dystopian America, fifty teenage boys take part in a deadly annual walking contest, forced to maintain a minimum pace or be executed, until only one survivor remains."
-    },
-    {
-      "id": "tt32321317",
-      "type": "movie",
-      "name": "Pillion",
-      "poster": "https://images.metahub.space/poster/medium/tt32321317/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "description": "A directionless man is swept off his feet when an enigmatic, impossibly handsome biker takes him on as his submissive."
     },
     {
       "id": "tt7181546",
@@ -291,16 +291,6 @@
       "description": "Disowned at birth by his obscenely wealthy family, blue-collar Becket Redfellow will stop at nothing to reclaim his inheritance, no matter how many relatives stand in his way."
     },
     {
-      "id": "tt31176520",
-      "type": "movie",
-      "name": "Eddington",
-      "poster": "https://images.metahub.space/poster/medium/tt31176520/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "description": "In May of 2020, a standoff between a small-town sheriff and mayor sparks a powder keg as neighbor is pitted against neighbor in Eddington, New Mexico."
-    },
-    {
       "id": "tt31170389",
       "type": "movie",
       "name": "Evil Dead Burn",
@@ -309,6 +299,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.2",
       "description": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death."
+    },
+    {
+      "id": "tt31176520",
+      "type": "movie",
+      "name": "Eddington",
+      "poster": "https://images.metahub.space/poster/medium/tt31176520/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "In May of 2020, a standoff between a small-town sheriff and mayor sparks a powder keg as neighbor is pitted against neighbor in Eddington, New Mexico."
     },
     {
       "id": "tt3566834",
@@ -331,14 +331,14 @@
       "description": "During a weekend getaway at a secluded lakeside estate, a group of friends finds themselves entangled in a web of secrets, deception, and advanced technology. As tensions rise and loyalties are tested, they uncover unsettling truths about themselves and the world around them."
     },
     {
-      "id": "tt30850718",
+      "id": "tt35892608",
       "type": "movie",
-      "name": "April X",
-      "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
+      "name": "undertone",
+      "poster": "https://images.metahub.space/poster/medium/tt35892608/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "4.5",
-      "description": "A high octane, near future thriller about twins Bax and April. When April goes missing, Bax searches every dark corner of the post Soviet cityscape trying to find her, ultimately descending into madness."
+      "imdbRating": "5.9",
+      "description": "The host of a popular paranormal podcast becomes haunted by terrifying recordings mysteriously sent her way."
     },
     {
       "id": "tt5950044",
@@ -351,24 +351,14 @@
       "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent."
     },
     {
-      "id": "tt35892608",
+      "id": "tt30850718",
       "type": "movie",
-      "name": "undertone",
-      "poster": "https://images.metahub.space/poster/medium/tt35892608/img",
+      "name": "April X",
+      "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "description": "The host of a popular paranormal podcast becomes haunted by terrifying recordings mysteriously sent her way."
-    },
-    {
-      "id": "tt30851137",
-      "type": "movie",
-      "name": "The Bride!",
-      "poster": "https://images.metahub.space/poster/medium/tt30851137/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "description": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined."
+      "imdbRating": "4.5",
+      "description": "A high octane, near future thriller about twins Bax and April. When April goes missing, Bax searches every dark corner of the post Soviet cityscape trying to find her, ultimately descending into madness."
     },
     {
       "id": "tt39132432",
@@ -381,6 +371,16 @@
       "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution."
     },
     {
+      "id": "tt30851137",
+      "type": "movie",
+      "name": "The Bride!",
+      "poster": "https://images.metahub.space/poster/medium/tt30851137/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "description": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined."
+    },
+    {
       "id": "tt39461889",
       "type": "movie",
       "name": "The Slightest Touch",
@@ -391,14 +391,14 @@
       "description": "Emma Fogarty lives with Epidermolysis Bullosa, a rare and extremely painful genetic condition that leaves her skin so fragile it blisters and tears at the slightest touch. As she turns 40, the age doctors predicted she would never reach, she takes up an offer from her long-time friend, Colin Farrell, to complete the Dublin Marathon together, with Farrell pushing her wheelchair for the final few miles."
     },
     {
-      "id": "tt31973693",
+      "id": "tt32246771",
       "type": "movie",
-      "name": "The Roses",
-      "poster": "https://images.metahub.space/poster/medium/tt31973693/img",
+      "name": "Bring Her Back",
+      "poster": "https://images.metahub.space/poster/medium/tt32246771/img",
       "posterShape": "poster",
       "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "description": "Life seems easy for picture-perfect couple Ivy and Theo: successful careers, a loving marriage, great kids. But beneath the façade of their supposed ideal life, a storm is brewing – as Theo's career nosedives while Ivy's own ambitions take off, a tinderbox of fierce competition and hidden resentment ignites."
+      "imdbRating": "7.1",
+      "description": "Following the death of their father, a brother and sister are sent to live with a foster mother, only to learn that she is hiding a terrifying secret."
     }
   ]
 }

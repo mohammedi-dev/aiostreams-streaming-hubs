@@ -141,16 +141,6 @@
       "description": "When the Hellmouth opens beneath Darkplace Hospital in downtown Romford, kiddy doctor, Vietnam veteran and ex-warlock Dr. Rick Dagless M.D. is the only man who can close it. Joined by best buddy Dr. Lucien Sanchez, fiery hospital boss Thornton Reed, and woman Liz Asher, Dagless must fight the forces of Darkness while dealing with the burden of day-to-day admin. From the chilling pen of best-selling horror writer Garth Marenghi comes this lost masterpiece of televisual terror. Dare you enter Garth's Darkplace?"
     },
     {
-      "id": "tt2674806",
-      "type": "series",
-      "name": "Inside No. 9",
-      "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.5",
-      "description": "Genre-mixing anthology series, inviting viewers into some very different and enigmatic No. 9s."
-    },
-    {
       "id": "tt6763664",
       "type": "series",
       "name": "The Haunting of Hill House",
@@ -159,6 +149,16 @@
       "releaseInfo": "2018",
       "imdbRating": "8.5",
       "description": "Flashing between past and present, a fractured family confronts haunting memories of their old home and the terrifying events that drove them from it."
+    },
+    {
+      "id": "tt2674806",
+      "type": "series",
+      "name": "Inside No. 9",
+      "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.5",
+      "description": "Genre-mixing anthology series, inviting viewers into some very different and enigmatic No. 9s."
     },
     {
       "id": "tt2243973",
@@ -361,16 +361,6 @@
       "description": "This incarnation of the popular cartoon series finds Scooby and the gang living in Crystal Cove, a small town with a long history of ghost sightings, monster tales and other mysteries ripe for the sleuths to solve once and for all. But the longstanding Crystal Cove residents, who bank on the town's reputation to attract tourists, are prepared to do what it takes to protect their turf."
     },
     {
-      "id": "tt0495212",
-      "type": "series",
-      "name": "Hellsing Ultimate",
-      "poster": "https://images.metahub.space/poster/medium/tt0495212/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.2",
-      "description": "For over a century, the mysterious Hellsing Organization has been secretly protecting the British Empire from the undead. When Sir Integra Hellsing succeeded as the head of the organization, she also inherited the ultimate weapon against these supernatural enemies: Alucard, a rogue vampire possessing mysterious and frightening powers. Now, Hellsing must deal with a more dangerous threat than vampires."
-    },
-    {
       "id": "tt2628232",
       "type": "series",
       "name": "Penny Dreadful",
@@ -379,6 +369,16 @@
       "releaseInfo": "2014",
       "imdbRating": "8.2",
       "description": "Some of literature's most terrifying characters, including Dr. Frankenstein, Dorian Gray, and iconic figures from the novel Dracula are lurking in the darkest corners of Victorian London. Penny Dreadful is a frightening psychological thriller that weaves together these classic horror origin stories into a new adult drama."
+    },
+    {
+      "id": "tt0495212",
+      "type": "series",
+      "name": "Hellsing Ultimate",
+      "poster": "https://images.metahub.space/poster/medium/tt0495212/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.2",
+      "description": "For over a century, the mysterious Hellsing Organization has been secretly protecting the British Empire from the undead. When Sir Integra Hellsing succeeded as the head of the organization, she also inherited the ultimate weapon against these supernatural enemies: Alucard, a rogue vampire possessing mysterious and frightening powers. Now, Hellsing must deal with a more dangerous threat than vampires."
     },
     {
       "id": "tt9458304",
@@ -561,16 +561,6 @@
       "description": "Smart, sarcastic and a little dead inside, Wednesday Addams investigates twisted mysteries while making new friends — and foes — at Nevermore Academy."
     },
     {
-      "id": "tt13273826",
-      "type": "series",
-      "name": "The Uncanny Counter",
-      "poster": "https://images.metahub.space/poster/medium/tt13273826/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.0",
-      "description": "A group of supernatural demon hunters known as \"Counters,\" each with unique abilities, disguise themselves as employees of a noodle restaurant, while tracking down evil spirits that terrorize the mortal world."
-    },
-    {
       "id": "tt11147852",
       "type": "series",
       "name": "Dorohedoro",
@@ -579,6 +569,16 @@
       "releaseInfo": "2020",
       "imdbRating": "8.0",
       "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat."
+    },
+    {
+      "id": "tt13273826",
+      "type": "series",
+      "name": "The Uncanny Counter",
+      "poster": "https://images.metahub.space/poster/medium/tt13273826/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "A group of supernatural demon hunters known as \"Counters,\" each with unique abilities, disguise themselves as employees of a noodle restaurant, while tracking down evil spirits that terrorize the mortal world."
     },
     {
       "id": "tt33332385",

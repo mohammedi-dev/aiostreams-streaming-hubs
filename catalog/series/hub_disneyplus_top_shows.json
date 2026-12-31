@@ -11,10 +11,10 @@
       "description": "Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience."
     },
     {
-      "id": "tt39150449",
+      "id": "tt0111893",
       "type": "series",
       "name": "The Beatles Anthology",
-      "poster": "https://images.metahub.space/poster/medium/tt39150449/img",
+      "poster": "https://images.metahub.space/poster/medium/tt0111893/img",
       "posterShape": "poster",
       "releaseInfo": "1995",
       "imdbRating": "9.1",
@@ -331,16 +331,6 @@
       "description": "In the computer world of the Grid, a young program joins Tron's fight against their world's tyranny."
     },
     {
-      "id": "tt0852863",
-      "type": "series",
-      "name": "Phineas and Ferb",
-      "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz."
-    },
-    {
       "id": "tt20723374",
       "type": "series",
       "name": "Star Wars: Tales of the Jedi",
@@ -349,6 +339,16 @@
       "releaseInfo": "2022",
       "imdbRating": "8.1",
       "description": "Journey into the lives of two distinctly different Jedi from the prequel era – Ahsoka Tano and Count Dooku. Each will be put to the test as they make choices that will define their destinies."
+    },
+    {
+      "id": "tt0852863",
+      "type": "series",
+      "name": "Phineas and Ferb",
+      "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz."
     },
     {
       "id": "tt2768802",
@@ -521,16 +521,6 @@
       "description": "The 'Bad Batch' of elite and experimental clones make their way through an ever-changing galaxy in the immediate aftermath of the Clone Wars."
     },
     {
-      "id": "tt3475734",
-      "type": "series",
-      "name": "Marvel's Agent Carter",
-      "poster": "https://images.metahub.space/poster/medium/tt3475734/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.8",
-      "description": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers."
-    },
-    {
       "id": "tt2357547",
       "type": "series",
       "name": "Marvel's Jessica Jones",
@@ -539,6 +529,16 @@
       "releaseInfo": "2015",
       "imdbRating": "7.8",
       "description": "After a tragic ending to her short-lived super hero stint, Jessica Jones is rebuilding her personal life and career as a detective who gets pulled into cases involving people with extraordinary abilities in New York City."
+    },
+    {
+      "id": "tt3475734",
+      "type": "series",
+      "name": "Marvel's Agent Carter",
+      "poster": "https://images.metahub.space/poster/medium/tt3475734/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.8",
+      "description": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers."
     },
     {
       "id": "tt4902964",

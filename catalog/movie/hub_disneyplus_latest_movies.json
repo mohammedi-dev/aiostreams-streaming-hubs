@@ -11,16 +11,6 @@
       "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer."
     },
     {
-      "id": "tt29355505",
-      "type": "movie",
-      "name": "Toy Story 5",
-      "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
-    },
-    {
       "id": "tt20969586",
       "type": "movie",
       "name": "Thunderbolts*",
@@ -29,6 +19,16 @@
       "releaseInfo": "2025",
       "imdbRating": "7.1",
       "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts."
+    },
+    {
+      "id": "tt29355505",
+      "type": "movie",
+      "name": "Toy Story 5",
+      "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
     },
     {
       "id": "tt30825738",
@@ -171,10 +171,10 @@
       "description": "When pop group Connect 3 returns to Camp Rock to search for an opening act for their reunion tour, rising tensions and fierce competition among campers test old friendships and spark unexpected romances."
     },
     {
-      "id": "tt35600079",
+      "id": "tt39367495",
       "type": "movie",
       "name": "A Very Jonas Christmas Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt35600079/img",
+      "poster": "https://images.metahub.space/poster/medium/tt39367495/img",
       "posterShape": "poster",
       "releaseInfo": "2025",
       "imdbRating": "5.7",
@@ -221,16 +221,6 @@
       "description": "Documentary exploring the untold story of A Goofy Movie. Follow a young creative team tackling their first Disney feature, its initial disappointment, and its surprising resurgence decades later. Featuring key interviews and rare footage, this documentary reveals the film's impact and why it remains a beloved classic for a generation."
     },
     {
-      "id": "tt6604188",
-      "type": "movie",
-      "name": "Tron: Ares",
-      "poster": "https://images.metahub.space/poster/medium/tt6604188/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.1",
-      "description": "A highly sophisticated Program called Ares is sent from the digital world into the real world on a dangerous mission, marking humankind's first encounter with A.I. beings."
-    },
-    {
       "id": "tt48503221",
       "type": "movie",
       "name": "Diary of a Wimpy Kid Christmas: The Getaway",
@@ -239,6 +229,16 @@
       "releaseInfo": "2026",
       "imdbRating": "5.3",
       "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be."
+    },
+    {
+      "id": "tt6604188",
+      "type": "movie",
+      "name": "Tron: Ares",
+      "poster": "https://images.metahub.space/poster/medium/tt6604188/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1",
+      "description": "A highly sophisticated Program called Ares is sent from the digital world into the real world on a dangerous mission, marking humankind's first encounter with A.I. beings."
     },
     {
       "id": "tt43679852",
@@ -297,7 +297,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt39308381/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "7.7",
       "description": "Oscar and Emmy nominated filmmaker Leslie Iwerks returns with an all-new Disney documentary giving viewers an up-close look at the dedication, effort, and passion that was required to realize a dream that would go on to inspire millions around the world."
     },
     {

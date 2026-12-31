@@ -41,6 +41,16 @@
       "description": "The story of Nick Saban's remarkable career, highlighted by his 17 seasons at Alabama, where he led the Crimson Tide to six national championships and reestablished the program as the preeminent force in college football."
     },
     {
+      "id": "tt50930548",
+      "type": "series",
+      "name": "Animal Oddballs",
+      "poster": "https://images.metahub.space/poster/medium/tt50930548/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
+    },
+    {
       "id": "tt13623126",
       "type": "series",
       "name": "Ironheart",
@@ -59,16 +69,6 @@
       "releaseInfo": "2025",
       "imdbRating": "6.4",
       "description": "Headstrong widower Matt owns a classic car workshop. When his separated daughter and her teenage children arrive at his house, the real restoration begins."
-    },
-    {
-      "id": "tt50930548",
-      "type": "series",
-      "name": "Animal Oddballs",
-      "poster": "https://images.metahub.space/poster/medium/tt50930548/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
     },
     {
       "id": "tt43337681",
@@ -177,7 +177,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt41880577/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "description": "Glimpse the drama happening in the school hallways of Auradon Prep and discover the secret adventures that unfold."
     },
     {

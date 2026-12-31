@@ -111,16 +111,6 @@
       "description": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant."
     },
     {
-      "id": "tt6773088",
-      "type": "series",
-      "name": "Brothers",
-      "poster": "https://images.metahub.space/poster/medium/tt6773088/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "Matthew and Woody have been best friends for years, but a shocking family secret suggests their connection might be closer."
-    },
-    {
       "id": "tt32140872",
       "type": "series",
       "name": "Star City",
@@ -131,14 +121,14 @@
       "description": "Soviet cosmonauts, engineers, and intelligence officers risk everything in an ambitious space program aiming to be the first to reach the moon."
     },
     {
-      "id": "tt34675596",
+      "id": "tt6773088",
       "type": "series",
-      "name": "Cape Fear",
-      "poster": "https://images.metahub.space/poster/medium/tt34675596/img",
+      "name": "Brothers",
+      "poster": "https://images.metahub.space/poster/medium/tt6773088/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "description": "A happily married couple faces a growing threat when a notorious killer from their past, Max Cady, is released from prison and seeks revenge."
+      "imdbRating": "6.2",
+      "description": "Matthew and Woody have been best friends for years, but a shocking family secret suggests their connection might be closer."
     },
     {
       "id": "tt35946742",
@@ -149,6 +139,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "description": "A divorced mom gets caught up in a perilous web of blackmail, murder, and youth soccer."
+    },
+    {
+      "id": "tt34675596",
+      "type": "series",
+      "name": "Cape Fear",
+      "poster": "https://images.metahub.space/poster/medium/tt34675596/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "A happily married couple faces a growing threat when a notorious killer from their past, Max Cady, is released from prison and seeks revenge."
     },
     {
       "id": "tt6037988",
@@ -281,16 +281,6 @@
       "description": "After her private life falls apart, a young doctor seeking a fresh start takes over the emergency room in Berlin's toughest, most chaotic hospital. Battling staff resistance and a run-down system, she must unite her maverick team to save lives."
     },
     {
-      "id": "tt36998986",
-      "type": "series",
-      "name": "Mr. Scorsese",
-      "poster": "https://images.metahub.space/poster/medium/tt36998986/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "8.5",
-      "description": "Explore the many lives of Martin Scorsese through intimate interviews with the man himself, access to his private archives, plus conversations with Robert De Niro, Leonardo DiCaprio, Margot Robbie, Daniel Day-Lewis, Steven Spielberg, and more."
-    },
-    {
       "id": "tt35670584",
       "type": "series",
       "name": "KPOPPED",
@@ -299,6 +289,16 @@
       "releaseInfo": "2025",
       "imdbRating": "6.1",
       "description": "Global music icons team up with world-renowned K-pop idols for spectacular song battles. Performing their biggest hits with a K-pop twist, these artists show up, show out, and shut it down in a friendly competition for the ultimate bragging rights."
+    },
+    {
+      "id": "tt36998986",
+      "type": "series",
+      "name": "Mr. Scorsese",
+      "poster": "https://images.metahub.space/poster/medium/tt36998986/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "description": "Explore the many lives of Martin Scorsese through intimate interviews with the man himself, access to his private archives, plus conversations with Robert De Niro, Leonardo DiCaprio, Margot Robbie, Daniel Day-Lewis, Steven Spielberg, and more."
     },
     {
       "id": "tt36005664",

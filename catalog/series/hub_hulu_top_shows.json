@@ -11,16 +11,6 @@
       "description": "The Joy of Painting was an American television show hosted by painter Bob Ross that taught its viewers techniques for landscape oil painting. Although Ross could complete a painting in half an hour, the intent of the show was not to teach viewers \"speed painting\". Rather, he intended for viewers to learn certain techniques within the time that the show was allotted. The show began on January 11, 1983, and lasted until May 17, 1994, a year before Ross' death."
     },
     {
-      "id": "tt2147999",
-      "type": "series",
-      "name": "Devon Ke Dev...Mahadev",
-      "poster": "https://images.metahub.space/poster/medium/tt2147999/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "9.2",
-      "description": "He is the supreme being and the destroyer of evil. Witness lord Shiva's story, his avatars, and a union that shaped the universe - his marriage to Parvati."
-    },
-    {
       "id": "tt14734548",
       "type": "series",
       "name": "9/11: One Day in America",
@@ -29,6 +19,16 @@
       "releaseInfo": "2021",
       "imdbRating": "9.2",
       "description": "In official collaboration with the 9/11 Memorial & Museum, this documentary series takes viewers through harrowing moments of the historic morning of September 11, 2001."
+    },
+    {
+      "id": "tt2147999",
+      "type": "series",
+      "name": "Devon Ke Dev...Mahadev",
+      "poster": "https://images.metahub.space/poster/medium/tt2147999/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "9.2",
+      "description": "He is the supreme being and the destroyer of evil. Witness lord Shiva's story, his avatars, and a union that shaped the universe - his marriage to Parvati."
     },
     {
       "id": "tt2560140",
@@ -49,6 +49,16 @@
       "releaseInfo": "2009",
       "imdbRating": "9.1",
       "description": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable."
+    },
+    {
+      "id": "tt13854248",
+      "type": "series",
+      "name": "The Legend of Hanuman",
+      "poster": "https://images.metahub.space/poster/medium/tt13854248/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "9.1",
+      "description": "When the power-hungry Ravan tore through the world to unleash evil, in his way stood a humble vaanar awoken to his divinity to become an immortal legend."
     },
     {
       "id": "tt1475582",
@@ -221,6 +231,16 @@
       "description": "A non-fiction investigative series of murder cases told through the personal experience of retired detective, Lieutenant Joe Kenda. Through re-enactments, discussions with investigation teams, and interviews with victims' families and other involved persons, the show highlights Kenda's successes with his 400 homicide case history and 92 percent solution rate."
     },
     {
+      "id": "tt7472896",
+      "type": "series",
+      "name": "Mr Inbetween",
+      "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.7",
+      "description": "Ray Shoesmith is a father, ex-husband, boyfriend and best friend: tough roles to juggle in the modern age. Even harder when you’re a criminal for hire."
+    },
+    {
       "id": "tt3718778",
       "type": "series",
       "name": "Over the Garden Wall",
@@ -231,14 +251,14 @@
       "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
     },
     {
-      "id": "tt7472896",
+      "id": "tt3212600",
       "type": "series",
-      "name": "Mr Inbetween",
-      "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
+      "name": "Mahabharatham",
+      "poster": "https://images.metahub.space/poster/medium/tt3212600/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
+      "releaseInfo": "2013",
       "imdbRating": "8.7",
-      "description": "Ray Shoesmith is a father, ex-husband, boyfriend and best friend: tough roles to juggle in the modern age. Even harder when you’re a criminal for hire."
+      "description": "Mahabharat is a 2013 drama TV series on Star Plus based on Indian legendary epic of the same name. It has been produced by Swastik Pictures and features actors such as Saurabh Raj Jain as Lord Krishna, Shaheer Sheikh as Arjuna, Pooja Sharma as Draupadi, Aham Sharma as Karna and Arav Chowdhary as Bhishma Pitamah. The producers had creative associations with writer Salim Khan, author Devdutt Pattanaik, designer Bhanu Athaiya, music directors Ajay-Atul and Ismail Darbar, action director Ram Shetty and set designer Omang Kumar. The casting of the show is done by Sahil Ansari, Mahesh Chandra Bhatt, Arun Mitra. It started broadcasting on 16 September 2013."
     },
     {
       "id": "tt0387764",
@@ -321,16 +341,6 @@
       "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
     },
     {
-      "id": "tt0988824",
-      "type": "series",
-      "name": "Naruto: Shippûden",
-      "poster": "https://images.metahub.space/poster/medium/tt0988824/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.7",
-      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
-    },
-    {
       "id": "tt3398540",
       "type": "series",
       "name": "Haikyu!!",
@@ -339,6 +349,16 @@
       "releaseInfo": "2014",
       "imdbRating": "8.7",
       "description": "Inspired by a small-statured pro volleyball player, Hinata creates a volleyball team in his last year of middle school. Unfortunately the team is matched up against the \"King of the Court\" Tobio Kageyama’s team in their first tournament and inevitably lose. After the crushing defeat, Hinata vows to surpass Kageyama After entering high school, Hinata joins the volleyball team only to find that Tobio has also joined."
+    },
+    {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto: Shippûden",
+      "poster": "https://images.metahub.space/poster/medium/tt0988824/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.7",
+      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
     },
     {
       "id": "tt0096697",
@@ -401,26 +421,6 @@
       "description": "Anthony Bourdain uncovers the best cuisine across the world. At each location, Tony dives headfirst into life's colorful and rich pageant, bringing his intellectual curiosity, empathy, wit and boundless appetite."
     },
     {
-      "id": "tt2788316",
-      "type": "series",
-      "name": "Shōgun",
-      "poster": "https://images.metahub.space/poster/medium/tt2788316/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.6",
-      "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village."
-    },
-    {
-      "id": "tt1020116",
-      "type": "series",
-      "name": "Boris",
-      "poster": "https://images.metahub.space/poster/medium/tt1020116/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.6",
-      "description": "Boris is an Italian television series created by Luca Manzi and Carlo Mazzotta, initially produced from 2007 to 2010, with a revival season premiered in 2022.\n\nThe show brings to the stage the behind the scenes of a television set where a troupe is shooting Gli occhi del cuore 2 (The eyes of the heart 2), a satirical portrait of the many fictions airing on the Italian TV networks."
-    },
-    {
       "id": "tt7562112",
       "type": "series",
       "name": "POSE",
@@ -431,6 +431,16 @@
       "description": "A dance musical that explores the juxtaposition of several segments of 1980s life and society in New York: the ball culture world, the rise of the luxury Trump-era universe and the downtown social and literary scene."
     },
     {
+      "id": "tt2788316",
+      "type": "series",
+      "name": "Shōgun",
+      "poster": "https://images.metahub.space/poster/medium/tt2788316/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.6",
+      "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village."
+    },
+    {
       "id": "tt1710308",
       "type": "series",
       "name": "Regular Show",
@@ -439,6 +449,16 @@
       "releaseInfo": "2010",
       "imdbRating": "8.6",
       "description": "The surreal misadventures of two best friends - a blue jay and a raccoon - as they seek to liven up their mundane jobs as groundskeepers at the local park."
+    },
+    {
+      "id": "tt1020116",
+      "type": "series",
+      "name": "Boris",
+      "poster": "https://images.metahub.space/poster/medium/tt1020116/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.6",
+      "description": "Boris is an Italian television series created by Luca Manzi and Carlo Mazzotta, initially produced from 2007 to 2010, with a revival season premiered in 2022.\n\nThe show brings to the stage the behind the scenes of a television set where a troupe is shooting Gli occhi del cuore 2 (The eyes of the heart 2), a satirical portrait of the many fictions airing on the Italian TV networks."
     },
     {
       "id": "tt4508902",
@@ -501,16 +521,6 @@
       "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court."
     },
     {
-      "id": "tt5897304",
-      "type": "series",
-      "name": "Mob Psycho 100",
-      "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.5",
-      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
-    },
-    {
       "id": "tt12343534",
       "type": "series",
       "name": "Jujutsu Kaisen",
@@ -521,14 +531,14 @@
       "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
     },
     {
-      "id": "tt1442437",
+      "id": "tt5897304",
       "type": "series",
-      "name": "Modern Family",
-      "poster": "https://images.metahub.space/poster/medium/tt1442437/img",
+      "name": "Mob Psycho 100",
+      "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
       "posterShape": "poster",
-      "releaseInfo": "2009",
+      "releaseInfo": "2016",
       "imdbRating": "8.5",
-      "description": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways."
+      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
     },
     {
       "id": "tt0810705",
@@ -539,6 +549,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.5",
       "description": "Nana Osaki and Nana Komatsu meet while traveling to Tokyo in pursuit of their respective dreams, and decide to be roommates. Although drastically different people, the two become very close and together they find out if their biggest dreams have room for their best friend."
+    },
+    {
+      "id": "tt1442437",
+      "type": "series",
+      "name": "Modern Family",
+      "poster": "https://images.metahub.space/poster/medium/tt1442437/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.5",
+      "description": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways."
     },
     {
       "id": "tt7908628",
@@ -579,26 +599,6 @@
       "releaseInfo": "1999",
       "imdbRating": "8.5",
       "description": "The adventures of a late-20th-century New York City pizza delivery boy, Philip J. Fry, who, after being unwittingly cryogenically frozen for one thousand years, finds employment at Planet Express, an interplanetary delivery company in the retro-futuristic 31st century."
-    },
-    {
-      "id": "tt4647692",
-      "type": "series",
-      "name": "Letterkenny",
-      "poster": "https://images.metahub.space/poster/medium/tt4647692/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.5",
-      "description": "Letterkenny follows Wayne, a good-ol’ country boy in Letterkenny, Ontario trying to protect his homegrown way of life on the farm, against a world that is constantly evolving around him. The residents of Letterkenny belong to one of three groups: Hicks, Skids, and Hockey Players. The three groups are constantly feuding with each other over seemingly trivial matters; often ending with someone getting their ass kicked."
-    },
-    {
-      "id": "tt0290978",
-      "type": "series",
-      "name": "The Office",
-      "poster": "https://images.metahub.space/poster/medium/tt0290978/img",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "8.5",
-      "description": "The story of an office that faces closure when the company decides to downsize its branches. A documentary film crew follow staff and the manager David Brent as they continue their daily lives."
     }
   ]
 }

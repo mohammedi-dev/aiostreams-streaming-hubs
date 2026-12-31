@@ -11,38 +11,7 @@
     "collection": {
       "layout": "rows",
       "showAll": false,
-      "sources": [
-        {
-          "type": "movie",
-          "catalogId": "hub_genre-animation_trending_movies",
-          "name": "Trending Animation — Movies"
-        },
-        {
-          "type": "series",
-          "catalogId": "hub_genre-animation_trending_shows",
-          "name": "Trending Animation — Series"
-        },
-        {
-          "type": "movie",
-          "catalogId": "hub_genre-animation_popular_movies",
-          "name": "Popular Animation — Movies"
-        },
-        {
-          "type": "series",
-          "catalogId": "hub_genre-animation_popular_shows",
-          "name": "Popular Animation — Series"
-        },
-        {
-          "type": "movie",
-          "catalogId": "hub_genre-animation_top_movies",
-          "name": "Top Rated Animation — Movies"
-        },
-        {
-          "type": "series",
-          "catalogId": "hub_genre-animation_top_shows",
-          "name": "Top Rated Animation — Series"
-        }
-      ]
+      "sources": []
     }
   }
 }

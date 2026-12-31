@@ -171,16 +171,6 @@
       "description": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!"
     },
     {
-      "id": "tt0033045",
-      "type": "movie",
-      "name": "The Shop Around the Corner",
-      "poster": "https://images.metahub.space/poster/medium/tt0033045/img",
-      "posterShape": "poster",
-      "releaseInfo": "1940",
-      "imdbRating": "8.0",
-      "description": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal."
-    },
-    {
       "id": "tt33071426",
       "type": "movie",
       "name": "The Drama",
@@ -189,6 +179,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.1",
       "description": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails."
+    },
+    {
+      "id": "tt0033045",
+      "type": "movie",
+      "name": "The Shop Around the Corner",
+      "poster": "https://images.metahub.space/poster/medium/tt0033045/img",
+      "posterShape": "poster",
+      "releaseInfo": "1940",
+      "imdbRating": "8.0",
+      "description": "Two employees at a gift shop can barely stand one another, without realising that they are falling in love through the post as each other's anonymous pen pal."
     },
     {
       "id": "tt11540284",
@@ -221,16 +221,6 @@
       "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter."
     },
     {
-      "id": "tt1392214",
-      "type": "movie",
-      "name": "Prisoners",
-      "poster": "https://images.metahub.space/poster/medium/tt1392214/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.2",
-      "description": "After his six-year-old daughter is abducted, a desperate father takes justice into his own hands when he loses faith in the detective leading the investigation, setting both men on a collision course as the search descends into obsession and moral compromise."
-    },
-    {
       "id": "tt0066999",
       "type": "movie",
       "name": "Dirty Harry",
@@ -239,6 +229,16 @@
       "releaseInfo": "1971",
       "imdbRating": "7.7",
       "description": "When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath."
+    },
+    {
+      "id": "tt1392214",
+      "type": "movie",
+      "name": "Prisoners",
+      "poster": "https://images.metahub.space/poster/medium/tt1392214/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.2",
+      "description": "After his six-year-old daughter is abducted, a desperate father takes justice into his own hands when he loses faith in the detective leading the investigation, setting both men on a collision course as the search descends into obsession and moral compromise."
     },
     {
       "id": "tt27543632",
@@ -251,6 +251,16 @@
       "description": "Millie, a struggling young woman, becomes a live-in maid for a wealthy couple, Nina and Andrew. She enters a mansion of secrets, manipulation, and escalating psychological games that pull her into a dangerous relationship dynamic."
     },
     {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall - Part 1: Knightfall",
+      "poster": "https://images.metahub.space/poster/medium/tt32333324/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "When the mysterious behemoth known only as Bane frees Batman's entire rogue's gallery from Arkham Asylum, the Caped Crusader is pushed to his mental and physical breaking point."
+    },
+    {
       "id": "tt0212338",
       "type": "movie",
       "name": "Meet the Parents",
@@ -261,14 +271,14 @@
       "description": "Greg Focker is ready to marry his girlfriend, Pam, but before he pops the question, he must win over her formidable father, humorless former CIA agent Jack Byrnes, at the wedding of Pam's sister. As Greg bends over backward to make a good impression, his visit to the Byrnes home turns into a hilarious series of disasters, and everything that can go wrong does, all under Jack's critical, hawklike gaze."
     },
     {
-      "id": "tt32333324",
+      "id": "tt27403986",
       "type": "movie",
-      "name": "Batman: Knightfall - Part 1: Knightfall",
-      "poster": "https://images.metahub.space/poster/medium/tt32333324/img",
+      "name": "Juror #2",
+      "poster": "https://images.metahub.space/poster/medium/tt27403986/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "description": "When the mysterious behemoth known only as Bane frees Batman's entire rogue's gallery from Arkham Asylum, the Caped Crusader is pushed to his mental and physical breaking point."
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "description": "While serving as a juror in a high profile murder trial, family man Justin Kemp finds himself struggling with a serious moral dilemma…one he could use to sway the jury verdict and potentially convict—or free—the accused killer."
     },
     {
       "id": "tt6225520",
@@ -281,14 +291,14 @@
       "description": "In 1843, despite the fact that Dickens is a successful writer, the failure of his latest book puts his career at a crossroads, until the moment when, struggling with inspiration and confronting reality with his childhood memories, a new character is born in the depths of his troubled mind; an old, lonely, embittered man, so vivid, so human, that a whole world grows around him, a story so inspiring that changed the meaning of Christmas forever."
     },
     {
-      "id": "tt27403986",
+      "id": "tt7984734",
       "type": "movie",
-      "name": "Juror #2",
-      "poster": "https://images.metahub.space/poster/medium/tt27403986/img",
+      "name": "The Lighthouse",
+      "poster": "https://images.metahub.space/poster/medium/tt7984734/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "description": "While serving as a juror in a high profile murder trial, family man Justin Kemp finds himself struggling with a serious moral dilemma…one he could use to sway the jury verdict and potentially convict—or free—the accused killer."
+      "releaseInfo": "2019",
+      "imdbRating": "7.3",
+      "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s."
     },
     {
       "id": "tt0087182",
@@ -309,16 +319,6 @@
       "releaseInfo": "2005",
       "imdbRating": "6.2",
       "description": "While visiting his hometown during Christmas, a man comes face-to-face with his old high school crush whom he was best friends with – a woman whose rejection of him turned him into a ferocious womanizer."
-    },
-    {
-      "id": "tt7984734",
-      "type": "movie",
-      "name": "The Lighthouse",
-      "poster": "https://images.metahub.space/poster/medium/tt7984734/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.3",
-      "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s."
     },
     {
       "id": "tt0037059",
@@ -381,16 +381,6 @@
       "description": "Grappling with his past after a life of crime and murder, Robin Hood finds himself gravely injured after a battle he thought would be his last. In the hands of a mysterious woman, he is offered a chance at salvation."
     },
     {
-      "id": "tt0290002",
-      "type": "movie",
-      "name": "Meet the Fockers",
-      "poster": "https://images.metahub.space/poster/medium/tt0290002/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "6.4",
-      "description": "Hard-to-crack ex-CIA man Jack Byrnes and his wife Dina head for the warmer climes of Florida to meet the parents of their son-in-law-to-be, Greg Focker. Unlike their happily matched offspring, the future in-laws find themselves in a situation of opposites that definitely do not attract."
-    },
-    {
       "id": "tt32916440",
       "type": "movie",
       "name": "Marty Supreme",
@@ -399,26 +389,6 @@
       "releaseInfo": "2025",
       "imdbRating": "7.5",
       "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness."
-    },
-    {
-      "id": "tt0970866",
-      "type": "movie",
-      "name": "Little Fockers",
-      "poster": "https://images.metahub.space/poster/medium/tt0970866/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "5.5",
-      "description": "It has taken 10 years, two little Fockers with wife Pam and countless hurdles for Greg to finally get in with his tightly wound father-in-law, Jack. After the cash-strapped dad takes a job moonlighting for a drug company, Jack's suspicions about his favorite male nurse come roaring back. When Greg and Pam's entire clan descends for the twins' birthday party, Greg must prove to the skeptical Jack that he's fully capable as the man of the house."
-    },
-    {
-      "id": "tt8814476",
-      "type": "movie",
-      "name": "Supergirl",
-      "poster": "https://images.metahub.space/poster/medium/tt8814476/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "description": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice."
     },
     {
       "id": "tt0468569",
@@ -431,6 +401,26 @@
       "description": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker."
     },
     {
+      "id": "tt0290002",
+      "type": "movie",
+      "name": "Meet the Fockers",
+      "poster": "https://images.metahub.space/poster/medium/tt0290002/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "6.4",
+      "description": "Hard-to-crack ex-CIA man Jack Byrnes and his wife Dina head for the warmer climes of Florida to meet the parents of their son-in-law-to-be, Greg Focker. Unlike their happily matched offspring, the future in-laws find themselves in a situation of opposites that definitely do not attract."
+    },
+    {
+      "id": "tt8814476",
+      "type": "movie",
+      "name": "Supergirl",
+      "poster": "https://images.metahub.space/poster/medium/tt8814476/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice."
+    },
+    {
       "id": "tt2316411",
       "type": "movie",
       "name": "Enemy",
@@ -439,6 +429,16 @@
       "releaseInfo": "2014",
       "imdbRating": "6.8",
       "description": "A mild-mannered college professor discovers a look-alike actor and delves into the other man's private affairs."
+    },
+    {
+      "id": "tt0212346",
+      "type": "movie",
+      "name": "Miss Congeniality",
+      "poster": "https://images.metahub.space/poster/medium/tt0212346/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
+      "description": "When the local FBI office receives a letter from a terrorist known only as 'The Citizen', it's quickly determined that he's planning his next act at the Miss America beauty pageant. Because tough-as-nails Gracie Hart is the only female agent at the office, she's chosen to go undercover as the contestant from New Jersey."
     },
     {
       "id": "tt50426072",
@@ -451,16 +451,6 @@
       "description": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit."
     },
     {
-      "id": "tt1446192",
-      "type": "movie",
-      "name": "Rise of the Guardians",
-      "poster": "https://images.metahub.space/poster/medium/tt1446192/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "description": "Generation after generation, immortal Guardians have protected the world's children from darkness and despair. But when the malicious boogeyman Pitch Black schemes to overthrow the Guardians by obliterating children’s innocent beliefs in them, the Guardians must join forces for the first time to protect the hopes and imagination of children all over the earth."
-    },
-    {
       "id": "tt1570728",
       "type": "movie",
       "name": "Crazy, Stupid, Love.",
@@ -471,6 +461,16 @@
       "description": "Cal Weaver is living the American dream. He has a good job, a beautiful house, great children and a beautiful wife, named Emily. Cal's seemingly perfect life unravels, however, when he learns that Emily has been unfaithful and wants a divorce. Over 40 and suddenly single, Cal is adrift in the fickle world of dating. Enter, Jacob Palmer, a self-styled player who takes Cal under his wing and teaches him how to be a hit with the ladies."
     },
     {
+      "id": "tt0970866",
+      "type": "movie",
+      "name": "Little Fockers",
+      "poster": "https://images.metahub.space/poster/medium/tt0970866/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "5.5",
+      "description": "It has taken 10 years, two little Fockers with wife Pam and countless hurdles for Greg to finally get in with his tightly wound father-in-law, Jack. After the cash-strapped dad takes a job moonlighting for a drug company, Jack's suspicions about his favorite male nurse come roaring back. When Greg and Pam's entire clan descends for the twins' birthday party, Greg must prove to the skeptical Jack that he's fully capable as the man of the house."
+    },
+    {
       "id": "tt0240772",
       "type": "movie",
       "name": "Ocean's Eleven",
@@ -479,6 +479,16 @@
       "releaseInfo": "2001",
       "imdbRating": "7.7",
       "description": "Less than 24 hours into his parole, charismatic thief Danny Ocean is already rolling out his next plan: In one night, Danny's hand-picked crew of specialists will attempt to steal more than $150 million from three Las Vegas casinos. But to score the cash, Danny risks his chances of reconciling with ex-wife, Tess."
+    },
+    {
+      "id": "tt1446192",
+      "type": "movie",
+      "name": "Rise of the Guardians",
+      "poster": "https://images.metahub.space/poster/medium/tt1446192/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
+      "description": "Generation after generation, immortal Guardians have protected the world's children from darkness and despair. But when the malicious boogeyman Pitch Black schemes to overthrow the Guardians by obliterating children’s innocent beliefs in them, the Guardians must join forces for the first time to protect the hopes and imagination of children all over the earth."
     },
     {
       "id": "tt31193180",
@@ -501,16 +511,6 @@
       "description": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast."
     },
     {
-      "id": "tt4262980",
-      "type": "movie",
-      "name": "Shin Godzilla",
-      "poster": "https://images.metahub.space/poster/medium/tt4262980/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "6.8",
-      "description": "When a massive, gilled monster emerges from the deep and tears through the city, the government scrambles to save its citizens. A rag-tag team of volunteers cuts through a web of red tape to uncover the monster's weakness and its mysterious ties to a foreign superpower. But time is not on their side - the greatest catastrophe to ever befall the world is about to evolve right before their very eyes."
-    },
-    {
       "id": "tt1485796",
       "type": "movie",
       "name": "The Greatest Showman",
@@ -521,14 +521,14 @@
       "description": "The story of American showman P.T. Barnum, founder of the circus that became the famous traveling Ringling Bros. and Barnum & Bailey Circus."
     },
     {
-      "id": "tt0129167",
+      "id": "tt4262980",
       "type": "movie",
-      "name": "The Iron Giant",
-      "poster": "https://images.metahub.space/poster/medium/tt0129167/img",
+      "name": "Shin Godzilla",
+      "poster": "https://images.metahub.space/poster/medium/tt4262980/img",
       "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1",
-      "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices."
+      "releaseInfo": "2016",
+      "imdbRating": "6.8",
+      "description": "When a massive, gilled monster emerges from the deep and tears through the city, the government scrambles to save its citizens. A rag-tag team of volunteers cuts through a web of red tape to uncover the monster's weakness and its mysterious ties to a foreign superpower. But time is not on their side - the greatest catastrophe to ever befall the world is about to evolve right before their very eyes."
     },
     {
       "id": "tt1623288",
@@ -541,16 +541,6 @@
       "description": "In the town of Blithe Hollow, Norman Babcock can speak to the dead, but no one other than his eccentric new friend believes his ability is real. One day, Norman's eccentric uncle tells him of a ritual he must perform to protect the town from a curse cast by a witch centuries ago."
     },
     {
-      "id": "tt32612507",
-      "type": "movie",
-      "name": "Lee Cronin's the Mummy",
-      "poster": "https://images.metahub.space/poster/medium/tt32612507/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "description": "Eight years after her sudden disappearance in Egypt, a severely traumatized teenager is returned to her shattered family in New Mexico, triggering a visceral nightmare as they realize she is hosting an ancient, demonic parasite."
-    },
-    {
       "id": "tt17490712",
       "type": "movie",
       "name": "Mortal Kombat II",
@@ -561,14 +551,14 @@
       "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
     },
     {
-      "id": "tt1448754",
+      "id": "tt32612507",
       "type": "movie",
-      "name": "Thanksgiving",
-      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
+      "name": "Lee Cronin's the Mummy",
+      "poster": "https://images.metahub.space/poster/medium/tt32612507/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan."
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "Eight years after her sudden disappearance in Egypt, a severely traumatized teenager is returned to her shattered family in New Mexico, triggering a visceral nightmare as they realize she is hosting an ancient, demonic parasite."
     },
     {
       "id": "tt0372784",
@@ -591,6 +581,16 @@
       "description": "Long-buried wounds rise to the surface when iconic pop star Mother Mary reunites with her estranged best friend and former costume designer Sam Anselm on the eve of her comeback performance."
     },
     {
+      "id": "tt1448754",
+      "type": "movie",
+      "name": "Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan."
+    },
+    {
       "id": "tt32897959",
       "type": "movie",
       "name": "Wuthering Heights",
@@ -611,14 +611,14 @@
       "description": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult."
     },
     {
-      "id": "tt5027774",
+      "id": "tt0129167",
       "type": "movie",
-      "name": "Three Billboards Outside Ebbing, Missouri",
-      "poster": "https://images.metahub.space/poster/medium/tt5027774/img",
+      "name": "The Iron Giant",
+      "poster": "https://images.metahub.space/poster/medium/tt0129167/img",
       "posterShape": "poster",
-      "releaseInfo": "2017",
+      "releaseInfo": "1999",
       "imdbRating": "8.1",
-      "description": "After seven months have passed without a culprit in her daughter's murder case, Mildred Hayes makes a bold move, painting three signs leading into her town with a controversial message directed at Bill Willoughby, the town's revered chief of police. When his second-in-command Officer Jason Dixon, an immature mother's boy with a penchant for violence, gets involved, the battle between Mildred and Ebbing's law enforcement is only exacerbated."
+      "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices."
     },
     {
       "id": "tt0088323",
@@ -629,6 +629,26 @@
       "releaseInfo": "1984",
       "imdbRating": "7.3",
       "description": "While hiding from bullies in his school's attic, a young boy discovers the extraordinary land of Fantasia, through a magical book called The Neverending Story. The book tells the tale of Atreyu, a young warrior who, with the help of a luck dragon named Falkor, must save Fantasia from the destruction of The Nothing."
+    },
+    {
+      "id": "tt5027774",
+      "type": "movie",
+      "name": "Three Billboards Outside Ebbing, Missouri",
+      "poster": "https://images.metahub.space/poster/medium/tt5027774/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "description": "After seven months have passed without a culprit in her daughter's murder case, Mildred Hayes makes a bold move, painting three signs leading into her town with a controversial message directed at Bill Willoughby, the town's revered chief of police. When his second-in-command Officer Jason Dixon, an immature mother's boy with a penchant for violence, gets involved, the battle between Mildred and Ebbing's law enforcement is only exacerbated."
+    },
+    {
+      "id": "tt1262416",
+      "type": "movie",
+      "name": "Scream 4",
+      "poster": "https://images.metahub.space/poster/medium/tt1262416/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "6.3",
+      "description": "Fifteen years after the original Woodsboro murders, Sidney Prescott returns home to promote her new book about surviving trauma, only for a new Ghostface killer to emerge, targeting a new group of teens."
     },
     {
       "id": "tt1877830",
@@ -651,16 +671,6 @@
       "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet."
     },
     {
-      "id": "tt1262416",
-      "type": "movie",
-      "name": "Scream 4",
-      "poster": "https://images.metahub.space/poster/medium/tt1262416/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "6.3",
-      "description": "Fifteen years after the original Woodsboro murders, Sidney Prescott returns home to promote her new book about surviving trauma, only for a new Ghostface killer to emerge, targeting a new group of teens."
-    },
-    {
       "id": "tt0114814",
       "type": "movie",
       "name": "The Usual Suspects",
@@ -669,36 +679,6 @@
       "releaseInfo": "1995",
       "imdbRating": "8.5",
       "description": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all."
-    },
-    {
-      "id": "tt31195136",
-      "type": "movie",
-      "name": "Normal",
-      "poster": "https://images.metahub.space/poster/medium/tt31195136/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive."
-    },
-    {
-      "id": "tt0032138",
-      "type": "movie",
-      "name": "The Wizard of Oz",
-      "poster": "https://images.metahub.space/poster/medium/tt0032138/img",
-      "posterShape": "poster",
-      "releaseInfo": "1939",
-      "imdbRating": "8.1",
-      "description": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them."
-    },
-    {
-      "id": "tt10374610",
-      "type": "movie",
-      "name": "The Long Walk",
-      "poster": "https://images.metahub.space/poster/medium/tt10374610/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "description": "In a dystopian America, fifty teenage boys take part in a deadly annual walking contest, forced to maintain a minimum pace or be executed, until only one survivor remains."
     },
     {
       "id": "tt32321317",
@@ -721,6 +701,26 @@
       "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
     },
     {
+      "id": "tt31195136",
+      "type": "movie",
+      "name": "Normal",
+      "poster": "https://images.metahub.space/poster/medium/tt31195136/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive."
+    },
+    {
+      "id": "tt10374610",
+      "type": "movie",
+      "name": "The Long Walk",
+      "poster": "https://images.metahub.space/poster/medium/tt10374610/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "In a dystopian America, fifty teenage boys take part in a deadly annual walking contest, forced to maintain a minimum pace or be executed, until only one survivor remains."
+    },
+    {
       "id": "tt17220704",
       "type": "movie",
       "name": "A Christmas Story Christmas",
@@ -729,36 +729,6 @@
       "releaseInfo": "2022",
       "imdbRating": "6.7",
       "description": "Follows Ralphie, now adult, who returns to the house on Cleveland Street to give his kids a magical Christmas like the one he had as a child, reconnecting with childhood friends, and reconciling the passing of his Old Man."
-    },
-    {
-      "id": "tt0327597",
-      "type": "movie",
-      "name": "Coraline",
-      "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "7.8",
-      "description": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice."
-    },
-    {
-      "id": "tt7181546",
-      "type": "movie",
-      "name": "Ballerina",
-      "poster": "https://images.metahub.space/poster/medium/tt7181546/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "description": "Taking place during the events of John Wick: Chapter 3 – Parabellum, Eve Macarro begins her training in the assassin traditions of the Ruska Roma."
-    },
-    {
-      "id": "tt0089218",
-      "type": "movie",
-      "name": "The Goonies",
-      "poster": "https://images.metahub.space/poster/medium/tt0089218/img",
-      "posterShape": "poster",
-      "releaseInfo": "1985",
-      "imdbRating": "7.7",
-      "description": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition. However, on their quest to find the treasure, they run into a family of recently escaped criminals, determined to capture the kids and reach the treasure first."
     },
     {
       "id": "tt0903624",
@@ -771,6 +741,56 @@
       "description": "Bilbo Baggins, a hobbit enjoying his quiet life, is swept into an epic quest by Gandalf the Grey and thirteen dwarves who seek to reclaim their mountain home from Smaug, the dragon."
     },
     {
+      "id": "tt0327597",
+      "type": "movie",
+      "name": "Coraline",
+      "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.8",
+      "description": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice."
+    },
+    {
+      "id": "tt2582782",
+      "type": "movie",
+      "name": "Hell or High Water",
+      "poster": "https://images.metahub.space/poster/medium/tt2582782/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "description": "A divorced dad and his ex-con brother resort to a desperate scheme in order to save their family's farm in West Texas."
+    },
+    {
+      "id": "tt0089218",
+      "type": "movie",
+      "name": "The Goonies",
+      "poster": "https://images.metahub.space/poster/medium/tt0089218/img",
+      "posterShape": "poster",
+      "releaseInfo": "1985",
+      "imdbRating": "7.7",
+      "description": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition. However, on their quest to find the treasure, they run into a family of recently escaped criminals, determined to capture the kids and reach the treasure first."
+    },
+    {
+      "id": "tt7181546",
+      "type": "movie",
+      "name": "Ballerina",
+      "poster": "https://images.metahub.space/poster/medium/tt7181546/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "Taking place during the events of John Wick: Chapter 3 – Parabellum, Eve Macarro begins her training in the assassin traditions of the Ruska Roma."
+    },
+    {
+      "id": "tt0032138",
+      "type": "movie",
+      "name": "The Wizard of Oz",
+      "poster": "https://images.metahub.space/poster/medium/tt0032138/img",
+      "posterShape": "poster",
+      "releaseInfo": "1939",
+      "imdbRating": "8.1",
+      "description": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them."
+    },
+    {
       "id": "tt7734244",
       "type": "movie",
       "name": "The Magic Faraway Tree",
@@ -779,26 +799,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.2",
       "description": "A modern family relocates to the countryside where the children discover a magical tree with eccentric residents. They're transported to fantastical lands, rekindling their family bond through adventures."
-    },
-    {
-      "id": "tt1457767",
-      "type": "movie",
-      "name": "The Conjuring",
-      "poster": "https://images.metahub.space/poster/medium/tt1457767/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.5",
-      "description": "Paranormal investigators Ed and Lorraine Warren work to help a family terrorized by a dark presence in their farmhouse. Forced to confront a powerful entity, the Warrens find themselves caught in the most terrifying case of their lives."
-    },
-    {
-      "id": "tt0034583",
-      "type": "movie",
-      "name": "Casablanca",
-      "poster": "https://images.metahub.space/poster/medium/tt0034583/img",
-      "posterShape": "poster",
-      "releaseInfo": "1943",
-      "imdbRating": "8.5",
-      "description": "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis in French Morocco."
     }
   ]
 }

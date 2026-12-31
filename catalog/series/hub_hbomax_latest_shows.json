@@ -141,16 +141,6 @@
       "description": "In 1962, amid a spate of unexplained disappearances of local children, a group of misfit friends begin to suspect a long-buried ancient evil lurking. As the kids set out to determine what's really going on, a rising unease prompts several townspeople to work together to restore peace – all while a U.S. military operation seeks to exploit Derry for its own objectives."
     },
     {
-      "id": "tt50931130",
-      "type": "series",
-      "name": "90 Day: Florida",
-      "poster": "https://images.metahub.space/poster/medium/tt50931130/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.1",
-      "description": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships."
-    },
-    {
       "id": "tt9142920",
       "type": "series",
       "name": "High Value Target: The Hunt for Saddam",
@@ -169,6 +159,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.2",
       "description": "In a post-apocalyptic, near-future Los Angeles where culinary culture reigns supreme, the world's most powerful figures are chefs, and food is both currency and a demarcation of class, the mysterious sushi chef Jiro sets out on a quest for vengeance."
+    },
+    {
+      "id": "tt52845870",
+      "type": "series",
+      "name": "I Want To Kill My Boss",
+      "poster": "https://images.metahub.space/poster/medium/tt52845870/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "Exploring murder cases from across the country, in which simmering resentments and personal vendettas in the workplace escalate to a lethal place."
     },
     {
       "id": "tt46683025",
@@ -209,6 +209,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.2",
       "description": "A four-part documentary series that tracks Andrew Tate's meteoric rise as an influencer and examines the allegations of predatory business endeavors that funded the global empire he created with his brother."
+    },
+    {
+      "id": "tt50931130",
+      "type": "series",
+      "name": "90 Day: Florida",
+      "poster": "https://images.metahub.space/poster/medium/tt50931130/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.1",
+      "description": "Fan-favorite 90 Day couples navigate love and friendship in Florida, where overlapping social circles bring relationship troubles, rumors and unexpected revelations into the open, testing loyalties and threatening friendships."
     },
     {
       "id": "tt38866811",
@@ -299,16 +309,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.3",
       "description": "Traces the evolution of Burning Man, from its anarchic countercultural roots in San Francisco to the 80,000-person desert gathering it has become."
-    },
-    {
-      "id": "tt52845870",
-      "type": "series",
-      "name": "I Want To Kill My Boss",
-      "poster": "https://images.metahub.space/poster/medium/tt52845870/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "description": "Exploring murder cases from across the country, in which simmering resentments and personal vendettas in the workplace escalate to a lethal place."
     },
     {
       "id": "tt38116565",

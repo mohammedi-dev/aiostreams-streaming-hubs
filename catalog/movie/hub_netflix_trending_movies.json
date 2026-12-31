@@ -51,24 +51,14 @@
       "description": "During the height of the Cold War, American chess prodigy Bobby Fischer finds himself caught between two superpowers when he challenges the Soviet Empire."
     },
     {
-      "id": "tt18270542",
+      "id": "tt35511966",
       "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+      "name": "LA BOLA NEGRA",
+      "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
-    },
-    {
-      "id": "tt0314331",
-      "type": "movie",
-      "name": "Love Actually",
-      "poster": "https://images.metahub.space/poster/medium/tt0314331/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "7.5",
-      "description": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas."
+      "imdbRating": "8.0",
+      "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy."
     },
     {
       "id": "tt3236120",
@@ -91,16 +81,6 @@
       "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether."
     },
     {
-      "id": "tt30955489",
-      "type": "movie",
-      "name": "Until Dawn",
-      "poster": "https://images.metahub.space/poster/medium/tt30955489/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "5.7",
-      "description": "A group of friends trapped in a time loop, where mysterious foes chase and kill them in gruesome ways, must survive until dawn to escape it."
-    },
-    {
       "id": "tt37803364",
       "type": "movie",
       "name": "Possible Love",
@@ -109,26 +89,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.5",
       "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment."
-    },
-    {
-      "id": "tt35511966",
-      "type": "movie",
-      "name": "LA BOLA NEGRA",
-      "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy."
-    },
-    {
-      "id": "tt4729430",
-      "type": "movie",
-      "name": "Klaus",
-      "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.2",
-      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it."
     },
     {
       "id": "tt0098627",
@@ -141,134 +101,24 @@
       "description": "Two young insurance corporation employees try to pretend that their murdered employer is alive by puppeteering his dead body, leading a hitman to attempt to track him down to finish him off."
     },
     {
-      "id": "tt3513548",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Richard Jewell",
-      "poster": "https://images.metahub.space/poster/medium/tt3513548/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.5",
-      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage."
-    },
-    {
-      "id": "tt37971717",
-      "type": "movie",
-      "name": "One Last Shot",
-      "poster": "https://images.metahub.space/poster/medium/tt37971717/img",
+      "name": "Ray Gunn",
+      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.1",
-      "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network."
+      "imdbRating": "7.4",
+      "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
     },
     {
-      "id": "tt1226236",
+      "id": "tt30955489",
       "type": "movie",
-      "name": "I Am Love",
-      "poster": "https://images.metahub.space/poster/medium/tt1226236/img",
+      "name": "Until Dawn",
+      "poster": "https://images.metahub.space/poster/medium/tt30955489/img",
       "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "7.0",
-      "description": "Emma has left Russia to live with her husband in Italy. Now a member of a powerful industrial family, she is the respected mother of three, but feels unfulfilled. One day, Antonio, a talented chef and her son's friend, makes her senses kindle."
-    },
-    {
-      "id": "tt10375470",
-      "type": "movie",
-      "name": "Supernova",
-      "poster": "https://images.metahub.space/poster/medium/tt10375470/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "6.9",
-      "description": "Sam and Tusker, partners of 20 years, are traveling across England in their old RV visiting friends, family and places from their past. Since Tusker was diagnosed with early-onset dementia two years ago, their time together is the most important thing they have.  As the trip progresses, however, their ideas for the future clash, secrets come out, and their love for each other is tested as never before. Ultimately, they must confront the question of what it means to love one another in the face of Tusker’s illness."
-    },
-    {
-      "id": "tt1924245",
-      "type": "movie",
-      "name": "Cry Macho",
-      "poster": "https://images.metahub.space/poster/medium/tt1924245/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
+      "releaseInfo": "2025",
       "imdbRating": "5.7",
-      "description": "A one-time rodeo star and washed-up horse breeder takes a job from an ex-boss to bring the man's young son home from Mexico."
-    },
-    {
-      "id": "tt12003946",
-      "type": "movie",
-      "name": "Violent Night",
-      "poster": "https://images.metahub.space/poster/medium/tt12003946/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "description": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint."
-    },
-    {
-      "id": "tt2709692",
-      "type": "movie",
-      "name": "The Grinch",
-      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.4",
-      "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things."
-    },
-    {
-      "id": "tt5294550",
-      "type": "movie",
-      "name": "All the Money in the World",
-      "poster": "https://images.metahub.space/poster/medium/tt5294550/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.8",
-      "description": "The story of the kidnapping of 16-year-old John Paul Getty III and the desperate attempt by his devoted mother to convince his billionaire grandfather Jean Paul Getty to pay the ransom."
-    },
-    {
-      "id": "tt37379455",
-      "type": "movie",
-      "name": "The Trust",
-      "poster": "https://images.metahub.space/poster/medium/tt37379455/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "description": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his."
-    },
-    {
-      "id": "tt33044571",
-      "type": "movie",
-      "name": "Aakasamlo Oka Tara",
-      "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5",
-      "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her."
-    },
-    {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "The Prestige",
-      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
-    },
-    {
-      "id": "tt28650488",
-      "type": "movie",
-      "name": "The Super Mario Galaxy Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt28650488/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade."
-    },
-    {
-      "id": "tt0086250",
-      "type": "movie",
-      "name": "Scarface",
-      "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
-      "posterShape": "poster",
-      "releaseInfo": "1983",
-      "imdbRating": "8.3",
-      "description": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall."
+      "description": "A group of friends trapped in a time loop, where mysterious foes chase and kill them in gruesome ways, must survive until dawn to escape it."
     },
     {
       "id": "tt33365126",
@@ -281,14 +131,24 @@
       "description": "A young woman joins a charming con man on the run, leaving a trail of crime and passion as they hustle through the Southeast in search of her estranged mother."
     },
     {
-      "id": "tt32141377",
+      "id": "tt0482571",
       "type": "movie",
-      "name": "28 Years Later: The Bone Temple",
-      "poster": "https://images.metahub.space/poster/medium/tt32141377/img",
+      "name": "The Prestige",
+      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
+    },
+    {
+      "id": "tt37971717",
+      "type": "movie",
+      "name": "One Last Shot",
+      "poster": "https://images.metahub.space/poster/medium/tt37971717/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "description": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape."
+      "imdbRating": "5.1",
+      "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network."
     },
     {
       "id": "tt1100089",
@@ -301,14 +161,114 @@
       "description": "The greatest Olympic Wrestling Champion brother team joins Team Foxcatcher led by multimillionaire sponsor John E. du Pont as they train for the 1988 games in Seoul - a union that leads to unlikely circumstances."
     },
     {
-      "id": "tt15426294",
+      "id": "tt10375470",
       "type": "movie",
-      "name": "Gone in the Night",
-      "poster": "https://images.metahub.space/poster/medium/tt15426294/img",
+      "name": "Supernova",
+      "poster": "https://images.metahub.space/poster/medium/tt10375470/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "4.9",
-      "description": "Upon arriving at a remote cabin in the redwoods, Kath and her boyfriend find a mysterious younger couple already there — the rental has apparently been double-booked. They decide to share the cabin with these strangers until the next morning, but her boyfriend disappears with the young woman, which sends Kath in a spiral to find an explanation for their sudden breakup — but the truth is far stranger than she could have imagined."
+      "releaseInfo": "2020",
+      "imdbRating": "6.9",
+      "description": "Sam and Tusker, partners of 20 years, are traveling across England in their old RV visiting friends, family and places from their past. Since Tusker was diagnosed with early-onset dementia two years ago, their time together is the most important thing they have.  As the trip progresses, however, their ideas for the future clash, secrets come out, and their love for each other is tested as never before. Ultimately, they must confront the question of what it means to love one another in the face of Tusker’s illness."
+    },
+    {
+      "id": "tt33044571",
+      "type": "movie",
+      "name": "Aakasamlo Oka Tara",
+      "poster": "https://images.metahub.space/poster/medium/tt33044571/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "description": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her."
+    },
+    {
+      "id": "tt28650488",
+      "type": "movie",
+      "name": "The Super Mario Galaxy Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt28650488/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade."
+    },
+    {
+      "id": "tt0314331",
+      "type": "movie",
+      "name": "Love Actually",
+      "poster": "https://images.metahub.space/poster/medium/tt0314331/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.5",
+      "description": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas."
+    },
+    {
+      "id": "tt1924245",
+      "type": "movie",
+      "name": "Cry Macho",
+      "poster": "https://images.metahub.space/poster/medium/tt1924245/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "5.7",
+      "description": "A one-time rodeo star and washed-up horse breeder takes a job from an ex-boss to bring the man's young son home from Mexico."
+    },
+    {
+      "id": "tt5294550",
+      "type": "movie",
+      "name": "All the Money in the World",
+      "poster": "https://images.metahub.space/poster/medium/tt5294550/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.8",
+      "description": "The story of the kidnapping of 16-year-old John Paul Getty III and the desperate attempt by his devoted mother to convince his billionaire grandfather Jean Paul Getty to pay the ransom."
+    },
+    {
+      "id": "tt32141377",
+      "type": "movie",
+      "name": "28 Years Later: The Bone Temple",
+      "poster": "https://images.metahub.space/poster/medium/tt32141377/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape."
+    },
+    {
+      "id": "tt37675037",
+      "type": "movie",
+      "name": "Maddie's Secret",
+      "poster": "https://images.metahub.space/poster/medium/tt37675037/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "A plucky dishwasher leaps to viral superstardom at a trendy food content creation company. While her life seems picturesque — complete with an adoring husband, ride-or-die best friend and a cupboard full of woman-owned ethically-sourced chili crisp to boot — mounting professional pressures threaten to reawaken a hidden secret from her troubled past."
+    },
+    {
+      "id": "tt37379455",
+      "type": "movie",
+      "name": "The Trust",
+      "poster": "https://images.metahub.space/poster/medium/tt37379455/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "description": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his."
+    },
+    {
+      "id": "tt33549447",
+      "type": "movie",
+      "name": "Anemone",
+      "poster": "https://images.metahub.space/poster/medium/tt33549447/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.6",
+      "description": "Middle-aged Jem sets out from his suburban home on a journey into the woods, where he reconnects with his estranged hermit brother Ray. Bonded by a mysterious, complicated past, the men share a fraught, if occasionally tender relationship—one that was forever altered by shattering events decades earlier."
+    },
+    {
+      "id": "tt3513548",
+      "type": "movie",
+      "name": "Richard Jewell",
+      "poster": "https://images.metahub.space/poster/medium/tt3513548/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5",
+      "description": "Richard Jewell thinks quick, works fast, and saves hundreds, perhaps thousands, of lives after a domestic terrorist plants several pipe bombs and they explode during a concert, only to be falsely suspected of the crime by sloppy FBI work and sensational media coverage."
     },
     {
       "id": "tt36413910",
@@ -319,6 +279,26 @@
       "releaseInfo": "2026",
       "imdbRating": "6.6",
       "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match."
+    },
+    {
+      "id": "tt4481414",
+      "type": "movie",
+      "name": "Gifted",
+      "poster": "https://images.metahub.space/poster/medium/tt4481414/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "description": "Frank, a single man raising his child prodigy niece Mary, is drawn into a custody battle with his mother."
+    },
+    {
+      "id": "tt4729430",
+      "type": "movie",
+      "name": "Klaus",
+      "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it."
     },
     {
       "id": "tt33100314",
@@ -341,14 +321,64 @@
       "description": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what happens and has happened in their own lives. Thus begins the start of a lesson in learning to appreciate life itself as it is, as it comes, and most importantly, the people living alongside us."
     },
     {
-      "id": "tt0088258",
+      "id": "tt23289160",
       "type": "movie",
-      "name": "This Is Spinal Tap",
-      "poster": "https://images.metahub.space/poster/medium/tt0088258/img",
+      "name": "Godzilla Minus One",
+      "poster": "https://images.metahub.space/poster/medium/tt23289160/img",
       "posterShape": "poster",
-      "releaseInfo": "1984",
-      "imdbRating": "7.9",
-      "description": "\"This Is Spinal Tap\" shines a light on the self-contained universe of a metal band struggling to get back on the charts, including everything from its complicated history of ups and downs, gold albums, name changes and undersold concert dates, along with the full host of requisite groupies, promoters, hangers-on and historians, sessions, release events and those special behind-the-scenes moments that keep it all real."
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror."
+    },
+    {
+      "id": "tt1226236",
+      "type": "movie",
+      "name": "I Am Love",
+      "poster": "https://images.metahub.space/poster/medium/tt1226236/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.0",
+      "description": "Emma has left Russia to live with her husband in Italy. Now a member of a powerful industrial family, she is the respected mother of three, but feels unfulfilled. One day, Antonio, a talented chef and her son's friend, makes her senses kindle."
+    },
+    {
+      "id": "tt15426294",
+      "type": "movie",
+      "name": "Gone in the Night",
+      "poster": "https://images.metahub.space/poster/medium/tt15426294/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "4.9",
+      "description": "Upon arriving at a remote cabin in the redwoods, Kath and her boyfriend find a mysterious younger couple already there — the rental has apparently been double-booked. They decide to share the cabin with these strangers until the next morning, but her boyfriend disappears with the young woman, which sends Kath in a spiral to find an explanation for their sudden breakup — but the truth is far stranger than she could have imagined."
+    },
+    {
+      "id": "tt2937898",
+      "type": "movie",
+      "name": "A Most Violent Year",
+      "poster": "https://images.metahub.space/poster/medium/tt2937898/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.9",
+      "description": "A thriller set in New York City during the winter of 1981, statistically one of the most violent years in the city's history, and centered on the lives of an immigrant and his family trying to expand their business and capitalize on opportunities as the rampant violence, decay, and corruption of the day drag them in and threaten to destroy all they have built."
+    },
+    {
+      "id": "tt5776858",
+      "type": "movie",
+      "name": "Phantom Thread",
+      "poster": "https://images.metahub.space/poster/medium/tt5776858/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "description": "In 1950s London, a renowned dressmaker's meticulous lifestyle begins drastically changing as his relationship with his young muse intensifies."
+    },
+    {
+      "id": "tt0258463",
+      "type": "movie",
+      "name": "The Bourne Identity",
+      "poster": "https://images.metahub.space/poster/medium/tt0258463/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "7.8",
+      "description": "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy—but who does he work for?"
     },
     {
       "id": "tt11644096",
@@ -361,44 +391,14 @@
       "description": "In a locked down train station, a homicide detective conducts an interview with a tormented monkey  who is suspected of murder."
     },
     {
-      "id": "tt21156390",
+      "id": "tt5362988",
       "type": "movie",
-      "name": "The Starling Girl",
-      "poster": "https://images.metahub.space/poster/medium/tt21156390/img",
+      "name": "Wind River",
+      "poster": "https://images.metahub.space/poster/medium/tt5362988/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.7",
-      "description": "17-year-old Jem Starling struggles with her place within her Christian fundamentalist community. But everything changes when her magnetic youth pastor Owen returns to their church."
-    },
-    {
-      "id": "tt39384188",
-      "type": "movie",
-      "name": "Revenge",
-      "poster": "https://images.metahub.space/poster/medium/tt39384188/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.3",
-      "description": "A detective agency run by women helps others accusing their partners of betrayal."
-    },
-    {
-      "id": "tt52718868",
-      "type": "movie",
-      "name": "Dolphins: My Close Encounters",
-      "poster": "https://images.metahub.space/poster/medium/tt52718868/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "description": "Swiss marine biologist Angela Ziltener has been diving with wild dolphins in the Red Sea for over 15 years. What began as a scientific study evolved into a deeply personal journey. As she found herself becoming increasingly immersed in the world of dolphins, Angela was confronted with a more profound question: Who was actually observing whom here?"
-    },
-    {
-      "id": "tt11891850",
-      "type": "movie",
-      "name": "Hard Truths",
-      "poster": "https://images.metahub.space/poster/medium/tt11891850/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "description": "Ongoing exploration of the contemporary world with a tragicomic study of human strengths and weaknesses."
+      "releaseInfo": "2017",
+      "imdbRating": "7.7",
+      "description": "An FBI agent teams with the town's veteran game tracker to investigate a murder that occurred on a Native American reservation."
     }
   ]
 }

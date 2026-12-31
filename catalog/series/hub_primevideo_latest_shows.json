@@ -31,6 +31,16 @@
       "description": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son."
     },
     {
+      "id": "tt37022512",
+      "type": "series",
+      "name": "The Other Bennet Sister",
+      "poster": "https://images.metahub.space/poster/medium/tt37022512/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands."
+    },
+    {
       "id": "tt11540908",
       "type": "series",
       "name": "Carrie",
@@ -130,6 +140,16 @@
       "description": "Ben Reilly, a seasoned, down-on-his-luck private investigator in 1930s New York, is forced to grapple with his past life, following a deeply personal tragedy, as the city's one and only superhero."
     },
     {
+      "id": "tt32409123",
+      "type": "series",
+      "name": "Death Valley",
+      "poster": "https://images.metahub.space/poster/medium/tt32409123/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "Thrown together by the murder of John's neighbour, John and Janie are an odd, yet hilarious duo with opposing instincts. Every week, they get to the bottom of gripping murders, with various stunning Welsh locations providing a backdrop to their investigations."
+    },
+    {
       "id": "tt18332852",
       "type": "series",
       "name": "Outlander: Blood of My Blood",
@@ -138,6 +158,16 @@
       "releaseInfo": "2025",
       "imdbRating": "8.1",
       "description": "From the battlefields of World War I to the rugged Highlands of 18th century Scotland, two fated couples must defy the forces that seek to tear them apart, unfolding in surprising and unforeseen ways in this romantic saga that unfolds across time."
+    },
+    {
+      "id": "tt31259038",
+      "type": "series",
+      "name": "I, Jack Wright",
+      "poster": "https://images.metahub.space/poster/medium/tt31259038/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "When Jack's will reveals his fortune largely excluded his third wife and sons, detectives Morgan and Jones suspect murder. The Wright family feud intensifies as all become suspects."
     },
     {
       "id": "tt48343927",
@@ -170,6 +200,16 @@
       "description": "A 17 year-old girl from a wealthy family, Cady Sinclair, spends her summers on a private island. After suffering a terrible accident, she struggles to remember events from her increasingly frightening past."
     },
     {
+      "id": "tt32810392",
+      "type": "series",
+      "name": "One Night in Idaho",
+      "poster": "https://images.metahub.space/poster/medium/tt32810392/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "description": "Told in captivating, tense, and emotionally wrenching detail by only those involved in and affected by the crime, this series intimately explores this American tragedy and its continued impact and fallout."
+    },
+    {
       "id": "tt30494226",
       "type": "series",
       "name": "Ride or Die",
@@ -178,16 +218,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.5",
       "description": "Best friends Debbie and Judith are forced on the run when Debbie discovers Judith isn't a forensic accountant, she's an international assassin! With a mysterious figure chasing them, and Debbie's husband involved in something deeply corrupt, it's a race against time and a road trip across Europe to untangle the truth and stay alive."
-    },
-    {
-      "id": "tt31322085",
-      "type": "series",
-      "name": "Sherlock & Daughter",
-      "poster": "https://images.metahub.space/poster/medium/tt31322085/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "description": "Sherlock Holmes faces a sinister case risking friends' lives. American Amelia joins, seeking her father after her mother's murder. Despite differences, they solve a conspiracy and her mother's case."
     },
     {
       "id": "tt34720736",
@@ -200,16 +230,6 @@
       "description": "Charlie Summers, ex-Kiwi Broadway director, is forced by circumstance to return to his home town of Tauranga, where his mum makes him join her amateur theatre society."
     },
     {
-      "id": "tt49692512",
-      "type": "series",
-      "name": "Final Table",
-      "poster": "https://images.metahub.space/poster/medium/tt49692512/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "description": "The Table: K-Chef 2026 brings together Korea's top chefs to compete for the title of the country's best chef. Mysterious world-renowned chef Chris K., also known as Kang Han, Song-yi, who is fighting to save her restaurant, perfectionist star chef Woo-jin, and chefs with stories of their own face off in a fierce culinary battle. More than a competition, they find comfort in food and one another."
-    },
-    {
       "id": "tt8599532",
       "type": "series",
       "name": "Young Sherlock",
@@ -220,6 +240,16 @@
       "description": "Sherlock Holmes is a disgraced young man, raw and unfiltered, when he finds himself wrapped up in a murder case that threatens his liberty. His first ever case unravels a globe-trotting conspiracy that changes his life forever."
     },
     {
+      "id": "tt49692512",
+      "type": "series",
+      "name": "Final Table",
+      "poster": "https://images.metahub.space/poster/medium/tt49692512/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "The Table: K-Chef 2026 brings together Korea's top chefs to compete for the title of the country's best chef. Mysterious world-renowned chef Chris K., also known as Kang Han, Song-yi, who is fighting to save her restaurant, perfectionist star chef Woo-jin, and chefs with stories of their own face off in a fierce culinary battle. More than a competition, they find comfort in food and one another."
+    },
+    {
       "id": "tt14786934",
       "type": "series",
       "name": "Scarpetta",
@@ -228,6 +258,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.1",
       "description": "A brilliant forensic pathologist uses forensic technology to solve crimes."
+    },
+    {
+      "id": "tt31322085",
+      "type": "series",
+      "name": "Sherlock & Daughter",
+      "poster": "https://images.metahub.space/poster/medium/tt31322085/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "description": "Sherlock Holmes faces a sinister case risking friends' lives. American Amelia joins, seeking her father after her mother's murder. Despite differences, they solve a conspiracy and her mother's case."
     },
     {
       "id": "tt22074164",
@@ -248,16 +288,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.6",
       "description": "Chronicles Ali's life, career highs/lows, triumphs/struggles in/out of ring. Explores his personal relationships as father, husband, brother, son, behind public persona. Depicts defining moments that shaped boxing legend's iconic status."
-    },
-    {
-      "id": "tt32810392",
-      "type": "series",
-      "name": "One Night in Idaho",
-      "poster": "https://images.metahub.space/poster/medium/tt32810392/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "description": "Told in captivating, tense, and emotionally wrenching detail by only those involved in and affected by the crime, this series intimately explores this American tragedy and its continued impact and fallout."
     },
     {
       "id": "tt45246384",
@@ -310,6 +340,16 @@
       "description": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?"
     },
     {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://images.metahub.space/poster/medium/tt32125269/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "description": "A powerful and prestigious family reigns over a posh gated community with juicy secrets and scandals waiting to be uncovered."
+    },
+    {
       "id": "tt32267726",
       "type": "series",
       "name": "The Girlfriend",
@@ -358,45 +398,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.7",
       "description": "When an unidentified body is found in a luxury apartment linked to Oliver Kennedy and his girlfriend Ciara Wyse, Detectives Lee Reardon and Karl Connolly reconstruct the couple's deadly romance across the past 56 days."
-    },
-    {
-      "id": "tt41054228",
-      "type": "series",
-      "name": "Devils' Crest",
-      "poster": "https://images.metahub.space/poster/medium/tt41054228/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go."
-    },
-    {
-      "id": "tt32125269",
-      "type": "series",
-      "name": "Beyond the Gates",
-      "poster": "https://images.metahub.space/poster/medium/tt32125269/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2",
-      "description": "A powerful and prestigious family reigns over a posh gated community with juicy secrets and scandals waiting to be uncovered."
-    },
-    {
-      "id": "tt36260876",
-      "type": "series",
-      "name": "Twelve Dates 'Til Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt36260876/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.4",
-      "description": "Follows Kate, a textile pattern designer living in Blexford, England, who lives next door to her father Mac. Kate spends much of her time caring for Mac, who is recovering from a motorcycle accident and rarely leaves his recliner."
-    },
-    {
-      "id": "tt40550741",
-      "type": "series",
-      "name": "IRL Inn",
-      "poster": "https://images.metahub.space/poster/medium/tt40550741/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "description": "This holiday season, we're bringing cohorts of Twitch Streamers under one roof to live and go live together. Welcome to IRL Inn: a festive and cozy live stream exploration of how Twitch Streamers can come together to create holiday magic."
     }
   ]
 }

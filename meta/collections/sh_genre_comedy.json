@@ -11,38 +11,7 @@
     "collection": {
       "layout": "rows",
       "showAll": false,
-      "sources": [
-        {
-          "type": "movie",
-          "catalogId": "hub_genre-comedy_trending_movies",
-          "name": "Trending Comedy — Movies"
-        },
-        {
-          "type": "series",
-          "catalogId": "hub_genre-comedy_trending_shows",
-          "name": "Trending Comedy — Series"
-        },
-        {
-          "type": "movie",
-          "catalogId": "hub_genre-comedy_popular_movies",
-          "name": "Popular Comedy — Movies"
-        },
-        {
-          "type": "series",
-          "catalogId": "hub_genre-comedy_popular_shows",
-          "name": "Popular Comedy — Series"
-        },
-        {
-          "type": "movie",
-          "catalogId": "hub_genre-comedy_top_movies",
-          "name": "Top Rated Comedy — Movies"
-        },
-        {
-          "type": "series",
-          "catalogId": "hub_genre-comedy_top_shows",
-          "name": "Top Rated Comedy — Series"
-        }
-      ]
+      "sources": []
     }
   }
 }

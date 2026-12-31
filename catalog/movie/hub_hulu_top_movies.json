@@ -101,16 +101,6 @@
       "description": "When Mahendra, the son of Bāhubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom."
     },
     {
-      "id": "tt27540185",
-      "type": "movie",
-      "name": "Chithha",
-      "poster": "https://images.metahub.space/poster/medium/tt27540185/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.2",
-      "description": "A man is raising his niece like his own daughter, and everything appears normal in their life until the little girl goes missing."
-    },
-    {
       "id": "tt26458038",
       "type": "movie",
       "name": "Manjummel Boys",
@@ -119,6 +109,16 @@
       "releaseInfo": "2024",
       "imdbRating": "8.2",
       "description": "A group of friends get into a daring rescue mission to save their friend from Guna Caves, a perilously deep pit from where nobody has ever been brought back."
+    },
+    {
+      "id": "tt27540185",
+      "type": "movie",
+      "name": "Chithha",
+      "poster": "https://images.metahub.space/poster/medium/tt27540185/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.2",
+      "description": "A man is raising his niece like his own daughter, and everything appears normal in their life until the little girl goes missing."
     },
     {
       "id": "tt6148156",
@@ -201,6 +201,16 @@
       "description": "During the same summer as Woodstock, over 300,000 people attended the Harlem Cultural Festival, celebrating African American music and culture, and promoting Black pride and unity. The footage from the festival sat in a basement, unseen for over 50 years, keeping this incredible event in America's history lost — until now."
     },
     {
+      "id": "tt15980138",
+      "type": "movie",
+      "name": "Kishkindha Kaandam",
+      "poster": "https://images.metahub.space/poster/medium/tt15980138/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "description": "Strange events unfold in a monkey-inhabited village, prompting a newlywed pair and forest officials to embark on a mission to uncover the root cause of the peculiar disturbances."
+    },
+    {
       "id": "tt0093779",
       "type": "movie",
       "name": "The Princess Bride",
@@ -211,16 +221,6 @@
       "description": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing."
     },
     {
-      "id": "tt3659388",
-      "type": "movie",
-      "name": "The Martian",
-      "poster": "https://images.metahub.space/poster/medium/tt3659388/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0",
-      "description": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meager supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive."
-    },
-    {
       "id": "tt0816258",
       "type": "movie",
       "name": "Pokiri",
@@ -229,6 +229,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.0",
       "description": "Pandu is a contract killer and will accept any contract provided the amount is right. The police want him for questioning, while the underworld needs him to silence their opponents. No one really knows this assassin's background. It is only Pandu who knows his real identity, and he has no intention of sharing it with anyone."
+    },
+    {
+      "id": "tt3659388",
+      "type": "movie",
+      "name": "The Martian",
+      "poster": "https://images.metahub.space/poster/medium/tt3659388/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "description": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meager supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive."
     },
     {
       "id": "tt2631186",
@@ -311,16 +321,6 @@
       "description": "A 25-year-old man tries to suppress his embarrassment when his mother announces that she is pregnant."
     },
     {
-      "id": "tt3562110",
-      "type": "movie",
-      "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
-      "poster": "https://images.metahub.space/poster/medium/tt3562110/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.9",
-      "description": "A dramatization of the life story of C. Sankaran Nair, the lawyer who fought for the truth behind the Jallianwala Bagh massacre."
-    },
-    {
       "id": "tt4981966",
       "type": "movie",
       "name": "24",
@@ -329,6 +329,16 @@
       "releaseInfo": "2016",
       "imdbRating": "7.9",
       "description": "Scientist turned Entrepreneur Dr. Sethuraman tries to safeguard his newly invented time travel device from falling into the hands of his Evil Twin Brother Aathreya."
+    },
+    {
+      "id": "tt3562110",
+      "type": "movie",
+      "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
+      "poster": "https://images.metahub.space/poster/medium/tt3562110/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "description": "A dramatization of the life story of C. Sankaran Nair, the lawyer who fought for the truth behind the Jallianwala Bagh massacre."
     },
     {
       "id": "tt26660021",
@@ -351,14 +361,14 @@
       "description": "Two friends and their rival set out to find a third friend from engineering college, who taught them how to be more than just victims of circumstances. During the journey, they recall their college memories."
     },
     {
-      "id": "tt0087332",
+      "id": "tt23770030",
       "type": "movie",
-      "name": "Ghostbusters",
-      "poster": "https://images.metahub.space/poster/medium/tt0087332/img",
+      "name": "Memoir of a Snail",
+      "poster": "https://images.metahub.space/poster/medium/tt23770030/img",
       "posterShape": "poster",
-      "releaseInfo": "1984",
+      "releaseInfo": "2024",
       "imdbRating": "7.8",
-      "description": "After losing their university jobs, three parapsychologists start a ghost-catching business in New York City and uncover a supernatural threat that could destroy the world."
+      "description": "Forcibly separated from her twin brother when they are orphaned, a melancholic misfit learns how to find confidence within herself amid the clutter of misfortunes and everyday life."
     },
     {
       "id": "tt0162222",
@@ -371,14 +381,14 @@
       "description": "Chuck Noland, a top international manager for FedEx, and Kelly, a Ph.D. student, are in love and heading towards marriage. Then Chuck's plane to Malaysia crashes at sea during a terrible storm. He's the only survivor, and finds himself marooned on a desolate island. With no way to escape, Chuck must find ways to survive in his new home."
     },
     {
-      "id": "tt23770030",
+      "id": "tt0087332",
       "type": "movie",
-      "name": "Memoir of a Snail",
-      "poster": "https://images.metahub.space/poster/medium/tt23770030/img",
+      "name": "Ghostbusters",
+      "poster": "https://images.metahub.space/poster/medium/tt0087332/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
+      "releaseInfo": "1984",
       "imdbRating": "7.8",
-      "description": "Forcibly separated from her twin brother when they are orphaned, a melancholic misfit learns how to find confidence within herself amid the clutter of misfortunes and everyday life."
+      "description": "After losing their university jobs, three parapsychologists start a ghost-catching business in New York City and uncover a supernatural threat that could destroy the world."
     },
     {
       "id": "tt28288786",
@@ -461,16 +471,6 @@
       "description": "A committed police officer is on a very dangerous mission to destroy the most corrupt person in the country, Siddharth Abhimanyu."
     },
     {
-      "id": "tt0066327",
-      "type": "movie",
-      "name": "Santa Claus Is Comin' to Town",
-      "poster": "https://images.metahub.space/poster/medium/tt0066327/img",
-      "posterShape": "poster",
-      "releaseInfo": "1970",
-      "imdbRating": "7.7",
-      "description": "A postman, S.D. Kluger, decides to answer some of the most common questions about Santa Claus, and tells us about a baby named Kris who is raised by a family of elf toymakers named Kringle. When Kris grows up, he wants to deliver toys to the children of Sombertown. But its Mayor is too mean to let that happen. And to make things worse, the Winter Warlock lives between the Kringles and Sombertown."
-    },
-    {
       "id": "tt2802144",
       "type": "movie",
       "name": "Kingsman: The Secret Service",
@@ -479,6 +479,16 @@
       "releaseInfo": "2014",
       "imdbRating": "7.7",
       "description": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius."
+    },
+    {
+      "id": "tt0066327",
+      "type": "movie",
+      "name": "Santa Claus Is Comin' to Town",
+      "poster": "https://images.metahub.space/poster/medium/tt0066327/img",
+      "posterShape": "poster",
+      "releaseInfo": "1970",
+      "imdbRating": "7.7",
+      "description": "A postman, S.D. Kluger, decides to answer some of the most common questions about Santa Claus, and tells us about a baby named Kris who is raised by a family of elf toymakers named Kringle. When Kris grows up, he wants to deliver toys to the children of Sombertown. But its Mayor is too mean to let that happen. And to make things worse, the Winter Warlock lives between the Kringles and Sombertown."
     },
     {
       "id": "tt10515852",
@@ -541,16 +551,6 @@
       "description": "In a peaceful village full of joy, laughter, and vibrant life, everything seems perfect—until one day, the devil arrives. What follows is a hilarious chain of events that flips the entire village upside down!"
     },
     {
-      "id": "tt16227014",
-      "type": "movie",
-      "name": "Fire of Love",
-      "poster": "https://images.metahub.space/poster/medium/tt16227014/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "description": "Intrepid scientists and lovers Katia and Maurice Krafft died in a volcanic explosion doing the very thing that brought them together: unraveling the mysteries of volcanoes by capturing the most explosive imagery ever recorded."
-    },
-    {
       "id": "tt11813216",
       "type": "movie",
       "name": "The Banshees of Inisherin",
@@ -561,14 +561,14 @@
       "description": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them."
     },
     {
-      "id": "tt11314148",
+      "id": "tt16227014",
       "type": "movie",
-      "name": "Shiddat",
-      "poster": "https://images.metahub.space/poster/medium/tt11314148/img",
+      "name": "Fire of Love",
+      "poster": "https://images.metahub.space/poster/medium/tt16227014/img",
       "posterShape": "poster",
-      "releaseInfo": "2021",
+      "releaseInfo": "2022",
       "imdbRating": "7.6",
-      "description": "Love-struck Jaggi can cross the seven seas for his dream girl, Kartika. Even if it means stopping her wedding as he doesn't want to be friend-zoned."
+      "description": "Intrepid scientists and lovers Katia and Maurice Krafft died in a volcanic explosion doing the very thing that brought them together: unraveling the mysteries of volcanoes by capturing the most explosive imagery ever recorded."
     },
     {
       "id": "tt6452574",
@@ -581,6 +581,16 @@
       "description": "Sanju explores some of the most crucial chapters from movie star Sanjay Dutt’s dramatic and controversial real life. It gives a lowdown on his tryst with drugs and his trials and tribulations in the Arms Acts case and the 1993 Mumbai blasts."
     },
     {
+      "id": "tt11314148",
+      "type": "movie",
+      "name": "Shiddat",
+      "poster": "https://images.metahub.space/poster/medium/tt11314148/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
+      "description": "Love-struck Jaggi can cross the seven seas for his dream girl, Kartika. Even if it means stopping her wedding as he doesn't want to be friend-zoned."
+    },
+    {
       "id": "tt5247302",
       "type": "movie",
       "name": "Die Hard: With a Vengeance",
@@ -589,16 +599,6 @@
       "releaseInfo": "1995",
       "imdbRating": "7.6",
       "description": "New York detective John McClane is back and kicking bad-guy butt in the third installment of this action-packed series, which finds him teaming with civilian Zeus Carver to prevent the loss of innocent lives. McClane thought he'd seen it all, until a genius named Simon engages McClane, his new \"partner\" -- and his beloved city -- in a deadly game that demands their concentration."
-    },
-    {
-      "id": "tt35522483",
-      "type": "movie",
-      "name": "Nirvanna the Band the Show the Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt35522483/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "description": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008."
     }
   ]
 }

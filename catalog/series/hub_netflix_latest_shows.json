@@ -181,16 +181,6 @@
       "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation."
     },
     {
-      "id": "tt38681839",
-      "type": "series",
-      "name": "The Riot",
-      "poster": "https://images.metahub.space/poster/medium/tt38681839/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard."
-    },
-    {
       "id": "tt26459667",
       "type": "series",
       "name": "The Audacity",
@@ -198,16 +188,6 @@
       "posterShape": "poster",
       "releaseInfo": "2026",
       "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
-    },
-    {
-      "id": "tt41559886",
-      "type": "series",
-      "name": "Gordon",
-      "poster": "https://images.metahub.space/poster/medium/tt41559886/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "description": "A former car thief moves with his wife and infant son to a new home, presenting himself as a gentleman businessman while secretly leading a gang in robberies and building hidden passageways to spy on his own family."
     },
     {
       "id": "tt23664162",
@@ -220,14 +200,24 @@
       "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre."
     },
     {
-      "id": "tt39201866",
+      "id": "tt38681839",
       "type": "series",
-      "name": "100 Days of Deception",
-      "poster": "https://images.metahub.space/poster/medium/tt39201866/img",
+      "name": "The Riot",
+      "poster": "https://images.metahub.space/poster/medium/tt38681839/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son."
+      "imdbRating": "7.2",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard."
+    },
+    {
+      "id": "tt41559886",
+      "type": "series",
+      "name": "Gordon",
+      "poster": "https://images.metahub.space/poster/medium/tt41559886/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "A former car thief moves with his wife and infant son to a new home, presenting himself as a gentleman businessman while secretly leading a gang in robberies and building hidden passageways to spy on his own family."
     },
     {
       "id": "tt39395275",
@@ -240,14 +230,14 @@
       "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super."
     },
     {
-      "id": "tt39751377",
+      "id": "tt39201866",
       "type": "series",
-      "name": "Balaraw: Blood Island",
-      "poster": "https://images.metahub.space/poster/medium/tt39751377/img",
+      "name": "100 Days of Deception",
+      "poster": "https://images.metahub.space/poster/medium/tt39201866/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "description": "Years after her mother vanished, Sabina follows a mysterious clue to an uncharted island, where she confronts hidden dark secrets within her own family."
+      "imdbRating": "8.7",
+      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son."
     },
     {
       "id": "tt31974367",
@@ -258,6 +248,16 @@
       "releaseInfo": "2025",
       "imdbRating": "7.4",
       "description": "A famous author is pulled into a twisted mind game with her rich, powerful new neighbor — who might be a murderer."
+    },
+    {
+      "id": "tt39751377",
+      "type": "series",
+      "name": "Balaraw: Blood Island",
+      "poster": "https://images.metahub.space/poster/medium/tt39751377/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "description": "Years after her mother vanished, Sabina follows a mysterious clue to an uncharted island, where she confronts hidden dark secrets within her own family."
     },
     {
       "id": "tt27557289",
@@ -280,16 +280,6 @@
       "description": "After a plane crash, a group of schoolboys find themselves stranded on a tropical island without adults. Ralph is elected leader and, with the help of the intelligent Piggy, strives to maintain order and civilization. Jack, responsible for the signal fire, becomes increasingly focused on hunting and power struggles. This leads to tensions within the group, gradually pushing the boys from hope and structure into chaos and tragedy."
     },
     {
-      "id": "tt33004920",
-      "type": "series",
-      "name": "The Trials of Karen Read",
-      "poster": "https://images.metahub.space/poster/medium/tt33004920/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "A docuseries examining Boston cop John O'Keefe's death and girlfriend Karen Read's controversial trial for his murder. The case ended in a hung jury in 2024, with prosecutors seeking a retrial while Read's defense aimed to dismiss charges."
-    },
-    {
       "id": "tt33035373",
       "type": "series",
       "name": "HIS & HERS",
@@ -300,14 +290,14 @@
       "description": "Two estranged spouses — one a detective, the other a news reporter — vie to solve a murder in which each believes the other is a prime suspect."
     },
     {
-      "id": "tt37762350",
+      "id": "tt33004920",
       "type": "series",
-      "name": "Under Siege",
-      "poster": "https://images.metahub.space/poster/medium/tt37762350/img",
+      "name": "The Trials of Karen Read",
+      "poster": "https://images.metahub.space/poster/medium/tt33004920/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "description": "Caught in the crossfire, hostages, militaries and guerrillas are swept into a tragedy that brings turmoil to Colombia."
+      "imdbRating": "6.3",
+      "description": "A docuseries examining Boston cop John O'Keefe's death and girlfriend Karen Read's controversial trial for his murder. The case ended in a hung jury in 2024, with prosecutors seeking a retrial while Read's defense aimed to dismiss charges."
     },
     {
       "id": "tt34771210",
@@ -320,14 +310,14 @@
       "description": "Wrongfully imprisoned for murdering his own son, a father sets out on a desperate rescue mission after learning the boy may still be alive."
     },
     {
-      "id": "tt44941753",
+      "id": "tt37762350",
       "type": "series",
-      "name": "The One About Matthew Perry",
-      "poster": "https://images.metahub.space/poster/medium/tt44941753/img",
+      "name": "Under Siege",
+      "poster": "https://images.metahub.space/poster/medium/tt37762350/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "description": "Through personal accounts from family and friends, this documentary unveils the real Matthew Perry, generous, funny, vulnerable, larger than life, and his struggles to become the man behind the icon."
+      "imdbRating": "6.7",
+      "description": "Caught in the crossfire, hostages, militaries and guerrillas are swept into a tragedy that brings turmoil to Colombia."
     },
     {
       "id": "tt37352716",
@@ -340,14 +330,14 @@
       "description": "Restless, razor-sharp and refusing to conform, 17-year-old Sybylla Melvyn is dead set on writing her own story in an era that expects her to find a man and settle down."
     },
     {
-      "id": "tt42220724",
+      "id": "tt44941753",
       "type": "series",
-      "name": "Minimum Wage",
-      "poster": "https://images.metahub.space/poster/medium/tt42220724/img",
+      "name": "The One About Matthew Perry",
+      "poster": "https://images.metahub.space/poster/medium/tt44941753/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "description": "Teens struggle to run a local pizzeria while juggling school, a manic boss and minimum wage in this series based on the hit social media shorts."
+      "imdbRating": "7.6",
+      "description": "Through personal accounts from family and friends, this documentary unveils the real Matthew Perry, generous, funny, vulnerable, larger than life, and his struggles to become the man behind the icon."
     },
     {
       "id": "tt32937780",
@@ -358,6 +348,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.8",
       "description": "A certain atmosphere of horror is felt the week before the celebration of an unfortunate wedding."
+    },
+    {
+      "id": "tt42220724",
+      "type": "series",
+      "name": "Minimum Wage",
+      "poster": "https://images.metahub.space/poster/medium/tt42220724/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Teens struggle to run a local pizzeria while juggling school, a manic boss and minimum wage in this series based on the hit social media shorts."
     },
     {
       "id": "tt30826447",
@@ -380,14 +380,14 @@
       "description": "Follow the \"Tropa dos 7\" (Group of 7) — a group of young people who discover that digital scams are a quick way to change their lives — and see how they grapple with the consequences of that choice"
     },
     {
-      "id": "tt39957390",
+      "id": "tt31709373",
       "type": "series",
-      "name": "Bass X Machina",
-      "poster": "https://images.metahub.space/poster/medium/tt39957390/img",
+      "name": "How to Get to Heaven from Belfast",
+      "poster": "https://images.metahub.space/poster/medium/tt31709373/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "description": "In a lawless Steampunk West filled with outlaws, machines, and supernatural threats, a father must serve as judge, jury, and executioner to protect his family-risking the loss of those he loves most."
+      "imdbRating": "7.3",
+      "description": "Three lifelong pals embark on a chaotic quest to solve the mystery of their old friend's suspicious death and keep their own dark secret under wraps."
     },
     {
       "id": "tt31806037",

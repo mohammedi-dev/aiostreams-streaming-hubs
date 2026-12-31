@@ -161,6 +161,16 @@
       "description": "An epic love story centered around an older man who reads aloud to a woman with Alzheimer's. From a faded notebook, the old man's words bring to life the story about a couple who is separated by World War II, and is then passionately reunited, seven years later, after they have taken different paths."
     },
     {
+      "id": "tt0114746",
+      "type": "movie",
+      "name": "Twelve Monkeys",
+      "poster": "https://images.metahub.space/poster/medium/tt0114746/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "7.9",
+      "description": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly and the son of a famous virus expert who may hold the key to the Army of the 12 Monkeys; thought to be responsible for unleashing the killer disease."
+    },
+    {
       "id": "tt16311594",
       "type": "movie",
       "name": "F1",
@@ -179,16 +189,6 @@
       "releaseInfo": "1999",
       "imdbRating": "8.0",
       "description": "On one random day in the San Fernando Valley, a dying father, a young wife, a male caretaker, a famous lost son, a police officer in love, a boy genius, an ex-boy genius, a game show host and an estranged daughter will each become part of a dazzling multiplicity of plots, but one story."
-    },
-    {
-      "id": "tt0114746",
-      "type": "movie",
-      "name": "Twelve Monkeys",
-      "poster": "https://images.metahub.space/poster/medium/tt0114746/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "7.9",
-      "description": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly and the son of a famous virus expert who may hold the key to the Army of the 12 Monkeys; thought to be responsible for unleashing the killer disease."
     },
     {
       "id": "tt13654226",
@@ -221,16 +221,6 @@
       "description": "When oil is discovered in 1920s Oklahoma under Osage Nation land, the Osage people are murdered one by one—until the FBI steps in to unravel the mystery."
     },
     {
-      "id": "tt33499146",
-      "type": "movie",
-      "name": "The Dink",
-      "poster": "https://images.metahub.space/poster/medium/tt33499146/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "description": "Desperate to save a struggling country club and earn his father's respect, a washed-up tennis pro is compelled to break a sacred vow and do the unthinkable: play pickleball."
-    },
-    {
       "id": "tt39150288",
       "type": "movie",
       "name": "The Last First: Winter K2",
@@ -241,14 +231,14 @@
       "description": "K2's first winter ascent claimed 5 lives, revealing modern alpinism's struggles with commercialization, social media impact, and conflicts between marginalized climbers and traditional elites."
     },
     {
-      "id": "tt0068359",
+      "id": "tt33499146",
       "type": "movie",
-      "name": "A Charlie Brown Thanksgiving",
-      "poster": "https://images.metahub.space/poster/medium/tt0068359/img",
+      "name": "The Dink",
+      "poster": "https://images.metahub.space/poster/medium/tt33499146/img",
       "posterShape": "poster",
-      "releaseInfo": "1973",
-      "imdbRating": "7.7",
-      "description": "Turkey, cranberries, pumpkin pie...and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! With such good friends, Charlie Brown has many reasons to be thankful."
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "Desperate to save a struggling country club and earn his father's respect, a washed-up tennis pro is compelled to break a sacred vow and do the unthinkable: play pickleball."
     },
     {
       "id": "tt0325710",
@@ -259,6 +249,16 @@
       "releaseInfo": "2003",
       "imdbRating": "7.8",
       "description": "Nathan Algren is an American hired to instruct the Japanese army in the ways of modern warfare, which finds him learning to respect the samurai and the honorable principles that rule them. Pressed to destroy the samurai's way of life in the name of modernization and open trade, Algren decides to become an ultimate warrior himself and to fight for their right to exist."
+    },
+    {
+      "id": "tt0068359",
+      "type": "movie",
+      "name": "A Charlie Brown Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0068359/img",
+      "posterShape": "poster",
+      "releaseInfo": "1973",
+      "imdbRating": "7.7",
+      "description": "Turkey, cranberries, pumpkin pie...and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! With such good friends, Charlie Brown has many reasons to be thankful."
     },
     {
       "id": "tt6048922",
@@ -331,16 +331,6 @@
       "description": "Video game designer Henk Rogers seeks to secure global rights for Tetris (1984), leading to tense negotiations in the Soviet Union, involving creators, government, and corporate intrigues."
     },
     {
-      "id": "tt15446248",
-      "type": "movie",
-      "name": "It's the Great Pumpkin, Charlie Brown",
-      "poster": "https://images.metahub.space/poster/medium/tt15446248/img",
-      "posterShape": "poster",
-      "releaseInfo": "1966",
-      "imdbRating": "8.1",
-      "description": "Join the Peanuts gang for a timeless adventure as Charlie Brown preps for a party, Snoopy sets his sights on the Red Baron, and Linus patiently awaits a pumpkin patch miracle."
-    },
-    {
       "id": "tt37674658",
       "type": "movie",
       "name": "Stiller & Meara: Nothing Is Lost",
@@ -349,6 +339,16 @@
       "releaseInfo": "2025",
       "imdbRating": "7.1",
       "description": "Ben Stiller tells the story of his parents—comedy icons Jerry Stiller and Anne Meara—exploring their impact on popular culture and at home, where the lines between creativity, family, life, and art often blurred."
+    },
+    {
+      "id": "tt0060550",
+      "type": "movie",
+      "name": "It's the Great Pumpkin, Charlie Brown",
+      "poster": "https://images.metahub.space/poster/medium/tt0060550/img",
+      "posterShape": "poster",
+      "releaseInfo": "1966",
+      "imdbRating": "8.1",
+      "description": "Join the Peanuts gang for a timeless adventure as Charlie Brown preps for a party, Snoopy sets his sights on the Red Baron, and Linus patiently awaits a pumpkin patch miracle."
     },
     {
       "id": "tt14257582",
@@ -381,6 +381,16 @@
       "description": "As a CODA (Child of Deaf Adults), Ruby is the only hearing person in her deaf family. When the family's fishing business is threatened, Ruby finds herself torn between pursuing her love of music and her fear of abandoning her parents."
     },
     {
+      "id": "tt6285944",
+      "type": "movie",
+      "name": "The Banker",
+      "poster": "https://images.metahub.space/poster/medium/tt6285944/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "description": "In the 1960s, two African-American entrepreneurs hire a working-class white man to pretend to be the head of their business empire while they pose as a janitor and chauffeur."
+    },
+    {
       "id": "tt27075958",
       "type": "movie",
       "name": "Fountain of Youth",
@@ -391,14 +401,14 @@
       "description": "Two estranged siblings join forces to seek the legendary Fountain of Youth. Using historical clues, they embark on an epic quest filled with adventure. If successful, the mythical fountain could grant them immortality."
     },
     {
-      "id": "tt6285944",
+      "id": "tt25471950",
       "type": "movie",
-      "name": "The Banker",
-      "poster": "https://images.metahub.space/poster/medium/tt6285944/img",
+      "name": "Flora and Son",
+      "poster": "https://images.metahub.space/poster/medium/tt25471950/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
-      "description": "In the 1960s, two African-American entrepreneurs hire a working-class white man to pretend to be the head of their business empire while they pose as a janitor and chauffeur."
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "description": "Single mom Flora is at a loss about what to do with her rebellious teenage son, Max. Her efforts to keep him out of trouble lead to a beat-up acoustic guitar, a washed-up LA musician, and harmony for this frayed Dublin family."
     },
     {
       "id": "tt0087538",
@@ -489,16 +499,6 @@
       "releaseInfo": "2008",
       "imdbRating": "6.9",
       "description": "A stoner and his dealer are forced to go on the run from the police after the pothead witnesses a cop commit a murder."
-    },
-    {
-      "id": "tt25471950",
-      "type": "movie",
-      "name": "Flora and Son",
-      "poster": "https://images.metahub.space/poster/medium/tt25471950/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
-      "description": "Single mom Flora is at a loss about what to do with her rebellious teenage son, Max. Her efforts to keep him out of trouble lead to a beat-up acoustic guitar, a washed-up LA musician, and harmony for this frayed Dublin family."
     },
     {
       "id": "tt23724682",
@@ -651,16 +651,6 @@
       "description": "On a post-apocalyptic Earth, a robot, built to protect the life of his dying creator's beloved dog, learns about life, love, friendship, and what it means to be human."
     },
     {
-      "id": "tt1195478",
-      "type": "movie",
-      "name": "The Five-Year Engagement",
-      "poster": "https://images.metahub.space/poster/medium/tt1195478/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "6.2",
-      "description": "Exactly one year after Tom meets Violet, he surprises her with a wedding ring. By all accounts, Tom and Violet are destined for their happily ever after. However, this engaged couple just keep getting tripped up on the long walk down the aisle."
-    },
-    {
       "id": "tt9203832",
       "type": "movie",
       "name": "Fireball: Visitors from Darker Worlds",
@@ -669,6 +659,16 @@
       "releaseInfo": "2020",
       "imdbRating": "6.9",
       "description": "This remarkable journey across our planet and universe explores how meteorites, shooting stars, and deep impacts have awoken our wonder about other realms—and make us rethink our destinies."
+    },
+    {
+      "id": "tt1195478",
+      "type": "movie",
+      "name": "The Five-Year Engagement",
+      "poster": "https://images.metahub.space/poster/medium/tt1195478/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "6.2",
+      "description": "Exactly one year after Tom meets Violet, he surprises her with a wedding ring. By all accounts, Tom and Violet are destined for their happily ever after. However, this engaged couple just keep getting tripped up on the long walk down the aisle."
     },
     {
       "id": "tt11459366",

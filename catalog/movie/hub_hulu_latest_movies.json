@@ -31,16 +31,6 @@
       "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing her clothes and reselling them at a lower price, what they call \"fashion-forward philanthropy.\""
     },
     {
-      "id": "tt34966562",
-      "type": "movie",
-      "name": "The Christophers",
-      "poster": "https://images.metahub.space/poster/medium/tt34966562/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "description": "The children of a once famous artist hire a forger to complete some unfinished, long ago abandoned canvases so they'll have an inheritance when he dies."
-    },
-    {
       "id": "tt27706593",
       "type": "movie",
       "name": "The Rivals of Amziah King",
@@ -49,6 +39,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.5",
       "description": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built."
+    },
+    {
+      "id": "tt34966562",
+      "type": "movie",
+      "name": "The Christophers",
+      "poster": "https://images.metahub.space/poster/medium/tt34966562/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "description": "The children of a once famous artist hire a forger to complete some unfinished, long ago abandoned canvases so they'll have an inheritance when he dies."
     },
     {
       "id": "tt9362736",
@@ -181,16 +181,6 @@
       "description": "When Farva’s wildly over-the-top Indian engagement to Thorny’s sister spirals into chaos, the Super Troopers must navigate Thorny’s schemes to break up the relationship, while trying to crack a pernicious new drug ring  — all to save the day and maybe the wedding itself."
     },
     {
-      "id": "tt12299608",
-      "type": "movie",
-      "name": "Mickey 17",
-      "poster": "https://images.metahub.space/poster/medium/tt12299608/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet."
-    },
-    {
       "id": "tt30691214",
       "type": "movie",
       "name": "Forbidden Fruits",
@@ -209,6 +199,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.5",
       "description": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all."
+    },
+    {
+      "id": "tt12299608",
+      "type": "movie",
+      "name": "Mickey 17",
+      "poster": "https://images.metahub.space/poster/medium/tt12299608/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet."
     },
     {
       "id": "tt27714581",
@@ -241,6 +241,36 @@
       "description": "Amid the political turmoil of Brazil in 1977, a technology expert is forced into hiding and seeks help from the underground resistance as he tries to flee the country with his young son."
     },
     {
+      "id": "tt33295741",
+      "type": "movie",
+      "name": "Redux Redux",
+      "poster": "https://images.metahub.space/poster/medium/tt33295741/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "description": "In an attempt to avenge her daughter’s death, Irene Kelly travels through parallel universes, killing her daughter’s murderer again and again. As she becomes consumed by vengeance, her humanity begins to slip away—until the cycle is disrupted when she rescues Mia, a sharp-witted teenager already marked by the killer."
+    },
+    {
+      "id": "tt32298285",
+      "type": "movie",
+      "name": "Sirât",
+      "poster": "https://images.metahub.space/poster/medium/tt32298285/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "description": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there."
+    },
+    {
+      "id": "tt26584495",
+      "type": "movie",
+      "name": "Companion",
+      "poster": "https://images.metahub.space/poster/medium/tt26584495/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "description": "During a weekend getaway at a secluded lakeside estate, a group of friends finds themselves entangled in a web of secrets, deception, and advanced technology. As tensions rise and loyalties are tested, they uncover unsettling truths about themselves and the world around them."
+    },
+    {
       "id": "tt36948232",
       "type": "movie",
       "name": "Just Play Dead",
@@ -261,34 +291,14 @@
       "description": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary."
     },
     {
-      "id": "tt26584495",
+      "id": "tt14142060",
       "type": "movie",
-      "name": "Companion",
-      "poster": "https://images.metahub.space/poster/medium/tt26584495/img",
+      "name": "Rental Family",
+      "poster": "https://images.metahub.space/poster/medium/tt14142060/img",
       "posterShape": "poster",
       "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "description": "During a weekend getaway at a secluded lakeside estate, a group of friends finds themselves entangled in a web of secrets, deception, and advanced technology. As tensions rise and loyalties are tested, they uncover unsettling truths about themselves and the world around them."
-    },
-    {
-      "id": "tt32298285",
-      "type": "movie",
-      "name": "Sirât",
-      "poster": "https://images.metahub.space/poster/medium/tt32298285/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "description": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there."
-    },
-    {
-      "id": "tt33295741",
-      "type": "movie",
-      "name": "Redux Redux",
-      "poster": "https://images.metahub.space/poster/medium/tt33295741/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
-      "description": "In an attempt to avenge her daughter’s death, Irene Kelly travels through parallel universes, killing her daughter’s murderer again and again. As she becomes consumed by vengeance, her humanity begins to slip away—until the cycle is disrupted when she rescues Mia, a sharp-witted teenager already marked by the killer."
+      "imdbRating": "7.5",
+      "description": "An American actor in Tokyo struggles to find purpose until he lands an unusual gig: working for a Japanese 'rental family' agency, playing stand-in roles for strangers. As he immerses himself in his clients' worlds, he begins to form genuine bonds that blur the lines between performance and reality."
     },
     {
       "id": "tt30988739",
@@ -309,16 +319,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.3",
       "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom."
-    },
-    {
-      "id": "tt14142060",
-      "type": "movie",
-      "name": "Rental Family",
-      "poster": "https://images.metahub.space/poster/medium/tt14142060/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "description": "An American actor in Tokyo struggles to find purpose until he lands an unusual gig: working for a Japanese 'rental family' agency, playing stand-in roles for strangers. As he immerses himself in his clients' worlds, he begins to form genuine bonds that blur the lines between performance and reality."
     },
     {
       "id": "tt32654916",
@@ -390,14 +390,14 @@
       "description": "After a catastrophic military disaster reanimates the dead, Ava searches for her missing husband amidst an increasingly hostile world."
     },
     {
-      "id": "tt27552099",
+      "id": "tt32792934",
       "type": "movie",
-      "name": "Mike & Nick & Nick & Alice",
-      "poster": "https://images.metahub.space/poster/medium/tt27552099/img",
+      "name": "The Plague",
+      "poster": "https://images.metahub.space/poster/medium/tt32792934/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine."
+      "releaseInfo": "2025",
+      "imdbRating": "6.4",
+      "description": "A socially awkward tween endures the ruthless hierarchy at a water polo camp, his anxiety spiraling into psychological turmoil over the summer."
     }
   ]
 }

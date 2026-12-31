@@ -72,13 +72,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt35676401",
-      "type": "series",
-      "name": "The Yogurt Shop Murders",
-      "poster": "https://images.metahub.space/poster/medium/tt35676401/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt35926686",
       "type": "series",
       "name": "It Gets Worse",
@@ -86,10 +79,10 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt40151661",
+      "id": "tt35676401",
       "type": "series",
-      "name": "Born to Bowl",
-      "poster": "https://images.metahub.space/poster/medium/tt40151661/img",
+      "name": "The Yogurt Shop Murders",
+      "poster": "https://images.metahub.space/poster/medium/tt35676401/img",
       "posterShape": "poster"
     },
     {
@@ -97,6 +90,13 @@
       "type": "series",
       "name": "Neighbors",
       "poster": "https://images.metahub.space/poster/medium/tt39398809/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt40151661",
+      "type": "series",
+      "name": "Born to Bowl",
+      "poster": "https://images.metahub.space/poster/medium/tt40151661/img",
       "posterShape": "poster"
     },
     {

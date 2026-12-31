@@ -71,16 +71,6 @@
       "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
     },
     {
-      "id": "tt9253284",
-      "type": "series",
-      "name": "Andor",
-      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.6",
-      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
-    },
-    {
       "id": "tt5675620",
       "type": "series",
       "name": "Marvel's The Punisher",
@@ -91,24 +81,14 @@
       "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy."
     },
     {
-      "id": "tt9140554",
+      "id": "tt9253284",
       "type": "series",
-      "name": "Loki",
-      "poster": "https://images.metahub.space/poster/medium/tt9140554/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.2",
-      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
-    },
-    {
-      "id": "tt17047510",
-      "type": "series",
-      "name": "The Santa Clauses",
-      "poster": "https://images.metahub.space/poster/medium/tt17047510/img",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "6.4",
-      "description": "After nearly three decades of being Santa Claus, Scott Calvin’s magic begins to falter. As he struggles to keep up with the demands of the job, he discovers a new clause that forces him to rethink his role as Santa and as a father."
+      "imdbRating": "8.6",
+      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
     },
     {
       "id": "tt17543592",
@@ -121,14 +101,14 @@
       "description": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate."
     },
     {
-      "id": "tt16026746",
+      "id": "tt9140554",
       "type": "series",
-      "name": "X-Men '97",
-      "poster": "https://images.metahub.space/poster/medium/tt16026746/img",
+      "name": "Loki",
+      "poster": "https://images.metahub.space/poster/medium/tt9140554/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.7",
-      "description": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future."
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
     },
     {
       "id": "tt3718778",
@@ -141,14 +121,14 @@
       "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
     },
     {
-      "id": "tt21066182",
+      "id": "tt16026746",
       "type": "series",
-      "name": "Wonder Man",
-      "poster": "https://images.metahub.space/poster/medium/tt21066182/img",
+      "name": "X-Men '97",
+      "poster": "https://images.metahub.space/poster/medium/tt16026746/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "description": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles."
+      "releaseInfo": "2024",
+      "imdbRating": "8.7",
+      "description": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future."
     },
     {
       "id": "tt3322312",
@@ -161,14 +141,34 @@
       "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil."
     },
     {
-      "id": "tt2364582",
+      "id": "tt17047510",
       "type": "series",
-      "name": "Marvel's Agents of S.H.I.E.L.D.",
-      "poster": "https://images.metahub.space/poster/medium/tt2364582/img",
+      "name": "The Santa Clauses",
+      "poster": "https://images.metahub.space/poster/medium/tt17047510/img",
       "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.5",
-      "description": "Agent Phil Coulson of S.H.I.E.L.D. (Strategic Homeland Intervention, Enforcement and Logistics Division) puts together a team of agents to investigate the new, the strange and the unknown around the globe, protecting the ordinary from the extraordinary."
+      "releaseInfo": "2022",
+      "imdbRating": "6.4",
+      "description": "After nearly three decades of being Santa Claus, Scott Calvin’s magic begins to falter. As he struggles to keep up with the demands of the job, he discovers a new clause that forces him to rethink his role as Santa and as a father."
+    },
+    {
+      "id": "tt0437741",
+      "type": "series",
+      "name": "Project Runway",
+      "poster": "https://images.metahub.space/poster/medium/tt0437741/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.4",
+      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel."
+    },
+    {
+      "id": "tt21066182",
+      "type": "series",
+      "name": "Wonder Man",
+      "poster": "https://images.metahub.space/poster/medium/tt21066182/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles."
     },
     {
       "id": "tt7678620",
@@ -181,6 +181,36 @@
       "description": "Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience."
     },
     {
+      "id": "tt2364582",
+      "type": "series",
+      "name": "Marvel's Agents of S.H.I.E.L.D.",
+      "poster": "https://images.metahub.space/poster/medium/tt2364582/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.5",
+      "description": "Agent Phil Coulson of S.H.I.E.L.D. (Strategic Homeland Intervention, Enforcement and Logistics Division) puts together a team of agents to investigate the new, the strange and the unknown around the globe, protecting the ordinary from the extraordinary."
+    },
+    {
+      "id": "tt0212671",
+      "type": "series",
+      "name": "Malcolm in the Middle",
+      "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.2",
+      "description": "A gifted young teen tries to survive life with his dimwitted, dysfunctional family."
+    },
+    {
+      "id": "tt8111088",
+      "type": "series",
+      "name": "The Mandalorian",
+      "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter."
+    },
+    {
       "id": "tt2357547",
       "type": "series",
       "name": "Marvel's Jessica Jones",
@@ -189,6 +219,16 @@
       "releaseInfo": "2015",
       "imdbRating": "7.8",
       "description": "After a tragic ending to her short-lived super hero stint, Jessica Jones is rebuilding her personal life and career as a detective who gets pulled into cases involving people with extraordinary abilities in New York City."
+    },
+    {
+      "id": "tt2580046",
+      "type": "series",
+      "name": "Miraculous: Les aventures de Ladybug et Chat Noir",
+      "poster": "https://images.metahub.space/poster/medium/tt2580046/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.5",
+      "description": "Miraculous superheroes Ladybug and Cat Noir protect the city of Paris from akumatized villains."
     },
     {
       "id": "tt3322310",
@@ -231,26 +271,6 @@
       "description": "In this musical comedy, optimistic high school teacher Will Schuester tries to refuel his own passion while reinventing the high school's glee club and challenging a group of outcasts to realize their star potential as they strive to outshine their singing competition while navigating the cruel halls of McKinley High."
     },
     {
-      "id": "tt0437741",
-      "type": "series",
-      "name": "Project Runway",
-      "poster": "https://images.metahub.space/poster/medium/tt0437741/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "7.4",
-      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel."
-    },
-    {
-      "id": "tt0212671",
-      "type": "series",
-      "name": "Malcolm in the Middle",
-      "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
-      "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "8.2",
-      "description": "A gifted young teen tries to survive life with his dimwitted, dysfunctional family."
-    },
-    {
       "id": "tt1408430",
       "type": "series",
       "name": "30 for 30",
@@ -261,16 +281,6 @@
       "description": "30 for 30 is the title for a series of documentary films airing on ESPN, its sister networks, and online highlighting interesting people and events in sports history. This currently includes four \"volumes\" of 30 episodes each, a 13-episode series under the ESPN Films Presents title in 2011–2012, and a series of 30 for 30 Shorts shown through the ESPN.com website. The series has also expanded to include Soccer Stories, which aired in advance of the 2014 FIFA World Cup, and audio podcasts.  This entry refers to the main Volumes of the series presented by ESPN"
     },
     {
-      "id": "tt2580046",
-      "type": "series",
-      "name": "Miraculous: Les aventures de Ladybug et Chat Noir",
-      "poster": "https://images.metahub.space/poster/medium/tt2580046/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.5",
-      "description": "Miraculous superheroes Ladybug and Cat Noir protect the city of Paris from akumatized villains."
-    },
-    {
       "id": "tt0103584",
       "type": "series",
       "name": "X-Men",
@@ -279,6 +289,16 @@
       "releaseInfo": "1992",
       "imdbRating": "8.4",
       "description": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind."
+    },
+    {
+      "id": "tt0285403",
+      "type": "series",
+      "name": "Scrubs",
+      "poster": "https://images.metahub.space/poster/medium/tt0285403/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.4",
+      "description": "In the unreal world of Sacred Heart Hospital, John \"J.D.\" Dorian learns the ways of medicine, friendship and life."
     },
     {
       "id": "tt15571732",
@@ -331,14 +351,14 @@
       "description": "The story of Nick Saban's remarkable career, highlighted by his 17 seasons at Alabama, where he led the Crimson Tide to six national championships and reestablished the program as the preeminent force in college football."
     },
     {
-      "id": "tt0285403",
+      "id": "tt19238142",
       "type": "series",
-      "name": "Scrubs",
-      "poster": "https://images.metahub.space/poster/medium/tt0285403/img",
+      "name": "Edge of the Unknown with Jimmy Chin",
+      "poster": "https://images.metahub.space/poster/medium/tt19238142/img",
       "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "8.4",
-      "description": "In the unreal world of Sacred Heart Hospital, John \"J.D.\" Dorian learns the ways of medicine, friendship and life."
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "description": "Take a look inside the minds of elite adventure athletes through transformative stories about facing fear, personal loss, and Mother Nature."
     },
     {
       "id": "tt31433814",
@@ -351,14 +371,14 @@
       "description": "The Time Lord known as the Doctor travels through space and time with his companions, having incredible adventures and facing dangerous enemies."
     },
     {
-      "id": "tt19238142",
+      "id": "tt31867798",
       "type": "series",
-      "name": "Edge of the Unknown with Jimmy Chin",
-      "poster": "https://images.metahub.space/poster/medium/tt19238142/img",
+      "name": "Wizards Beyond Waverly Place",
+      "poster": "https://images.metahub.space/poster/medium/tt31867798/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "description": "Take a look inside the minds of elite adventure athletes through transformative stories about facing fear, personal loss, and Mother Nature."
+      "releaseInfo": "2024",
+      "imdbRating": "6.5",
+      "description": "Justin Russo has chosen to lead a normal, mortal life with his family, Giada, Roman and Milo. But when Justin's sister Alex brings Billie to his home seeking help, Justin realizes he must dust off his magical skills to mentor the wizard-in-training while also juggling his everyday responsibilities — and safeguarding the future of the Wizard World."
     },
     {
       "id": "tt10234724",
@@ -379,26 +399,6 @@
       "releaseInfo": "2025",
       "imdbRating": "4.5",
       "description": "After the events of Black Panther: Wakanda Forever, technology is pitted against magic when Riri Williams, a young, genius inventor determined to make her mark on the world, returns to her hometown of Chicago. Her unique take on building iron suits is brilliant, but in pursuit of her ambitions, she finds herself wrapped up with the mysterious yet charming Parker Robbins aka \"The Hood.\""
-    },
-    {
-      "id": "tt31867798",
-      "type": "series",
-      "name": "Wizards Beyond Waverly Place",
-      "poster": "https://images.metahub.space/poster/medium/tt31867798/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.5",
-      "description": "Justin Russo has chosen to lead a normal, mortal life with his family, Giada, Roman and Milo. But when Justin's sister Alex brings Billie to his home seeking help, Justin realizes he must dust off his magical skills to mentor the wizard-in-training while also juggling his everyday responsibilities — and safeguarding the future of the Wizard World."
-    },
-    {
-      "id": "tt9070896",
-      "type": "series",
-      "name": "Impure",
-      "poster": "https://images.metahub.space/poster/medium/tt9070896/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1",
-      "description": "Rio de Janeiro, during the 90's. Evandro dreams about becoming a great businessman, but ends up entering the world of crime and making an empire out of his criminal organization. His business skills and leadership abilities draw the attention of Morello, a federal police officer with a self-destructive behavior who sees in Evandro a worthy enemy. Two strategists that share the love for danger. The hunt down begins."
     }
   ]
 }

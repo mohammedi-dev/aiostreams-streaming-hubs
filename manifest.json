@@ -172,6 +172,16 @@
     },
     {
       "type": "movie",
+      "id": "hub_hbomax_latest_movies",
+      "name": "HBO Max — Latest HBO Max — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hbomax_latest_shows",
+      "name": "HBO Max — Latest HBO Max — Series"
+    },
+    {
+      "type": "movie",
       "id": "hub_hbomax_popular_movies",
       "name": "HBO Max — HBO Max — Movies"
     },
@@ -461,204 +471,9 @@
       "name": "Horror — Popular Horror — Series"
     },
     {
-      "type": "movie",
-      "id": "hub_genre-horror_top_movies",
-      "name": "Horror — Top Rated Horror — Movies"
-    },
-    {
       "type": "series",
       "id": "hub_genre-horror_top_shows",
       "name": "Horror — Top Rated Horror — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-scifi_trending_movies",
-      "name": "Sci-Fi — Trending Sci-Fi — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-scifi_trending_shows",
-      "name": "Sci-Fi — Trending Sci-Fi — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-scifi_popular_movies",
-      "name": "Sci-Fi — Popular Sci-Fi — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-scifi_popular_shows",
-      "name": "Sci-Fi — Popular Sci-Fi — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-scifi_top_movies",
-      "name": "Sci-Fi — Top Rated Sci-Fi — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-scifi_top_shows",
-      "name": "Sci-Fi — Top Rated Sci-Fi — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-thriller_trending_movies",
-      "name": "Thriller — Trending Thriller — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-thriller_trending_shows",
-      "name": "Thriller — Trending Thriller — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-thriller_popular_movies",
-      "name": "Thriller — Popular Thriller — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-thriller_popular_shows",
-      "name": "Thriller — Popular Thriller — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-thriller_top_movies",
-      "name": "Thriller — Top Rated Thriller — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-thriller_top_shows",
-      "name": "Thriller — Top Rated Thriller — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-comedy_trending_movies",
-      "name": "Comedy — Trending Comedy — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-comedy_trending_shows",
-      "name": "Comedy — Trending Comedy — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-comedy_popular_movies",
-      "name": "Comedy — Popular Comedy — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-comedy_popular_shows",
-      "name": "Comedy — Popular Comedy — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-comedy_top_movies",
-      "name": "Comedy — Top Rated Comedy — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-comedy_top_shows",
-      "name": "Comedy — Top Rated Comedy — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-animation_trending_movies",
-      "name": "Animation — Trending Animation — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-animation_trending_shows",
-      "name": "Animation — Trending Animation — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-animation_popular_movies",
-      "name": "Animation — Popular Animation — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-animation_popular_shows",
-      "name": "Animation — Popular Animation — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-animation_top_movies",
-      "name": "Animation — Top Rated Animation — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-animation_top_shows",
-      "name": "Animation — Top Rated Animation — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-drama_trending_movies",
-      "name": "Drama — Trending Drama — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-drama_trending_shows",
-      "name": "Drama — Trending Drama — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-drama_popular_movies",
-      "name": "Drama — Popular Drama — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-drama_popular_shows",
-      "name": "Drama — Popular Drama — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-drama_top_movies",
-      "name": "Drama — Top Rated Drama — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-drama_top_shows",
-      "name": "Drama — Top Rated Drama — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-fantasy_trending_movies",
-      "name": "Fantasy — Trending Fantasy — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-fantasy_trending_shows",
-      "name": "Fantasy — Trending Fantasy — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-fantasy_popular_movies",
-      "name": "Fantasy — Popular Fantasy — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-fantasy_popular_shows",
-      "name": "Fantasy — Popular Fantasy — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_genre-fantasy_top_movies",
-      "name": "Fantasy — Top Rated Fantasy — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_genre-fantasy_top_shows",
-      "name": "Fantasy — Top Rated Fantasy — Series"
-    },
-    {
-      "type": "movie",
-      "id": "hub_hbomax_latest_movies",
-      "name": "HBO Max — Latest HBO Max — Movies"
-    },
-    {
-      "type": "series",
-      "id": "hub_hbomax_latest_shows",
-      "name": "HBO Max — Latest HBO Max — Series"
     }
   ]
 }
