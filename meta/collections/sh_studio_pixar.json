@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "sh_studio_pixar",
+    "type": "collections",
+    "name": "Pixar",
+    "description": "Feature films from Pixar Animation Studios.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-pixar.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-pixar.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-pixar-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-pixar-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-pixar_popular",
+          "name": "Pixar — Popular Movies"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-pixar_latest",
+          "name": "Pixar — Latest Releases"
+        }
+      ]
+    }
+  }
+}

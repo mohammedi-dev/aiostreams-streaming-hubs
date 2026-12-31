@@ -1,0 +1,604 @@
+{
+  "metas": [
+    {
+      "id": "tt33998607",
+      "type": "movie",
+      "name": "Wan Pîsu Fanretâ",
+      "poster": "https://images.metahub.space/poster/medium/tt33998607/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "9.2",
+      "description": "Inspired by Nami, a young girl embarks on an adventure."
+    },
+    {
+      "id": "tt11989890",
+      "type": "movie",
+      "name": "David Attenborough: A Life on Our Planet",
+      "poster": "https://images.metahub.space/poster/medium/tt11989890/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.9",
+      "description": "The story of life on our planet by the man who has seen more of the natural world than any other. In more than 90 years, Attenborough has visited every continent on the globe, exploring the wild places of our planet and documenting the living world in all its variety and wonder. Addressing the biggest challenges facing life on our planet, the film offers a powerful message of hope for future generations."
+    },
+    {
+      "id": "tt14544192",
+      "type": "movie",
+      "name": "Bo Burnham: Inside",
+      "poster": "https://images.metahub.space/poster/medium/tt14544192/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.6",
+      "description": "Stuck in COVID-19 lockdown, US comedian and musician Bo Burnham attempts to stay sane and happy by writing, shooting and performing a one-man comedy special."
+    },
+    {
+      "id": "tt23849204",
+      "type": "movie",
+      "name": "12th Fail",
+      "poster": "https://images.metahub.space/poster/medium/tt23849204/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "Based on the true story of IPS officer Manoj Kumar Sharma, 12th Fail sheds limelight on fearlessly embracing the idea of restarting the academic journey despite the setbacks and challenges and reclaiming one's destiny at a place where millions of students attempt the world's toughest competitive exam: UPSC."
+    },
+    {
+      "id": "tt2531252",
+      "type": "movie",
+      "name": "Grave of the Fireflies",
+      "poster": "https://images.metahub.space/poster/medium/tt2531252/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.5",
+      "description": "In the final months of World War II, 14-year-old Seita and his sister Setsuko are orphaned when their mother is killed during an air raid in Kobe, Japan. After a falling out with their aunt, they move into an abandoned bomb shelter. With no surviving relatives and their emergency rations depleted, Seita and Setsuko struggle to survive."
+    },
+    {
+      "id": "tt0054215",
+      "type": "movie",
+      "name": "Psycho",
+      "poster": "https://images.metahub.space/poster/medium/tt0054215/img",
+      "posterShape": "poster",
+      "releaseInfo": "1960",
+      "imdbRating": "8.5",
+      "description": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother."
+    },
+    {
+      "id": "tt34365591",
+      "type": "movie",
+      "name": "Mahavatar Narsimha",
+      "poster": "https://images.metahub.space/poster/medium/tt34365591/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "description": "The demon Hiranyakashyap seeks revenge on Vishnu and declares himself a god. His son Prahlad remains devoted to Vishnu. Vishnu manifests as Narsimha to defeat the demon and restore balance."
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "The Prestige",
+      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
+    },
+    {
+      "id": "tt26758372",
+      "type": "movie",
+      "name": "Meiyazhagan",
+      "poster": "https://images.metahub.space/poster/medium/tt26758372/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "description": "A man's life is changed when he bumps into someone from his hometown in this moving Tamil-language drama; gentle scenes are occasionally punctuated by sporting threat and recollections of violence."
+    },
+    {
+      "id": "tt2582802",
+      "type": "movie",
+      "name": "Whiplash",
+      "poster": "https://images.metahub.space/poster/medium/tt2582802/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.5",
+      "description": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity."
+    },
+    {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt4633694/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
+    },
+    {
+      "id": "tt44090278",
+      "type": "movie",
+      "name": "Baththa",
+      "poster": "https://images.metahub.space/poster/medium/tt44090278/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "description": "In 1986 Madras, a timid eight-year-old boy accidentally locks a feared criminal inside a school restroom. As the man faces hunger and isolation, an unexpected friendship forms between them, transforming both their lives."
+    },
+    {
+      "id": "tt4908644",
+      "type": "movie",
+      "name": "Winter on Fire: Ukraine's Fight for Freedom",
+      "poster": "https://images.metahub.space/poster/medium/tt4908644/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.3",
+      "description": "Over 93 days in Ukraine, what started as peaceful student demonstrations became a violent revolution and full-fledged civil rights movement."
+    },
+    {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Heat",
+      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "description": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence."
+    },
+    {
+      "id": "tt5074352",
+      "type": "movie",
+      "name": "Dangal",
+      "poster": "https://images.metahub.space/poster/medium/tt5074352/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
+      "description": "Dangal is an extraordinary true story based on the life of Mahavir Singh and his two daughters, Geeta and Babita Phogat. The film traces the inspirational journey of a father who trains his daughters to become world class wrestlers."
+    },
+    {
+      "id": "tt31514146",
+      "type": "movie",
+      "name": "I Swear",
+      "poster": "https://images.metahub.space/poster/medium/tt31514146/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life."
+    },
+    {
+      "id": "tt26548265",
+      "type": "movie",
+      "name": "Maharaja",
+      "poster": "https://images.metahub.space/poster/medium/tt26548265/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "description": "A barber seeks vengeance after his home is burglarized, cryptically telling police his \"lakshmi\" has been taken, leaving them uncertain if it's a person or object. His quest to recover the elusive \"lakshmi\" unfolds."
+    },
+    {
+      "id": "tt5192124",
+      "type": "movie",
+      "name": "Bo Burnham: Make Happy",
+      "poster": "https://images.metahub.space/poster/medium/tt5192124/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
+      "description": "Combining his trademark wit and self-deprecating humor with original music, Bo Burnham offers up his unique twist on life in this stand-up special about  life, death, sexuality, hypocrisy, mental illness and Pringles cans."
+    },
+    {
+      "id": "tt0086250",
+      "type": "movie",
+      "name": "Scarface",
+      "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
+      "description": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall."
+    },
+    {
+      "id": "tt25433734",
+      "type": "movie",
+      "name": "Hi Nanna",
+      "poster": "https://images.metahub.space/poster/medium/tt25433734/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
+      "description": "A devoted single father's quiet life with his young daughter unravels when she befriends a stranger—forcing him to confront buried memories of her missing mother."
+    },
+    {
+      "id": "tt21626284",
+      "type": "movie",
+      "name": "Laapataa Ladies",
+      "poster": "https://images.metahub.space/poster/medium/tt21626284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "description": "The misadventures of two young brides who get lost from the same train. From mistaken identities to laugh-out-aloud escapades, the ensuing chaos guarantees laughter galore and heartwarming moments."
+    },
+    {
+      "id": "tt10810424",
+      "type": "movie",
+      "name": "Dave Chappelle: Sticks & Stones",
+      "poster": "https://images.metahub.space/poster/medium/tt10810424/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "description": "Dave Chappelle takes on gun culture, the opioid crisis and the tidal wave of celebrity scandals in this defiant stand-up special."
+    },
+    {
+      "id": "tt13391710",
+      "type": "movie",
+      "name": "Jana Gana Mana",
+      "poster": "https://images.metahub.space/poster/medium/tt13391710/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "description": "After the mysterious death of a college professor triggers nationwide protests, a police officer’s pursuit of justice unravels layers of political manipulation and moral conflict, exposing how truth and power collide in the pursuit of justice."
+    },
+    {
+      "id": "tt1421373",
+      "type": "movie",
+      "name": "Louis C.K.: Hilarious",
+      "poster": "https://images.metahub.space/poster/medium/tt1421373/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.3",
+      "description": "In this unique and dynamic live concert experience, Louis C.K.'s exploration of life after 40 destroys politically correct images of modern life with thoughts we have all had...but would rarely admit to."
+    },
+    {
+      "id": "tt8652818",
+      "type": "movie",
+      "name": "Violet Evergarden: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt8652818/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.3",
+      "description": "As the world moves on from the war and technological advances bring changes to her life, Violet still hopes to see her lost commanding officer again."
+    },
+    {
+      "id": "tt32820897",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt32820897/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
+    },
+    {
+      "id": "tt4849438",
+      "type": "movie",
+      "name": "Bāhubali 2: The Conclusion",
+      "poster": "https://images.metahub.space/poster/medium/tt4849438/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2",
+      "description": "When Mahendra, the son of Bāhubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom."
+    },
+    {
+      "id": "tt10431500",
+      "type": "movie",
+      "name": "Yedinci Kogustaki Mucize",
+      "poster": "https://images.metahub.space/poster/medium/tt10431500/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "description": "A story of love between a mentally-ill father who was wrongly accused of murder and his lovely six year old daughter. Prison will be their home. Based on the 2013 Korean movie Miracle in Cell No. 7 (2013)."
+    },
+    {
+      "id": "tt6966692",
+      "type": "movie",
+      "name": "Green Book",
+      "poster": "https://images.metahub.space/poster/medium/tt6966692/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
+      "description": "Tony Lip, a bouncer in 1962, is hired to drive pianist Don Shirley on a tour through the Deep South in the days when African Americans, forced to find alternate accommodations and services due to segregation laws below the Mason-Dixon Line, relied on a guide called The Negro Motorist Green Book."
+    },
+    {
+      "id": "tt0167404",
+      "type": "movie",
+      "name": "The Sixth Sense",
+      "poster": "https://images.metahub.space/poster/medium/tt0167404/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
+      "description": "Following an unexpected tragedy, child psychologist Malcolm Crowe meets a nine year old boy named Cole Sear, who is hiding a dark secret."
+    },
+    {
+      "id": "tt0367110",
+      "type": "movie",
+      "name": "Swades",
+      "poster": "https://images.metahub.space/poster/medium/tt0367110/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.2",
+      "description": "A successful Indian scientist returns home to his village to take his nanny back to America with him, and in the process rediscovers his roots."
+    },
+    {
+      "id": "tt4729430",
+      "type": "movie",
+      "name": "Klaus",
+      "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it."
+    },
+    {
+      "id": "tt8579674",
+      "type": "movie",
+      "name": "1917",
+      "poster": "https://images.metahub.space/poster/medium/tt8579674/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "description": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers."
+    },
+    {
+      "id": "tt1745960",
+      "type": "movie",
+      "name": "Top Gun: Maverick",
+      "poster": "https://images.metahub.space/poster/medium/tt1745960/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "description": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen."
+    },
+    {
+      "id": "tt5895028",
+      "type": "movie",
+      "name": "13th",
+      "poster": "https://images.metahub.space/poster/medium/tt5895028/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "description": "An in-depth look at the prison system in the United States and how it reveals the nation's history of racial inequality."
+    },
+    {
+      "id": "tt1562872",
+      "type": "movie",
+      "name": "Zindagi Na Milegi Dobara",
+      "poster": "https://images.metahub.space/poster/medium/tt1562872/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.2",
+      "description": "Three friends who were inseparable in childhood decide to go on a three-week-long bachelor road trip to Spain, in order to re-establish their bond and explore thrilling adventures, before one of them gets married. What will they learn of themselves and each other during the adventure?"
+    },
+    {
+      "id": "tt39139925",
+      "type": "movie",
+      "name": "Dhurandhar: The Revenge",
+      "poster": "https://images.metahub.space/poster/medium/tt39139925/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "description": "Jaskirat Singh Rangi descends deeper into his alias as Hamza Ali Mazari, rising through Karachi's criminal hierarchy to claim the feared title \"Sher-e-Baloch\" while balancing loyalty, betrayal, and survival in a ruthless underworld."
+    },
+    {
+      "id": "tt33014583",
+      "type": "movie",
+      "name": "Dhurandhar",
+      "poster": "https://images.metahub.space/poster/medium/tt33014583/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2",
+      "description": "In the early 2000s, an undercover operative infiltrates Karachi's underworld, breaking into its inner circle to dismantle a violent nexus from within."
+    },
+    {
+      "id": "tt15327088",
+      "type": "movie",
+      "name": "Kantara",
+      "poster": "https://images.metahub.space/poster/medium/tt15327088/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
+      "description": "Shiva, a tribal vagabond lives with his mother in hamlet, stays away from the traditional Daivaradhane and Bhoota Kola legacy due to an unforgettable childhood incident. He is happy loafing around with his friends and doing petty jobs for his landlord. When Forest officer Murali enters the scene, it gives a fresh dimension to the man-vs-nature fight. Can Shiva save the forest from Murali? Or is Murali just a dummy bait cast by bigger fish?"
+    },
+    {
+      "id": "tt4934950",
+      "type": "movie",
+      "name": "Talvar",
+      "poster": "https://images.metahub.space/poster/medium/tt4934950/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "description": "A hardened cop deals with three conflicting perspectives involving a brutal double murder. The case is complicated as the prime suspects are the parents who supposedly killed their teenage daughter."
+    },
+    {
+      "id": "tt3455224",
+      "type": "movie",
+      "name": "Virunga",
+      "poster": "https://images.metahub.space/poster/medium/tt3455224/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "description": "Virunga in the Democratic Republic of the Congo is Africa's oldest national park, a UNESCO world heritage site, and a contested ground among insurgencies seeking to topple the government that see untold profits in the land. Among this ongoing power struggle, Virunga also happens to be the last natural habitat for the critically endangered mountain gorilla. The only thing standing in the way of the forces closing in around the gorillas: a handful of passionate park rangers and journalists fighting to secure the park's borders and expose the corruption of its enemies. Filled with shocking footage, and anchored by the surprisingly deep and gentle characters of the gorillas themselves, Virunga is a galvanizing call to action around an ongoing political and environmental crisis in the Congo."
+    },
+    {
+      "id": "tt8760684",
+      "type": "movie",
+      "name": "Apollo 11",
+      "poster": "https://images.metahub.space/poster/medium/tt8760684/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "description": "A look at the Apollo 11 mission to land on the moon led by commander Neil Armstrong and pilot Buzz Aldrin."
+    },
+    {
+      "id": "tt9851854",
+      "type": "movie",
+      "name": "Major",
+      "poster": "https://images.metahub.space/poster/medium/tt9851854/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
+      "description": "This biopic follows the life of Indian Army officer Major Sandeep Unnikrishnan, from his childhood to his heroic actions during the 2008 Mumbai attacks."
+    },
+    {
+      "id": "tt0116630",
+      "type": "movie",
+      "name": "Indian",
+      "poster": "https://images.metahub.space/poster/medium/tt0116630/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "8.1",
+      "description": "Senapathy, an ex-freedom fighter, is angry. He is angry against the rampant corruption at every level of the bureaucracy. He will clean it up at any cost."
+    },
+    {
+      "id": "tt27118357",
+      "type": "movie",
+      "name": "Amaran",
+      "poster": "https://images.metahub.space/poster/medium/tt27118357/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "The life of Major Mukund Varadarajan and is set against the backdrop of the Qazipathri Operation in Shopian, Kashmir, which took place back in 2014."
+    },
+    {
+      "id": "tt2338151",
+      "type": "movie",
+      "name": "PK",
+      "poster": "https://images.metahub.space/poster/medium/tt2338151/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "description": "A stranger in the city asks questions no one has asked before. Known only by his initials, the man's innocent questions and childlike curiosity take him on a journey of love, laughter and letting go."
+    },
+    {
+      "id": "tt0092005",
+      "type": "movie",
+      "name": "Stand by Me",
+      "poster": "https://images.metahub.space/poster/medium/tt0092005/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.1",
+      "description": "After learning that a boy their age has been accidentally killed near their rural homes, four boys decide to go see the body. Gordie, Vern, Chris, and Teddy encounter a mean junk man and a marsh full of leeches, but they also learn more about one another and their very different home lives. Just a lark at first, the boys' adventure evolves into a defining event in their lives."
+    },
+    {
+      "id": "tt1028532",
+      "type": "movie",
+      "name": "Hachi: A Dog's Tale",
+      "poster": "https://images.metahub.space/poster/medium/tt1028532/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.1",
+      "description": "Professor Wilson discovers a lost Akita puppy on his way home. Despite objections from his wife, Hachi endears himself to the family and grows to be Parker's loyal companion. As their bond grows deeper, a beautiful relationship unfolds."
+    },
+    {
+      "id": "tt3863552",
+      "type": "movie",
+      "name": "Bajrangi Bhaijaan",
+      "poster": "https://images.metahub.space/poster/medium/tt3863552/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "description": "A young mute girl from Pakistan loses herself in India with no way to head back. A devoted man with a magnanimous spirit undertakes the task to get her back to her motherland and unite her with her family."
+    },
+    {
+      "id": "tt0871510",
+      "type": "movie",
+      "name": "Chak De! India",
+      "poster": "https://images.metahub.space/poster/medium/tt0871510/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "description": "A team of rag-tag girls with their own agenda form Team India competing for international fame in field hockey. Their coach, the ex-men's Indian National team captain, returns from a life of shame after being unjustly accused of match fixing in his last match. Can he give the girls the motivation required to win, while dealing with the shadows of his own past?"
+    },
+    {
+      "id": "tt14152756",
+      "type": "movie",
+      "name": "Seaspiracy",
+      "poster": "https://images.metahub.space/poster/medium/tt14152756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "description": "Passionate about ocean life, a filmmaker sets out to document the harm that humans do to marine species — and uncovers an alarming global conspiracy."
+    },
+    {
+      "id": "tt12888462",
+      "type": "movie",
+      "name": "My Octopus Teacher",
+      "poster": "https://images.metahub.space/poster/medium/tt12888462/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
+      "description": "After years of swimming every day in the freezing ocean at the tip of Africa, Craig Foster meets an unlikely teacher: a young octopus who displays remarkable curiosity. Visiting her den and tracking her movements for months on end he eventually wins the animal’s trust and they develop a never-before-seen bond between human and wild animal."
+    },
+    {
+      "id": "tt0073195",
+      "type": "movie",
+      "name": "Jaws",
+      "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
+      "posterShape": "poster",
+      "releaseInfo": "1975",
+      "imdbRating": "8.1",
+      "description": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again."
+    },
+    {
+      "id": "tt0077416",
+      "type": "movie",
+      "name": "The Deer Hunter",
+      "poster": "https://images.metahub.space/poster/medium/tt0077416/img",
+      "posterShape": "poster",
+      "releaseInfo": "1978",
+      "imdbRating": "8.1",
+      "description": "Three steelworkers enlist in the army and are sent to Vietnam, one leaving behind a rushed marriage, the others a shared love. What they encounter during the war changes their lives forever."
+    },
+    {
+      "id": "tt19811010",
+      "type": "movie",
+      "name": "The Remarkable Life of Ibelin",
+      "poster": "https://images.metahub.space/poster/medium/tt19811010/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "The secret life of a young World of Warcraft gamer is vividly reimagined when his online friends contact his family after his death."
+    },
+    {
+      "id": "tt0169858",
+      "type": "movie",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.1",
+      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity."
+    },
+    {
+      "id": "tt8465676",
+      "type": "movie",
+      "name": "Hannah Gadsby: Nanette",
+      "poster": "https://images.metahub.space/poster/medium/tt8465676/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "description": "The Australian comedian Hannah Gadsby is taking an anti-comedy stance in her newest special."
+    },
+    {
+      "id": "tt3302820",
+      "type": "movie",
+      "name": "Cowspiracy: The Sustainability Secret",
+      "poster": "https://images.metahub.space/poster/medium/tt3302820/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "description": "Follow the shocking, yet humorous, journey of an aspiring environmentalist, as he daringly seeks to find the real solution to the most pressing environmental issues and true path to sustainability."
+    },
+    {
+      "id": "tt0375611",
+      "type": "movie",
+      "name": "Black",
+      "poster": "https://images.metahub.space/poster/medium/tt0375611/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.1",
+      "description": "Unable to see, hear, or speak after a childhood illness, a young woman grows up prone to violent outbursts until an eccentric tutor changes her life."
+    },
+    {
+      "id": "tt15242330",
+      "type": "movie",
+      "name": "Za Fâsuto Suramu Danku",
+      "poster": "https://images.metahub.space/poster/medium/tt15242330/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "description": "Follows 17-year-old Ryota Miyagi, who struggles to accomplish his late elder brother's dream of becoming a basketball star."
+    }
+  ]
+}

@@ -1,32 +1,654 @@
 {
-    "id":  "dev.mohammedi.streaming-hubs",
-    "version":  "1.1.0",
-    "name":  "Streaming Services",
-    "description":  "Clickable Streaming Service hubs (Netflix, Crunchyroll, Disney+, HBO Max, Prime Video, Apple TV+, Hulu) for AIOStreams Collections.",
-    "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/addon-logo.png",
-    "resources":  [
-                      "catalog",
-                      {
-                          "name":  "meta",
-                          "types":  [
-                                        "collections"
-                                    ],
-                          "idPrefixes":  [
-                                             "sh_"
-                                         ]
-                      }
-                  ],
-    "types":  [
-                  "collections"
-              ],
-    "idPrefixes":  [
-                       "sh_"
-                   ],
-    "catalogs":  [
-                     {
-                         "type":  "collections",
-                         "id":  "streaming-services",
-                         "name":  "Streaming Services"
-                     }
-                 ]
+  "id": "dev.mohammedi.streaming-hubs",
+  "version": "2.0.0",
+  "name": "Streaming Hubs",
+  "description": "Nuvio-style Streaming Services, Studios, and Genres hubs with Trending, Latest, Popular, and Top Rated rows for AIOStreams.",
+  "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/addon-logo.png",
+  "resources": [
+    "catalog",
+    {
+      "name": "meta",
+      "types": [
+        "collections"
+      ],
+      "idPrefixes": [
+        "sh_"
+      ]
+    }
+  ],
+  "types": [
+    "collections",
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "sh_"
+  ],
+  "catalogs": [
+    {
+      "type": "collections",
+      "id": "streaming-services",
+      "name": "Streaming Services"
+    },
+    {
+      "type": "collections",
+      "id": "studios",
+      "name": "Studios"
+    },
+    {
+      "type": "collections",
+      "id": "genres",
+      "name": "Genres"
+    },
+    {
+      "type": "movie",
+      "id": "hub_netflix_trending_movies",
+      "name": "Netflix — Trending Netflix — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_netflix_trending_shows",
+      "name": "Netflix — Trending Netflix — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_netflix_latest_movies",
+      "name": "Netflix — Latest Netflix — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_netflix_latest_shows",
+      "name": "Netflix — Latest Netflix — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_netflix_popular_movies",
+      "name": "Netflix — Netflix — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_netflix_popular_shows",
+      "name": "Netflix — Netflix — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_netflix_top_movies",
+      "name": "Netflix — Top Rated Netflix — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_netflix_top_shows",
+      "name": "Netflix — Top Rated Netflix — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_disneyplus_trending_movies",
+      "name": "Disney+ — Trending Disney+ — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_disneyplus_trending_shows",
+      "name": "Disney+ — Trending Disney+ — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_disneyplus_latest_movies",
+      "name": "Disney+ — Latest Disney+ — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_disneyplus_latest_shows",
+      "name": "Disney+ — Latest Disney+ — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_disneyplus_popular_movies",
+      "name": "Disney+ — Disney+ — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_disneyplus_popular_shows",
+      "name": "Disney+ — Disney+ — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_disneyplus_top_movies",
+      "name": "Disney+ — Top Rated Disney+ — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_disneyplus_top_shows",
+      "name": "Disney+ — Top Rated Disney+ — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_primevideo_trending_movies",
+      "name": "Prime Video — Trending Prime Video — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_primevideo_trending_shows",
+      "name": "Prime Video — Trending Prime Video — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_primevideo_latest_movies",
+      "name": "Prime Video — Latest Prime Video — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_primevideo_latest_shows",
+      "name": "Prime Video — Latest Prime Video — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_primevideo_popular_movies",
+      "name": "Prime Video — Prime Video — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_primevideo_popular_shows",
+      "name": "Prime Video — Prime Video — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_primevideo_top_movies",
+      "name": "Prime Video — Top Rated Prime Video — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_primevideo_top_shows",
+      "name": "Prime Video — Top Rated Prime Video — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_hbomax_trending_movies",
+      "name": "HBO Max — Trending HBO Max — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hbomax_trending_shows",
+      "name": "HBO Max — Trending HBO Max — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_hbomax_popular_movies",
+      "name": "HBO Max — HBO Max — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hbomax_popular_shows",
+      "name": "HBO Max — HBO Max — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_hbomax_top_movies",
+      "name": "HBO Max — Top Rated HBO Max — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hbomax_top_shows",
+      "name": "HBO Max — Top Rated HBO Max — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_hulu_trending_movies",
+      "name": "Hulu — Trending Hulu — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hulu_trending_shows",
+      "name": "Hulu — Trending Hulu — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_hulu_latest_movies",
+      "name": "Hulu — Latest Hulu — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hulu_latest_shows",
+      "name": "Hulu — Latest Hulu — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_hulu_popular_movies",
+      "name": "Hulu — Hulu — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hulu_popular_shows",
+      "name": "Hulu — Hulu — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_hulu_top_movies",
+      "name": "Hulu — Top Rated Hulu — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hulu_top_shows",
+      "name": "Hulu — Top Rated Hulu — Series"
+    },
+    {
+      "type": "series",
+      "id": "hub_crunchyroll_trending_shows",
+      "name": "Crunchyroll — Trending Crunchyroll — Series"
+    },
+    {
+      "type": "series",
+      "id": "hub_crunchyroll_latest_shows",
+      "name": "Crunchyroll — Latest Crunchyroll — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_crunchyroll_trending_movies",
+      "name": "Crunchyroll — Trending Crunchyroll — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_crunchyroll_latest_movies",
+      "name": "Crunchyroll — Latest Crunchyroll — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_crunchyroll_popular_shows",
+      "name": "Crunchyroll — Crunchyroll — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_crunchyroll_popular_movies",
+      "name": "Crunchyroll — Crunchyroll — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_crunchyroll_top_shows",
+      "name": "Crunchyroll — Top Rated Crunchyroll — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_crunchyroll_top_movies",
+      "name": "Crunchyroll — Top Rated Crunchyroll — Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_appletv_trending_movies",
+      "name": "Apple TV+ — Trending Apple TV+ — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_appletv_trending_shows",
+      "name": "Apple TV+ — Trending Apple TV+ — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_appletv_latest_movies",
+      "name": "Apple TV+ — Latest Apple TV+ — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_appletv_latest_shows",
+      "name": "Apple TV+ — Latest Apple TV+ — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_appletv_popular_movies",
+      "name": "Apple TV+ — Apple TV+ — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_appletv_popular_shows",
+      "name": "Apple TV+ — Apple TV+ — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_appletv_top_movies",
+      "name": "Apple TV+ — Top Rated Apple TV+ — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_appletv_top_shows",
+      "name": "Apple TV+ — Top Rated Apple TV+ — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-a24_popular",
+      "name": "A24 — Popular Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-a24_latest",
+      "name": "A24 — Latest Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_studio-a24_series",
+      "name": "A24 — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-marvel_popular",
+      "name": "Marvel — Popular Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-marvel_latest",
+      "name": "Marvel — Latest Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_studio-marvel_series",
+      "name": "Marvel — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-dc_popular",
+      "name": "DC — Popular Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-dc_latest",
+      "name": "DC — Latest Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_studio-dc_series",
+      "name": "DC — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-ghibli_popular",
+      "name": "Studio Ghibli — Popular Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-ghibli_latest",
+      "name": "Studio Ghibli — Latest Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-pixar_popular",
+      "name": "Pixar — Popular Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-pixar_latest",
+      "name": "Pixar — Latest Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-dreamworks_popular",
+      "name": "DreamWorks — Popular Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-dreamworks_latest",
+      "name": "DreamWorks — Latest Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_studio-dreamworks_series",
+      "name": "DreamWorks — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-lucasfilm_popular",
+      "name": "Lucasfilm — Popular Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_studio-lucasfilm_series",
+      "name": "Lucasfilm — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-universal_popular",
+      "name": "Universal — Popular Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_studio-universal_latest",
+      "name": "Universal — Latest Movies"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-action_trending_movies",
+      "name": "Action — Trending Action — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-action_trending_shows",
+      "name": "Action — Trending Action — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-action_popular_movies",
+      "name": "Action — Popular Action — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-action_popular_shows",
+      "name": "Action — Popular Action — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-action_top_movies",
+      "name": "Action — Top Rated Action — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-action_top_shows",
+      "name": "Action — Top Rated Action — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-horror_trending_movies",
+      "name": "Horror — Trending Horror — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-horror_trending_shows",
+      "name": "Horror — Trending Horror — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-horror_popular_movies",
+      "name": "Horror — Popular Horror — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-horror_popular_shows",
+      "name": "Horror — Popular Horror — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-horror_top_movies",
+      "name": "Horror — Top Rated Horror — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-horror_top_shows",
+      "name": "Horror — Top Rated Horror — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-scifi_trending_movies",
+      "name": "Sci-Fi — Trending Sci-Fi — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-scifi_trending_shows",
+      "name": "Sci-Fi — Trending Sci-Fi — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-scifi_popular_movies",
+      "name": "Sci-Fi — Popular Sci-Fi — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-scifi_popular_shows",
+      "name": "Sci-Fi — Popular Sci-Fi — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-scifi_top_movies",
+      "name": "Sci-Fi — Top Rated Sci-Fi — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-scifi_top_shows",
+      "name": "Sci-Fi — Top Rated Sci-Fi — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-thriller_trending_movies",
+      "name": "Thriller — Trending Thriller — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-thriller_trending_shows",
+      "name": "Thriller — Trending Thriller — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-thriller_popular_movies",
+      "name": "Thriller — Popular Thriller — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-thriller_popular_shows",
+      "name": "Thriller — Popular Thriller — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-thriller_top_movies",
+      "name": "Thriller — Top Rated Thriller — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-thriller_top_shows",
+      "name": "Thriller — Top Rated Thriller — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-comedy_trending_movies",
+      "name": "Comedy — Trending Comedy — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-comedy_trending_shows",
+      "name": "Comedy — Trending Comedy — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-comedy_popular_movies",
+      "name": "Comedy — Popular Comedy — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-comedy_popular_shows",
+      "name": "Comedy — Popular Comedy — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-comedy_top_movies",
+      "name": "Comedy — Top Rated Comedy — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-comedy_top_shows",
+      "name": "Comedy — Top Rated Comedy — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-animation_trending_movies",
+      "name": "Animation — Trending Animation — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-animation_trending_shows",
+      "name": "Animation — Trending Animation — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-animation_popular_movies",
+      "name": "Animation — Popular Animation — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-animation_popular_shows",
+      "name": "Animation — Popular Animation — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-animation_top_movies",
+      "name": "Animation — Top Rated Animation — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-animation_top_shows",
+      "name": "Animation — Top Rated Animation — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-drama_trending_movies",
+      "name": "Drama — Trending Drama — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-drama_trending_shows",
+      "name": "Drama — Trending Drama — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-drama_popular_movies",
+      "name": "Drama — Popular Drama — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-drama_popular_shows",
+      "name": "Drama — Popular Drama — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-drama_top_movies",
+      "name": "Drama — Top Rated Drama — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-drama_top_shows",
+      "name": "Drama — Top Rated Drama — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-fantasy_trending_movies",
+      "name": "Fantasy — Trending Fantasy — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-fantasy_trending_shows",
+      "name": "Fantasy — Trending Fantasy — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-fantasy_popular_movies",
+      "name": "Fantasy — Popular Fantasy — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-fantasy_popular_shows",
+      "name": "Fantasy — Popular Fantasy — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_genre-fantasy_top_movies",
+      "name": "Fantasy — Top Rated Fantasy — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_genre-fantasy_top_shows",
+      "name": "Fantasy — Top Rated Fantasy — Series"
+    }
+  ]
 }

@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "sh_genre_drama",
+    "type": "collections",
+    "name": "Drama",
+    "description": "Award-winning Drama movies and series.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-drama.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-drama.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-drama-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-drama_trending_movies",
+          "name": "Trending Drama — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-drama_trending_shows",
+          "name": "Trending Drama — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-drama_popular_movies",
+          "name": "Popular Drama — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-drama_popular_shows",
+          "name": "Popular Drama — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-drama_top_movies",
+          "name": "Top Rated Drama — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-drama_top_shows",
+          "name": "Top Rated Drama — Series"
+        }
+      ]
+    }
+  }
+}

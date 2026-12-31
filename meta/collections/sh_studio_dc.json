@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "sh_studio_dc",
+    "type": "collections",
+    "name": "DC",
+    "description": "DC films and series.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dc.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dc.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dc-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dc-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-dc_popular",
+          "name": "DC — Popular Movies"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-dc_latest",
+          "name": "DC — Latest Releases"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_studio-dc_series",
+          "name": "DC — Series"
+        }
+      ]
+    }
+  }
+}

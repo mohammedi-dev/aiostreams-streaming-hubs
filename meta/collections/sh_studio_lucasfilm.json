@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "sh_studio_lucasfilm",
+    "type": "collections",
+    "name": "Lucasfilm",
+    "description": "Star Wars, Indiana Jones & Lucasfilm originals.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-lucasfilm.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-lucasfilm.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-lucasfilm-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-lucasfilm-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-lucasfilm_popular",
+          "name": "Lucasfilm — Popular Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_studio-lucasfilm_series",
+          "name": "Lucasfilm — Series"
+        }
+      ]
+    }
+  }
+}

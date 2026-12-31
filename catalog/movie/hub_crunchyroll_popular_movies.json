@@ -1,0 +1,804 @@
+{
+  "metas": [
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.0",
+      "description": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop."
+    },
+    {
+      "id": "tt0114563",
+      "type": "movie",
+      "name": "Street Fighter II: The Animated Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0114563/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "imdbRating": "7.2",
+      "description": "Bison, the ruthless leader of the international terrorist organization Shadowlaw, has been desperately searching for the greatest fighter on the planet for years. He finds it in Ryu, a young wanderer who never stays in one place long enough for Bison to find him. He does, however, get a fix on Ken Masters, an American martial arts champion who studied with Ryu as a child under the same master. Meanwhile, Major Guile of the United States Army is forced to team up with Chun Li from China in hopes of apprehending Bison and putting a stop his international ring of crime."
+    },
+    {
+      "id": "tt32820897",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt32820897/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
+    },
+    {
+      "id": "tt5323662",
+      "type": "movie",
+      "name": "A Silent Voice: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt5323662/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "description": "Shouya Ishida starts bullying the new girl in class, Shouko Nishimiya, because she is deaf. But as the teasing continues, the rest of the class starts to turn on Shouya for his lack of compassion. When they leave elementary school, Shouko and Shouya do not speak to each other again... until an older, wiser Shouya, tormented by his past behaviour, decides he must see Shouko once more. He wants to atone for his sins, but is it already too late...?"
+    },
+    {
+      "id": "tt30472557",
+      "type": "movie",
+      "name": "Chainsaw Man - The Movie: Reze Arc",
+      "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
+    },
+    {
+      "id": "tt16428256",
+      "type": "movie",
+      "name": "Suzume",
+      "poster": "https://images.metahub.space/poster/medium/tt16428256/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "description": "Suzume, 17, lost her mother as a little girl. On her way to school, she meets a mysterious young man. But her curiosity unleashes a calamity that endangers the entire population of Japan, and so Suzume embarks on a journey to set things right."
+    },
+    {
+      "id": "tt38650409",
+      "type": "movie",
+      "name": "Gekijou-ban tensei shitara slime datta ken: Soukai no namida-hen",
+      "poster": "https://images.metahub.space/poster/medium/tt38650409/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Rimuru and friends visit Celestial Emperor Hermesia's resort island after the Jura-Tempest Federations opening ceremony. During their vacation, they encounter a mysterious woman, leading to a new incident by the azure sea."
+    },
+    {
+      "id": "tt10734928",
+      "type": "movie",
+      "name": "The Legend of Hei",
+      "poster": "https://images.metahub.space/poster/medium/tt10734928/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.4",
+      "description": "When cat spirit Luo Xiaohei's home is deforested by humans, he must find a new one. He runs into a group of other spirit creatures who take him under their wing with dreams of reconquering the land they say is rightfully theirs. However, they run into a human known as Wuxian who separates Luo Xiaohei from the other spirits and the two go on a journey, with the cat spirit learning to control his abilities as well as forming his own thoughts on whether or not he should ally with the spirits or the humans."
+    },
+    {
+      "id": "tt14331144",
+      "type": "movie",
+      "name": "Jujutsu Kaisen 0",
+      "poster": "https://images.metahub.space/poster/medium/tt14331144/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "description": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem—his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?"
+    },
+    {
+      "id": "tt26684398",
+      "type": "movie",
+      "name": "SPY x FAMILY CODE: White",
+      "poster": "https://images.metahub.space/poster/medium/tt26684398/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "description": "While under the guise of taking his family on a weekend winter getaway, Loid's attempt to make progress on his current mission Operation Strix proves difficult when Anya mistakenly gets involved and triggers events that threaten world peace."
+    },
+    {
+      "id": "tt13544716",
+      "type": "movie",
+      "name": "My Hero Academia: World Heroes' Mission",
+      "poster": "https://images.metahub.space/poster/medium/tt13544716/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.0",
+      "description": "A mysterious group called Humarize strongly believes in the Quirk Singularity Doomsday theory which states that when quirks get mixed further in with future generations, that power will bring forth the end of humanity. In order to save everyone, the Pro-Heroes around the world ask UA Academy heroes-in-training to assist them and form a world-class selected hero team. It’s up to the heroes to save the world and the future of heroes in what is the most dangerous crisis to take place yet in My Hero Academia."
+    },
+    {
+      "id": "tt14614892",
+      "type": "movie",
+      "name": "Dragon Ball Super: Super Hero",
+      "poster": "https://images.metahub.space/poster/medium/tt14614892/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1",
+      "description": "The Red Ribbon Army, an evil organization that was once destroyed by Goku in the past, has been reformed by a group of people who have created new and mightier Androids, Gamma 1 and Gamma 2, and seek vengeance against Goku and his family."
+    },
+    {
+      "id": "tt4337072",
+      "type": "movie",
+      "name": "Ghost in the Shell: The New Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt4337072/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.6",
+      "description": "When a ghost-infecting virus known as Fire-Starter begins spreading through the system resulting in the assassination of the Japanese Prime Minister, Major Motoko Kusanagi and her elite team of special operatives are called in to track down its source."
+    },
+    {
+      "id": "tt0193253",
+      "type": "movie",
+      "name": "Jin-Roh: The Wolf Brigade",
+      "poster": "https://images.metahub.space/poster/medium/tt0193253/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "7.3",
+      "description": "A member of an elite paramilitary counter-terrorism unit becomes traumatized after witnessing the suicide bombing of a young girl and is forced to undergo retraining. However, unbeknownst to him, he becomes a key player in a dispute between rival police divisions, as he finds himself increasingly involved with the sister of the girl he saw die."
+    },
+    {
+      "id": "tt0142237",
+      "type": "movie",
+      "name": "Dragon Ball Z: The Return of Cooler",
+      "poster": "https://images.metahub.space/poster/medium/tt0142237/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "6.9",
+      "description": "Cooler has resurrected himself as a robot and is enslaving the people of New Namek. Goku and the gang must help."
+    },
+    {
+      "id": "tt7961060",
+      "type": "movie",
+      "name": "Dragon Ball Super: Broly",
+      "poster": "https://images.metahub.space/poster/medium/tt7961060/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "description": "Earth is peaceful following the Tournament of Power. Realizing that the universes still hold many more strong people yet to see, Goku spends all his days training to reach even greater heights. Then one day, Goku and Vegeta are faced by a Saiyan called 'Broly' who they've never seen before. The Saiyans were supposed to have been almost completely wiped out in the destruction of Planet Vegeta, so what's this one doing on Earth? This encounter between the three Saiyans who have followed completely different destinies turns into a stupendous battle, with even Frieza (back from Hell) getting caught up in the mix."
+    },
+    {
+      "id": "tt0108570",
+      "type": "movie",
+      "name": "A Wind Named Amnesia",
+      "poster": "https://images.metahub.space/poster/medium/tt0108570/img",
+      "posterShape": "poster",
+      "releaseInfo": "1990",
+      "imdbRating": "6.4",
+      "description": "A wind has swept the Earth taking all the memories from everyone. No one knows who they are, how to speak, or how to use the tools of modern civilization. Two years later, a young man who has been re-educated travels across America on a mysterious journey."
+    },
+    {
+      "id": "tt1183732",
+      "type": "movie",
+      "name": "Tokyo Gore Police",
+      "poster": "https://images.metahub.space/poster/medium/tt1183732/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "5.9",
+      "description": "In a futuristic Tokyo where police have been privatized and bitter self-mutilation is so casual that advertising is often specially geared to the 'cutter' demographic, Ruka is on a mission to avenge her father's assassination. Ruka is a cop from a squad whose goal is to destroy homicidal mutant humans known as 'engineers', that possess the ability to transform any injury to a weapon in and of itself."
+    },
+    {
+      "id": "tt1690483",
+      "type": "movie",
+      "name": "King of Thorn",
+      "poster": "https://images.metahub.space/poster/medium/tt1690483/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "6.3",
+      "description": "A mysterious virus, nicknamed Medusa, is spreading around Japan, turning its victims into stone. Given the impossibility of finding an immediate cure, the government opts for cryopreserving a select group of patients until they come up with a solution. Kasumi, one of the chosen ones, has been asleep for years and her awakening, more than a bed of roses, is a bed of thorns, and happens in the midst of total chaos where monstrous creatures lie in wait all around."
+    },
+    {
+      "id": "tt0142234",
+      "type": "movie",
+      "name": "Dragon Ball Z: Bio-Broly",
+      "poster": "https://images.metahub.space/poster/medium/tt0142234/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "imdbRating": "5.8",
+      "description": "Jaga Bada, Mr. Satan's old sparring partner, has invited Satan to his personal island to hold a grudge match. Trunks and Goten decide to come for the adventure and Android #18 is following Satan for the money he owes her. Little do they know that Jaga Bada's scientist have found a way to resurrect Broly, the legendary Super Saiyan."
+    },
+    {
+      "id": "tt3163844",
+      "type": "movie",
+      "name": "A Certain Magical Index: The Miracle of Endymion",
+      "poster": "https://images.metahub.space/poster/medium/tt3163844/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "6.4",
+      "description": "On the day Touma Kamijou and Index see Academy City's space elevator, Endymion in the distance, they meet a Level 0 girl with an amazing singing voice, Arisa Meigo. As the three enjoy their time together after school, magic-user Stiyl Magnus suddenly attacks them. His target: Arisa. Why would a girl from the science side be targeted by someone from the magic side, Touma wonders. In the chaos of Stiyl's attack, he tells Touma, Index and Arisa that she might cause a war between the magic side and the science side."
+    },
+    {
+      "id": "tt14603848",
+      "type": "movie",
+      "name": "Overlord Sei Oukoku-hen",
+      "poster": "https://images.metahub.space/poster/medium/tt14603848/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "description": "Momonga, now known as the Sorcerer King Ains Ooal Gown, rallies the Sorcerer Kingdom and its undead army to join the fight alongside the Sacred Kingdom and the Slane Theocracy in hopes to defeat the Demon Emperor Jaldabaoth."
+    },
+    {
+      "id": "tt7428594",
+      "type": "movie",
+      "name": "Blade Runner: Black Out 2022",
+      "poster": "https://images.metahub.space/poster/medium/tt7428594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2",
+      "description": "This animated short revolves around the events causing an electrical systems failure on the west coast of the US. According to Blade Runner 2049’s official timeline, this failure leads to cities shutting down, financial and trade markets being thrown into chaos, and food supplies dwindling. There’s no proof as to what caused the blackouts, but Replicants — the bio-engineered robots featured in the original Blade Runner, are blamed."
+    },
+    {
+      "id": "tt0354690",
+      "type": "movie",
+      "name": "Lady Death",
+      "poster": "https://images.metahub.space/poster/medium/tt0354690/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "5.3",
+      "description": "When accused by the townspeople of being in league with the Devil, Hope finds herself in a satanic deal for her life. After refusing the terms of the deal, she transforms into the powerful Lady Death and vows to wrest control of hell from her father."
+    },
+    {
+      "id": "tt3008816",
+      "type": "movie",
+      "name": "009-1: The End of the Beginning",
+      "poster": "https://images.metahub.space/poster/medium/tt3008816/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "4.7",
+      "description": "In a universe where the Cold War never ended and growing conflicts result in the rapid advancement of technological warfare, the cyborg spy Mylene Hoffman of the 00 Organization battles the agents of the Eastern block in a game of high tech espionage."
+    },
+    {
+      "id": "tt11107074",
+      "type": "movie",
+      "name": "My Hero Academia: Heroes Rising",
+      "poster": "https://images.metahub.space/poster/medium/tt11107074/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "description": "Class 1-A visits Nabu Island where they finally get to do some real hero work. The place is so peaceful that it's more like a vacation... until they're attacked by a villain with an unfathomable Quirk! His power is eerily familiar, and it looks like Shigaraki had a hand in the plan. But with All Might retired and citizens' lives on the line, there's no time for questions. Deku and his friends are the next generation of heroes, and they're the island's only hope."
+    },
+    {
+      "id": "tt16183464",
+      "type": "movie",
+      "name": "One Piece Film Red",
+      "poster": "https://images.metahub.space/poster/medium/tt16183464/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
+      "description": "A new adventure begins for Luffy and his crew when mysterious pop superstar Uta unveils her identity — and launches a misguided plan for world peace."
+    },
+    {
+      "id": "tt0104740",
+      "type": "movie",
+      "name": "Little Nemo: Adventures in Slumberland",
+      "poster": "https://images.metahub.space/poster/medium/tt0104740/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "7.1",
+      "description": "A little boy whose dreams transcend reality is sucked into his own fantasy, which is everything he has dreamed of, until he unleashes an old secret that may not only destroy this perfect dream world but reality itself."
+    },
+    {
+      "id": "tt0080772",
+      "type": "movie",
+      "name": "Galaxy Express 999: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0080772/img",
+      "posterShape": "poster",
+      "releaseInfo": "1979",
+      "imdbRating": "7.3",
+      "description": "In the future, one can achieve immortality by obtaining a mechanized body. Orphaned, young Tetsuro hitches a ride on the space train Galaxy Express 999 in the hope of obtaining a cyborg body to avenge his mother's death. Along the way, he meets Maetel, who is the spitting image of his dead mother."
+    },
+    {
+      "id": "tt32176689",
+      "type": "movie",
+      "name": "Boku no Hîrô Akademia za Mûbî Yuâ Nekusuto",
+      "poster": "https://images.metahub.space/poster/medium/tt32176689/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "description": "Deku, Bakugo, Todoroki and the rest of U.A. High Class 1-A must face off against Dark Might and the obscure crime organisation under his control, the Gollini Family."
+    },
+    {
+      "id": "tt10052928",
+      "type": "movie",
+      "name": "Black Fox: Age of the Ninja",
+      "poster": "https://images.metahub.space/poster/medium/tt10052928/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "5.1",
+      "description": "A young girl named Miya, who is chased because of her mysterious abilities, meets Rikka Isurug, who has been born in the family of ninja for generations."
+    },
+    {
+      "id": "tt1920885",
+      "type": "movie",
+      "name": "Big Fish & Begonia",
+      "poster": "https://images.metahub.space/poster/medium/tt1920885/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.0",
+      "description": "Beyond the human realm, there is a magical race of beings who control the tides and the changing of the seasons. One of these beings, a young girl named Chun, seeks something more—she wants to experience the human world! At sixteen, she finally gets her chance and transforms into a dolphin in order to explore the world that has her fascinated. But she soon discovers that it's a dangerous place and nearly gets killed in a vortex. Luckily, her life is spared when a young boy sacrifices himself to save her. Moved by his kindness and courage, she uses magic to bring him back to life only to learn that this power comes at a serious price. On a new adventure, she’ll have to make her own sacrifices in order to protect his soul until it is ready to return to the human world."
+    },
+    {
+      "id": "tt7745068",
+      "type": "movie",
+      "name": "My Hero Academia: Two Heroes",
+      "poster": "https://images.metahub.space/poster/medium/tt7745068/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "description": "All Might and Deku accept an invitation to go abroad to a floating and mobile manmade city, called 'I-Island', where they research quirks as well as hero supplemental items at the special 'I-Expo' convention that is currently being held on the island. During that time, suddenly, despite an iron wall of security surrounding the island, the system is breached by a villain, and the only ones able to stop him are the students of Class 1-A."
+    },
+    {
+      "id": "tt24145526",
+      "type": "movie",
+      "name": "Dragon Ball Z: Battle of Gods",
+      "poster": "https://images.metahub.space/poster/medium/tt24145526/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.1",
+      "description": "After the defeat of Majin Buu, a powerful God of Destruction known as Beerus searches for the Saiyan warrior who defeated Frieza. Realizing the threat Beerus poses to Earth, the Z-fighters must stop him. Only Goku, humanity’s last hope, can ascend to the level of a legendary Super Saiyan God and save the planet, and possibly the entire universe!"
+    },
+    {
+      "id": "tt1121794",
+      "type": "movie",
+      "name": "Sword of the Stranger",
+      "poster": "https://images.metahub.space/poster/medium/tt1121794/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.7",
+      "description": "Pursued by formidable Chinese assassins, young Kotaro and his dog run into No Name, a mysterious stranger who gets pulled into the chase. The unlikely companions form a bond over saving the dog from a poison attack, but chaos erupts when the assassins find Kotaro, and No Name must face his past before a horrible fate is met again."
+    },
+    {
+      "id": "tt1002567",
+      "type": "movie",
+      "name": "Hansel & Gretel",
+      "poster": "https://images.metahub.space/poster/medium/tt1002567/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "6.6",
+      "description": "When Eun-soo gets lost in a country road, he meets a mysterious girl and is led to her fairytale ike house in the middle of the forest. There, Eun-soo is trapped with the girl and her siblings who never age. Eun-soo finally discovers a way out which is written on a fairy tale book. But the book tells a story of none other than himself!"
+    },
+    {
+      "id": "tt0142236",
+      "type": "movie",
+      "name": "Dragon Ball Z: Fusion Reborn",
+      "poster": "https://images.metahub.space/poster/medium/tt0142236/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "7.6",
+      "description": "Not paying attention to his job, a young demon allows the evil cleansing machine to overflow and explode, turning the young demon into the infamous monster Janemba. Goku and Vegeta make solo attempts to defeat the monster, but realize their only option is fusion."
+    },
+    {
+      "id": "tt6634910",
+      "type": "movie",
+      "name": "Overlord: The Dark Hero",
+      "poster": "https://images.metahub.space/poster/medium/tt6634910/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.8",
+      "description": "Embracing his new identity and power as the fearsome overlord Ains Ooal Gown, Momonga continues to navigate the world of Yggdrasil in his quest to bring Nazarick to a new realm of glory throughout the game world."
+    },
+    {
+      "id": "tt0086515",
+      "type": "movie",
+      "name": "Unico in the Island of Magic",
+      "poster": "https://images.metahub.space/poster/medium/tt0086515/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "7.6",
+      "description": "A young unicorn named Unico must fight an evil magician and save everyone who's trapped under his spell."
+    },
+    {
+      "id": "tt3819668",
+      "type": "movie",
+      "name": "Dragon Ball Z: Resurrection 'F'",
+      "poster": "https://images.metahub.space/poster/medium/tt3819668/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.2",
+      "description": "One peaceful day on Earth, two remnants of Frieza's army named Sorbet and Tagoma arrive searching for the Dragon Balls with the aim of reviving Frieza. They succeed, and Frieza subsequently seeks revenge on the Saiyans."
+    },
+    {
+      "id": "tt0142243",
+      "type": "movie",
+      "name": "Dragon Ball Z: Wrath of the Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt0142243/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "7.4",
+      "description": "The Z Warriors discover an unopenable music box and are told to open it with the Dragon Balls. The contents turn out to be a warrior named Tapion who had sealed himself inside along with a monster called Hildegarn. Goku must now perfect a new technique to defeat the evil monster."
+    },
+    {
+      "id": "tt1485763",
+      "type": "movie",
+      "name": "One Piece Film: Strong World",
+      "poster": "https://images.metahub.space/poster/medium/tt1485763/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.4",
+      "description": "20 years after his escape from Impel Down, the legendary pirate Shiki, the Golden Lion, reappears causing massive upheaval to the Marines. During his long seclusion, he was able to come up with a scheme to bring the World Government to his knees. On his way to execute the plan, Shiki crosses paths with the Straw Hat Pirates and becomes so impressed with Nami's knowledge of meteorology that he abducts her to forcedly enlist her into his crew. Luffy and the gang end up on a strange land populated with monstrous beasts as they desperately search for Shiki and Nami."
+    },
+    {
+      "id": "tt1050160",
+      "type": "movie",
+      "name": "The Machine Girl",
+      "poster": "https://images.metahub.space/poster/medium/tt1050160/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "5.9",
+      "description": "The life of a young, Japanese schoolgirl is destroyed when her family is killed by a Ninja-Yakuza family. Her hand cut off, she replaces it with various machines-of-death, and seeks revenge."
+    },
+    {
+      "id": "tt5251328",
+      "type": "movie",
+      "name": "One Piece Film: GOLD",
+      "poster": "https://images.metahub.space/poster/medium/tt5251328/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.1",
+      "description": "The glittering Gran Tesoro, a city of entertainment beyond the laws of the government, is a sanctuary for the world’s most infamous pirates, Marines, and filthy rich millionaires. Drawn by dreams of hitting the jackpot, Captain Luffy and his crew sail straight for the gold. But behind the gilded curtains lies a powerful king whose deep pockets and deeper ambitions spell disaster for the Straw Hats and the New World alike."
+    },
+    {
+      "id": "tt8161914",
+      "type": "movie",
+      "name": "City Hunter: Shinjuku Private Eyes",
+      "poster": "https://images.metahub.space/poster/medium/tt8161914/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.4",
+      "description": "When gorgeous model Ai Shindo finds herself stalked by mysterious men, she comes to Ryo and his crew for protection. While he tries to hunt down the potential assassins (and maybe score a little nookie in the process), he ends up catching wind of a superweapon shipment landing in Shinjuku very soon. Could the two be connected? And with City Hunter on the case, will Tokyo survive the night?!"
+    },
+    {
+      "id": "tt19849494",
+      "type": "movie",
+      "name": "Free! The Final Stroke Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt19849494/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
+      "description": "Haruka is held captive by the swimming of the unmistakable champion, Albert, and feels like he's lost his way. With the current state of things, his swimming and what the water means to him are called into question."
+    },
+    {
+      "id": "tt2375379",
+      "type": "movie",
+      "name": "One Piece Film: Z",
+      "poster": "https://images.metahub.space/poster/medium/tt2375379/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
+      "description": "Zephyr, now known as Z, rides the seas with only one goal: Destroy all pirates and their dreams at becoming King of Pirates. When Luffy and his crew encounter him at sea, not only are they utterly defeated by the man with an arm made of Seastone, Nami, Robin, and Chopper are turned 10 years younger due to Z's minion Ain. Luffy is so determined to win against him that he does not even notice Z's master plan that could sacrifice thousands of lives."
+    },
+    {
+      "id": "tt3306776",
+      "type": "movie",
+      "name": "Bayonetta: Bloody Fate",
+      "poster": "https://images.metahub.space/poster/medium/tt3306776/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "5.7",
+      "description": "Bayonetta is an ancient witch who awakens from a five hundred-year slumber with no memory of her life. Armed with a gun in each limb, she embarks on a journey to rediscover her past, defeating all bloodthirsty angels that stand in her way."
+    },
+    {
+      "id": "tt1703049",
+      "type": "movie",
+      "name": "Trigun: Badlands Rumble",
+      "poster": "https://images.metahub.space/poster/medium/tt1703049/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "7.4",
+      "description": "In a quicksand surrounded town called Makka, rumors spread of a legendary robber named Gasback is after the town. To protect it, Mayor Kepler has hired bounty hunters. These hunters have been following Gasback from town to town in hopes of getting the bounty. Vash the Stampede is in town, along with Meryl and Milly, along with the female bounty hunter Amelia and Nicholas D. Wolfwood."
+    },
+    {
+      "id": "tt3579524",
+      "type": "movie",
+      "name": "Ghost in the Shell: Arise - Border 3: Ghost Tears",
+      "poster": "https://images.metahub.space/poster/medium/tt3579524/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.1",
+      "description": "Posing as lovers on vacation, Motoko and Batou work to try to stop a terrorist organization whose symbol is the Scrasath. Meanwhile, Togusa investigates a murder of a man who possessed a prosthetic leg manufactured by the Mermaid's Leg corporation."
+    },
+    {
+      "id": "tt0142244",
+      "type": "movie",
+      "name": "Dragon Ball Z: Lord Slug",
+      "poster": "https://images.metahub.space/poster/medium/tt0142244/img",
+      "posterShape": "poster",
+      "releaseInfo": "1991",
+      "imdbRating": "6.5",
+      "description": "A Super Namekian named Slug comes to invade Earth. But the Z Warriors do their best to stop Slug and his gang."
+    },
+    {
+      "id": "tt6344696",
+      "type": "movie",
+      "name": "Trinity Seven: Eternity Library & Alchemic Girl",
+      "poster": "https://images.metahub.space/poster/medium/tt6344696/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.6",
+      "description": "Arata inadvertently touches \"Hermes Apocrypha,\" Lilith's Grimoire. Suddenly, he is enveloped by a bright white light, and a girl appears before him. She calls herself Lilim, and treats both Arata and Lilith as her parents. At the same time she appears, something changes in the world. The forbidden Eternal Library awakens."
+    },
+    {
+      "id": "tt0086520",
+      "type": "movie",
+      "name": "Urusei Yatsura: Only You",
+      "poster": "https://images.metahub.space/poster/medium/tt0086520/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "6.6",
+      "description": "Six-year-old Ataru steps on Elle's shadow during an impromptu game of shadow-tag; in Elle's culture, this is viewed as a marriage proposal. Eleven years later, Elle returns to Earth in order to marry Ataru — by which time not only had he forgotten the events of his childhood, but he was also going out with Lum. The rest of the plot focuses on Lum's attempts to prevent the marriage."
+    },
+    {
+      "id": "tt2113091",
+      "type": "movie",
+      "name": "The Princess and the Pilot",
+      "poster": "https://images.metahub.space/poster/medium/tt2113091/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.0",
+      "description": "The war between the Levamme Empire and the Amatsukami Imperium has been raging for years. In the midst of this struggle, the prince of the Levamme Empire declares his love for Juana del Moral and vows to end the war in one year, as part of his marriage proposal. When the Amatsukami catch wind of this, they assault the del Moral residence, targeting Juana's life. As a last-ditch effort to bring the prince his bride, the San Maltilia Airforce employs a mercenary of mixed blood—a bestado—to fly Juana to the prince in secret."
+    },
+    {
+      "id": "tt5468016",
+      "type": "movie",
+      "name": "Digimon Adventure tri. Part 4: Loss",
+      "poster": "https://images.metahub.space/poster/medium/tt5468016/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.0",
+      "description": "Upon arriving at the Digital World after the \"reboot\", the Digidestined are hunted by a new villain. Meanwhile, Sora is troubled by her partner Digimon's indifference towards her."
+    },
+    {
+      "id": "tt5544384",
+      "type": "movie",
+      "name": "Sword Art Online the Movie: Ordinal Scale",
+      "poster": "https://images.metahub.space/poster/medium/tt5544384/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3",
+      "description": "In 2026, a new machine called the Augma is developed to compete against the NerveGear and its successor, the Amusphere. A next-gen wearable device, the Augma doesn't have a full-dive function like its predecessors. Instead, it uses Augmented Reality to get players into the game. It is safe, user-friendly and lets users play while they are conscious, making it an instant hit on the market. The most popular game on the system is “Ordinal Scale” an ARMMORPG developed exclusively for the Augma. Asuna and the gang have already been playing OS for a while, by the time Kirito decides to join them. They’re about to find out that Ordinal Scale isn’t all fun and games…"
+    },
+    {
+      "id": "tt4054952",
+      "type": "movie",
+      "name": "Fate/stay night: Heaven's Feel I. Presage Flower",
+      "poster": "https://images.metahub.space/poster/medium/tt4054952/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "description": "Ten years after the Fourth Holy Grail War, a devastating clash between Masters and Servants, another war erupts. Shirou Emiya, whose father fought in the first battle, was leading a peaceful life with the warmhearted Sakura Matou. But when hidden forces begin to stir, Shirou resolves to fulfill his father’s dying wish, protect Sakura, and fight for the Holy Grail."
+    },
+    {
+      "id": "tt2404237",
+      "type": "movie",
+      "name": "Hanasaku Iroha the Movie: Home Sweet Home",
+      "poster": "https://images.metahub.space/poster/medium/tt2404237/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.0",
+      "description": "While sorting through a mess of books in the staff room, Ohana happens upon one of Denroku's log books from long ago. Within it, it recounts a story of Ohana's mom when she was the same age as her."
+    },
+    {
+      "id": "tt2322603",
+      "type": "movie",
+      "name": "Strike Witches the Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt2322603/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "6.6",
+      "description": "The year is 1939 - it was then that the Neuroi appeared. Nobody knows where they came from or what their ultimate agenda is, but the fact remains that their attacks drove people out of their towns and cities. In order to take arms against them, humanity develops a new anti-Neuroi weapon called the \"Striker Unit.\" Using the power of magic to fight against the monsters, this new device enhances and amplifies the power of female magic-wielders. To use this device, young witches from all over the world have been brought together to form an elite task force unit called the 501st Joint Fighter Wing, commonly known as the \"Strike Witches.\""
+    },
+    {
+      "id": "tt1265998",
+      "type": "movie",
+      "name": "Afro Samurai: Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt1265998/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.1",
+      "description": "Afro Samurai avenged his father and found a life of peace. But the legendary master is forced back into the game by a beautiful and deadly woman from his past. The sparks of violence dropped along Afro’s bloody path now burn out of control – and nowhere are the flames of hatred more intense than in the eyes of Sio."
+    },
+    {
+      "id": "tt2636124",
+      "type": "movie",
+      "name": "Ghost in the Shell: Arise - Border 1: Ghost Pain",
+      "poster": "https://images.metahub.space/poster/medium/tt2636124/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.1",
+      "description": "The story is set in 2027, one year after the end of the fourth non-nuclear war. New Port City is still reeling from the war's aftermath when it suffers a bombing caused by a self-propelled mine. Then, a military member implicated in arms-dealing bribes is gunned down.  During the investigation, Public Security Section's Daisuke Aramaki encounters Motoko Kusanagi, the cyborg, wizard-level hacker assigned to the military's 501st Secret Unit. Batou, a man with the \"eye that does not sleep,\" suspects that Kusanagi is the one behind the bombing. The Niihama Prefectural Police detective Togusa is pursuing his own dual cases of the shooting death and a prostitute's murder. Motoko herself is being watched by the 501st Secret Unit's head Kurutsu and cyborg agents."
+    },
+    {
+      "id": "tt6728390",
+      "type": "movie",
+      "name": "Kuroko's Basketball the Movie: Last Game",
+      "poster": "https://images.metahub.space/poster/medium/tt6728390/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.7",
+      "description": "Kuroko reunites with the \"Generation of Miracles\" when former rivals are humiliated in an exhibition game against a notorious street basketball team."
+    },
+    {
+      "id": "tt3837248",
+      "type": "movie",
+      "name": "Love Live! The School Idol Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt3837248/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.0",
+      "description": "Although μ's, the defending champions of the school idol tournament, plans to dissolve their group after the graduation of their senior members, they receive news that leads them to holding a concert event! The 9 girls continue to learn and grow in this new and unfamiliar world. What is the last thing that these girls can do as school idols? With the clock ticking, what kind of meaning will the μ's members find in performing the most exciting live performance?"
+    },
+    {
+      "id": "tt5815944",
+      "type": "movie",
+      "name": "Tokyo Ghoul",
+      "poster": "https://images.metahub.space/poster/medium/tt5815944/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "5.7",
+      "description": "A Tokyo college student is attacked by a ghoul, a super-powered human who feeds on human flesh. He survives, but has become part ghoul and becomes a fugitive on the run."
+    },
+    {
+      "id": "tt0493247",
+      "type": "movie",
+      "name": "Origin: Spirits of the Past",
+      "poster": "https://images.metahub.space/poster/medium/tt0493247/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "6.3",
+      "description": "It is 300 years into the future. Earth's environment had been devastated by mankind's own foolish plans and humankind is beleaguered by the sentient forests which they have awoken. The world balance is tipped when a young boy named Agito stumbles across a machine that glowed in a strange blue hue inside a forbidden sanctuary."
+    },
+    {
+      "id": "tt0301082",
+      "type": "movie",
+      "name": "Cardcaptor Sakura: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0301082/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "7.2",
+      "description": "Sakura Kinomoto, a Card Captor, wins a game of chance and is awarded a trip to Hong Kong, along with her best friend Tomoyo and her rival, Syaoran Li. It turns out that the ancient rival of Clow Reed, the creator of the mysterious and powerful Clow Cards, summoned them, and she's out for revenge. A battle ensues, and secrets are revealed about Clow Reed's shady past and Sakura's connection to him."
+    },
+    {
+      "id": "tt0089206",
+      "type": "movie",
+      "name": "Night on the Galactic Railroad",
+      "poster": "https://images.metahub.space/poster/medium/tt0089206/img",
+      "posterShape": "poster",
+      "releaseInfo": "1985",
+      "imdbRating": "7.0",
+      "description": "Lonely and awkward, Giovanni struggles with his sick mother, absent father, and an afterschool job that isolates him from his peers. But on the night of the Festival of Stars, he is magically transported onto a celestial train with his only friend, Campanella. Together, they embark on an extraordinary journey through the galaxy, encountering mysterious characters and grappling with life's deepest questions."
+    },
+    {
+      "id": "tt3017864",
+      "type": "movie",
+      "name": "Ghost in the Shell: Arise - Border 2: Ghost Whispers",
+      "poster": "https://images.metahub.space/poster/medium/tt3017864/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.1",
+      "description": "Freed of her responsibilities with the 501 Organization, Motoko Kusanagi must now learn how to take orders from Aramaki. Someone hacks the Logicomas, and Batou enlists the help of former army intelligence officer Ishikawa and former air artillery expert Borma. Kusanagi also seeks to enlist ace sniper Saito and undercover cop Paz into the new Public Security Section 9."
+    },
+    {
+      "id": "tt5468018",
+      "type": "movie",
+      "name": "Digimon Adventure tri. Part 5: Coexistence",
+      "poster": "https://images.metahub.space/poster/medium/tt5468018/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.7",
+      "description": "Meicoomon rampages after witnessing Meiko Mochizuki being injured by the man bearing Gennai's likeness. \"It would have been better if you hadn't been born...\" Meicoomon disappears into the Real World, which has since become distorted. Possessing overwhelming power, she's the key to the world's destruction."
+    },
+    {
+      "id": "tt15721650",
+      "type": "movie",
+      "name": "The Quintessential Quintuplets Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt15721650/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "description": "When five lovely young girls who hate studying hire part-time tutor Futaro, he guides not only their education but also their hearts. Time spent has brought them all closer, with feelings growing within the girls and Futaro. As they finish their third year of high school and their last school festival approaches, they set their sights on what’s next. Is there a future with one of them and Futaro?"
+    },
+    {
+      "id": "tt0142242",
+      "type": "movie",
+      "name": "Dragon Ball Z: Broly - The Legendary Super Saiyan",
+      "poster": "https://images.metahub.space/poster/medium/tt0142242/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "7.3",
+      "description": "While the Saiyan Paragus persuades Vegeta to rule a new planet, King Kai alerts Goku of the South Galaxy's destruction by an unknown Super Saiyan."
+    },
+    {
+      "id": "tt6548966",
+      "type": "movie",
+      "name": "Fairy Tail: Dragon Cry",
+      "poster": "https://images.metahub.space/poster/medium/tt6548966/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.9",
+      "description": "Dragon Cry is a magical artifact of deadly power, formed into a staff by the fury and despair of dragons long gone. Now, this power has been stolen from the hands of the Fiore kingdom by the nefarious traitor Zash Caine, who flees with it to the small island nation of Stella. Frightened that the power has fallen into the wrong hands, the King of Fiore hastily sends Fairy Tail to retrieve the staff. But this task proves frightening as a shadowy secret lies in the heart of the kingdom of Stella. Dragon Cry follows their story as they muster up all their strength to recover the stolen staff and save both kingdoms."
+    },
+    {
+      "id": "tt6475250",
+      "type": "movie",
+      "name": "Assassination Classroom the Movie: 365 Days' Time",
+      "poster": "https://images.metahub.space/poster/medium/tt6475250/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "5.5",
+      "description": "The killer class is back in session—sort of. Relive every moment through the eyes of the top two students: Nagisa and Karma!"
+    },
+    {
+      "id": "tt4219130",
+      "type": "movie",
+      "name": "PSYCHO-PASS: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt4219130/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.1",
+      "description": "In a futuristic Japan, the Sibyl System is charged with keeping the peace. When the state of SEAUn brings the Sibyl System in to test its effectiveness, it becomes a haven of peace and safety—for a time. Eventually, terrorists from SEAUn begin appearing in Japan, somehow slipping through the System's security and attacking from within. Desperate for answers, Inspector Akane Tsunemori is sent overseas to bring the terrorists to justice. But when her investigation forces her into a standoff with an old ally, will she be able to pull the trigger?"
+    },
+    {
+      "id": "tt9239552",
+      "type": "movie",
+      "name": "KONOSUBA – God's blessing on this wonderful world! Legend of Crimson",
+      "poster": "https://images.metahub.space/poster/medium/tt9239552/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8",
+      "description": "After receiving a warning that Yunyun's hometown is in danger, Kazuma's party is relieved to discover it's only a joke...until it isn't. The Demon King's general has just arrived to obtain The Mage Killer, a weapon with world-ending power."
+    },
+    {
+      "id": "tt3615204",
+      "type": "movie",
+      "name": "Harmony",
+      "poster": "https://images.metahub.space/poster/medium/tt3615204/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.1",
+      "description": "Set in a future world. Japan has created a great medical technology that controls ethics, health, and social interaction to create a perfect world. Three young girls attempt to stand up to this by committing suicide, but it doesn't work. Years later, Tuan, one of the girls who attempted suicide must prevent a crisis that threatens this \"perfect\" world."
+    },
+    {
+      "id": "tt1217043",
+      "type": "movie",
+      "name": "Kite Liberator",
+      "poster": "https://images.metahub.space/poster/medium/tt1217043/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "5.5",
+      "description": "Years after the events that transpired in Kite, Sawa's whereabouts are a mystery. During this time, rumors of a new killer have begun to circulate the city. They call her the Angel of Death, an unfeeling assassin who eliminates her targets with grace and precision, leaving only a flurry of feathers as her calling card. What the public is unaware of is the fact that this notorious hitman is a polite young lady named Monaka. Like her spiritual predecessor, Monaka has lost most of her family, and her father's duty as an astronaut keeps him practically worlds apart. However, they are close despite the physical distances and Orudo promised his daughter that he would return. Until then, daily life for the timid and somewhat clumsy Monaka involves mostly school and her part time job as a waitress, but her nature completely changes once she receives an assignment."
+    },
+    {
+      "id": "tt12072206",
+      "type": "movie",
+      "name": "Thunderbolt Fantasy: Bewitching Melody of the West",
+      "poster": "https://images.metahub.space/poster/medium/tt12072206/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "description": "Làng Wū Yáo is a boy born with a supernatural singing voice. Secluded in the snowy mountains, he is put through severe training by his blind mother. Her wish is for her son's voice to be unrivaled, so that it will be heard by the imperial court. But the intense training results in a tragic accident, where she dies.  Left an orphan as a result, Làng wanders the land. His voice is used as a tool by the wicked and greedy, with his heart being ground down in the process.  Eventually his strange singing catches the ear of the princess of Xī Yōu, and Làng is elevated to the stage his mother had dreamt of. But what awaits him is a life or death battle performance against other musicians for the amusement of the members of the court."
+    },
+    {
+      "id": "tt12879624",
+      "type": "movie",
+      "name": "Josee, the Tiger and the Fish",
+      "poster": "https://images.metahub.space/poster/medium/tt12879624/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "description": "With dreams of diving abroad, Tsuneo gets a job assisting Josee, an artist whose imagination takes her far beyond her wheelchair. But when the tide turns against them, they push each other to places they never thought possible, and inspire a love fit for a storybook."
+    },
+    {
+      "id": "tt1125254",
+      "type": "movie",
+      "name": "Dragon Ball Z: Cooler's Revenge",
+      "poster": "https://images.metahub.space/poster/medium/tt1125254/img",
+      "posterShape": "poster",
+      "releaseInfo": "1991",
+      "imdbRating": "7.0",
+      "description": "After defeating Frieza, Goku returns to Earth and goes on a camping trip with Gohan and Krillin. Everything is normal until Cooler - Frieza's brother - sends three henchmen after Goku. A long fight ensues between our heroes and Cooler, in which he transforms into the fourth stage of his evolution and has the edge in the fight... until Goku transforms into a Super Saiyan."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "tt42167146",
+      "type": "movie",
+      "name": "A Night in the Valley of Witches",
+      "poster": "https://images.metahub.space/poster/medium/tt42167146/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt6587046",
+      "type": "movie",
+      "name": "The Boy and the Heron",
+      "poster": "https://images.metahub.space/poster/medium/tt6587046/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt23626160",
+      "type": "movie",
+      "name": "Zen - Grogu and Dust Bunnies",
+      "poster": "https://images.metahub.space/poster/medium/tt23626160/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt12441478",
+      "type": "movie",
+      "name": "Earwig and the Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt12441478/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt6572002",
+      "type": "movie",
+      "name": "Boro the Caterpillar",
+      "poster": "https://images.metahub.space/poster/medium/tt6572002/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt3666024",
+      "type": "movie",
+      "name": "The Red Turtle",
+      "poster": "https://images.metahub.space/poster/medium/tt3666024/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    }
+  ]
+}

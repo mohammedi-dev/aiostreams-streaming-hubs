@@ -1,0 +1,604 @@
+{
+  "metas": [
+    {
+      "id": "tt33998607",
+      "type": "movie",
+      "name": "Wan Pîsu Fanretâ",
+      "poster": "https://images.metahub.space/poster/medium/tt33998607/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "9.2",
+      "description": "Inspired by Nami, a young girl embarks on an adventure."
+    },
+    {
+      "id": "tt0167260",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Return of the King",
+      "poster": "https://images.metahub.space/poster/medium/tt0167260/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "9.0",
+      "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
+    },
+    {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
+      "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed."
+    },
+    {
+      "id": "tt0167261",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Two Towers",
+      "poster": "https://images.metahub.space/poster/medium/tt0167261/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.8",
+      "description": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor."
+    },
+    {
+      "id": "tt0080684",
+      "type": "movie",
+      "name": "The Empire Strikes Back",
+      "poster": "https://images.metahub.space/poster/medium/tt0080684/img",
+      "posterShape": "poster",
+      "releaseInfo": "1980",
+      "imdbRating": "8.7",
+      "description": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Darth Vader is more determined than ever to capture Luke. Meanwhile, rebel leader Princess Leia, cocky Han Solo, Chewbacca, and droids C-3PO and R2-D2 are thrown into various stages of capture, betrayal and despair."
+    },
+    {
+      "id": "tt0038650",
+      "type": "movie",
+      "name": "It's a Wonderful Life",
+      "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
+      "posterShape": "poster",
+      "releaseInfo": "1946",
+      "imdbRating": "8.6",
+      "description": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
+    },
+    {
+      "id": "tt0120689",
+      "type": "movie",
+      "name": "The Green Mile",
+      "poster": "https://images.metahub.space/poster/medium/tt0120689/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.6",
+      "description": "A supernatural tale set on death row in a Southern prison, where gentle giant John Coffey possesses the mysterious power to heal people's ailments. When the cell block's head guard, Paul Edgecomb, recognizes Coffey's miraculous gift, he tries desperately to help stave off the condemned man's execution."
+    },
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "Spirited Away",
+      "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.6",
+      "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family."
+    },
+    {
+      "id": "tt34365591",
+      "type": "movie",
+      "name": "Mahavatar Narsimha",
+      "poster": "https://images.metahub.space/poster/medium/tt34365591/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "description": "The demon Hiranyakashyap seeks revenge on Vishnu and declares himself a god. His son Prahlad remains devoted to Vishnu. Vishnu manifests as Narsimha to defeat the demon and restore balance."
+    },
+    {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Star Wars",
+      "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
+      "posterShape": "poster",
+      "releaseInfo": "1977",
+      "imdbRating": "8.5",
+      "description": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire."
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+    },
+    {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt4633694/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
+    },
+    {
+      "id": "tt2380307",
+      "type": "movie",
+      "name": "Coco",
+      "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.4",
+      "description": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history."
+    },
+    {
+      "id": "tt5311514",
+      "type": "movie",
+      "name": "Your Name.",
+      "poster": "https://images.metahub.space/poster/medium/tt5311514/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.4",
+      "description": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other."
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict."
+    },
+    {
+      "id": "tt0114709",
+      "type": "movie",
+      "name": "Toy Story",
+      "poster": "https://images.metahub.space/poster/medium/tt0114709/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "description": "Led by Woody, Andy's toys live happily in his room until Andy's birthday brings Buzz Lightyear onto the scene. Afraid of losing his place in Andy's heart, Woody plots against Buzz. But when circumstances separate Buzz and Woody from their owner, the duo eventually learns to put aside their differences."
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Wildwood",
+      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition."
+    },
+    {
+      "id": "tt0435761",
+      "type": "movie",
+      "name": "Toy Story 3",
+      "poster": "https://images.metahub.space/poster/medium/tt0435761/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.3",
+      "description": "Woody, Buzz, and the rest of Andy's toys haven't been played with in years. With Andy about to go to college, the gang find themselves accidentally left at a nefarious day care center. The toys must band together to escape and return home to Andy."
+    },
+    {
+      "id": "tt11404286",
+      "type": "movie",
+      "name": "How the Grinch Stole Christmas!",
+      "poster": "https://images.metahub.space/poster/medium/tt11404286/img",
+      "posterShape": "poster",
+      "releaseInfo": "1966",
+      "imdbRating": "8.3",
+      "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville."
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "The Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point."
+    },
+    {
+      "id": "tt0086190",
+      "type": "movie",
+      "name": "Return of the Jedi",
+      "poster": "https://images.metahub.space/poster/medium/tt0086190/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
+      "description": "Luke Skywalker leads a mission to rescue his friend Han Solo from the clutches of Jabba the Hutt, the Emperor prepares to crush the Rebellion with a more powerful Death Star, and the Rebel fleet mounts a massive attack on the space station. Luke Skywalker confronts Darth Vader in a final climactic duel before the evil Emperor."
+    },
+    {
+      "id": "tt1245104",
+      "type": "movie",
+      "name": "Presto",
+      "poster": "https://images.metahub.space/poster/medium/tt1245104/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "8.3",
+      "description": "Dignity. Poise. Mystery. We expect nothing less from the great turn-of-the-century magician, Presto. But when Presto neglects to feed his rabbit one too many times, the magician finds he isn't the only one with a few tricks up his sleeve!"
+    },
+    {
+      "id": "tt32820897",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt32820897/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
+    },
+    {
+      "id": "tt0457430",
+      "type": "movie",
+      "name": "Pan's Labyrinth",
+      "poster": "https://images.metahub.space/poster/medium/tt0457430/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.2",
+      "description": "In post–civil war Spain, 10-year-old Ofelia moves with her pregnant mother to live under the control of her cruel stepfather. Drawn into a mysterious labyrinth, she meets a faun who reveals that she may be a lost princess from an underground kingdom. To return to her true father, she must complete a series of surreal and perilous tasks that blur the line between reality and fantasy."
+    },
+    {
+      "id": "tt4849438",
+      "type": "movie",
+      "name": "Bāhubali 2: The Conclusion",
+      "poster": "https://images.metahub.space/poster/medium/tt4849438/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2",
+      "description": "When Mahendra, the son of Bāhubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom."
+    },
+    {
+      "id": "tt8239946",
+      "type": "movie",
+      "name": "Tumbbad",
+      "poster": "https://images.metahub.space/poster/medium/tt8239946/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
+      "description": "India, 1918. On the outskirts of Tumbbad, a cursed village where it always rains, Vinayak, along with his mother and his brother, care of a mysterious old woman who keeps the secret of an ancestral treasure that Vinayak gets obsessed with."
+    },
+    {
+      "id": "tt4729430",
+      "type": "movie",
+      "name": "Klaus",
+      "poster": "https://images.metahub.space/poster/medium/tt4729430/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it."
+    },
+    {
+      "id": "tt0347149",
+      "type": "movie",
+      "name": "Hauru no ugoku shiro",
+      "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.2",
+      "description": "When an unconfident young woman is cursed with an old body by a spiteful witch, her only chance of breaking the spell lies with a self-indulgent yet insecure young wizard and his companions in his legged, walking castle."
+    },
+    {
+      "id": "tt11032374",
+      "type": "movie",
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+      "poster": "https://images.metahub.space/poster/medium/tt11032374/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2",
+      "description": "Tanjiro Kamado, joined with Inosuke Hashibira, a boy raised by boars who wears a boar's head, and Zenitsu Agatsuma, a scared boy who reveals his true power when he sleeps, boards the Infinity Train on a new mission with the Fire Hashira, Kyojuro Rengoku, to defeat a demon who has been tormenting the people and killing the demon slayers who oppose it!"
+    },
+    {
+      "id": "tt2388725",
+      "type": "movie",
+      "name": "Paperman",
+      "poster": "https://images.metahub.space/poster/medium/tt2388725/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.2",
+      "description": "An urban office worker finds that paper airplanes are instrumental in meeting a girl in ways he never expected."
+    },
+    {
+      "id": "tt0032138",
+      "type": "movie",
+      "name": "The Wizard of Oz",
+      "poster": "https://images.metahub.space/poster/medium/tt0032138/img",
+      "posterShape": "poster",
+      "releaseInfo": "1939",
+      "imdbRating": "8.1",
+      "description": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them."
+    },
+    {
+      "id": "tt0083922",
+      "type": "movie",
+      "name": "Fanny and Alexander",
+      "poster": "https://images.metahub.space/poster/medium/tt0083922/img",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.1",
+      "description": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander."
+    },
+    {
+      "id": "tt0097223",
+      "type": "movie",
+      "name": "Time of the Gypsies",
+      "poster": "https://images.metahub.space/poster/medium/tt0097223/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
+      "description": "Perhan is a gypsy teenager with telekinetic powers. A wealthy gypsy, Ahmed, visits the village and promises to get Perhan's sister the medical treatment she needs if they join him to Italy. Perhan soon discovers that Ahmed's business activities are in fact quite shady and he is soon lured into the elder's corrupt surroundings."
+    },
+    {
+      "id": "tt26439764",
+      "type": "movie",
+      "name": "Kantara - A Legend: Chapter 1",
+      "poster": "https://images.metahub.space/poster/medium/tt26439764/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "description": "While exploring Kantara's mystical forest, Bangra's King Vijayendra dies during the Kadamba reign. Rajashekara seals their realm. Prince Kulashekara massacres to reopen it. Berme, seeking wealth, crosses the divide."
+    },
+    {
+      "id": "tt0325980",
+      "type": "movie",
+      "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "poster": "https://images.metahub.space/poster/medium/tt0325980/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "description": "Captain Jack Sparrow's idyllic pirate life capsizes after the cursed Captain Barbossa steals his ship, the Black Pearl, and attacks the town of Port Royal. Blacksmith Will Turner reluctantly teams with pirate Jack to rescue the governor's daughter Elizabeth Swann, only to uncover a terrifying curse that turns Barbossa’s crew into the undead."
+    },
+    {
+      "id": "tt2283748",
+      "type": "movie",
+      "name": "OMG: Oh My God!",
+      "poster": "https://images.metahub.space/poster/medium/tt2283748/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
+      "description": "A shopkeeper takes God to court when his shop is destroyed by an earthquake."
+    },
+    {
+      "id": "tt2820466",
+      "type": "movie",
+      "name": "Justice League: The Flashpoint Paradox",
+      "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.1",
+      "description": "The Flash finds himself in a war-torn alternate timeline and teams up with alternate versions of his fellow heroes to restore the timeline."
+    },
+    {
+      "id": "tt0071853",
+      "type": "movie",
+      "name": "Monty Python and the Holy Grail",
+      "poster": "https://images.metahub.space/poster/medium/tt0071853/img",
+      "posterShape": "poster",
+      "releaseInfo": "1975",
+      "imdbRating": "8.1",
+      "description": "King Arthur, accompanied by his squire, recruits his Knights of the Round Table, including Sir Bedevere the Wise, Sir Lancelot the Brave, Sir Robin the Not-Quite-So-Brave-As-Sir-Lancelot and Sir Galahad the Pure. On the way, Arthur battles the Black Knight who, despite having had all his limbs chopped off, insists he can still fight. They reach Camelot, but Arthur decides not  to enter, as \"it is a silly place\"."
+    },
+    {
+      "id": "tt0892769",
+      "type": "movie",
+      "name": "How to Train Your Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt0892769/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.1",
+      "description": "As the son of a Viking leader on the cusp of manhood, shy Hiccup Horrendous Haddock III faces a rite of passage: he must kill a dragon to prove his warrior mettle. But after downing a feared dragon, he realizes that he no longer wants to destroy it, and instead befriends the beast – which he names Toothless – much to the chagrin of his warrior father."
+    },
+    {
+      "id": "tt1201607",
+      "type": "movie",
+      "name": "Harry Potter and the Deathly Hallows: Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt1201607/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.1",
+      "description": "Harry, Ron and Hermione continue their quest to vanquish the evil Voldemort once and for all. Just as things begin to look hopeless for the young wizards, Harry discovers a trio of magical objects that endow him with powers to rival Voldemort's formidable skills."
+    },
+    {
+      "id": "tt0046478",
+      "type": "movie",
+      "name": "Ugetsu",
+      "poster": "https://images.metahub.space/poster/medium/tt0046478/img",
+      "posterShape": "poster",
+      "releaseInfo": "1953",
+      "imdbRating": "8.1",
+      "description": "In 16th century Japan, peasants Genjuro and Tobei sell their earthenware pots to a group of soldiers in a nearby village, in defiance of a local sage's warning against seeking to profit from warfare. Genjuro's pursuit of both riches and the mysterious Lady Wakasa, as well as Tobei's desire to become a samurai, run the risk of destroying both themselves and their wives, Miyagi and Ohama."
+    },
+    {
+      "id": "tt0198781",
+      "type": "movie",
+      "name": "Monsters, Inc.",
+      "poster": "https://images.metahub.space/poster/medium/tt0198781/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.1",
+      "description": "Lovable Sulley and his wisecracking sidekick Mike Wazowski are the top scare team at Monsters, Inc., the scream-processing factory in Monstropolis. When a little girl named Boo wanders into their world, it's the monsters who are scared silly, and it's up to Sulley and Mike to keep her out of sight and get her back home."
+    },
+    {
+      "id": "tt0382932",
+      "type": "movie",
+      "name": "Ratatouille",
+      "poster": "https://images.metahub.space/poster/medium/tt0382932/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "description": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down."
+    },
+    {
+      "id": "tt10872600",
+      "type": "movie",
+      "name": "Spider-Man: No Way Home",
+      "poster": "https://images.metahub.space/poster/medium/tt10872600/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man."
+    },
+    {
+      "id": "tt2096673",
+      "type": "movie",
+      "name": "Inside Out",
+      "poster": "https://images.metahub.space/poster/medium/tt2096673/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "description": "When 11-year-old Riley moves to a new city, her Emotions team up to help her through the transition. Joy, Fear, Anger, Disgust and Sadness work together, but when Joy and Sadness get lost, they must journey through unfamiliar places to get back home."
+    },
+    {
+      "id": "tt0050976",
+      "type": "movie",
+      "name": "The Seventh Seal",
+      "poster": "https://images.metahub.space/poster/medium/tt0050976/img",
+      "posterShape": "poster",
+      "releaseInfo": "1957",
+      "imdbRating": "8.1",
+      "description": "When disillusioned Swedish knight Antonius Block returns home from the Crusades to find his country in the grips of the Black Death, he challenges Death to a chess match for his life. Tormented by the belief that God does not exist, Block sets off on a journey, meeting up with traveling players Jof and his wife, Mia, and becoming determined to evade Death long enough to commit one redemptive act while he still lives."
+    },
+    {
+      "id": "tt0169858",
+      "type": "movie",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.1",
+      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity."
+    },
+    {
+      "id": "tt0000417",
+      "type": "movie",
+      "name": "A Trip to the Moon",
+      "poster": "https://images.metahub.space/poster/medium/tt0000417/img",
+      "posterShape": "poster",
+      "releaseInfo": "1902",
+      "imdbRating": "8.1",
+      "description": "Professor Barbenfouillis and five of his colleagues from the Academy of Astronomy travel to the Moon aboard a rocket propelled by a giant cannon. Once on the lunar surface, the bold explorers face the many perils hidden in the caves of the mysterious planet."
+    },
+    {
+      "id": "tt2140203",
+      "type": "movie",
+      "name": "Wolf Children",
+      "poster": "https://images.metahub.space/poster/medium/tt2140203/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
+      "description": "After her werewolf lover unexpectedly dies in an accident, a woman must find a way to raise the son and daughter that she had with him. However, their inheritance of their father's traits prove to be a challenge for her."
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://images.metahub.space/poster/medium/tt0096283/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
+      "description": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her."
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "The Tale of The Princess Kaguya",
+      "poster": "https://images.metahub.space/poster/medium/tt2576852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0",
+      "description": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate."
+    },
+    {
+      "id": "tt0304141",
+      "type": "movie",
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "poster": "https://images.metahub.space/poster/medium/tt0304141/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
+      "description": "Year three at Hogwarts means new fun and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all."
+    },
+    {
+      "id": "tt0092067",
+      "type": "movie",
+      "name": "Castle in the Sky",
+      "poster": "https://images.metahub.space/poster/medium/tt0092067/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.0",
+      "description": "A young boy and a girl with a magic crystal must race against pirates and foreign agents in a search for a legendary floating castle."
+    },
+    {
+      "id": "tt0101414",
+      "type": "movie",
+      "name": "Beauty and the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt0101414/img",
+      "posterShape": "poster",
+      "releaseInfo": "1991",
+      "imdbRating": "8.0",
+      "description": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within."
+    },
+    {
+      "id": "tt0038733",
+      "type": "movie",
+      "name": "A Matter of Life and Death",
+      "poster": "https://images.metahub.space/poster/medium/tt0038733/img",
+      "posterShape": "poster",
+      "releaseInfo": "1946",
+      "imdbRating": "8.0",
+      "description": "A British wartime aviator who cheats death must argue for his life before a celestial court, hoping to prolong his fledgling romance with an American girl."
+    },
+    {
+      "id": "tt0107048",
+      "type": "movie",
+      "name": "Groundhog Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.0",
+      "description": "A cynical TV weatherman, along with his idealistic producer and his sardonic cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over."
+    },
+    {
+      "id": "tt5198068",
+      "type": "movie",
+      "name": "Wolfwalkers",
+      "poster": "https://images.metahub.space/poster/medium/tt5198068/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "In a time of superstition and magic, when wolves are seen as demonic and nature an evil to be tamed, a young apprentice hunter comes to Ireland with her father to wipe out the last pack. But when she saves a wild native girl, their friendship leads her to discover the world of the Wolfwalkers and transform her into the very thing her father is tasked to destroy."
+    },
+    {
+      "id": "tt0044008",
+      "type": "movie",
+      "name": "A Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0044008/img",
+      "posterShape": "poster",
+      "releaseInfo": "1951",
+      "imdbRating": "8.0",
+      "description": "A modern day gritty retelling of Charles Dickens' classic novel about an old bitter miser taken on a journey of self-redemption, courtesy of three mysterious spirits that a visit on Christmas Eve."
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.0",
+      "description": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop."
+    },
+    {
+      "id": "tt0093779",
+      "type": "movie",
+      "name": "The Princess Bride",
+      "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "8.0",
+      "description": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing."
+    }
+  ]
+}

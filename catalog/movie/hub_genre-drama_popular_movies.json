@@ -1,0 +1,804 @@
+{
+  "metas": [
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "The Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt33764258/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point."
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive."
+    },
+    {
+      "id": "tt0058536",
+      "type": "movie",
+      "name": "Rudolph the Red-Nosed Reindeer",
+      "poster": "https://images.metahub.space/poster/medium/tt0058536/img",
+      "posterShape": "poster",
+      "releaseInfo": "1964",
+      "imdbRating": "8.0",
+      "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector."
+    },
+    {
+      "id": "tt35511966",
+      "type": "movie",
+      "name": "LA BOLA NEGRA",
+      "poster": "https://images.metahub.space/poster/medium/tt35511966/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy."
+    },
+    {
+      "id": "tt8652728",
+      "type": "movie",
+      "name": "Waves",
+      "poster": "https://images.metahub.space/poster/medium/tt8652728/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5",
+      "description": "Traces the journey of a suburban family - led by a well-intentioned but domineering father - as they navigate love, forgiveness, and coming together in the aftermath of a loss."
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "poster": "https://images.metahub.space/poster/medium/tt31450459/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything."
+    },
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "The Invite",
+      "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn."
+    },
+    {
+      "id": "tt0038650",
+      "type": "movie",
+      "name": "It's a Wonderful Life",
+      "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
+      "posterShape": "poster",
+      "releaseInfo": "1946",
+      "imdbRating": "8.6",
+      "description": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "Heart of the Beast",
+      "poster": "https://images.metahub.space/poster/medium/tt7526136/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements."
+    },
+    {
+      "id": "tt0104940",
+      "type": "movie",
+      "name": "The Muppet Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0104940/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "7.8",
+      "description": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas."
+    },
+    {
+      "id": "tt15799564",
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "poster": "https://images.metahub.space/poster/medium/tt15799564/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways."
+    },
+    {
+      "id": "tt5691670",
+      "type": "movie",
+      "name": "Under the Silver Lake",
+      "poster": "https://images.metahub.space/poster/medium/tt5691670/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.5",
+      "description": "Young and disenchanted Sam meets a mysterious and beautiful woman who's swimming in his building's pool one night. When she suddenly vanishes the next morning, Sam embarks on a surreal quest across Los Angeles to decode the secret behind her disappearance, leading him into the murkiest depths of mystery, scandal and conspiracy."
+    },
+    {
+      "id": "tt8633464",
+      "type": "movie",
+      "name": "After Yang",
+      "poster": "https://images.metahub.space/poster/medium/tt8633464/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.6",
+      "description": "When his young daughter's beloved companion — an android named Yang — malfunctions, Jake searches for a way to repair him. In the process, Jake discovers the life that has been passing in front of him, reconnecting with his wife and daughter across a distance he didn't know was there."
+    },
+    {
+      "id": "tt11995650",
+      "type": "movie",
+      "name": "I Play Rocky",
+      "poster": "https://images.metahub.space/poster/medium/tt11995650/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "A true account of an unknown actor who believed he wasn't meant to just write \"Rocky\", but to play Rocky Balboa. Facing constant rejection, Sylvester Stallone risks everything, refusing to give up the lead role against impossible odds."
+    },
+    {
+      "id": "tt34206385",
+      "type": "movie",
+      "name": "Primetime",
+      "poster": "https://images.metahub.space/poster/medium/tt34206385/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice."
+    },
+    {
+      "id": "tt2709692",
+      "type": "movie",
+      "name": "The Grinch",
+      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.4",
+      "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things."
+    },
+    {
+      "id": "tt2937898",
+      "type": "movie",
+      "name": "A Most Violent Year",
+      "poster": "https://images.metahub.space/poster/medium/tt2937898/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.9",
+      "description": "A thriller set in New York City during the winter of 1981, statistically one of the most violent years in the city's history, and centered on the lives of an immigrant and his family trying to expand their business and capitalize on opportunities as the rampant violence, decay, and corruption of the day drag them in and threaten to destroy all they have built."
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "poster": "https://images.metahub.space/poster/medium/tt34385689/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences."
+    },
+    {
+      "id": "tt34718200",
+      "type": "movie",
+      "name": "The Debut",
+      "poster": "https://images.metahub.space/poster/medium/tt34718200/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director."
+    },
+    {
+      "id": "tt28479262",
+      "type": "movie",
+      "name": "Sing Sing",
+      "poster": "https://images.metahub.space/poster/medium/tt28479262/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "description": "Divine G, imprisoned at Sing Sing for a crime he didn't commit, finds purpose by acting in a theatre group alongside other incarcerated men in this story of resilience, humanity, and the transformative power of art."
+    },
+    {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "The Holdovers",
+      "poster": "https://images.metahub.space/poster/medium/tt14849194/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "description": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker."
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee."
+    },
+    {
+      "id": "tt30180830",
+      "type": "movie",
+      "name": "Sasquatch Sunset",
+      "poster": "https://images.metahub.space/poster/medium/tt30180830/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "5.4",
+      "description": "A year in the life of a unique family. It captures the daily life of the Sasquatch with a level of detail and rigor that is simply unforgettable."
+    },
+    {
+      "id": "tt38058097",
+      "type": "movie",
+      "name": "Club Kid",
+      "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
+    },
+    {
+      "id": "tt0314331",
+      "type": "movie",
+      "name": "Love Actually",
+      "poster": "https://images.metahub.space/poster/medium/tt0314331/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.5",
+      "description": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas."
+    },
+    {
+      "id": "tt35410859",
+      "type": "movie",
+      "name": "Fjord",
+      "poster": "https://images.metahub.space/poster/medium/tt35410859/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "An immigrant Romanian family living in Norway is subject to an investigation and faces the scrutiny of the local judicial system."
+    },
+    {
+      "id": "tt21285562",
+      "type": "movie",
+      "name": "The Dog Stars",
+      "poster": "https://images.metahub.space/poster/medium/tt21285562/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound."
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "poster": "https://images.metahub.space/poster/medium/tt36482679/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it."
+    },
+    {
+      "id": "tt7339248",
+      "type": "movie",
+      "name": "The Art of Self-Defense",
+      "poster": "https://images.metahub.space/poster/medium/tt7339248/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.6",
+      "description": "Casey is attacked at random on the street and enlists in a local dojo led by a charismatic and mysterious Sensei in an effort to learn how to defend himself. What he uncovers is a sinister world of fraternity, violence and hypermasculinity and a woman fighting for her place in it."
+    },
+    {
+      "id": "tt19861162",
+      "type": "movie",
+      "name": "The Return",
+      "poster": "https://images.metahub.space/poster/medium/tt19861162/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "description": "After twenty years away, Odysseus washes up on the shores of Ithaca, haggard and unrecognizable. The king has finally returned home, but much has changed in his kingdom since he left to fight in the Trojan war."
+    },
+    {
+      "id": "tt0085334",
+      "type": "movie",
+      "name": "A Christmas Story",
+      "poster": "https://images.metahub.space/poster/medium/tt0085334/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "7.9",
+      "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift."
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Teenage Sex and Death at Camp Miasma",
+      "poster": "https://images.metahub.space/poster/medium/tt35298123/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion."
+    },
+    {
+      "id": "tt37803364",
+      "type": "movie",
+      "name": "Possible Love",
+      "poster": "https://images.metahub.space/poster/medium/tt37803364/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "Four strangers' paths cross by chance, leading to complex emotional entanglements that challenge their existing relationships and force them to confront uncomfortable truths about love and commitment."
+    },
+    {
+      "id": "tt32261958",
+      "type": "movie",
+      "name": "Verity",
+      "poster": "https://images.metahub.space/poster/medium/tt32261958/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy."
+    },
+    {
+      "id": "tt1596345",
+      "type": "movie",
+      "name": "Pawn Sacrifice",
+      "poster": "https://images.metahub.space/poster/medium/tt1596345/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.0",
+      "description": "During the height of the Cold War, American chess prodigy Bobby Fischer finds himself caught between two superpowers when he challenges the Soviet Empire."
+    },
+    {
+      "id": "tt9000224",
+      "type": "movie",
+      "name": "The Assistant",
+      "poster": "https://images.metahub.space/poster/medium/tt9000224/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.3",
+      "description": "A searing look at a day in the life of an assistant to a powerful executive. As Jane follows her daily routine, she grows increasingly aware of the insidious abuse that threatens every aspect of her position."
+    },
+    {
+      "id": "tt29611136",
+      "type": "movie",
+      "name": "Wicker",
+      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos."
+    },
+    {
+      "id": "tt6108178",
+      "type": "movie",
+      "name": "Disobedience",
+      "poster": "https://images.metahub.space/poster/medium/tt6108178/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.6",
+      "description": "New York photographer Ronit flies to London after learning about the death of her estranged father. Ronit is returning to the same Orthodox Jewish community that shunned her decades earlier for her childhood attraction to Esti, a female friend. Their fortuitous and happy reunion soon reignites their burning passion as the two women explore the boundaries of faith and sexuality."
+    },
+    {
+      "id": "tt0059026",
+      "type": "movie",
+      "name": "A Charlie Brown Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0059026/img",
+      "posterShape": "poster",
+      "releaseInfo": "1965",
+      "imdbRating": "8.3",
+      "description": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas."
+    },
+    {
+      "id": "tt13087796",
+      "type": "movie",
+      "name": "I'm Your Man",
+      "poster": "https://images.metahub.space/poster/medium/tt13087796/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.0",
+      "description": "Alma is a scientist coerced into participating in an extraordinary study in order to obtain research funds for her work. For three weeks, she has to live with a humanoid robot tailored to her character and needs, whose artificial intelligence is designed to be the perfect life partner for her. Enter Tom, a machine in human form in a class of its own, created solely to make her happy."
+    },
+    {
+      "id": "tt36415529",
+      "type": "movie",
+      "name": "Behemoth!",
+      "poster": "https://images.metahub.space/poster/medium/tt36415529/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever."
+    },
+    {
+      "id": "tt5461944",
+      "type": "movie",
+      "name": "Hotel Mumbai",
+      "poster": "https://images.metahub.space/poster/medium/tt5461944/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "description": "Mumbai, India, November 26, 2008. While several terrorists spread hatred and death through the city, others attack the Taj Mahal Palace Hotel. Both hotel staff and guests risk their lives, making unthinkable sacrifices to protect themselves and keep everyone safe while help arrives."
+    },
+    {
+      "id": "tt9660502",
+      "type": "movie",
+      "name": "Close",
+      "poster": "https://images.metahub.space/poster/medium/tt9660502/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "description": "Two 13-year-old boys spend an idyllic summer together, but their connection is put to the test when they become the subject of speculation at school."
+    },
+    {
+      "id": "tt37171180",
+      "type": "movie",
+      "name": "Artificial",
+      "poster": "https://images.metahub.space/poster/medium/tt37171180/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
+    },
+    {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within."
+    },
+    {
+      "id": "tt2692904",
+      "type": "movie",
+      "name": "Locke",
+      "poster": "https://images.metahub.space/poster/medium/tt2692904/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.1",
+      "description": "Ivan Locke has worked hard to craft a good life for himself. Tonight, that life will collapse around him. On the eve of the biggest challenge of his career, Ivan receives a phone call that sets in motion a series of events that will unravel his family, job, and soul."
+    },
+    {
+      "id": "tt0096061",
+      "type": "movie",
+      "name": "Scrooged",
+      "poster": "https://images.metahub.space/poster/medium/tt0096061/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "6.9",
+      "description": "Frank Cross is a wildly successful television executive whose cold ambition and curmudgeonly nature has driven away the love of his life. But after firing a staff member on Christmas Eve, Frank is visited by a series of ghosts who give him a chance to re-evaluate his actions and right the wrongs of his past."
+    },
+    {
+      "id": "tt21097228",
+      "type": "movie",
+      "name": "A Different Man",
+      "poster": "https://images.metahub.space/poster/medium/tt21097228/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "description": "Aspiring actor Edward undergoes a radical medical procedure to drastically transform his appearance. But his new dream face quickly turns into a nightmare."
+    },
+    {
+      "id": "tt13097932",
+      "type": "movie",
+      "name": "One Life",
+      "poster": "https://images.metahub.space/poster/medium/tt13097932/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "description": "British stockbroker Nicholas Winton visits Czechoslovakia in the 1930s and forms plans to assist in the rescue of Jewish children before the onset of World War II, in an operation that came to be known as the Kindertransport."
+    },
+    {
+      "id": "tt4034354",
+      "type": "movie",
+      "name": "Swiss Army Man",
+      "poster": "https://images.metahub.space/poster/medium/tt4034354/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.9",
+      "description": "Alone on a tiny deserted island, Hank has given up all hope of ever making it home again. But one day everything changes when a dead body washes ashore, and he soon realizes it may be his last opportunity to escape certain death. Armed with his new “friend” and an unusual bag of tricks, the duo go on an epic adventure to bring Hank back to the woman of his dreams."
+    },
+    {
+      "id": "tt37304295",
+      "type": "movie",
+      "name": "Fatherland",
+      "poster": "https://images.metahub.space/poster/medium/tt37304295/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "At the height of the Cold War, Fatherland centers on the relationship between writer Thomas Mann and his daughter Erika—actress, writer, and rally driver—as they embark on a road trip in a black Buick cruiser across a Germany in ruins."
+    },
+    {
+      "id": "tt3203606",
+      "type": "movie",
+      "name": "Trumbo",
+      "poster": "https://images.metahub.space/poster/medium/tt3203606/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.4",
+      "description": "The career of screenwriter Dalton Trumbo is halted by a witch hunt in the late 1940s when he defies the anti-communist HUAC committee and is blacklisted."
+    },
+    {
+      "id": "tt7131622",
+      "type": "movie",
+      "name": "Once Upon a Time in... Hollywood",
+      "poster": "https://images.metahub.space/poster/medium/tt7131622/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "description": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…"
+    },
+    {
+      "id": "tt35638092",
+      "type": "movie",
+      "name": "Tender Loving Care",
+      "poster": "https://images.metahub.space/poster/medium/tt35638092/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis."
+    },
+    {
+      "id": "tt33296751",
+      "type": "movie",
+      "name": "Tuner",
+      "poster": "https://images.metahub.space/poster/medium/tt33296751/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down."
+    },
+    {
+      "id": "tt37363222",
+      "type": "movie",
+      "name": "Elsinore",
+      "poster": "https://images.metahub.space/poster/medium/tt37363222/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him."
+    },
+    {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "poster": "https://images.metahub.space/poster/medium/tt31378509/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+    },
+    {
+      "id": "tt0111070",
+      "type": "movie",
+      "name": "The Santa Clause",
+      "poster": "https://images.metahub.space/poster/medium/tt0111070/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "imdbRating": "6.6",
+      "description": "On Christmas Eve, divorced dad Scott Calvin and his son discover Santa Claus has fallen off their roof. When Scott takes the reins of the magical sleigh, he finds he is now the new Santa, and must convince a world of disbelievers, including himself."
+    },
+    {
+      "id": "tt36834996",
+      "type": "movie",
+      "name": "Soudain",
+      "poster": "https://images.metahub.space/poster/medium/tt36834996/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "Marie-Lou runs a nursing home near Paris and strives for more humane elder care. Her friendship with Mari, a Japanese theatre director facing terminal cancer, deepens her commitment to residents' dignity."
+    },
+    {
+      "id": "tt0414387",
+      "type": "movie",
+      "name": "Pride & Prejudice",
+      "poster": "https://images.metahub.space/poster/medium/tt0414387/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "7.8",
+      "description": "A story of love and life among the landed English gentry during the Georgian era. Mr. Bennet is a gentleman living in Hertfordshire with his overbearing wife and five daughters, but if he dies their house will be inherited by a distant cousin whom they have never met, so the family's future happiness and security is dependent on the daughters making good marriages."
+    },
+    {
+      "id": "tt39196981",
+      "type": "movie",
+      "name": "Chronovisor",
+      "poster": "https://images.metahub.space/poster/medium/tt39196981/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks."
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "poster": "https://images.metahub.space/poster/medium/tt33095251/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life."
+    },
+    {
+      "id": "tt0356680",
+      "type": "movie",
+      "name": "The Family Stone",
+      "poster": "https://images.metahub.space/poster/medium/tt0356680/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "6.3",
+      "description": "An uptight, conservative businesswoman accompanies her boyfriend to his eccentric and outgoing family's annual Christmas celebration and finds that she's a fish out of water in their free-spirited way of life."
+    },
+    {
+      "id": "tt0307987",
+      "type": "movie",
+      "name": "Bad Santa",
+      "poster": "https://images.metahub.space/poster/medium/tt0307987/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.0",
+      "description": "You'd better watch out - Willie T. Soke is coming to town, and he doesn't care if you've been naughty or nice. Willie's favorite holiday tradition is to fill his sacks with loot lifted from shopping malls across the country. But this year his plot gets derailed by a wisecracking store detective, a sexy bartender, and a kid who's convinced Willie is the real Santa Claus."
+    },
+    {
+      "id": "tt28535715",
+      "type": "movie",
+      "name": "Whalefall",
+      "poster": "https://images.metahub.space/poster/medium/tt28535715/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape."
+    },
+    {
+      "id": "tt32547691",
+      "type": "movie",
+      "name": "Pressure",
+      "poster": "https://images.metahub.space/poster/medium/tt32547691/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice—launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether."
+    },
+    {
+      "id": "tt0064349",
+      "type": "movie",
+      "name": "Frosty the Snowman",
+      "poster": "https://images.metahub.space/poster/medium/tt0064349/img",
+      "posterShape": "poster",
+      "releaseInfo": "1969",
+      "imdbRating": "7.3",
+      "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!"
+    },
+    {
+      "id": "tt0369436",
+      "type": "movie",
+      "name": "Four Christmases",
+      "poster": "https://images.metahub.space/poster/medium/tt0369436/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "5.8",
+      "description": "Brad and Kate have made something of an art form out of avoiding their families during the holidays, but this year their foolproof plan is about go bust -- big time. Stuck at the city airport after all departing flights are canceled, the couple is embarrassed to see their ruse exposed to the world by an overzealous television reporter. Now, Brad and Kate are left with precious little choice other than to swallow their pride and suffer the rounds."
+    },
+    {
+      "id": "tt13609648",
+      "type": "movie",
+      "name": "Sense and Sensibility",
+      "poster": "https://images.metahub.space/poster/medium/tt13609648/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "Sisters Elinor and Marianne Dashwood must leave their Sussex estate to live with a distant relative, while facing both romantic and financial struggles."
+    },
+    {
+      "id": "tt32321285",
+      "type": "movie",
+      "name": "Josephine",
+      "poster": "https://images.metahub.space/poster/medium/tt32321285/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "After an eight-year-old girl witnesses a brutal assault, her trauma manifests in violent behaviour, straining her parents' relationship as they struggle to seek justice and restore a sense of safety."
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer",
+      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption."
+    },
+    {
+      "id": "tt34384661",
+      "type": "movie",
+      "name": "Godzilla Minus Zero",
+      "poster": "https://images.metahub.space/poster/medium/tt34384661/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here."
+    },
+    {
+      "id": "tt32252801",
+      "type": "movie",
+      "name": "Blue Heron",
+      "poster": "https://images.metahub.space/poster/medium/tt32252801/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "In the late 1990s, eight-year-old Sasha and her Hungarian immigrant family relocate to a new home on Vancouver Island. Their fresh start is interrupted by increasingly dangerous behaviour from Jeremy, the family’s oldest child…"
+    },
+    {
+      "id": "tt0105695",
+      "type": "movie",
+      "name": "Unforgiven",
+      "poster": "https://images.metahub.space/poster/medium/tt0105695/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "8.2",
+      "description": "William Munny is a retired, once-ruthless killer turned gentle widower and hog farmer. To help support his two motherless children, he accepts one last bounty-hunter mission to find the men who brutalized a prostitute. Joined by his former partner and a cocky greenhorn, he takes on a corrupt sheriff."
+    },
+    {
+      "id": "tt36413910",
+      "type": "movie",
+      "name": "The Mosquito Bowl",
+      "poster": "https://images.metahub.space/poster/medium/tt36413910/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match."
+    },
+    {
+      "id": "tt30827810",
+      "type": "movie",
+      "name": "I Love Boosters",
+      "poster": "https://images.metahub.space/poster/medium/tt30827810/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing her clothes and reselling them at a lower price, what they call \"fashion-forward philanthropy.\""
+    },
+    {
+      "id": "tt37510326",
+      "type": "movie",
+      "name": "The Social Reckoning",
+      "poster": "https://images.metahub.space/poster/medium/tt37510326/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets."
+    },
+    {
+      "id": "tt0075148",
+      "type": "movie",
+      "name": "Rocky",
+      "poster": "https://images.metahub.space/poster/medium/tt0075148/img",
+      "posterShape": "poster",
+      "releaseInfo": "1976",
+      "imdbRating": "8.1",
+      "description": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!"
+    },
+    {
+      "id": "tt0039628",
+      "type": "movie",
+      "name": "Miracle on 34th Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
+      "posterShape": "poster",
+      "releaseInfo": "1947",
+      "imdbRating": "7.9",
+      "description": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
+    }
+  ]
+}

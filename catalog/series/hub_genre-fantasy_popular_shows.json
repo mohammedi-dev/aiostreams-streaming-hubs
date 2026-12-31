@@ -1,0 +1,804 @@
+{
+  "metas": [
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down."
+    },
+    {
+      "id": "tt12324366",
+      "type": "series",
+      "name": "Percy Jackson and the Olympians",
+      "poster": "https://images.metahub.space/poster/medium/tt12324366/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be."
+    },
+    {
+      "id": "tt13918446",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past."
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone."
+    },
+    {
+      "id": "tt7686464",
+      "type": "series",
+      "name": "A Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt7686464/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3",
+      "description": "Ebenezer Scrooge experiences a dark night of the soul - past, present and future."
+    },
+    {
+      "id": "tt11379026",
+      "type": "series",
+      "name": "Ghosts",
+      "poster": "https://images.metahub.space/poster/medium/tt11379026/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "description": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear."
+    },
+    {
+      "id": "tt0052520",
+      "type": "series",
+      "name": "The Twilight Zone",
+      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+      "posterShape": "poster",
+      "releaseInfo": "1959",
+      "imdbRating": "9.0",
+      "description": "Ordinary people face uncanny and impossible events in standalone tales of science fiction, fantasy, horror and suspense."
+    },
+    {
+      "id": "tt0460681",
+      "type": "series",
+      "name": "Supernatural",
+      "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.4",
+      "description": "Two brothers follow their father's footsteps as hunters, fighting evil supernatural beings of many kinds, including monsters, demons, and gods that roam the earth."
+    },
+    {
+      "id": "tt38504111",
+      "type": "series",
+      "name": "Small Prophets",
+      "poster": "https://images.metahub.space/poster/medium/tt38504111/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "The magical and mundane unfold in a suburban shed as a lonely man stumbles on the supernatural."
+    },
+    {
+      "id": "tt6256484",
+      "type": "series",
+      "name": "While You Were Sleeping",
+      "poster": "https://images.metahub.space/poster/medium/tt6256484/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2",
+      "description": "Nam Hong Ju, endowed with the ability to foresee events, resides with her widowed mother who runs a small restaurant. Despite her gift, she often finds herself powerless to change the outcomes. On the other side of the street, Jung Jae Chan, a rookie prosecutor, and his younger brother Seung Won become their new neighbors. An unusual dream involving Hong Ju, ruthless attorney Lee Yu Beom, and a life-saving intervention leads Jae Chan to realize their destinies are intertwined, as they begin sharing dreams and connecting in mysterious ways."
+    },
+    {
+      "id": "tt9140554",
+      "type": "series",
+      "name": "Loki",
+      "poster": "https://images.metahub.space/poster/medium/tt9140554/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
+    },
+    {
+      "id": "tt39980704",
+      "type": "series",
+      "name": "YAGA",
+      "poster": "https://images.metahub.space/poster/medium/tt39980704/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic."
+    },
+    {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "9.2",
+      "description": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond."
+    },
+    {
+      "id": "tt33078239",
+      "type": "series",
+      "name": "Eternally Yours",
+      "poster": "https://images.metahub.space/poster/medium/tt33078239/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "description": "Charles and Liz are a charming, married 500-year-old vampire couple whose relationship has survived centuries because, as vampires, divorce isn’t exactly an option. Together, they navigate modern society and their daughter dating a human."
+    },
+    {
+      "id": "tt27497448",
+      "type": "series",
+      "name": "A Knight of the Seven Kingdoms",
+      "poster": "https://images.metahub.space/poster/medium/tt27497448/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
+      "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
+    },
+    {
+      "id": "tt0411008",
+      "type": "series",
+      "name": "Lost",
+      "poster": "https://images.metahub.space/poster/medium/tt0411008/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
+      "description": "Stripped of everything, the survivors of a horrific plane crash  must work together to stay alive. But the island holds many secrets."
+    },
+    {
+      "id": "tt10574236",
+      "type": "series",
+      "name": "Station Eleven",
+      "poster": "https://images.metahub.space/poster/medium/tt10574236/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "description": "A post apocalyptic saga spanning multiple timelines, telling the stories of survivors of a devastating flu as they attempt to rebuild and reimagine the world anew while holding on to the best of what's been lost."
+    },
+    {
+      "id": "tt23640964",
+      "type": "series",
+      "name": "Pokémon",
+      "poster": "https://images.metahub.space/poster/medium/tt23640964/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "7.6",
+      "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master."
+    },
+    {
+      "id": "tt3006802",
+      "type": "series",
+      "name": "Outlander",
+      "poster": "https://images.metahub.space/poster/medium/tt3006802/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.3",
+      "description": "Honeymooning in 1945 Scotland, a combat nurse is suddenly transported back to the 1700s."
+    },
+    {
+      "id": "tt13016388",
+      "type": "series",
+      "name": "3 Body Problem",
+      "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges."
+    },
+    {
+      "id": "tt4955642",
+      "type": "series",
+      "name": "The Good Place",
+      "poster": "https://images.metahub.space/poster/medium/tt4955642/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "description": "Eleanor Shellstrop, an ordinary woman who, through an extraordinary string of events, enters the afterlife where she comes to realize that she hasn't been a very good person. With the help of her wise afterlife mentor, she's determined to shed her old way of living and discover the awesome (or at least the pretty good) person within."
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "House of the Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt11198330/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen."
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3",
+      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.3",
+      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus."
+    },
+    {
+      "id": "tt7908628",
+      "type": "series",
+      "name": "What We Do in the Shadows",
+      "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "A look into the nightly lives of four vampires who have lived together on Staten Island for over a century."
+    },
+    {
+      "id": "tt7529770",
+      "type": "series",
+      "name": "Miracle Workers",
+      "poster": "https://images.metahub.space/poster/medium/tt7529770/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.1",
+      "description": "An anthology series in which a colorful blend of outcasts and iconoclasts confront universal issues across various time periods: love, faith, societal norms, and venturing into the unknown."
+    },
+    {
+      "id": "tt0118276",
+      "type": "series",
+      "name": "Buffy the Vampire Slayer",
+      "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "description": "Into every generation a slayer is born: one girl in all the world, a chosen one. She alone will wield the strength and skill to fight the vampires, demons, and the forces of darkness; to stop the spread of their evil and the swell of their number. She is the Slayer."
+    },
+    {
+      "id": "tt4047038",
+      "type": "series",
+      "name": "Dirk Gently's Holistic Detective Agency",
+      "poster": "https://images.metahub.space/poster/medium/tt4047038/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.1",
+      "description": "A comedic thriller that follows the bizarre adventures of eccentric “holistic” detective Dirk Gently and his reluctant assistant Todd. An adaptation of Douglas Adams’ wildly successful comic novels."
+    },
+    {
+      "id": "tt15428778",
+      "type": "series",
+      "name": "Mayfair Witches",
+      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
+    },
+    {
+      "id": "tt2560140",
+      "type": "series",
+      "name": "Shingeki no Kyojin",
+      "poster": "https://images.metahub.space/poster/medium/tt2560140/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "9.1",
+      "description": "After his hometown is destroyed, young Eren Jaeger vows to cleanse the earth of the giant humanoid Titans that have brought humanity to the brink of extinction."
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "9.0",
+      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
+    },
+    {
+      "id": "tt3960394",
+      "type": "series",
+      "name": "Interview with the Vampire",
+      "poster": "https://images.metahub.space/poster/medium/tt3960394/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "description": "A century-old vampire from New Orleans reunites with an ailing journalist to recount his life of bloodlust and his tumultuous relationship with the rakish Frenchman who turned him."
+    },
+    {
+      "id": "tt0417299",
+      "type": "series",
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "9.3",
+      "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
+    },
+    {
+      "id": "tt2699128",
+      "type": "series",
+      "name": "The Leftovers",
+      "poster": "https://images.metahub.space/poster/medium/tt2699128/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.3",
+      "description": "When 2% of the world's population abruptly disappears without explanation, the world struggles to understand just what they're supposed to do about it. This is the story of the people who didn't make the cut."
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.9",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
+    },
+    {
+      "id": "tt1405406",
+      "type": "series",
+      "name": "The Vampire Diaries",
+      "poster": "https://images.metahub.space/poster/medium/tt1405406/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.7",
+      "description": "The story of two vampire brothers obsessed with the same girl, who bears a striking resemblance to the beautiful but ruthless vampire they knew and loved in 1864."
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl."
+    },
+    {
+      "id": "tt6741278",
+      "type": "series",
+      "name": "INVINCIBLE",
+      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
+    },
+    {
+      "id": "tt30460310",
+      "type": "series",
+      "name": "Spider-Noir",
+      "poster": "https://images.metahub.space/poster/medium/tt30460310/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "Ben Reilly, a seasoned, down-on-his-luck private investigator in 1930s New York, is forced to grapple with his past life, following a deeply personal tragedy, as the city's one and only superhero."
+    },
+    {
+      "id": "tt35854736",
+      "type": "series",
+      "name": "Avatar: Seven Havens",
+      "poster": "https://images.metahub.space/poster/medium/tt35854736/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse."
+    },
+    {
+      "id": "tt8594324",
+      "type": "series",
+      "name": "Ghosts",
+      "poster": "https://images.metahub.space/poster/medium/tt8594324/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "A cash-strapped young couple inherits a grand country house, only to find it is both falling apart and teeming with the ghosts of former inhabitants."
+    },
+    {
+      "id": "tt0417373",
+      "type": "series",
+      "name": "The Venture Bros.",
+      "poster": "https://images.metahub.space/poster/medium/tt0417373/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.6",
+      "description": "Hank and Dean Venture, with their father Doctor Venture and faithful bodyguard Brock Samson, go on wild adventures facing megalomaniacs, zombies, and suspicious ninjas, all for the glory of adventure. Or something like that."
+    },
+    {
+      "id": "tt3718778",
+      "type": "series",
+      "name": "Over the Garden Wall",
+      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
+    },
+    {
+      "id": "tt18332852",
+      "type": "series",
+      "name": "Outlander: Blood of My Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt18332852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "description": "From the battlefields of World War I to the rugged Highlands of 18th century Scotland, two fated couples must defy the forces that seek to tear them apart, unfolding in surprising and unforeseen ways in this romantic saga that unfolds across time."
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
+    },
+    {
+      "id": "tt21209876",
+      "type": "series",
+      "name": "Solo Leveling",
+      "poster": "https://images.metahub.space/poster/medium/tt21209876/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "description": "Follows the adventures of Sung Jinwoo in a world that is constantly threatened by monsters and evil forces. In his battles Sung transforms himself from the weakest hunter of all mankind to one of the strongest hunters in existence."
+    },
+    {
+      "id": "tt4254242",
+      "type": "series",
+      "name": "The Magicians",
+      "poster": "https://images.metahub.space/poster/medium/tt4254242/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.6",
+      "description": "Brakebills University is a secret institution specializing in magic. There, amidst an unorthodox education of spellcasting, a group of twenty-something friends soon discover that a magical fantasy world they read about as children is all too real— and poses grave danger to humanity."
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "poster": "https://images.metahub.space/poster/medium/tt39395275/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super."
+    },
+    {
+      "id": "tt8697870",
+      "type": "series",
+      "name": "The Nevers",
+      "poster": "https://images.metahub.space/poster/medium/tt8697870/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "description": "In the last years of Victoria's reign, London is beset by the \"Touched\": people — mostly women — who suddenly manifest abnormal abilities, some charming, some very disturbing. Among them are Amalia True, a mysterious, quick-fisted widow, and Penance Adair, a brilliant young inventor. They are the champions of this new underclass, making a home for the Touched, while fighting the forces of… well, pretty much all the forces — to make room for those whom history as we know it has no place."
+    },
+    {
+      "id": "tt9170108",
+      "type": "series",
+      "name": "Raised by Wolves",
+      "poster": "https://images.metahub.space/poster/medium/tt9170108/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.4",
+      "description": "After Earth is ravaged by a great religious war, an atheistic android architect sends two of his creations, Mother and Father, to start a peaceful, godless colony on the planet Kepler-22b. Their treacherous task is jeopardized by the arrival of the Mithraic, a deeply devout religious order of surviving humans."
+    },
+    {
+      "id": "tt21066182",
+      "type": "series",
+      "name": "Wonder Man",
+      "poster": "https://images.metahub.space/poster/medium/tt21066182/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "Simon and Trevor, two actors at opposite ends of their careers, chase life-changing roles."
+    },
+    {
+      "id": "tt5332206",
+      "type": "series",
+      "name": "Signal",
+      "poster": "https://images.metahub.space/poster/medium/tt5332206/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.4",
+      "description": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case."
+    },
+    {
+      "id": "tt1830617",
+      "type": "series",
+      "name": "Grimm",
+      "poster": "https://images.metahub.space/poster/medium/tt1830617/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.9",
+      "description": "After Portland homicide detective Nick Burkhardt discovers he's descended from an elite line of criminal profilers known as \"Grimms,\" he increasingly finds his responsibilities as a detective at odds with his new responsibilities as a Grimm."
+    },
+    {
+      "id": "tt1898069",
+      "type": "series",
+      "name": "American Gods",
+      "poster": "https://images.metahub.space/poster/medium/tt1898069/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "description": "An ex-con becomes the traveling partner of a conman who turns out to be one of the older gods trying to recruit troops to battle the upstart deities. Based on Neil Gaiman's fantasy novel."
+    },
+    {
+      "id": "tt32135296",
+      "type": "series",
+      "name": "A Ghost Story for Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt32135296/img",
+      "posterShape": "poster",
+      "releaseInfo": "1971",
+      "imdbRating": "7.8",
+      "description": "A strand of annual British short television adaptations of classic ghost stories, referencing the oral tradition of telling supernatural tales at Christmas. First broadcast on BBC One from 1971 to 1978, and revived in 2005 on BBC Four."
+    },
+    {
+      "id": "tt5580664",
+      "type": "series",
+      "name": "Voltron: Legendary Defender",
+      "poster": "https://images.metahub.space/poster/medium/tt5580664/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "description": "Five unlikely teenage heroes and their flying robot lions unite to form the megapowerful Voltron and defend the universe from evil."
+    },
+    {
+      "id": "tt18923754",
+      "type": "series",
+      "name": "Daredevil: Born Again",
+      "poster": "https://images.metahub.space/poster/medium/tt18923754/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "description": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course."
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://images.metahub.space/poster/medium/tt0877057/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.9",
+      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?"
+    },
+    {
+      "id": "tt1843230",
+      "type": "series",
+      "name": "Once Upon a Time",
+      "poster": "https://images.metahub.space/poster/medium/tt1843230/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.6",
+      "description": "A young woman with a troubled past is drawn to a small town in Maine where fairy tales are to be believed."
+    },
+    {
+      "id": "tt1199099",
+      "type": "series",
+      "name": "Merlin",
+      "poster": "https://images.metahub.space/poster/medium/tt1199099/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "description": "In a medieval kingdom where magic is punishable by death, young sorcerer Merlin, manservant to Prince Arthur and ward of the court physician, meets a dragon and finds he is a part of a great prophecy to bring about the golden age of Albion"
+    },
+    {
+      "id": "tt27557289",
+      "type": "series",
+      "name": "The Boroughs",
+      "poster": "https://images.metahub.space/poster/medium/tt27557289/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "In a seemingly perfect retirement community, a crew of unlikely heroes must stop an otherworldly threat from stealing the one thing they don't have: time."
+    },
+    {
+      "id": "tt1567432",
+      "type": "series",
+      "name": "Teen Wolf",
+      "poster": "https://images.metahub.space/poster/medium/tt1567432/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.7",
+      "description": "Scott McCall, a high school student living in the town of Beacon Hills has his life drastically changed when he's bitten by a werewolf, becoming one himself. He must henceforth learn to balance his problematic new identity with his day-to-day teenage life. The following characters are instrumental to his struggle: Stiles, his best friend; Allison, his love interest who comes from a family of werewolf hunters; and Derek, a mysterious werewolf with a dark past. Throughout the series, he strives to keep his loved ones safe while maintaining normal relationships with them."
+    },
+    {
+      "id": "tt1695360",
+      "type": "series",
+      "name": "The Legend of Korra",
+      "poster": "https://images.metahub.space/poster/medium/tt1695360/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.3",
+      "description": "Avatar Korra, a headstrong, rebellious, feisty young woman who continually challenges and breaks with tradition, is on her quest to become a fully realized Avatar. In this story, the Avatar struggles to find balance within herself."
+    },
+    {
+      "id": "tt27497393",
+      "type": "series",
+      "name": "Stuart Fails to Save the Universe",
+      "poster": "https://images.metahub.space/poster/medium/tt27497393/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "description": "After accidentally creating a new multiverse, comic book store owner Stuart Bloom must locate a quantum-interference device to restore reality."
+    },
+    {
+      "id": "tt0059968",
+      "type": "series",
+      "name": "Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt0059968/img",
+      "posterShape": "poster",
+      "releaseInfo": "1966",
+      "imdbRating": "7.5",
+      "description": "Wealthy entrepreneur Bruce Wayne and his ward Dick Grayson lead a double life: they are actually crime fighting duo Batman and Robin. A secret Batpole in the Wayne mansion leads to the Batcave, where Police Commissioner Gordon often calls with the latest emergency threatening Gotham City. Racing to the scene of the crime in the Batmobile, Batman and Robin must (with the help of their trusty Bat-utility-belt) thwart the efforts of a variety of master criminals, including The Riddler, The Joker, Catwoman, and The Penguin."
+    },
+    {
+      "id": "tt5626028",
+      "type": "series",
+      "name": "My Hero Academia",
+      "poster": "https://images.metahub.space/poster/medium/tt5626028/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "description": "Izuku has dreamt of being a hero all his life—a lofty goal for anyone, but especially challenging for a kid with no superpowers. That’s right, in a world where eighty percent of the population has some kind of super-powered \"quirk,\" Izuku was unlucky enough to be born completely normal. But that’s not enough to stop him from enrolling in one of the world’s most prestigious hero academies."
+    },
+    {
+      "id": "tt13146488",
+      "type": "series",
+      "name": "Peacemaker",
+      "poster": "https://images.metahub.space/poster/medium/tt13146488/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "description": "The continuing story of Peacemaker, a vainglorious superhero/supervillain who believes in peace at any cost — no matter how many people he has to kill. After a miraculous recovery from his duel with Bloodsport, Peacemaker soon discovers that his freedom comes at a price."
+    },
+    {
+      "id": "tt0096708",
+      "type": "series",
+      "name": "Tales from the Crypt",
+      "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.0",
+      "description": "\"Tales from the Crypt\" was a 1989 horror story anthology series based on the gruesome E.C. comic books of the 1950s presented by the legendary \"Crypt Keeper\", a sinister ghoul obsessed with gallows humor and horrific puns."
+    },
+    {
+      "id": "tt0118414",
+      "type": "series",
+      "name": "The Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt0118414/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "7.1",
+      "description": "Warrior Odysseus leaves his idyllic life in the kingdom of Ithaca to fight in the Trojan War. Following victory, he now must endure a lengthy, decade-long return journey, and with all his wits, overcome deadly monsters, powerful forces of nature, seductive enchantresses, and even journey into the bowels of the Underworld."
+    },
+    {
+      "id": "tt1305826",
+      "type": "series",
+      "name": "Adventure Time",
+      "poster": "https://images.metahub.space/poster/medium/tt1305826/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.7",
+      "description": "Young Finn and his shape-shifting dog buddy, Jake, go on a series of surreal adventures as they journey through the postapocalyptic Land of Ooo."
+    },
+    {
+      "id": "tt2632424",
+      "type": "series",
+      "name": "The Originals",
+      "poster": "https://images.metahub.space/poster/medium/tt2632424/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.2",
+      "description": "The Vampire Diaries spin-off that follows the Mikaelsons, a family of millennia-old, power-hungry vampires who want to reclaim the city they built, New Orleans, and dominate all those who have wronged them."
+    },
+    {
+      "id": "tt2583620",
+      "type": "series",
+      "name": "The Twilight Zone",
+      "poster": "https://images.metahub.space/poster/medium/tt2583620/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.1",
+      "description": "Tales of science fiction, fantasy and the occult, exploring humanity's hopes, despairs, prides and prejudices in metaphoric ways. Next stop ahead The Twilight Zone."
+    },
+    {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://images.metahub.space/poster/medium/tt0409591/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.4",
+      "description": "Naruto Uzumaki, a mischievous adolescent ninja, struggles as he searches for recognition and dreams of becoming the Hokage, the village's leader and strongest ninja."
+    },
+    {
+      "id": "tt15571732",
+      "type": "series",
+      "name": "Agatha All Along",
+      "poster": "https://images.metahub.space/poster/medium/tt15571732/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "description": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road."
+    },
+    {
+      "id": "tt0925266",
+      "type": "series",
+      "name": "Pushing Daisies",
+      "poster": "https://images.metahub.space/poster/medium/tt0925266/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.4",
+      "description": "A pie-maker, with the power to bring dead people back to life, solves murder mysteries with his alive-again childhood sweetheart, a cynical private investigator, and a lovesick waitress."
+    },
+    {
+      "id": "tt1355642",
+      "type": "series",
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "poster": "https://images.metahub.space/poster/medium/tt1355642/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "9.1",
+      "description": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable."
+    },
+    {
+      "id": "tt2177461",
+      "type": "series",
+      "name": "A Discovery of Witches",
+      "poster": "https://images.metahub.space/poster/medium/tt2177461/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.7",
+      "description": "Closet witch Diana Bishop and centuries-old vampire Matthew Clairmont are drawn into a deadly mystery and forbidden romance when a magical book shows up in an Oxford library."
+    },
+    {
+      "id": "tt4975856",
+      "type": "series",
+      "name": "Future Man",
+      "poster": "https://images.metahub.space/poster/medium/tt4975856/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "description": "Josh Futturman, a janitor by day/world-ranked gamer by night, is tasked with preventing the extinction of humanity after mysterious visitors from the future proclaim him the key to defeating the imminent super-race invasion."
+    },
+    {
+      "id": "tt0851851",
+      "type": "series",
+      "name": "Terminator: The Sarah Connor Chronicles",
+      "poster": "https://images.metahub.space/poster/medium/tt0851851/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.6",
+      "description": "The series picks up four years after the events of Terminator 2: Judgment Day with John and Sarah Connor trying to stay under-the-radar from the government, as they plot to destroy the computer network, Skynet, in hopes of preventing Armageddon."
+    }
+  ]
+}

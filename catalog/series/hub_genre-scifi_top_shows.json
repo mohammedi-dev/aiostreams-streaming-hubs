@@ -1,0 +1,604 @@
+{
+  "metas": [
+    {
+      "id": "tt0417299",
+      "type": "series",
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "9.3",
+      "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
+    },
+    {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "9.2",
+      "description": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond."
+    },
+    {
+      "id": "tt2560140",
+      "type": "series",
+      "name": "Shingeki no Kyojin",
+      "poster": "https://images.metahub.space/poster/medium/tt2560140/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "9.1",
+      "description": "After his hometown is destroyed, young Eren Jaeger vows to cleanse the earth of the giant humanoid Titans that have brought humanity to the brink of extinction."
+    },
+    {
+      "id": "tt1355642",
+      "type": "series",
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "poster": "https://images.metahub.space/poster/medium/tt1355642/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "9.1",
+      "description": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable."
+    },
+    {
+      "id": "tt13854248",
+      "type": "series",
+      "name": "The Legend of Hanuman",
+      "poster": "https://images.metahub.space/poster/medium/tt13854248/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "9.1",
+      "description": "When the power-hungry Ravan tore through the world to unleash evil, in his way stood a humble vaanar awoken to his divinity to become an immortal legend."
+    },
+    {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick and Morty",
+      "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures."
+    },
+    {
+      "id": "tt11126994",
+      "type": "series",
+      "name": "Arcane: League of Legends",
+      "poster": "https://images.metahub.space/poster/medium/tt11126994/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "9.0",
+      "description": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions."
+    },
+    {
+      "id": "tt0103359",
+      "type": "series",
+      "name": "Batman: The Animated Series",
+      "poster": "https://images.metahub.space/poster/medium/tt0103359/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "9.0",
+      "description": "Vowing to avenge the murder of his parents, Bruce Wayne devotes his life to wiping out crime in Gotham City as the masked vigilante \"Batman\"."
+    },
+    {
+      "id": "tt0052520",
+      "type": "series",
+      "name": "The Twilight Zone",
+      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+      "posterShape": "poster",
+      "releaseInfo": "1959",
+      "imdbRating": "9.0",
+      "description": "Ordinary people face uncanny and impossible events in standalone tales of science fiction, fantasy, horror and suspense."
+    },
+    {
+      "id": "tt1831164",
+      "type": "series",
+      "name": "Leyla and Mecnun",
+      "poster": "https://images.metahub.space/poster/medium/tt1831164/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "9.0",
+      "description": "Leyla ile Mecnun is a Turkish television comedy series. The show is set in Istanbul, Turkey and premiered in 2011 on TRT. The series is a surreal and absurd comedy that revolves around the fictional love story between Leyla and Mecnun."
+    },
+    {
+      "id": "tt2098220",
+      "type": "series",
+      "name": "Hunter x Hunter",
+      "poster": "https://images.metahub.space/poster/medium/tt2098220/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "9.0",
+      "description": "Gon, a young boy who lives on Whale Island, dreams of becoming a Hunter like his father, who left when Gon was still young."
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.9",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+    },
+    {
+      "id": "tt0213338",
+      "type": "series",
+      "name": "Cowboy Bebop",
+      "poster": "https://images.metahub.space/poster/medium/tt0213338/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "8.9",
+      "description": "In 2071, roughly fifty years after an accident with a hyperspace gateway made the Earth almost uninhabitable, humanity has colonized most of the rocky planets and moons of the Solar System. Amid a rising crime rate, the Inter Solar System Police (ISSP) set up a legalized contract system, in which registered bounty hunters, also referred to as \"Cowboys\", chase criminals and bring them in alive in return for a reward."
+    },
+    {
+      "id": "tt0303461",
+      "type": "series",
+      "name": "Firefly",
+      "poster": "https://images.metahub.space/poster/medium/tt0303461/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.9",
+      "description": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters."
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://images.metahub.space/poster/medium/tt0877057/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.9",
+      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?"
+    },
+    {
+      "id": "tt0318871",
+      "type": "series",
+      "name": "Kenpuu Denki Berserk",
+      "poster": "https://images.metahub.space/poster/medium/tt0318871/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.8",
+      "description": "Guts, a wandering mercenary, joins the Band of the Hawk after being defeated in a duel by Griffith, the group's leader and founder. Together, they dominate every battle, but something menacing lurks in the shadows."
+    },
+    {
+      "id": "tt0214341",
+      "type": "series",
+      "name": "Dragon Ball Z",
+      "poster": "https://images.metahub.space/poster/medium/tt0214341/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "8.8",
+      "description": "With the help of the powerful Dragonballs, a team of fighters led by the saiyan warrior Goku defend the planet earth from extraterrestrial enemies."
+    },
+    {
+      "id": "tt27446493",
+      "type": "series",
+      "name": "Banjjagineun Woteomellon",
+      "poster": "https://images.metahub.space/poster/medium/tt27446493/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.8",
+      "description": "\"Sparkling Watermelon\" will tell the story of a boy living a double life between a model student and a band member who gets to time slip and meets his 18-year-old father. The two will build friendships there."
+    },
+    {
+      "id": "tt1910272",
+      "type": "series",
+      "name": "Steins;Gate",
+      "poster": "https://images.metahub.space/poster/medium/tt1910272/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.8",
+      "description": "A group of friends have customized their microwave so that it can send text messages to the past. As they perform different experiments, an organization named SERN who has been doing their own research on time travel tracks them down and now the characters have to find a way to avoid being captured by them."
+    },
+    {
+      "id": "tt6741278",
+      "type": "series",
+      "name": "INVINCIBLE",
+      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
+    },
+    {
+      "id": "tt3718778",
+      "type": "series",
+      "name": "Over the Garden Wall",
+      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
+    },
+    {
+      "id": "tt16026746",
+      "type": "series",
+      "name": "X-Men '97",
+      "poster": "https://images.metahub.space/poster/medium/tt16026746/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.7",
+      "description": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future."
+    },
+    {
+      "id": "tt0407362",
+      "type": "series",
+      "name": "Battlestar Galactica",
+      "poster": "https://images.metahub.space/poster/medium/tt0407362/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "When an old enemy, the Cylons, resurface and obliterate the 12 colonies, the crew of the aged Galactica protect a small civilian fleet - the last of humanity - as they journey toward the fabled 13th colony, Earth."
+    },
+    {
+      "id": "tt0994314",
+      "type": "series",
+      "name": "Code Geass: Lelouch of the Rebellion",
+      "poster": "https://images.metahub.space/poster/medium/tt0994314/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.7",
+      "description": "Japan has been invaded and conquered by the Britannian Empire. Japan is now known as Area 11 and its citizens known as Elevens. The Britannian Empire takes away Japan's autonomous power and imposes its rule through the use of Knightmares. The Empire's rule has never faltered, but cracks have begun to show..."
+    },
+    {
+      "id": "tt0092455",
+      "type": "series",
+      "name": "Star Trek: The Next Generation",
+      "poster": "https://images.metahub.space/poster/medium/tt0092455/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "8.7",
+      "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds."
+    },
+    {
+      "id": "tt6025022",
+      "type": "series",
+      "name": "Justice League Unlimited",
+      "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "The galaxy's most powerful superheroes return to battle the allied villains and criminal plots that endanger the universe."
+    },
+    {
+      "id": "tt20859920",
+      "type": "series",
+      "name": "Alchemy of Souls",
+      "poster": "https://images.metahub.space/poster/medium/tt20859920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.7",
+      "description": "Elite assassin Naksu has her soul trapped in the physically frail body of servant Mu-deok, who becomes the secret master-teacher to noble troublemaker Jang Uk as he tries to change his fate."
+    },
+    {
+      "id": "tt0988818",
+      "type": "series",
+      "name": "Gintama",
+      "poster": "https://images.metahub.space/poster/medium/tt0988818/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.7",
+      "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions."
+    },
+    {
+      "id": "tt2085059",
+      "type": "series",
+      "name": "Black Mirror",
+      "poster": "https://images.metahub.space/poster/medium/tt2085059/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.7",
+      "description": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more."
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.7",
+      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
+    },
+    {
+      "id": "tt1305826",
+      "type": "series",
+      "name": "Adventure Time",
+      "poster": "https://images.metahub.space/poster/medium/tt1305826/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.7",
+      "description": "Young Finn and his shape-shifting dog buddy, Jake, go on a series of surreal adventures as they journey through the postapocalyptic Land of Ooo."
+    },
+    {
+      "id": "tt36988358",
+      "type": "series",
+      "name": "Takopi's Original Sin",
+      "poster": "https://images.metahub.space/poster/medium/tt36988358/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.7",
+      "description": "A Happy alien, Takopi, lands on Earth with one mission: to spread happiness! When he meets Shizuka, a lonely fourth grader, he vows to bring back her smile using his magical Happy Gadgets. But as he uncovers the pain in her life, Takopi learns that true happiness may require more than gadgets."
+    },
+    {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto: Shippûden",
+      "poster": "https://images.metahub.space/poster/medium/tt0988824/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.7",
+      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
+    },
+    {
+      "id": "tt6385540",
+      "type": "series",
+      "name": "Hilda",
+      "poster": "https://images.metahub.space/poster/medium/tt6385540/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.6",
+      "description": "Fearless, free-spirited Hilda finds new friends, adventure and magical creatures when she leaves her enchanted forest home and journeys to the city."
+    },
+    {
+      "id": "tt2359704",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers."
+    },
+    {
+      "id": "tt0094517",
+      "type": "series",
+      "name": "Mystery Science Theater 3000",
+      "poster": "https://images.metahub.space/poster/medium/tt0094517/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.6",
+      "description": "A stranded spaceship pilot captured by mad scientists survives a blitz of cheesy B movies by riffing on them with his funny robot pals."
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
+    },
+    {
+      "id": "tt0106179",
+      "type": "series",
+      "name": "The X-Files",
+      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.6",
+      "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases."
+    },
+    {
+      "id": "tt10332508",
+      "type": "series",
+      "name": "Primal",
+      "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "description": "A caveman and a dinosaur bond over unfortunate tragedies and become each other's only hope of survival in a treacherous world."
+    },
+    {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "poster": "https://images.metahub.space/poster/medium/tt11280740/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs."
+    },
+    {
+      "id": "tt8050756",
+      "type": "series",
+      "name": "The Owl House",
+      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
+    },
+    {
+      "id": "tt1641384",
+      "type": "series",
+      "name": "Young Justice",
+      "poster": "https://images.metahub.space/poster/medium/tt1641384/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
+      "description": "Teenage superheroes strive to prove themselves as members of the Justice League."
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl."
+    },
+    {
+      "id": "tt8111088",
+      "type": "series",
+      "name": "The Mandalorian",
+      "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter."
+    },
+    {
+      "id": "tt1710308",
+      "type": "series",
+      "name": "Regular Show",
+      "poster": "https://images.metahub.space/poster/medium/tt1710308/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
+      "description": "The surreal misadventures of two best friends - a blue jay and a raccoon - as they seek to liven up their mundane jobs as groundskeepers at the local park."
+    },
+    {
+      "id": "tt4508902",
+      "type": "series",
+      "name": "One Punch Man: Wanpanman",
+      "poster": "https://images.metahub.space/poster/medium/tt4508902/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.6",
+      "description": "Saitama, a superhero who can defeat any foe with a single punch, battles boredom as he searches for a worthy opponent in a world plagued by monsters."
+    },
+    {
+      "id": "tt0426719",
+      "type": "series",
+      "name": "Hunter × Hunter",
+      "poster": "https://images.metahub.space/poster/medium/tt0426719/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.6",
+      "description": "Hunter × Hunter is a 1999 television series and is part of the Hunter × Hunter media franchise. The story focuses on a young boy named Gon Freecss, who one day discovers that the father he had always been told was dead is in fact alive and well. He learns that his father, Ging, is a famous &#34;Hunter&#34;: an individual who has proven themself an elite member of humanity. Despite the fact that Ging left his son with his relatives in order to pursue his own dreams, Gon becomes determined to follow in his father&#39;s footsteps, pass the rigorous &#34;Hunter Examination&#34;, and eventually find his father to become a Hunter in his own right.\n\nHunter × Hunter was produced by Nippon Animation and directed by Kazuhiro Furuhashi. A total of 62 episodes were broadcast on Fuji Television from October 16, 1999 to March 31, 2001. The series has additionally aired on the satellite television station Animax. Marvelous Entertainment has released all episodes of the series in Japan on DVD in 13 separate volumes between September 20, 2000 and September 19, 2001.\n\nViz Media licensed the Hunter × Hunter anime for distribution in the Region 1 market, where it was released across four DVD boxed-sets. The first set was released on December 9, 2008 and the final was released on December 1, 2009. Starting with the second volume, Viz partnered with Warner Home Video in distributing the DVDs. Hunter × Hunter began airing in the United States on the Funimation Channel in the spring of 2009."
+    },
+    {
+      "id": "tt21056886",
+      "type": "series",
+      "name": "Scavengers Reign",
+      "poster": "https://images.metahub.space/poster/medium/tt21056886/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued."
+    },
+    {
+      "id": "tt27497448",
+      "type": "series",
+      "name": "A Knight of the Seven Kingdoms",
+      "poster": "https://images.metahub.space/poster/medium/tt27497448/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
+      "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
+    },
+    {
+      "id": "tt0417373",
+      "type": "series",
+      "name": "The Venture Bros.",
+      "poster": "https://images.metahub.space/poster/medium/tt0417373/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.6",
+      "description": "Hank and Dean Venture, with their father Doctor Venture and faithful bodyguard Brock Samson, go on wild adventures facing megalomaniacs, zombies, and suspicious ninjas, all for the glory of adventure. Or something like that."
+    },
+    {
+      "id": "tt15248880",
+      "type": "series",
+      "name": "Adventure Time: Fionna and Cake",
+      "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "Fionna and Cake – with the help of the former Ice King, Simon Petrikov - embark on a multiverse-hopping adventure and journey of self-discovery. All the while a powerful new antagonist determined to track them down and erase them from existence, lurks in the shadows."
+    },
+    {
+      "id": "tt11165358",
+      "type": "series",
+      "name": "Adventure Time: Distant Lands",
+      "poster": "https://images.metahub.space/poster/medium/tt11165358/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "description": "Four hour-long specials that explore the unseen corners of the world of Adventure Time with both familiar and exciting brand-new characters."
+    },
+    {
+      "id": "tt5320412",
+      "type": "series",
+      "name": "Scarlet Heart: Ryeo",
+      "poster": "https://images.metahub.space/poster/medium/tt5320412/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "description": "A story of a 25-year-old Go Hajin who is transported back in time to the Goryeo Dynasty. She then wakes up in the body of Lady Hae Soo and finds herself amongst the ruling princes of the Wang Family."
+    },
+    {
+      "id": "tt3322312",
+      "type": "series",
+      "name": "Marvel's Daredevil",
+      "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.6",
+      "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil."
+    },
+    {
+      "id": "tt1230180",
+      "type": "series",
+      "name": "The Angry Video Game Nerd",
+      "poster": "https://images.metahub.space/poster/medium/tt1230180/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.5",
+      "description": "The Angry Video Game Nerd is an adult web television series of comedic retrogaming video reviews created by and starring James Rolfe. The show's format revolves around his commentary and review of older, but unsuccessful video games which are deemed to be of particularly low-quality, unfair difficulty or poor design.\n\nThe series began as a feature on YouTube and later became a program on ScrewAttack Entertainment before moving to GameTrailers exclusively. The show was renamed The Angry Video Game Nerd to prevent any trademark issues with Nintendo and due to the fact he started reviewing games from non-Nintendo consoles such as those made by Atari and Sega.\n\nRolfe's character, \"The Nerd\" is a short-tempered and foul-mouthed video game fanatic. He derives comic appeal from excessive and inventive use of anger, profanity, and habitual consumption of alcohol while reviewing video games."
+    },
+    {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "The Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "A group of vigilantes known informally as “The Boys” set out to take down corrupt superheroes with no more than blue-collar grit and a willingness to fight dirty."
+    },
+    {
+      "id": "tt5897304",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
+    },
+    {
+      "id": "tt12074628",
+      "type": "series",
+      "name": "Smiling Friends",
+      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "Smiling Friends Inc. is a small company whose main purpose is to bring happiness and make people smile. The series follows the day-to-day lives and misadventures of its representatives, the lazy, cynical Charlie, and the cheerful, optimistic Pim, as they try to cheer up and comfort the troubled people who call their company's hotline. They receive seemingly simple requests but the jobs turn out to be more complicated than they seem, making it difficult to bring happiness to the world."
+    },
+    {
+      "id": "tt13634792",
+      "type": "series",
+      "name": "Mouse",
+      "poster": "https://images.metahub.space/poster/medium/tt13634792/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.5",
+      "description": "A psychopath's ruthless serial murders have left the entire nation gripped by fear and chaos. An honest, justice-seeking rookie police officer and a veteran detective with a tragic past, face off against the killer. After their encounter with the psychopath, their lives change completely."
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
+    }
+  ]
+}

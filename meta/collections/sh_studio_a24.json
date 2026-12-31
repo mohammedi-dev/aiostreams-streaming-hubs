@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "sh_studio_a24",
+    "type": "collections",
+    "name": "A24",
+    "description": "Acclaimed films and series from A24.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-a24.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-a24.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-a24-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-a24-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-a24_popular",
+          "name": "A24 — Popular Movies"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-a24_latest",
+          "name": "A24 — Latest Releases"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_studio-a24_series",
+          "name": "A24 — Series"
+        }
+      ]
+    }
+  }
+}

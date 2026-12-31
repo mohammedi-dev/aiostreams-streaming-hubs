@@ -1,0 +1,194 @@
+{
+  "metas": [
+    {
+      "id": "tt33998607",
+      "type": "movie",
+      "name": "Wan Pîsu Fanretâ",
+      "poster": "https://images.metahub.space/poster/medium/tt33998607/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "9.2",
+      "description": "Inspired by Nami, a young girl embarks on an adventure."
+    },
+    {
+      "id": "tt0252487",
+      "type": "movie",
+      "name": "Hababam Sinifi",
+      "poster": "https://images.metahub.space/poster/medium/tt0252487/img",
+      "posterShape": "poster",
+      "releaseInfo": "1975",
+      "imdbRating": "9.1",
+      "description": "Lazy, uneducated students share a very close bond. They live together in the dormitory, where they plan their latest pranks. When a new headmaster arrives, the students naturally try to overthrow him. A comic war of nitwits follows."
+    },
+    {
+      "id": "tt2592910",
+      "type": "movie",
+      "name": "Cem Yılmaz: CM101MMXI Fundamentals",
+      "poster": "https://images.metahub.space/poster/medium/tt2592910/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "description": "The funny little details of everyday life,  simple things that make us laugh.  An unforgettable performance from Cem Yilmaz.  Yilmaz captures the audience with his hilarious stories about relationships, humankind's struggle with the technology and professional life. Yilmaz proves us that a food delivery or even a funeral might be amusing when considered correctly."
+    },
+    {
+      "id": "tt0110912",
+      "type": "movie",
+      "name": "Pulp Fiction",
+      "poster": "https://images.metahub.space/poster/medium/tt0110912/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
+      "description": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper. Their adventures unfurl in three stories that ingeniously trip back and forth in time."
+    },
+    {
+      "id": "tt0109830",
+      "type": "movie",
+      "name": "Forrest Gump",
+      "poster": "https://images.metahub.space/poster/medium/tt0109830/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
+      "description": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him."
+    },
+    {
+      "id": "tt0093603",
+      "type": "movie",
+      "name": "Nayakan",
+      "poster": "https://images.metahub.space/poster/medium/tt0093603/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "8.7",
+      "description": "Velu Naicker, who witnesses the brutal murder of his father, kills a corrupt policeman and escapes to Mumbai, only to become a gangster."
+    },
+    {
+      "id": "tt0367495",
+      "type": "movie",
+      "name": "Anbe Sivam",
+      "poster": "https://images.metahub.space/poster/medium/tt0367495/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.6",
+      "description": "Anbarasu, an arrogant advertisement director, and Nallasivam, a physically deformed social activist, meet while waiting for a flight in Bhubaneswar. Both men are desperate to reach Chennai: the former has to attend his upcoming wedding, and the latter has to deliver a ₹32 lakh compensation to a group of union workers. Heavy rainfall causes total flight cancellations and floods the city, leaving Anbarasu with no choice but to share a hotel room with Sivam for the night, and soon, the pair find themselves embarking on a journey to Chennai together."
+    },
+    {
+      "id": "tt7466810",
+      "type": "movie",
+      "name": "777 Charlie",
+      "poster": "https://images.metahub.space/poster/medium/tt7466810/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "description": "Dharma is stuck in a rut with his negative and lonely lifestyle and spends each day in the comfort of his loneliness. A pup named Charlie who is naughty and energetic which is a complete contrast with the Dharma’s character enters his life and gives him a new perspective towards it."
+    },
+    {
+      "id": "tt45368240",
+      "type": "movie",
+      "name": "You Can See Everything",
+      "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
+      "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss."
+    },
+    {
+      "id": "tt0118799",
+      "type": "movie",
+      "name": "Life Is Beautiful",
+      "poster": "https://images.metahub.space/poster/medium/tt0118799/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.6",
+      "description": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale. His creative and happy life would come to an abrupt halt when his entire family is deported to a concentration camp during World War II. While locked up he tries to convince his son that the whole thing is just a game."
+    },
+    {
+      "id": "tt14544192",
+      "type": "movie",
+      "name": "Bo Burnham: Inside",
+      "poster": "https://images.metahub.space/poster/medium/tt14544192/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.6",
+      "description": "Stuck in COVID-19 lockdown, US comedian and musician Bo Burnham attempts to stay sane and happy by writing, shooting and performing a one-man comedy special."
+    },
+    {
+      "id": "tt0021749",
+      "type": "movie",
+      "name": "City Lights",
+      "poster": "https://images.metahub.space/poster/medium/tt0021749/img",
+      "posterShape": "poster",
+      "releaseInfo": "1931",
+      "imdbRating": "8.5",
+      "description": "A tramp falls in love with a beautiful blind flower girl. His on-and-off friendship with a wealthy man allows him to be the girl's benefactor and suitor."
+    },
+    {
+      "id": "tt6751668",
+      "type": "movie",
+      "name": "Parasite",
+      "poster": "https://images.metahub.space/poster/medium/tt6751668/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident."
+    },
+    {
+      "id": "tt0027977",
+      "type": "movie",
+      "name": "Modern Times",
+      "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
+      "posterShape": "poster",
+      "releaseInfo": "1936",
+      "imdbRating": "8.5",
+      "description": "A bumbling tramp desires to build a home with a young woman, yet is thwarted time and time again by his lack of experience and habit of being in the wrong place at the wrong time..."
+    },
+    {
+      "id": "tt1853728",
+      "type": "movie",
+      "name": "Django Unchained",
+      "poster": "https://images.metahub.space/poster/medium/tt1853728/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.5",
+      "description": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner."
+    },
+    {
+      "id": "tt1675434",
+      "type": "movie",
+      "name": "Intouchables",
+      "poster": "https://images.metahub.space/poster/medium/tt1675434/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.5",
+      "description": "After he becomes a quadriplegic from a paragliding accident, an aristocrat hires a young man from the projects to be his caregiver."
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Back to the Future",
+      "poster": "https://images.metahub.space/poster/medium/tt0088763/img",
+      "posterShape": "poster",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "description": "The teenager Marty McFly  accidentally travels with the time machine of his friend, the quirky scientist Dr.Emmett Brown, back in the year 1955. There he accidently prevents, that his future parents fall in love with each other, which puts him at the risk of preventing his own birth. To make matters worse, his mother begins to fall in love with him. He only has one week left to get things right again…"
+    },
+    {
+      "id": "tt0032553",
+      "type": "movie",
+      "name": "The Great Dictator",
+      "poster": "https://images.metahub.space/poster/medium/tt0032553/img",
+      "posterShape": "poster",
+      "releaseInfo": "1940",
+      "imdbRating": "8.4",
+      "description": "Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime."
+    },
+    {
+      "id": "tt2380307",
+      "type": "movie",
+      "name": "Coco",
+      "poster": "https://images.metahub.space/poster/medium/tt2380307/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.4",
+      "description": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history."
+    }
+  ]
+}

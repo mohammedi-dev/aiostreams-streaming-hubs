@@ -1,0 +1,402 @@
+{
+  "metas": [
+    {
+      "id": "tt18224594",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Takes place fifty years after the events of \"Blade Runner 2049.\""
+    },
+    {
+      "id": "tt31710249",
+      "type": "series",
+      "name": "Stick",
+      "poster": "https://images.metahub.space/poster/medium/tt31710249/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself."
+    },
+    {
+      "id": "tt6151526",
+      "type": "series",
+      "name": "The Rainmaker",
+      "poster": "https://images.metahub.space/poster/medium/tt6151526/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son."
+    },
+    {
+      "id": "tt11540908",
+      "type": "series",
+      "name": "Carrie",
+      "poster": "https://images.metahub.space/poster/medium/tt11540908/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence."
+    },
+    {
+      "id": "tt33546863",
+      "type": "series",
+      "name": "Off Campus",
+      "poster": "https://images.metahub.space/poster/medium/tt33546863/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "A college-set romantic drama chronicling the unexpected love story between a music student and the university's star hockey player, exploring themes of love and the complexities of adulthood through deep friendships and enduring bonds."
+    },
+    {
+      "id": "tt29666911",
+      "type": "series",
+      "name": "Seeking Persephone",
+      "poster": "https://images.metahub.space/poster/medium/tt29666911/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "To save her family, Persephone marries a cold, distant duke - never expecting to awaken a love that could change them both forever."
+    },
+    {
+      "id": "tt35618070",
+      "type": "series",
+      "name": "Sterling Point",
+      "poster": "https://images.metahub.space/poster/medium/tt35618070/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "After discovering she's inherited a remote island in Canada from the estranged grandfather she was never allowed to meet, 17-year-old Annie Jacobson decides to investigate, pulling her into a world of buried secrets, unexpected sisterhood, and the complicated family history she was never meant to find."
+    },
+    {
+      "id": "tt33539520",
+      "type": "series",
+      "name": "Neagley",
+      "poster": "https://images.metahub.space/poster/medium/tt33539520/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "Neagley, drawing from her experience with Jack Reacher and the 110 Special Investigators, embarks on a perilous mission to expose a sinister threat, risking her life to unravel the mystery."
+    },
+    {
+      "id": "tt41939482",
+      "type": "series",
+      "name": "Sacred Jewel",
+      "poster": "https://images.metahub.space/poster/medium/tt41939482/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel."
+    },
+    {
+      "id": "tt32252887",
+      "type": "series",
+      "name": "Bait",
+      "poster": "https://images.metahub.space/poster/medium/tt32252887/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Shah Latif is a struggling actor on the cusp of landing the role of a lifetime, only to find himself thrust into a full blown existential crisis and trippy conspiracy thriller all at the same time."
+    },
+    {
+      "id": "tt33305711",
+      "type": "series",
+      "name": "Amandaland",
+      "poster": "https://images.metahub.space/poster/medium/tt33305711/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "Post her divorce, Amanda has had to downsize and up sticks to South Harlesden, or as the Estate Agent calls it SoHa (definitely not the area around Wormwood Scrubs prison). With both Manus and Georgie now at secondary school, Amanda has to try and get her head around raising teenagers, dealing with modern motherhood horrors like teenage drinking, fake Instagram accounts and eco anxiety. Spin off from Motherland."
+    },
+    {
+      "id": "tt26459667",
+      "type": "series",
+      "name": "The Audacity",
+      "poster": "https://images.metahub.space/poster/medium/tt26459667/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
+    },
+    {
+      "id": "tt30460310",
+      "type": "series",
+      "name": "Spider-Noir",
+      "poster": "https://images.metahub.space/poster/medium/tt30460310/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "Ben Reilly, a seasoned, down-on-his-luck private investigator in 1930s New York, is forced to grapple with his past life, following a deeply personal tragedy, as the city's one and only superhero."
+    },
+    {
+      "id": "tt18332852",
+      "type": "series",
+      "name": "Outlander: Blood of My Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt18332852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "description": "From the battlefields of World War I to the rugged Highlands of 18th century Scotland, two fated couples must defy the forces that seek to tear them apart, unfolding in surprising and unforeseen ways in this romantic saga that unfolds across time."
+    },
+    {
+      "id": "tt48343927",
+      "type": "series",
+      "name": "The Boy Who Stole Billions",
+      "poster": "https://images.metahub.space/poster/medium/tt48343927/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison."
+    },
+    {
+      "id": "tt39943756",
+      "type": "series",
+      "name": "Campus Drivers",
+      "poster": "https://images.metahub.space/poster/medium/tt39943756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "Lois arrives in Belrose with Max, the love of her life. Lane, the creator of Campus Drivers, the hottest app on campus, is known for never getting attached. Their paths were never meant to cross. But some encounters change everything, reopening old wounds. And when love appears unexpectedly, nothing is certain anymore."
+    },
+    {
+      "id": "tt3914054",
+      "type": "series",
+      "name": "We Were Liars",
+      "poster": "https://images.metahub.space/poster/medium/tt3914054/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "A 17 year-old girl from a wealthy family, Cady Sinclair, spends her summers on a private island. After suffering a terrible accident, she struggles to remember events from her increasingly frightening past."
+    },
+    {
+      "id": "tt30494226",
+      "type": "series",
+      "name": "Ride or Die",
+      "poster": "https://images.metahub.space/poster/medium/tt30494226/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "Best friends Debbie and Judith are forced on the run when Debbie discovers Judith isn't a forensic accountant, she's an international assassin! With a mysterious figure chasing them, and Debbie's husband involved in something deeply corrupt, it's a race against time and a road trip across Europe to untangle the truth and stay alive."
+    },
+    {
+      "id": "tt31322085",
+      "type": "series",
+      "name": "Sherlock & Daughter",
+      "poster": "https://images.metahub.space/poster/medium/tt31322085/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "description": "Sherlock Holmes faces a sinister case risking friends' lives. American Amelia joins, seeking her father after her mother's murder. Despite differences, they solve a conspiracy and her mother's case."
+    },
+    {
+      "id": "tt34720736",
+      "type": "series",
+      "name": "Happiness",
+      "poster": "https://images.metahub.space/poster/medium/tt34720736/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "description": "Charlie Summers, ex-Kiwi Broadway director, is forced by circumstance to return to his home town of Tauranga, where his mum makes him join her amateur theatre society."
+    },
+    {
+      "id": "tt49692512",
+      "type": "series",
+      "name": "Final Table",
+      "poster": "https://images.metahub.space/poster/medium/tt49692512/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "The Table: K-Chef 2026 brings together Korea's top chefs to compete for the title of the country's best chef. Mysterious world-renowned chef Chris K., also known as Kang Han, Song-yi, who is fighting to save her restaurant, perfectionist star chef Woo-jin, and chefs with stories of their own face off in a fierce culinary battle. More than a competition, they find comfort in food and one another."
+    },
+    {
+      "id": "tt8599532",
+      "type": "series",
+      "name": "Young Sherlock",
+      "poster": "https://images.metahub.space/poster/medium/tt8599532/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "Sherlock Holmes is a disgraced young man, raw and unfiltered, when he finds himself wrapped up in a murder case that threatens his liberty. His first ever case unravels a globe-trotting conspiracy that changes his life forever."
+    },
+    {
+      "id": "tt14786934",
+      "type": "series",
+      "name": "Scarpetta",
+      "poster": "https://images.metahub.space/poster/medium/tt14786934/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "A brilliant forensic pathologist uses forensic technology to solve crimes."
+    },
+    {
+      "id": "tt22074164",
+      "type": "series",
+      "name": "Jury Duty Presents",
+      "poster": "https://images.metahub.space/poster/medium/tt22074164/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "description": "Anthony, a real temp, is hired at Rockin' Grandma's Hot Sauce (a fake company) for its annual retreat - the final one for the company's CEO Doug before retirement. Doug's son Dougie Jr. struggles to prove his leadership abilities while a polished private-equity team courts the company for acquisition."
+    },
+    {
+      "id": "tt15715850",
+      "type": "series",
+      "name": "The Greatest",
+      "poster": "https://images.metahub.space/poster/medium/tt15715850/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "Chronicles Ali's life, career highs/lows, triumphs/struggles in/out of ring. Explores his personal relationships as father, husband, brother, son, behind public persona. Depicts defining moments that shaped boxing legend's iconic status."
+    },
+    {
+      "id": "tt32810392",
+      "type": "series",
+      "name": "One Night in Idaho",
+      "poster": "https://images.metahub.space/poster/medium/tt32810392/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "description": "Told in captivating, tense, and emotionally wrenching detail by only those involved in and affected by the crime, this series intimately explores this American tragedy and its continued impact and fallout."
+    },
+    {
+      "id": "tt45246384",
+      "type": "series",
+      "name": "Love in Disguise",
+      "poster": "https://images.metahub.space/poster/medium/tt45246384/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "Taekang Group's successor, Yoon Yi-jun, is the prime suspect of a shocking murder. To uncover the truth, Kang Jae-hee goes undercover as a male secretary to keep an eye on Yi-jun. The closer they get to what really happened, the closer Yi-jun and Jae-hee become. Will Jae-hee, who is hiding her identity, and Yi-jun, who is hiding a secret, be able to let their true feelings be known to one another?"
+    },
+    {
+      "id": "tt23734948",
+      "type": "series",
+      "name": "The Pendragon Cycle: Rise of the Merlin",
+      "poster": "https://images.metahub.space/poster/medium/tt23734948/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "Showcases a retelling of the Arthurian legend set in a Roman-occupied Britain where barbarian invaders threaten to lay claim to the island."
+    },
+    {
+      "id": "tt36517689",
+      "type": "series",
+      "name": "THE GHOST IN THE SHELL",
+      "poster": "https://images.metahub.space/poster/medium/tt36517689/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "In the year 2029, Niihama City has become a technologically advanced metropolis. Due to great improvements in cybernetics, its citizens are able to replace their limbs with robotic parts."
+    },
+    {
+      "id": "tt26576161",
+      "type": "series",
+      "name": "The Terminal List: Dark Wolf",
+      "poster": "https://images.metahub.space/poster/medium/tt26576161/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "Before The Terminal List, Navy SEAL Ben Edwards finds himself entangled in the black operations side of the CIA. The deeper Ben goes into the 'gray', the harder it will become to not give himself over to his darker impulses. Every man has two wolves inside him – light and dark – fighting for control. Which wolf will Ben Edwards feed?"
+    },
+    {
+      "id": "tt41743360",
+      "type": "series",
+      "name": "Nine to Six",
+      "poster": "https://images.metahub.space/poster/medium/tt41743360/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?"
+    },
+    {
+      "id": "tt32267726",
+      "type": "series",
+      "name": "The Girlfriend",
+      "poster": "https://images.metahub.space/poster/medium/tt32267726/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "Laura has it all: a glittering career, a loving husband, and her precious son, Daniel. But her perfect life unravels when Daniel brings home Cherry, a girlfriend who changes everything. After a tense introduction, Laura becomes convinced Cherry is hiding something. Is she a manipulative social climber, or is Laura just paranoid? The truth is a matter of perspective."
+    },
+    {
+      "id": "tt23856916",
+      "type": "series",
+      "name": "Outrageous",
+      "poster": "https://images.metahub.space/poster/medium/tt23856916/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "description": "Based on the story of the Mitford sisters, six sisters who refused to play by the rules and whose often-scandalous lives made headlines around the world. Set in the 1930s, it is a tale of betrayal, scandal, heartache and even imprisonment."
+    },
+    {
+      "id": "tt45934344",
+      "type": "series",
+      "name": "Archive X: Unexplained Phenomena",
+      "poster": "https://images.metahub.space/poster/medium/tt45934344/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Hosted by Professor Jeffrey J. Kripal, one of the leading scholars of extraordinary human experiences, this docuseries builds upon Rice University's Center for the Impossible, one of the world's largest collections of paranormal research, by inviting everyday individuals, many of whom have never spoken publicly before, to reveal their new and personal encounters with unexplained phenomena."
+    },
+    {
+      "id": "tt39163341",
+      "type": "series",
+      "name": "Murder 101",
+      "poster": "https://images.metahub.space/poster/medium/tt39163341/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "Part teen drama, part masterclass, and part edge-of-your-seat crime investigation, follow a high school sociology class in rural Tennessee who help revive a decades-old case into a present-day hunt for a killer."
+    },
+    {
+      "id": "tt30412869",
+      "type": "series",
+      "name": "56 Days",
+      "poster": "https://images.metahub.space/poster/medium/tt30412869/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "When an unidentified body is found in a luxury apartment linked to Oliver Kennedy and his girlfriend Ciara Wyse, Detectives Lee Reardon and Karl Connolly reconstruct the couple's deadly romance across the past 56 days."
+    },
+    {
+      "id": "tt41054228",
+      "type": "series",
+      "name": "Devils' Crest",
+      "poster": "https://images.metahub.space/poster/medium/tt41054228/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "description": "Yuma Ashihara was set to enjoy a test session of Actual Magic (AM)—the world's first fulldive VRMMO-RPG—together with his classmates Sawa Ashihara, Kenji Kondo, and Minagi Sano. The plan was simple: defeat the boss as a party of four, log out, and finish the test play safely — or at least, that's how it was supposed to go."
+    },
+    {
+      "id": "tt32125269",
+      "type": "series",
+      "name": "Beyond the Gates",
+      "poster": "https://images.metahub.space/poster/medium/tt32125269/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "description": "A powerful and prestigious family reigns over a posh gated community with juicy secrets and scandals waiting to be uncovered."
+    },
+    {
+      "id": "tt36260876",
+      "type": "series",
+      "name": "Twelve Dates 'Til Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt36260876/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.4",
+      "description": "Follows Kate, a textile pattern designer living in Blexford, England, who lives next door to her father Mac. Kate spends much of her time caring for Mac, who is recovering from a motorcycle accident and rarely leaves his recliner."
+    },
+    {
+      "id": "tt40550741",
+      "type": "series",
+      "name": "IRL Inn",
+      "poster": "https://images.metahub.space/poster/medium/tt40550741/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "description": "This holiday season, we're bringing cohorts of Twitch Streamers under one roof to live and go live together. Welcome to IRL Inn: a festive and cozy live stream exploration of how Twitch Streamers can come together to create holiday magic."
+    }
+  ]
+}

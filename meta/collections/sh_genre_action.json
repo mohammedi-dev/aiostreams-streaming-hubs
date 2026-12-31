@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "sh_genre_action",
+    "type": "collections",
+    "name": "Action",
+    "description": "High-octane Action movies and series.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-action.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-action.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-action-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-action_trending_movies",
+          "name": "Trending Action — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-action_trending_shows",
+          "name": "Trending Action — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-action_popular_movies",
+          "name": "Popular Action — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-action_popular_shows",
+          "name": "Popular Action — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-action_top_movies",
+          "name": "Top Rated Action — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-action_top_shows",
+          "name": "Top Rated Action — Series"
+        }
+      ]
+    }
+  }
+}

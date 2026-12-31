@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "sh_genre_fantasy",
+    "type": "collections",
+    "name": "Fantasy",
+    "description": "Epic Fantasy worlds in film and television.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-fantasy.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-fantasy.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-fantasy-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-fantasy_trending_movies",
+          "name": "Trending Fantasy — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-fantasy_trending_shows",
+          "name": "Trending Fantasy — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-fantasy_popular_movies",
+          "name": "Popular Fantasy — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-fantasy_popular_shows",
+          "name": "Popular Fantasy — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-fantasy_top_movies",
+          "name": "Top Rated Fantasy — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-fantasy_top_shows",
+          "name": "Top Rated Fantasy — Series"
+        }
+      ]
+    }
+  }
+}

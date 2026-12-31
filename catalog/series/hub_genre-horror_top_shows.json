@@ -1,0 +1,604 @@
+{
+  "metas": [
+    {
+      "id": "tt2560140",
+      "type": "series",
+      "name": "Shingeki no Kyojin",
+      "poster": "https://images.metahub.space/poster/medium/tt2560140/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "9.1",
+      "description": "After his hometown is destroyed, young Eren Jaeger vows to cleanse the earth of the giant humanoid Titans that have brought humanity to the brink of extinction."
+    },
+    {
+      "id": "tt0052520",
+      "type": "series",
+      "name": "The Twilight Zone",
+      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+      "posterShape": "poster",
+      "releaseInfo": "1959",
+      "imdbRating": "9.0",
+      "description": "Ordinary people face uncanny and impossible events in standalone tales of science fiction, fantasy, horror and suspense."
+    },
+    {
+      "id": "tt0318871",
+      "type": "series",
+      "name": "Kenpuu Denki Berserk",
+      "poster": "https://images.metahub.space/poster/medium/tt0318871/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.8",
+      "description": "Guts, a wandering mercenary, joins the Band of the Hawk after being defeated in a duel by Griffith, the group's leader and founder. Together, they dominate every battle, but something menacing lurks in the shadows."
+    },
+    {
+      "id": "tt3718778",
+      "type": "series",
+      "name": "Over the Garden Wall",
+      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
+    },
+    {
+      "id": "tt10554898",
+      "type": "series",
+      "name": "The Untamed",
+      "poster": "https://images.metahub.space/poster/medium/tt10554898/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.7",
+      "description": "In a magical world of inter-clan rivalry, two soulmates face treacherous schemes and uncover a dark mystery linked to a tragic event in the past."
+    },
+    {
+      "id": "tt6385540",
+      "type": "series",
+      "name": "Hilda",
+      "poster": "https://images.metahub.space/poster/medium/tt6385540/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.6",
+      "description": "Fearless, free-spirited Hilda finds new friends, adventure and magical creatures when she leaves her enchanted forest home and journeys to the city."
+    },
+    {
+      "id": "tt2359704",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers."
+    },
+    {
+      "id": "tt10332508",
+      "type": "series",
+      "name": "Primal",
+      "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "description": "A caveman and a dinosaur bond over unfortunate tragedies and become each other's only hope of survival in a treacherous world."
+    },
+    {
+      "id": "tt8050756",
+      "type": "series",
+      "name": "The Owl House",
+      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl."
+    },
+    {
+      "id": "tt5897304",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
+    },
+    {
+      "id": "tt7908628",
+      "type": "series",
+      "name": "What We Do in the Shadows",
+      "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "A look into the nightly lives of four vampires who have lived together on Staten Island for over a century."
+    },
+    {
+      "id": "tt4093826",
+      "type": "series",
+      "name": "Twin Peaks",
+      "poster": "https://images.metahub.space/poster/medium/tt4093826/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.5",
+      "description": "Picks up 25 years after the inhabitants of a quaint northwestern town are stunned when their homecoming queen is murdered."
+    },
+    {
+      "id": "tt0397150",
+      "type": "series",
+      "name": "Garth Marenghi's Darkplace",
+      "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.5",
+      "description": "When the Hellmouth opens beneath Darkplace Hospital in downtown Romford, kiddy doctor, Vietnam veteran and ex-warlock Dr. Rick Dagless M.D. is the only man who can close it. Joined by best buddy Dr. Lucien Sanchez, fiery hospital boss Thornton Reed, and woman Liz Asher, Dagless must fight the forces of Darkness while dealing with the burden of day-to-day admin. From the chilling pen of best-selling horror writer Garth Marenghi comes this lost masterpiece of televisual terror. Dare you enter Garth's Darkplace?"
+    },
+    {
+      "id": "tt2674806",
+      "type": "series",
+      "name": "Inside No. 9",
+      "poster": "https://images.metahub.space/poster/medium/tt2674806/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.5",
+      "description": "Genre-mixing anthology series, inviting viewers into some very different and enigmatic No. 9s."
+    },
+    {
+      "id": "tt6763664",
+      "type": "series",
+      "name": "The Haunting of Hill House",
+      "poster": "https://images.metahub.space/poster/medium/tt6763664/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.5",
+      "description": "Flashing between past and present, a fractured family confronts haunting memories of their old home and the terrifying events that drove them from it."
+    },
+    {
+      "id": "tt2243973",
+      "type": "series",
+      "name": "Hannibal",
+      "poster": "https://images.metahub.space/poster/medium/tt2243973/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.5",
+      "description": "Explores the early relationship between renowned psychiatrist Hannibal Lecter and a young FBI criminal profiler who is haunted by his ability to empathize with serial killers."
+    },
+    {
+      "id": "tt0807832",
+      "type": "series",
+      "name": "Mushi-Shi",
+      "poster": "https://images.metahub.space/poster/medium/tt0807832/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.5",
+      "description": "Ginko, a Mushi master, travels from place to place researching the Mushi and helping people who are suffering because of it."
+    },
+    {
+      "id": "tt4189022",
+      "type": "series",
+      "name": "Ash vs Evil Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt4189022/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "description": "Ash, the stock boy, aging lothario and chainsaw-handed monster hunter, has spent the last 30 years avoiding responsibility, maturity and the terrors of the Evil Dead. When a Deadite plague threatens to destroy all of mankind, Ash is finally forced to face his demons –personal and literal. Destiny, it turns out, has no plans to release the unlikely hero from its \"Evil\" grip."
+    },
+    {
+      "id": "tt8146754",
+      "type": "series",
+      "name": "Infinity Train",
+      "poster": "https://images.metahub.space/poster/medium/tt8146754/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "Various people get trapped on a mysterious train with an endless number of cars, each one being its own universe, and they must resolve their psychological trauma and emotional issues in order to get home in this animated anthology series."
+    },
+    {
+      "id": "tt3581920",
+      "type": "series",
+      "name": "The Last of Us",
+      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.4",
+      "description": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival."
+    },
+    {
+      "id": "tt26225038",
+      "type": "series",
+      "name": "Death's Game",
+      "poster": "https://images.metahub.space/poster/medium/tt26225038/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.4",
+      "description": "At the brink of going to hell, Yee-jae must cycle through twelve separate lives and twelve separate deaths in this reincarnation drama."
+    },
+    {
+      "id": "tt0460681",
+      "type": "series",
+      "name": "Supernatural",
+      "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.4",
+      "description": "Two brothers follow their father's footsteps as hunters, fighting evil supernatural beings of many kinds, including monsters, demons, and gods that roam the earth."
+    },
+    {
+      "id": "tt0184135",
+      "type": "series",
+      "name": "The League of Gentlemen",
+      "poster": "https://images.metahub.space/poster/medium/tt0184135/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.4",
+      "description": "The League of Gentlemen is a British sitcom broadcast on BBC Two over three series from 1999 to 2002. In the fictional Northern England town of Royston Vasey—based on Bacup, Lancashire—the lives are explored of dozens of bizarre citizens, much of whom are played by three of the show's four writers—Mark Gatiss, Steve Pemberton, and Reece Shearsmith—who, along with Jeremy Dyson, formed the titular comedy troupe in 1995.\n\nThe programme was followed by a film in 2005, and a three-part revival miniseries in December 2017 to celebrate the group's 20th anniversary."
+    },
+    {
+      "id": "tt9561862",
+      "type": "series",
+      "name": "Love, Death & Robots",
+      "poster": "https://images.metahub.space/poster/medium/tt9561862/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "Terrifying creatures, wicked surprises and dark comedy converge in this NSFW anthology of animated stories presented by Tim Miller and David Fincher."
+    },
+    {
+      "id": "tt0235923",
+      "type": "series",
+      "name": "Invader ZIM",
+      "poster": "https://images.metahub.space/poster/medium/tt0235923/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.4",
+      "description": "Zim dreams of greatness. Unfortunately, though, he's hopelessly inept as a space invader. Desperate to be rid of the annoying Zim, his planet's leaders send him on a mission to infiltrate Earth, providing him with leftover, cobbled-together equipment. To their consternation, Zim succeeds in setting up a base on Earth and infiltrating human culture, posing as a human child as he plots the planet's downfall. Only Zim's archnemesis, Dib, recognizes that Zim is an alien, and of course, nobody believes Dib's claims."
+    },
+    {
+      "id": "tt0118276",
+      "type": "series",
+      "name": "Buffy the Vampire Slayer",
+      "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "description": "Into every generation a slayer is born: one girl in all the world, a chosen one. She alone will wield the strength and skill to fight the vampires, demons, and the forces of darkness; to stop the spread of their evil and the swell of their number. She is the Slayer."
+    },
+    {
+      "id": "tt5607616",
+      "type": "series",
+      "name": "Re:Zero kara Hajimeru Isekai Seikatsu",
+      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
+      "description": "After being suddenly transported to another world, Subaru Natsuki and his new female partner are brutally murdered. However, Subaru awakens to a familiar scene, meeting the same girl again. The day begins to mysteriously repeat itself."
+    },
+    {
+      "id": "tt7222086",
+      "type": "series",
+      "name": "Made in Abyss",
+      "poster": "https://images.metahub.space/poster/medium/tt7222086/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.3",
+      "description": "Located in the center of a remote island, the Abyss is the last unexplored region, a huge and treacherous fathomless hole inhabited by strange creatures where only the bravest adventurers descend in search of ancient relics. In the upper levels of the Abyss, Riko, a girl who dreams of becoming an explorer, stumbles upon a mysterious little boy."
+    },
+    {
+      "id": "tt6611916",
+      "type": "series",
+      "name": "Kingdom",
+      "poster": "https://images.metahub.space/poster/medium/tt6611916/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "description": "In this zombie thriller set in Korea's medieval Joseon dynasty which has been defeated by corruption and famine, a mysterious rumor of the king’s death spreads, as does a strange plague that renders the infected immune to death and hungry for flesh. The crown prince, fallen victim to a conspiracy, sets out on a journey to unveil the evil scheme and save his people."
+    },
+    {
+      "id": "tt0220880",
+      "type": "series",
+      "name": "Courage the Cowardly Dog",
+      "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3",
+      "description": "The bizarre misadventures of a cowardly dog named Courage and his elderly owners in a farmhouse in Nowhere, Kansas."
+    },
+    {
+      "id": "tt6517102",
+      "type": "series",
+      "name": "Castlevania",
+      "poster": "https://images.metahub.space/poster/medium/tt6517102/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.3",
+      "description": "A dark medieval fantasy following the last surviving member of the disgraced Belmont clan, trying to save Eastern Europe from extinction at the hand of Vlad Dracula Tepe himself. Inspired by the classic video game series."
+    },
+    {
+      "id": "tt0103352",
+      "type": "series",
+      "name": "Are You Afraid of the Dark?",
+      "poster": "https://images.metahub.space/poster/medium/tt0103352/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "8.2",
+      "description": "This spooky anthology series for kids recounts ghost stories told by the young members of the Midnight Society as they gather around a campfire. Each episode opens with members of the Midnight Society at their secret spot in the woods, where they prepare their fire and the night's storyteller announces the title of the his or her offering. However, the cameras soon leave the storyteller and switch to the tale being told."
+    },
+    {
+      "id": "tt1773185",
+      "type": "series",
+      "name": "Puella Magi Madoka Magica",
+      "poster": "https://images.metahub.space/poster/medium/tt1773185/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.2",
+      "description": "She has a loving family and best friends, laughs and cries from time to time... Madoka Kaname, an eighth grader of Mitakihara middle school, is one of those who lives such a life. One day, she had a very magical encounter. She doesn't know if it happened by chance or by fate yet. This is a fateful encounter that can change her destiny. This is a beginning of the new story of the magical witch girls."
+    },
+    {
+      "id": "tt0108906",
+      "type": "series",
+      "name": "The Kingdom",
+      "poster": "https://images.metahub.space/poster/medium/tt0108906/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "imdbRating": "8.2",
+      "description": "The Kingdom is the most technologically advanced hospital in Denmark, a gleaming bastion of medical science. A rash of uncanny occurrences, however, begins to weaken the staff's faith in science – a phantom ambulance pulls in every night, but disappears; voices echo in the elevator shaft; and a pregnant doctor's fetus seems to be developing much faster than is natural."
+    },
+    {
+      "id": "tt1660055",
+      "type": "series",
+      "name": "Scooby-Doo! Mystery Incorporated",
+      "poster": "https://images.metahub.space/poster/medium/tt1660055/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.2",
+      "description": "This incarnation of the popular cartoon series finds Scooby and the gang living in Crystal Cove, a small town with a long history of ghost sightings, monster tales and other mysteries ripe for the sleuths to solve once and for all. But the longstanding Crystal Cove residents, who bank on the town's reputation to attract tourists, are prepared to do what it takes to protect their turf."
+    },
+    {
+      "id": "tt0495212",
+      "type": "series",
+      "name": "Hellsing Ultimate",
+      "poster": "https://images.metahub.space/poster/medium/tt0495212/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.2",
+      "description": "For over a century, the mysterious Hellsing Organization has been secretly protecting the British Empire from the undead. When Sir Integra Hellsing succeeded as the head of the organization, she also inherited the ultimate weapon against these supernatural enemies: Alucard, a rogue vampire possessing mysterious and frightening powers. Now, Hellsing must deal with a more dangerous threat than vampires."
+    },
+    {
+      "id": "tt2628232",
+      "type": "series",
+      "name": "Penny Dreadful",
+      "poster": "https://images.metahub.space/poster/medium/tt2628232/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.2",
+      "description": "Some of literature's most terrifying characters, including Dr. Frankenstein, Dorian Gray, and iconic figures from the novel Dracula are lurking in the darkest corners of Victorian London. Penny Dreadful is a frightening psychological thriller that weaves together these classic horror origin stories into a new adult drama."
+    },
+    {
+      "id": "tt9458304",
+      "type": "series",
+      "name": "Dororo",
+      "poster": "https://images.metahub.space/poster/medium/tt9458304/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "description": "During the Warring States period, the young thief Dororo encounters Hyakkimaru, a strange, sightless boy who wields fearsome prosthetics in place of his missing limbs. Parts of Hyakkimaru’s body were traded to a group of 12 demons by his father in exchange for power, but thanks to a kindly medicine man, Hyakkimaru survived his horrifying ordeal. Now he roams the land in search of his missing body, and together he and Dororo will fight to survive in an unforgiving, demon-plagued world."
+    },
+    {
+      "id": "tt3358020",
+      "type": "series",
+      "name": "Parasyte -the maxim-",
+      "poster": "https://images.metahub.space/poster/medium/tt3358020/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.2",
+      "description": "A species of parasitic aliens descends on Earth and quickly infiltrates humanity by entering the brains of vulnerable targets; insatiable beings that gain total control of their host and are capable of transforming themselves to feed on unsuspecting prey. High school student Shinichi Izumi falls victim to one of these parasites, but the creature fails to take over his brain and ends up in his right hand."
+    },
+    {
+      "id": "tt2632424",
+      "type": "series",
+      "name": "The Originals",
+      "poster": "https://images.metahub.space/poster/medium/tt2632424/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.2",
+      "description": "The Vampire Diaries spin-off that follows the Mikaelsons, a family of millennia-old, power-hungry vampires who want to reclaim the city they built, New Orleans, and dominate all those who have wronged them."
+    },
+    {
+      "id": "tt27610198",
+      "type": "series",
+      "name": "The Amazing Digital Circus",
+      "poster": "https://images.metahub.space/poster/medium/tt27610198/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "description": "A woman finds herself trapped in a virtual circus where she and five other humans are subject to the whims of a wacky AI ringmaster. In this digital purgatory they must face frightening NPCs and cope with their own personal traumas."
+    },
+    {
+      "id": "tt0056777",
+      "type": "series",
+      "name": "The Outer Limits",
+      "poster": "https://images.metahub.space/poster/medium/tt0056777/img",
+      "posterShape": "poster",
+      "releaseInfo": "1963",
+      "imdbRating": "8.1",
+      "description": "The Outer Limits is an anthology tv series of self-contained sci-fi-horror stories, sometimes with a plot twist at the end."
+    },
+    {
+      "id": "tt1520211",
+      "type": "series",
+      "name": "The Walking Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.1",
+      "description": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way."
+    },
+    {
+      "id": "tt0118475",
+      "type": "series",
+      "name": "Spawn",
+      "poster": "https://images.metahub.space/poster/medium/tt0118475/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.1",
+      "description": "After being betrayed and murdered by his employer, a government assassin is resurrected as a Hell spawn and is forced to act as the reluctant leader of Hell's army."
+    },
+    {
+      "id": "tt2188671",
+      "type": "series",
+      "name": "Bates Motel",
+      "poster": "https://images.metahub.space/poster/medium/tt2188671/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.1",
+      "description": "An intimate look into the unraveling of Norman Bates' psyche throughout his teenage years."
+    },
+    {
+      "id": "tt8788458",
+      "type": "series",
+      "name": "The Promised Neverland",
+      "poster": "https://images.metahub.space/poster/medium/tt8788458/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing."
+    },
+    {
+      "id": "tt10220588",
+      "type": "series",
+      "name": "Hotel Del Luna",
+      "poster": "https://images.metahub.space/poster/medium/tt10220588/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "description": "When he's invited to manage a hotel for dead souls, an elite hotelier gets to know the establishment's ancient owner and her strange world."
+    },
+    {
+      "id": "tt4877736",
+      "type": "series",
+      "name": "BrainDead",
+      "poster": "https://images.metahub.space/poster/medium/tt4877736/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "description": "A young fresh-faced Hill staffer gets her first job in Washington, D.C. and discovers two things: 1. The government has stopped working, and 2. alien spawn have come to earth and eaten the brains of a growing number of Congressmen and Hill staffers."
+    },
+    {
+      "id": "tt0500092",
+      "type": "series",
+      "name": "Serial Experiments Lain",
+      "poster": "https://images.metahub.space/poster/medium/tt0500092/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "8.0",
+      "description": "Lain—driven by the abrupt suicide of a classmate—logs on to the Wired and promptly loses herself in a twisted mass of hallucinations, memories, and interconnected-psyches."
+    },
+    {
+      "id": "tt0096708",
+      "type": "series",
+      "name": "Tales from the Crypt",
+      "poster": "https://images.metahub.space/poster/medium/tt0096708/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.0",
+      "description": "\"Tales from the Crypt\" was a 1989 horror story anthology series based on the gruesome E.C. comic books of the 1950s presented by the legendary \"Crypt Keeper\", a sinister ghoul obsessed with gallows humor and horrific puns."
+    },
+    {
+      "id": "tt0057729",
+      "type": "series",
+      "name": "The Addams Family",
+      "poster": "https://images.metahub.space/poster/medium/tt0057729/img",
+      "posterShape": "poster",
+      "releaseInfo": "1964",
+      "imdbRating": "8.0",
+      "description": "A satirical inversion of the ideal of the perfect American nuclear family, they are an eccentric wealthy family who delight in everything grotesque and macabre, and are never really aware that people find them bizarre or frightening. In fact, they themselves are often terrified by \"normal\" people.\n\nThe Addams Family is the creation of American cartoonist Charles Addams."
+    },
+    {
+      "id": "tt0985344",
+      "type": "series",
+      "name": "Claymore",
+      "poster": "https://images.metahub.space/poster/medium/tt0985344/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.0",
+      "description": "When a shapeshifting demon with a thirst for human flesh, known as \"youma,\" arrives in Raki's village, a lone woman with silver eyes walks into town with only a sword upon her back. She is a \"Claymore,\" a being manufactured as half-human and half-youma, for the express purpose of exterminating these monsters. After Raki's family is killed, the Claymore saves his life, but he is subsequently banished from his home. With nowhere else to go, Raki finds the Claymore, known as Clare, and decides to follow her on her journeys.\n\nAs the pair travel from town to town, defeating youma along the way, more about Clare's organization and her fellow warriors comes to light. With every town cleansed and every demon destroyed, they come closer to the youma on which Clare has sought vengeance ever since she chose to become a Claymore."
+    },
+    {
+      "id": "tt2521668",
+      "type": "series",
+      "name": "The Returned",
+      "poster": "https://images.metahub.space/poster/medium/tt2521668/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.0",
+      "description": "In the shadow of an enormous hydraulic dam, the lives of the residents of a small French town are changed to their core when hundreds of previously dead relatives all return home on the same day."
+    },
+    {
+      "id": "tt0108783",
+      "type": "series",
+      "name": "Gargoyles",
+      "poster": "https://images.metahub.space/poster/medium/tt0108783/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "imdbRating": "8.0",
+      "description": "In Scotland, 994 A.D. Goliath and his clan of gargoyles defend a medieval castle. In present day, David Xanatos buys the castle and moves it to New York City. When the castle is attacked the gargoyles are awakened from a 1000 year curse."
+    },
+    {
+      "id": "tt13443470",
+      "type": "series",
+      "name": "Wednesday",
+      "poster": "https://images.metahub.space/poster/medium/tt13443470/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "description": "Smart, sarcastic and a little dead inside, Wednesday Addams investigates twisted mysteries while making new friends — and foes — at Nevermore Academy."
+    },
+    {
+      "id": "tt13273826",
+      "type": "series",
+      "name": "The Uncanny Counter",
+      "poster": "https://images.metahub.space/poster/medium/tt13273826/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "A group of supernatural demon hunters known as \"Counters,\" each with unique abilities, disguise themselves as employees of a noodle restaurant, while tracking down evil spirits that terrorize the mortal world."
+    },
+    {
+      "id": "tt11147852",
+      "type": "series",
+      "name": "Dorohedoro",
+      "poster": "https://images.metahub.space/poster/medium/tt11147852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat."
+    },
+    {
+      "id": "tt33332385",
+      "type": "series",
+      "name": "Widow's Bay",
+      "poster": "https://images.metahub.space/poster/medium/tt33332385/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed."
+    },
+    {
+      "id": "tt31896788",
+      "type": "series",
+      "name": "Monsters: The Lyle and Erik Menendez Story",
+      "poster": "https://images.metahub.space/poster/medium/tt31896788/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "description": "The story of the Menéndez brothers, who were convicted in 1996 of murdering their parents José and Mary Louise “Kitty” Menéndez."
+    }
+  ]
+}

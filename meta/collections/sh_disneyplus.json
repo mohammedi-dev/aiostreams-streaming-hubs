@@ -1,31 +1,59 @@
 {
-    "meta":  {
-                 "id":  "sh_disneyplus",
-                 "type":  "collections",
-                 "name":  "Disney+",
-                 "description":  "Browse movies and series on Disney+.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png?v=2",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png?v=2",
-                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-logo.png?v=2",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-bg.png?v=2",
-                 "posterShape":  "landscape",
-                 "collection":  {
-                                    "layout":  "rows",
-                                    "showAll":  false,
-                                    "sources":  [
-                                                    {
-                                                        "addonId":  "pw.ers.netflix-catalog",
-                                                        "catalogId":  "dnp",
-                                                        "name":  "Disney+ Movies",
-                                                        "type":  "movie"
-                                                    },
-                                                    {
-                                                        "addonId":  "pw.ers.netflix-catalog",
-                                                        "catalogId":  "dnp",
-                                                        "name":  "Disney+ Shows",
-                                                        "type":  "series"
-                                                    }
-                                                ]
-                                }
-             }
+  "meta": {
+    "id": "sh_disneyplus",
+    "type": "collections",
+    "name": "Disney+",
+    "description": "Trending, Latest, Popular & Top Rated on Disney+.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/disneyplus-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_disneyplus_trending_movies",
+          "name": "Trending Disney+ — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_disneyplus_trending_shows",
+          "name": "Trending Disney+ — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_disneyplus_latest_movies",
+          "name": "Latest Disney+ — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_disneyplus_latest_shows",
+          "name": "Latest Disney+ — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_disneyplus_popular_movies",
+          "name": "Disney+ — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_disneyplus_popular_shows",
+          "name": "Disney+ — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_disneyplus_top_movies",
+          "name": "Top Rated Disney+ — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_disneyplus_top_shows",
+          "name": "Top Rated Disney+ — Series"
+        }
+      ]
+    }
+  }
 }

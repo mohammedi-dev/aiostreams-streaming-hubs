@@ -1,0 +1,804 @@
+{
+  "metas": [
+    {
+      "id": "tt26743760",
+      "type": "series",
+      "name": "Kusuriya no hitorigoto",
+      "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court."
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.3",
+      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus."
+    },
+    {
+      "id": "tt2560140",
+      "type": "series",
+      "name": "Shingeki no Kyojin",
+      "poster": "https://images.metahub.space/poster/medium/tt2560140/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "9.1",
+      "description": "After his hometown is destroyed, young Eren Jaeger vows to cleanse the earth of the giant humanoid Titans that have brought humanity to the brink of extinction."
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "9.0",
+      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.9",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+    },
+    {
+      "id": "tt0213338",
+      "type": "series",
+      "name": "Cowboy Bebop",
+      "poster": "https://images.metahub.space/poster/medium/tt0213338/img",
+      "posterShape": "poster",
+      "releaseInfo": "1998",
+      "imdbRating": "8.9",
+      "description": "In 2071, roughly fifty years after an accident with a hyperspace gateway made the Earth almost uninhabitable, humanity has colonized most of the rocky planets and moons of the Solar System. Amid a rising crime rate, the Inter Solar System Police (ISSP) set up a legalized contract system, in which registered bounty hunters, also referred to as \"Cowboys\", chase criminals and bring them in alive in return for a reward."
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
+    },
+    {
+      "id": "tt21209876",
+      "type": "series",
+      "name": "Solo Leveling",
+      "poster": "https://images.metahub.space/poster/medium/tt21209876/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "description": "Follows the adventures of Sung Jinwoo in a world that is constantly threatened by monsters and evil forces. In his battles Sung transforms himself from the weakest hunter of all mankind to one of the strongest hunters in existence."
+    },
+    {
+      "id": "tt9359796",
+      "type": "series",
+      "name": "Blade Runner: Black Lotus",
+      "poster": "https://images.metahub.space/poster/medium/tt9359796/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "6.3",
+      "description": "Los Angeles 2032. A young woman wakes up with no memories, and possessing deadly skills. The only clues to her mystery are a locked data device and a tattoo of a black lotus. Putting together the pieces, she must hunt down the people responsible for her brutal and bloody past to find the truth of her lost identity."
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "poster": "https://images.metahub.space/poster/medium/tt39395275/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super."
+    },
+    {
+      "id": "tt5626028",
+      "type": "series",
+      "name": "My Hero Academia",
+      "poster": "https://images.metahub.space/poster/medium/tt5626028/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "description": "Izuku has dreamt of being a hero all his life—a lofty goal for anyone, but especially challenging for a kid with no superpowers. That’s right, in a world where eighty percent of the population has some kind of super-powered \"quirk,\" Izuku was unlucky enough to be born completely normal. But that’s not enough to stop him from enrolling in one of the world’s most prestigious hero academies."
+    },
+    {
+      "id": "tt0409591",
+      "type": "series",
+      "name": "Naruto",
+      "poster": "https://images.metahub.space/poster/medium/tt0409591/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.4",
+      "description": "Naruto Uzumaki, a mischievous adolescent ninja, struggles as he searches for recognition and dreams of becoming the Hokage, the village's leader and strongest ninja."
+    },
+    {
+      "id": "tt1355642",
+      "type": "series",
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "poster": "https://images.metahub.space/poster/medium/tt1355642/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "9.1",
+      "description": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable."
+    },
+    {
+      "id": "tt9335498",
+      "type": "series",
+      "name": "Kimetsu no Yaiba",
+      "poster": "https://images.metahub.space/poster/medium/tt9335498/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister."
+    },
+    {
+      "id": "tt32550889",
+      "type": "series",
+      "name": "Witch Hat Atelier",
+      "poster": "https://images.metahub.space/poster/medium/tt32550889/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope."
+    },
+    {
+      "id": "tt0088509",
+      "type": "series",
+      "name": "Dragon Ball",
+      "poster": "https://images.metahub.space/poster/medium/tt0088509/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.5",
+      "description": "A young martial artist named Goku teams up with inventor Bulma and other quirky allies on a globe-trotting quest to find the seven Dragon Balls, mystical orbs that can summon a wish-granting dragon."
+    },
+    {
+      "id": "tt2359704",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers."
+    },
+    {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto: Shippûden",
+      "poster": "https://images.metahub.space/poster/medium/tt0988824/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.7",
+      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
+    },
+    {
+      "id": "tt10233448",
+      "type": "series",
+      "name": "Vinland Saga",
+      "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.9",
+      "description": "For a thousand years, the Vikings have made quite a name and reputation for themselves as the strongest families with a thirst for violence. Thorfinn, the son of one of the Vikings' greatest warriors, spends his boyhood in a battlefield enhancing his skills in his adventure to redeem his most-desired revenge after his father was murdered."
+    },
+    {
+      "id": "tt0214341",
+      "type": "series",
+      "name": "Dragon Ball Z",
+      "poster": "https://images.metahub.space/poster/medium/tt0214341/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "8.8",
+      "description": "With the help of the powerful Dragonballs, a team of fighters led by the saiyan warrior Goku defend the planet earth from extraterrestrial enemies."
+    },
+    {
+      "id": "tt13706018",
+      "type": "series",
+      "name": "SPY x FAMILY",
+      "poster": "https://images.metahub.space/poster/medium/tt13706018/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "description": "A spy, an assassin and a telepath come together to pose as a family, each for their own reasons, while hiding their true identities from each other."
+    },
+    {
+      "id": "tt2098220",
+      "type": "series",
+      "name": "Hunter x Hunter",
+      "poster": "https://images.metahub.space/poster/medium/tt2098220/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "9.0",
+      "description": "Gon, a young boy who lives on Whale Island, dreams of becoming a Hunter like his father, who left when Gon was still young."
+    },
+    {
+      "id": "tt39394153",
+      "type": "series",
+      "name": "Hotaru no Yomeiri",
+      "poster": "https://images.metahub.space/poster/medium/tt39394153/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "When the beautiful noblewoman Satoko is targeted for execution by the assassin Shinpei, she proposes a fake marriage to keep him at bay, leading to a dark, obsessive romance."
+    },
+    {
+      "id": "tt13616990",
+      "type": "series",
+      "name": "Chainsaw Man",
+      "poster": "https://images.metahub.space/poster/medium/tt13616990/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "description": "Denji has a simple dream—to live a happy and peaceful life, spending time with a girl he likes. This is a far cry from reality, however, as Denji is forced by the yakuza into killing devils in order to pay off his crushing debts. Using his pet devil Pochita as a weapon, he is ready to do anything for a bit of cash."
+    },
+    {
+      "id": "tt13196080",
+      "type": "series",
+      "name": "Tôkyô Ribenjâzu",
+      "poster": "https://images.metahub.space/poster/medium/tt13196080/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "description": "Hanagaki Takemichi lives an unsatisfying life right up until his death. Waking up 12 years in the past, he reckons with the eventual fate of his friends and tries to prevent an unfortunate future."
+    },
+    {
+      "id": "tt43691412",
+      "type": "series",
+      "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "poster": "https://images.metahub.space/poster/medium/tt43691412/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world."
+    },
+    {
+      "id": "tt0423731",
+      "type": "series",
+      "name": "Samurai Champloo",
+      "poster": "https://images.metahub.space/poster/medium/tt0423731/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.5",
+      "description": "Break-dancing but fierce warrior Mugen has to deal with the cold-blooded and conceited Jin, a samurai who believes he is above all. These sworn enemies are brought together by Fuu for a special task."
+    },
+    {
+      "id": "tt33334216",
+      "type": "series",
+      "name": "The Exiled Heavy Knight Knows How to Game the System",
+      "poster": "https://images.metahub.space/poster/medium/tt33334216/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "Born into a prestigious family of master swordsmen, Elymas Edvaughn's future shatters when he awakens the so-called \"defective\" Heavy Knight class. Disowned and cast out, he regains memories of another life—and realizes this world mirrors a VR game he once mastered. Armed with knowledge no one else possesses, he sets out to rewrite his fate and prove the strength of the \"weakest\" class."
+    },
+    {
+      "id": "tt0994314",
+      "type": "series",
+      "name": "Code Geass: Lelouch of the Rebellion",
+      "poster": "https://images.metahub.space/poster/medium/tt0994314/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.7",
+      "description": "Japan has been invaded and conquered by the Britannian Empire. Japan is now known as Area 11 and its citizens known as Elevens. The Britannian Empire takes away Japan's autonomous power and imposes its rule through the use of Knightmares. The Empire's rule has never faltered, but cracks have begun to show..."
+    },
+    {
+      "id": "tt0247902",
+      "type": "series",
+      "name": "Yu-Gi-Oh!",
+      "poster": "https://images.metahub.space/poster/medium/tt0247902/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.2",
+      "description": "Yu-Gi-Oh! follows the adventures of high school student Yugi, who has a magical secret that comes to life when he plays his favorite card game: 'Duel Monsters."
+    },
+    {
+      "id": "tt13293588",
+      "type": "series",
+      "name": "Mushoku Tensei: Jobless Reincarnation",
+      "poster": "https://images.metahub.space/poster/medium/tt13293588/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "description": "When a 34-year-old underachiever gets run over by a truck, his story doesn't end there. Reincarnated in a new world as an infant, Rudy will seize every opportunity to live the life he's always wanted. Armed with new friends, some freshly acquired magical abilities, and the courage to do the things he's always dreamed of, he's embarking on an epic adventure—with all of his past experience intact!"
+    },
+    {
+      "id": "tt5607616",
+      "type": "series",
+      "name": "Re:Zero kara Hajimeru Isekai Seikatsu",
+      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
+      "description": "After being suddenly transported to another world, Subaru Natsuki and his new female partner are brutally murdered. However, Subaru awakens to a familiar scene, meeting the same girl again. The day begins to mysteriously repeat itself."
+    },
+    {
+      "id": "tt1799631",
+      "type": "series",
+      "name": "Blue Exorcist",
+      "poster": "https://images.metahub.space/poster/medium/tt1799631/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.4",
+      "description": "Humans live in the world of Assiah, demons in Gehenna. The two dimensions are not meant to interfere with each other, but demons still possess creatures in Assiah in spite of this. The humans who can fight these demons are known as exorcists. Rin Okumura is a boy who bears the curse of being Satan's illegitimate son. His foster father sacrificed himself to save him from demons. To avenge his foster father's death as well as to prove himself, Rin decides to follow the path of an exorcist and defeat his own father, Satan. To hone his raw skills, Rin enters True Cross Academy to train with other exorcist candidates."
+    },
+    {
+      "id": "tt4644488",
+      "type": "series",
+      "name": "Dragon Ball Super",
+      "poster": "https://images.metahub.space/poster/medium/tt4644488/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.3",
+      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?"
+    },
+    {
+      "id": "tt32344704",
+      "type": "series",
+      "name": "Tougen Anki",
+      "poster": "https://images.metahub.space/poster/medium/tt32344704/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.5",
+      "description": "After a Momotaro assassin suddenly kills his adoptive father, Shiki vows to avenge him. But first, he must learn to control his newly awakened Oni blood."
+    },
+    {
+      "id": "tt37532356",
+      "type": "series",
+      "name": "Daemons of the Shadow Realm",
+      "poster": "https://images.metahub.space/poster/medium/tt37532356/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "Yuru, a young hunter, lives in a small village deep in the mountains, hunting wild game and leading a humble life with Asa, his younger twin sister. Their peaceful lives are torn apart when a dragon’s roar echoes across the sky. What secrets lurk within their village? What fate awaits them?"
+    },
+    {
+      "id": "tt21975436",
+      "type": "series",
+      "name": "Kaiju No. 8",
+      "poster": "https://images.metahub.space/poster/medium/tt21975436/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "A man working a job far removed from his childhood dreams gets wrapped up in an unexpected situation - becoming a monster, he aims once again to fulfill his lifelong dream."
+    },
+    {
+      "id": "tt2379308",
+      "type": "series",
+      "name": "Psycho-Pass",
+      "poster": "https://images.metahub.space/poster/medium/tt2379308/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
+      "description": "In the near future, it's possible to measure each person's potential for violence. Inspector Akane Tsunemori joins a special unit of the police force that chases down those determined to be prospective criminals."
+    },
+    {
+      "id": "tt9054364",
+      "type": "series",
+      "name": "Tensei Shitara Suraimu Datta Ken",
+      "poster": "https://images.metahub.space/poster/medium/tt9054364/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "description": "Average 37-year-old Minami Satoru dies and is reincarnated as the most unremarkable creature imaginable-a slime."
+    },
+    {
+      "id": "tt1910272",
+      "type": "series",
+      "name": "Steins;Gate",
+      "poster": "https://images.metahub.space/poster/medium/tt1910272/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.8",
+      "description": "A group of friends have customized their microwave so that it can send text messages to the past. As they perform different experiments, an organization named SERN who has been doing their own research on time travel tracks them down and now the characters have to find a way to avoid being captured by them."
+    },
+    {
+      "id": "tt43650300",
+      "type": "series",
+      "name": "Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion!",
+      "poster": "https://images.metahub.space/poster/medium/tt43650300/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "Rose, a lone witch who lives quietly by the lake, is asked by the knight she secretly loves to brew a love potion—for someone else. Though heartbroken, she cannot refuse him, choosing instead to treasure the fleeting time they spend together gathering ingredients. And as the days quietly slip by, Rose finds herself clinging to each shared moment, dreading the day the potion is finally complete."
+    },
+    {
+      "id": "tt37614297",
+      "type": "series",
+      "name": "Smoking Behind the Supermarket with You",
+      "poster": "https://images.metahub.space/poster/medium/tt37614297/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.”"
+    },
+    {
+      "id": "tt3837246",
+      "type": "series",
+      "name": "Ansatsu kyôshitsu",
+      "poster": "https://images.metahub.space/poster/medium/tt3837246/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "description": "A powerful creature claims that within a year, Earth will be destroyed by him, but he offers mankind a chance by becoming a homeroom teacher where he teaches his students about how to kill him. An assassination classroom begins."
+    },
+    {
+      "id": "tt9679542",
+      "type": "series",
+      "name": "Dr. STONE",
+      "poster": "https://images.metahub.space/poster/medium/tt9679542/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "description": "One fateful day, all of humanity was petrified by a blinding flash of light. After several millennia, high schooler Taiju awakens and finds himself lost in a world of statues. However, he’s not alone! His science-loving friend Senku’s been up and running for a few months and he's got a grand plan in mind—to kickstart civilization with the power of science!"
+    },
+    {
+      "id": "tt37532893",
+      "type": "series",
+      "name": "Black Torch",
+      "poster": "https://images.metahub.space/poster/medium/tt37532893/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Jiro Azuma is no average high schooler. A descendant of ninjas and trained in the ancient warrior art of the shinobi, Jiro is also able to talk with animals. After a mysterious encounter with an injured cat named Rago, Jiro discovers the feline is actually the legendary Black Star of Doom! Joined by the Bureau of Espionage, they fight off swarms of mononoke lying in wait to exploit Rago’s powers."
+    },
+    {
+      "id": "tt39281887",
+      "type": "series",
+      "name": "Tenmaku no jâdûgaru",
+      "poster": "https://images.metahub.space/poster/medium/tt39281887/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "description": "In 13th century Mongolia, Persian medical expert Fatima joins the Khan's harem, allying with Töregene, Ögedei Khan's sixth wife. Their partnership shapes palace politics and global events."
+    },
+    {
+      "id": "tt5847454",
+      "type": "series",
+      "name": "Berserk",
+      "poster": "https://images.metahub.space/poster/medium/tt5847454/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.7",
+      "description": "Spurred by the flame raging in his heart, the Black Swordsman Guts continues his seemingly endless quest for revenge. Standing in his path are heinous outlaws, delusional evil spirits, and a devout child of god. Even as it chips away at his life, Guts continues to fight his enemies, who wield repulsive and inhumane power, with nary but his body and sword—his strength as a human."
+    },
+    {
+      "id": "tt0131179",
+      "type": "series",
+      "name": "Meitantei Conan",
+      "poster": "https://images.metahub.space/poster/medium/tt0131179/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "8.5",
+      "description": "The cases of a detective whose physical age was chemically reversed to that of a prepubescent boy but must hide his true mental development."
+    },
+    {
+      "id": "tt0185133",
+      "type": "series",
+      "name": "Yu Yu Hakusho",
+      "poster": "https://images.metahub.space/poster/medium/tt0185133/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "8.5",
+      "description": "After dying to save a boy, delinquent tough guy Yusuke Urameshi is granted another chance at life by redeeming himself as a \"Spirit Detective.\""
+    },
+    {
+      "id": "tt31889371",
+      "type": "series",
+      "name": "Wistoria: Wand and Sword",
+      "poster": "https://images.metahub.space/poster/medium/tt31889371/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "description": "In a world where magic reigns, Will Serfort can’t cast a spell. Though hardworking, Will’s classmates think less of him for it. However, he has a secret strength: his sword. Can Will defy expectations with muscle over magic and blade over wand? Find out in this epic sword-and-sorcery adventure!"
+    },
+    {
+      "id": "tt13911284",
+      "type": "series",
+      "name": "Hell's Paradise",
+      "poster": "https://images.metahub.space/poster/medium/tt13911284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "description": "A squad of prisoners and their guards are sent to investigate a mysterious island. They get stranded there and must rely on each other to survive the island's mysterious and monstrous residents."
+    },
+    {
+      "id": "tt15222080",
+      "type": "series",
+      "name": "BLUE LOCK",
+      "poster": "https://images.metahub.space/poster/medium/tt15222080/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "description": "High school soccer players from across Japan gather for a controversial project designed to create the best — and most egoistic — striker in the world."
+    },
+    {
+      "id": "tt4731072",
+      "type": "series",
+      "name": "Food Wars! Shokugeki no Soma",
+      "poster": "https://images.metahub.space/poster/medium/tt4731072/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "description": "Young chef Soma enters the prestigious Totsuki Culinary Academy, where he must emerge victorious in over-the-top cooking battles or face expulsion."
+    },
+    {
+      "id": "tt15765670",
+      "type": "series",
+      "name": "Sono bisuku dôru wa koi o suru",
+      "poster": "https://images.metahub.space/poster/medium/tt15765670/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.9",
+      "description": "A quiet loner and the popular girl at school find common ground, making their cosplay dreams come true."
+    },
+    {
+      "id": "tt35636155",
+      "type": "series",
+      "name": "Apocalypse Hotel",
+      "poster": "https://images.metahub.space/poster/medium/tt35636155/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "description": "Following the collapse of civilization, one storied hotel stands among the ruins of Tokyo’s Ginza district. Overrun by nature, this lone hotel continues to defy humanity’s collapse. Current guests: zero. Check-ins scheduled today: zero. Yesterday’s website traffic: zero. Enter with caution in this story of survival and mystery in a world where the memory of humanity begins to fade."
+    },
+    {
+      "id": "tt13718450",
+      "type": "series",
+      "name": "86 EIGHTY-SIX",
+      "poster": "https://images.metahub.space/poster/medium/tt13718450/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.3",
+      "description": "Called “Juggernaut,” these are the unmanned combat drones developed by the Republic of San Magnolia in answer to the attacks by the autonomous unmanned drones of the neighboring Empire of Giad, the “Legion”. But they’re only unmanned in name. In reality, they are piloted by the Eighty-sixers—those considered to be less than human and treated as mere tools. Determined to achieve his own mysterious ends, Shin, the captain of Spearhead Squadron, which is comprised of Eighty-sixers, continues to fight a hopeless war on a battlefield where only death awaits him."
+    },
+    {
+      "id": "tt32869308",
+      "type": "series",
+      "name": "Tomb Raider King",
+      "poster": "https://images.metahub.space/poster/medium/tt32869308/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Chaos ensues overnight when mysterious tombs suddenly surface, filled with divine relics granting overwhelming power, triggering a global power struggle to claim them for dominion. Among the havoc, a raider, Jooheon Suh, is betrayed and left for dead until a second chance brings him back years before the relics. Fueled by fury and future knowledge, he sets out to raid each tomb before they arise."
+    },
+    {
+      "id": "tt2496120",
+      "type": "series",
+      "name": "Star Blazers: Space Battleship Yamato 2199",
+      "poster": "https://images.metahub.space/poster/medium/tt2496120/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.1",
+      "description": "The year is 2199. The human race has been crushed in their war with the Gamilos, driven into underground cities by the invader's assault. Scientists estimate they have only a year left. The young officers Susumu Kodai and Daisuke Shima receive a mysterious capsule from a ship that made an emergency landing on Mars and return with it to Earth. It contains humanity's last hope: the planet Iscandar on the other side of the Magellan Galaxy has the technology to defeat the Gamilos and restore the planet. The space battleship Yamato is entrusted with this task, but they have only one year before humanity ends."
+    },
+    {
+      "id": "tt11147852",
+      "type": "series",
+      "name": "Dorohedoro",
+      "poster": "https://images.metahub.space/poster/medium/tt11147852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat."
+    },
+    {
+      "id": "tt41293157",
+      "type": "series",
+      "name": "Though I Am an Inept Villainess",
+      "poster": "https://images.metahub.space/poster/medium/tt41293157/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "Just as His Highness’s favored butterfly Reirin is beloved by the prince, jealous “court sewer rat” Keigetsu uses magic to swap their bodies—and their destinies. With a looming execution, Reirin embraces her new, healthy body, while Keigetsu learns Reirin’s life isn’t what it seems as she’s pulled into an inner-court conspiracy."
+    },
+    {
+      "id": "tt0219458",
+      "type": "series",
+      "name": "Street Fighter",
+      "poster": "https://images.metahub.space/poster/medium/tt0219458/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "5.8",
+      "description": "A new challenger approaches in Street Fighter II: The Animated Series!\n\nDiscipline! Justice! Commitment! That's the code that the secret international peacekeeping force \"Street Fighter\" adheres to! Made up of the top martial artists from around the world, Street Fighter opposes criminal activities anywhere, at any time. William F. Guile, the leader of Street Fighter, conducts himself with honor even as he blows away bad guys at the speed of sound with his \"Sonic Boom\"! Meanwhile, the bestial Blanka shocks his opponents all too literally, and Chun-Li's furiously flying fleet feet take down anything that gets between her and justice! They'll need all the help they can get against the villainous Shadaloo, whose leader M.Bison is one of the strongest, most vile criminals around! Fortunately for Street Fighter, they've got Ryu and Ken to back them up."
+    },
+    {
+      "id": "tt39443399",
+      "type": "series",
+      "name": "KILL BLUE",
+      "poster": "https://images.metahub.space/poster/medium/tt39443399/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "Legendary hitman Juzo Ogami has never failed an assignment. But after a mission, he’s stung by a mysterious wasp and wakes up in the body of a 13-year-old boy! And to make things even weirder, he receives a bizarre new order: infiltrate a middle school. Now the once-feared assassin must balance the chaos of school life with his deadly work, all while searching for a way to regain his adult body!"
+    },
+    {
+      "id": "tt0948103",
+      "type": "series",
+      "name": "Gurren Lagann",
+      "poster": "https://images.metahub.space/poster/medium/tt0948103/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.3",
+      "description": "When a young laborer escapes to the world aboveground, he discovers a violent land in which humans battle robots controlled by a power-hungry noble."
+    },
+    {
+      "id": "tt30217403",
+      "type": "series",
+      "name": "Dandadan",
+      "poster": "https://images.metahub.space/poster/medium/tt30217403/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "description": "When Momo and Okarun's beliefs clash, they're thrown into a world of ghosts, aliens and awakened powers."
+    },
+    {
+      "id": "tt5897304",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
+    },
+    {
+      "id": "tt0433722",
+      "type": "series",
+      "name": "Paranoia Agent",
+      "poster": "https://images.metahub.space/poster/medium/tt0433722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.9",
+      "description": "Musashino, Tokyo. An elementary schooler repeatedly attacks people in the streets. Known only to the public as \"Lil Slugger\", none of the victims can recall the young boy's face and only three distinct details are left in their memories: golden inline skates, a baseball cap, and the weapon: a bent golden baseball bat. Detectives Ikari and Maniwa set out to track down the perpetrator and put an end to his crimes."
+    },
+    {
+      "id": "tt6112556",
+      "type": "series",
+      "name": "Yuri!!! on Ice",
+      "poster": "https://images.metahub.space/poster/medium/tt6112556/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "description": "While on the verge of retirement, skater Yuri Katsuki meets Yuri Plisetsky and Victor Nikiforov, two skaters who rekindle his competitive fire."
+    },
+    {
+      "id": "tt37182080",
+      "type": "series",
+      "name": "Go for It, Nakamura-kun!!",
+      "poster": "https://images.metahub.space/poster/medium/tt37182080/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "Nakamura falls for his classmate Hirose instantly, but they've never spoken. Can his bumbling attempts to say hello lead to a real connection?"
+    },
+    {
+      "id": "tt0367439",
+      "type": "series",
+      "name": "Wolf's Rain",
+      "poster": "https://images.metahub.space/poster/medium/tt0367439/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.9",
+      "description": "Paradise—a legend, a myth, and a hopeless dream in a world that has become a wasteland. It is not meant for everyone, only the wolves thought to be extinct yet still roam the lands. When the Flower Maiden awakens, the path to the end will open.\n\nKiba, a lone white wolf, wanders into a poverty stricken city on a quest. The scent of Lunar Flowers and the will to find Paradise is all he has. Along the way, he runs into other outcast wolves—Tsume, Hige, and Toboe, each with their own story and troubles. Fate bringing them together, they seek out the Flower Maiden, Cheza, and their way to Paradise. But, doing so is no simple matter. Up against a world that fears them and a man with mysterious abilities, their journey is overrun with challenges and worse—sacrifices. With limited time, they must fight to protect Cheza against everyone who seeks her and discover the hidden path to their destiny."
+    },
+    {
+      "id": "tt5556656",
+      "type": "series",
+      "name": "Kabaneri of the Iron Fortress",
+      "poster": "https://images.metahub.space/poster/medium/tt5556656/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.2",
+      "description": "In the midst of an industrial revolution, the people of Hinomoto fight hordes of undead creatures, known as Kabane, using powerful armored trains."
+    },
+    {
+      "id": "tt6455986",
+      "type": "series",
+      "name": "Saga of Tanya the Evil",
+      "poster": "https://images.metahub.space/poster/medium/tt6455986/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "description": "On the front lines of the war, Tanya Degurechaff, blond hair, blue eyes, and porcelain white skin, commands her squad with lisping voice. Actually, she is one of Japan's most elite salary men, reborn as a little girl into a world of magical warfare after angering a mysterious being who calls himself God."
+    },
+    {
+      "id": "tt28197251",
+      "type": "series",
+      "name": "Super Cube",
+      "poster": "https://images.metahub.space/poster/medium/tt28197251/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "description": "In an accident, an ordinary boy, Wang Xiaoxiu, obtains a space system called \"Superpower Cube\" from a high-latitude cosmic civilization and gains extraordinary powers. When the school belle, Shen Yao, Wang Xiaoxiu’s longtime crush, confesses her love to him, the delinquent Sun Jun, who also has a crush on her, is provoked. Wang Xiaoxiu resolves the crisis with his wit and extraordinary powers, but it also brings more disasters as a result. Shen Yao is taken to the world of extraordinary beings by a mysterious person, and Wang Xiaoxiu embarks on a journey to rescue her. Fighting in the bizarre universe, he finds the meaning of fairness and justice on the path to becoming a peerless powerhouse."
+    },
+    {
+      "id": "tt32612521",
+      "type": "series",
+      "name": "Gachiakuta",
+      "poster": "https://images.metahub.space/poster/medium/tt32612521/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "description": "Accused of murder and thrown into the Pit, a young orphan joins a group of monster fighters with special powers to uncover the truth and seek vengeance."
+    },
+    {
+      "id": "tt32991344",
+      "type": "series",
+      "name": "Clevatess",
+      "poster": "https://images.metahub.space/poster/medium/tt32991344/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "description": "One of the Lords of Dark Beasts, Clevatess’s reign shatters when he revives a hero he personally slayed and adopts an orphaned humanoid baby—the last hope to save a dying world. Now bound together, what fate awaits this unlikely trio?"
+    },
+    {
+      "id": "tt33384856",
+      "type": "series",
+      "name": "May I Ask for One Final Thing?",
+      "poster": "https://images.metahub.space/poster/medium/tt33384856/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "description": "In the middle of a ball, Scarlet's fiancé, Kyle, suddenly calls off their engagement. She's falsely accused of being a bully and people unfairly call her a \"Villainess.\" The aristocrats and noble families all denounce her. For years, she had to put up with his abuse and idiocy, but she can't take anymore of it! At her wit's end, she asks for one last favor; to give him a good fist in the face. So begins Scarlet's story of revenge against Kyle and his cronies! A fantasy about an elegant yet rebellious fighter, who doesn't let anyone take advantage of her!!"
+    },
+    {
+      "id": "tt8690728",
+      "type": "series",
+      "name": "Goblin Slayer",
+      "poster": "https://images.metahub.space/poster/medium/tt8690728/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "description": "\"I'm not saving the world. I just kill goblins.\"\n\nRumor has it that, in a certain guild in the middle of nowhere, there is an extraordinary man who has climbed all the way to the Silver rank just by killing goblins. At the same guild, a priestess who's just become a new adventurer has formed her first party... and the man who ends up rescuing that party when they get into trouble is none other than the Goblin Slayer."
+    },
+    {
+      "id": "tt9307686",
+      "type": "series",
+      "name": "Fire Force",
+      "poster": "https://images.metahub.space/poster/medium/tt9307686/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "description": "Year 198 of the Solar Era in Tokyo, special fire brigades are fighting against a phenomenon called spontaneous human combustion where humans beings are turned into living infernos called \"Infernals\". While the Infernals are first generation cases of spontaneous human combustion, later generations possess the ability to manipulate flames while retaining human form. Shinra Kusakabe, a youth who gained the nickname Devil's Footprints for his ability to ignite his feet at will, joins the Special Fire Force Company 8 which composes of other flames users as they work to extinguish any Infernals they encounter. As a faction that is creating Infernals appears, Shira begins to uncover the truth behind a mysterious fire that caused the death of his family twelve years ago."
+    },
+    {
+      "id": "tt14476236",
+      "type": "series",
+      "name": "Gaikotsu Kishi-sama, Tadaima isekai e odekake-chû",
+      "poster": "https://images.metahub.space/poster/medium/tt14476236/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "description": "A gamer ends up in the world he was playing, but also with the skeletal appearance he was using. Now he must make his way in the new world conscious of his frightening appearance."
+    },
+    {
+      "id": "tt28776190",
+      "type": "series",
+      "name": "Shangri-La Frontier: Kusoge Hunter, Kamige ni Idoman to su",
+      "poster": "https://images.metahub.space/poster/medium/tt28776190/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "description": "High schooler Rakuro loves beating bad games. But can he discover all the secrets hidden in a best-selling VR game?"
+    },
+    {
+      "id": "tt14134550",
+      "type": "series",
+      "name": "ODDTAXI",
+      "poster": "https://images.metahub.space/poster/medium/tt14134550/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.3",
+      "description": "While working as a taxi driver on the hectic streets of Tokyo, a reticent walrus gets pulled into a mystery involving a missing teenage girl."
+    }
+  ]
+}

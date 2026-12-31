@@ -1,0 +1,404 @@
+{
+  "metas": [
+    {
+      "id": "tt13918446",
+      "type": "series",
+      "name": "Harry Potter",
+      "poster": "https://images.metahub.space/poster/medium/tt13918446/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past."
+    },
+    {
+      "id": "tt9813792",
+      "type": "series",
+      "name": "FROM",
+      "poster": "https://images.metahub.space/poster/medium/tt9813792/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down."
+    },
+    {
+      "id": "tt0436992",
+      "type": "series",
+      "name": "Doctor Who",
+      "poster": "https://images.metahub.space/poster/medium/tt0436992/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.5",
+      "description": "Continuing on from Doctor Who (1963), this revival follows the further adventures of the Doctor and their companions as they encounter various alien threats and save civilizations on different planets and time periods."
+    },
+    {
+      "id": "tt7686464",
+      "type": "series",
+      "name": "A Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt7686464/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3",
+      "description": "Ebenezer Scrooge experiences a dark night of the soul - past, present and future."
+    },
+    {
+      "id": "tt14379784",
+      "type": "series",
+      "name": "The Devil's Hour",
+      "poster": "https://images.metahub.space/poster/medium/tt14379784/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "description": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders."
+    },
+    {
+      "id": "tt0115270",
+      "type": "series",
+      "name": "Millennium",
+      "poster": "https://images.metahub.space/poster/medium/tt0115270/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "7.9",
+      "description": "A retired FBI serial-profiler joins the mysterious Millennium Group, a team of underground ex-law enforcement experts dedicated to fighting against the ever-growing forces of evil and darkness in the world."
+    },
+    {
+      "id": "tt18224594",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Takes place fifty years after the events of \"Blade Runner 2049.\""
+    },
+    {
+      "id": "tt0052520",
+      "type": "series",
+      "name": "The Twilight Zone",
+      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+      "posterShape": "poster",
+      "releaseInfo": "1959",
+      "imdbRating": "9.0",
+      "description": "Ordinary people face uncanny and impossible events in standalone tales of science fiction, fantasy, horror and suspense."
+    },
+    {
+      "id": "tt13016388",
+      "type": "series",
+      "name": "3 Body Problem",
+      "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges."
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "The Lord of the Rings: The Rings of Power",
+      "poster": "https://images.metahub.space/poster/medium/tt7631058/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone."
+    },
+    {
+      "id": "tt6256484",
+      "type": "series",
+      "name": "While You Were Sleeping",
+      "poster": "https://images.metahub.space/poster/medium/tt6256484/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2",
+      "description": "Nam Hong Ju, endowed with the ability to foresee events, resides with her widowed mother who runs a small restaurant. Despite her gift, she often finds herself powerless to change the outcomes. On the other side of the street, Jung Jae Chan, a rookie prosecutor, and his younger brother Seung Won become their new neighbors. An unusual dream involving Hong Ju, ruthless attorney Lee Yu Beom, and a life-saving intervention leads Jae Chan to realize their destinies are intertwined, as they begin sharing dreams and connecting in mysterious ways."
+    },
+    {
+      "id": "tt15428778",
+      "type": "series",
+      "name": "Mayfair Witches",
+      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
+    },
+    {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "poster": "https://images.metahub.space/poster/medium/tt14688458/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "description": "Men and women live in a giant silo underground with several regulations which they believe are in place to protect them from the toxic and ruined world on the surface."
+    },
+    {
+      "id": "tt23112594",
+      "type": "series",
+      "name": "VisionQuest",
+      "poster": "https://images.metahub.space/poster/medium/tt23112594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive."
+    },
+    {
+      "id": "tt0106179",
+      "type": "series",
+      "name": "The X-Files",
+      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.6",
+      "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases."
+    },
+    {
+      "id": "tt11540908",
+      "type": "series",
+      "name": "Carrie",
+      "poster": "https://images.metahub.space/poster/medium/tt11540908/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "After her father's sudden, untimely death thrusts her into the unforgiving ecosystem of public high school, Carrie is forced to navigate a viral bullying scandal that tears through her community, the relentless pressure and casual cruelty of the social‑media age, and the awakening of mysterious telekinetic powers that rise alongside her adolescence."
+    },
+    {
+      "id": "tt11379026",
+      "type": "series",
+      "name": "Ghosts",
+      "poster": "https://images.metahub.space/poster/medium/tt11379026/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "description": "Samantha and Jay throw caution to the wind when they convert their recently inherited country estate into a bed-and-breakfast. Call it mislaid plans. Not only is the place falling apart, but it’s also inhabited by spirits of previous residents -- whom only Samantha can see and hear."
+    },
+    {
+      "id": "tt0475784",
+      "type": "series",
+      "name": "Westworld",
+      "poster": "https://images.metahub.space/poster/medium/tt0475784/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.4",
+      "description": "At the intersection of the near future and the reimagined past, waits a world in which every human appetite can be indulged without consequence."
+    },
+    {
+      "id": "tt22202452",
+      "type": "series",
+      "name": "Pluribus",
+      "poster": "https://images.metahub.space/poster/medium/tt22202452/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "description": "In a world overtaken by a mysterious wave of forced happiness, Carol Sturka, one of the immune few, must uncover what's really going on - and save humanity from its artificial bliss."
+    },
+    {
+      "id": "tt0460681",
+      "type": "series",
+      "name": "Supernatural",
+      "poster": "https://images.metahub.space/poster/medium/tt0460681/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.4",
+      "description": "Two brothers follow their father's footsteps as hunters, fighting evil supernatural beings of many kinds, including monsters, demons, and gods that roam the earth."
+    },
+    {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Lanterns",
+      "poster": "https://images.metahub.space/poster/medium/tt26545992/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
+    },
+    {
+      "id": "tt0076987",
+      "type": "series",
+      "name": "Blake's 7",
+      "poster": "https://images.metahub.space/poster/medium/tt0076987/img",
+      "posterShape": "poster",
+      "releaseInfo": "1978",
+      "imdbRating": "8.1",
+      "description": "A group of convicts and outcasts fight a guerrilla war against the totalitarian Terran Federation from a highly advanced alien spaceship."
+    },
+    {
+      "id": "tt27497448",
+      "type": "series",
+      "name": "A Knight of the Seven Kingdoms",
+      "poster": "https://images.metahub.space/poster/medium/tt27497448/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
+      "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
+    },
+    {
+      "id": "tt0944947",
+      "type": "series",
+      "name": "Game of Thrones",
+      "poster": "https://images.metahub.space/poster/medium/tt0944947/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "9.2",
+      "description": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond."
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.7",
+      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
+    },
+    {
+      "id": "tt0289830",
+      "type": "series",
+      "name": "Taken",
+      "poster": "https://images.metahub.space/poster/medium/tt0289830/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "7.8",
+      "description": "The show takes place from 1944 to 2002 and follows the lives of three families: the Crawfords, who seek to cover up the Roswell crash and the existence of aliens; the Keys, who are subject to frequent experimentation by the aliens; and the Clarkes, who sheltered one of the surviving aliens from the crash."
+    },
+    {
+      "id": "tt8690580",
+      "type": "series",
+      "name": "Dwight in Shining Armor",
+      "poster": "https://images.metahub.space/poster/medium/tt8690580/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5",
+      "description": "Dwight, a 21st century teen, falls into an ancient, underground chamber and lands lip-to-lip with Gretta, a gothic princess who has been magically sleeping for a thousand years."
+    },
+    {
+      "id": "tt18347622",
+      "type": "series",
+      "name": "Bodies",
+      "poster": "https://images.metahub.space/poster/medium/tt18347622/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "description": "One victim, found dead on a London street. Four detectives, in four different time periods, must solve the mystery to protect Britain's future."
+    },
+    {
+      "id": "tt4047038",
+      "type": "series",
+      "name": "Dirk Gently's Holistic Detective Agency",
+      "poster": "https://images.metahub.space/poster/medium/tt4047038/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.1",
+      "description": "A comedic thriller that follows the bizarre adventures of eccentric “holistic” detective Dirk Gently and his reluctant assistant Todd. An adaptation of Douglas Adams’ wildly successful comic novels."
+    },
+    {
+      "id": "tt0411008",
+      "type": "series",
+      "name": "Lost",
+      "poster": "https://images.metahub.space/poster/medium/tt0411008/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
+      "description": "Stripped of everything, the survivors of a horrific plane crash  must work together to stay alive. But the island holds many secrets."
+    },
+    {
+      "id": "tt7412482",
+      "type": "series",
+      "name": "The First",
+      "poster": "https://images.metahub.space/poster/medium/tt7412482/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.6",
+      "description": "Follow the first human mission to Mars, exploring the challenges of taking the first steps toward interplanetary colonization. The story focuses not only on the astronauts, but also on their families and loved ones, as well as the ground team on Earth."
+    },
+    {
+      "id": "tt12637874",
+      "type": "series",
+      "name": "Fallout",
+      "poster": "https://images.metahub.space/poster/medium/tt12637874/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "description": "The story of haves and have-nots in a world in which there's almost nothing left to have. 200 years after the apocalypse, the gentle denizens of luxury fallout shelters are forced to return to the irradiated hellscape their ancestors left behind — and are shocked to discover an incredibly complex, gleefully weird, and highly violent universe waiting for them."
+    },
+    {
+      "id": "tt4898282",
+      "type": "series",
+      "name": "Blood Drive",
+      "poster": "https://images.metahub.space/poster/medium/tt4898282/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2",
+      "description": "Set in a near-dystopian future, a former cop is forced to take part in a death race where the cars run on human blood. You lose a leg and you lose your head."
+    },
+    {
+      "id": "tt10946316",
+      "type": "series",
+      "name": "The Institute",
+      "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide."
+    },
+    {
+      "id": "tt21056886",
+      "type": "series",
+      "name": "Scavengers Reign",
+      "poster": "https://images.metahub.space/poster/medium/tt21056886/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued."
+    },
+    {
+      "id": "tt1839578",
+      "type": "series",
+      "name": "Person of Interest",
+      "poster": "https://images.metahub.space/poster/medium/tt1839578/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.4",
+      "description": "John Reese, former CIA paramilitary operative, is presumed dead and teams up with reclusive billionaire Finch to prevent violent crimes in New York City by initiating their own type of justice. With the special training that Reese has had in Covert Operations and Finch's genius software inventing mind, the two are a perfect match for the job that they have to complete. With the help of surveillance equipment, they work \"outside the law\" and get the right criminal behind bars. "
+    },
+    {
+      "id": "tt7772588",
+      "type": "series",
+      "name": "For All Mankind",
+      "poster": "https://images.metahub.space/poster/medium/tt7772588/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "description": "Explore an aspirational world where NASA and the space program remained a priority and a focal point of our hopes and dreams as told through the lives of NASA astronauts, engineers, and their families."
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "House of the Dragon",
+      "poster": "https://images.metahub.space/poster/medium/tt11198330/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "description": "An internal succession war within House Targaryen at the height of its power, 172 years before the birth of Daenerys Targaryen."
+    },
+    {
+      "id": "tt0142032",
+      "type": "series",
+      "name": "Frank Herbert's Dune",
+      "poster": "https://images.metahub.space/poster/medium/tt0142032/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "6.9",
+      "description": "In the year 10,191, the most precious substance in the universe is the spice Melange. The spice extends life. The spice expands consciousness. The spice is vital to space travel. The spice exists on only one planet in the entire universe, the vast desert planet Arrakis, also known as Dune. Its native inhabitants, the Fremen, have long held a prophecy that a man would come, a messiah who would lead them to true freedom."
+    },
+    {
+      "id": "tt10466872",
+      "type": "series",
+      "name": "Dune: Prophecy",
+      "poster": "https://images.metahub.space/poster/medium/tt10466872/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "description": "Ten thousand years before the ascension of Paul Atreides, sisters Valya and Tula Harkonnen establish the fabled sect and female order that would become known as the Bene Gesserit to control the future of humankind."
+    }
+  ]
+}

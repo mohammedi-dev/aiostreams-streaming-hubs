@@ -1,0 +1,604 @@
+{
+  "metas": [
+    {
+      "id": "tt1375666",
+      "type": "movie",
+      "name": "Inception",
+      "poster": "https://images.metahub.space/poster/medium/tt1375666/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.8",
+      "description": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO, but his tragic past may doom the project and his team to disaster."
+    },
+    {
+      "id": "tt0133093",
+      "type": "movie",
+      "name": "The Matrix",
+      "poster": "https://images.metahub.space/poster/medium/tt0133093/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.7",
+      "description": "The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth."
+    },
+    {
+      "id": "tt0816692",
+      "type": "movie",
+      "name": "Interstellar",
+      "poster": "https://images.metahub.space/poster/medium/tt0816692/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "In a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity."
+    },
+    {
+      "id": "tt0080684",
+      "type": "movie",
+      "name": "The Empire Strikes Back",
+      "poster": "https://images.metahub.space/poster/medium/tt0080684/img",
+      "posterShape": "poster",
+      "releaseInfo": "1980",
+      "imdbRating": "8.7",
+      "description": "The epic saga continues as Luke Skywalker, in hopes of defeating the evil Galactic Empire, learns the ways of the Jedi from aging master Yoda. But Darth Vader is more determined than ever to capture Luke. Meanwhile, rebel leader Princess Leia, cocky Han Solo, Chewbacca, and droids C-3PO and R2-D2 are thrown into various stages of capture, betrayal and despair."
+    },
+    {
+      "id": "tt0103064",
+      "type": "movie",
+      "name": "Terminator 2: Judgment Day",
+      "poster": "https://images.metahub.space/poster/medium/tt0103064/img",
+      "posterShape": "poster",
+      "releaseInfo": "1991",
+      "imdbRating": "8.6",
+      "description": "Ten years after the events of the original, a reprogrammed T-800 is sent back in time to protect young John Connor from the shape-shifting T-1000. Together with his mother Sarah, he fights to stop Skynet from triggering a nuclear apocalypse."
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "The Prestige",
+      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
+    },
+    {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Star Wars",
+      "poster": "https://images.metahub.space/poster/medium/tt0076759/img",
+      "posterShape": "poster",
+      "releaseInfo": "1977",
+      "imdbRating": "8.5",
+      "description": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire."
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Back to the Future",
+      "poster": "https://images.metahub.space/poster/medium/tt0088763/img",
+      "posterShape": "poster",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "description": "The teenager Marty McFly  accidentally travels with the time machine of his friend, the quirky scientist Dr.Emmett Brown, back in the year 1955. There he accidently prevents, that his future parents fall in love with each other, which puts him at the risk of preventing his own birth. To make matters worse, his mother begins to fall in love with him. He only has one week left to get things right again…"
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+    },
+    {
+      "id": "tt0090605",
+      "type": "movie",
+      "name": "Aliens",
+      "poster": "https://images.metahub.space/poster/medium/tt0090605/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.4",
+      "description": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426."
+    },
+    {
+      "id": "tt4154796",
+      "type": "movie",
+      "name": "Avengers: Endgame",
+      "poster": "https://images.metahub.space/poster/medium/tt4154796/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee."
+    },
+    {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt4633694/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
+    },
+    {
+      "id": "tt0910970",
+      "type": "movie",
+      "name": "WALL·E",
+      "poster": "https://images.metahub.space/poster/medium/tt0910970/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "8.4",
+      "description": "After hundreds of lonely years of doing what he was built for, the curious and lovable robot WALL·E discovers a new purpose in life when he meets a sleek robot named EVE."
+    },
+    {
+      "id": "tt0078748",
+      "type": "movie",
+      "name": "Alien",
+      "poster": "https://images.metahub.space/poster/medium/tt0078748/img",
+      "posterShape": "poster",
+      "releaseInfo": "1979",
+      "imdbRating": "8.4",
+      "description": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed."
+    },
+    {
+      "id": "tt4154756",
+      "type": "movie",
+      "name": "Avengers: Infinity War",
+      "poster": "https://images.metahub.space/poster/medium/tt4154756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain."
+    },
+    {
+      "id": "tt0338013",
+      "type": "movie",
+      "name": "Eternal Sunshine of the Spotless Mind",
+      "poster": "https://images.metahub.space/poster/medium/tt0338013/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
+      "description": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake."
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: A Space Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
+      "posterShape": "poster",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
+      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
+    },
+    {
+      "id": "tt0108598",
+      "type": "movie",
+      "name": "The Wrong Trousers",
+      "poster": "https://images.metahub.space/poster/medium/tt0108598/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.3",
+      "description": "Wallace rents out Gromit's former bedroom to a penguin, who takes up an interest in the techno trousers created by Wallace. However, Gromit later learns that the penguin is a wanted criminal."
+    },
+    {
+      "id": "tt0086190",
+      "type": "movie",
+      "name": "Return of the Jedi",
+      "poster": "https://images.metahub.space/poster/medium/tt0086190/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
+      "description": "Luke Skywalker leads a mission to rescue his friend Han Solo from the clutches of Jabba the Hutt, the Emperor prepares to crush the Rebellion with a more powerful Death Star, and the Rebel fleet mounts a massive attack on the space station. Luke Skywalker confronts Darth Vader in a final climactic duel before the evil Emperor."
+    },
+    {
+      "id": "tt2166834",
+      "type": "movie",
+      "name": "Batman: The Dark Knight Returns, Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.3",
+      "description": "Batman has stopped the reign of terror that The Mutants had cast upon his city.  Now an old foe wants a reunion and the government wants The Man of Steel to put a stop to Batman."
+    },
+    {
+      "id": "tt12042730",
+      "type": "movie",
+      "name": "Project Hail Mary",
+      "poster": "https://images.metahub.space/poster/medium/tt12042730/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
+    },
+    {
+      "id": "tt0066921",
+      "type": "movie",
+      "name": "A Clockwork Orange",
+      "poster": "https://images.metahub.space/poster/medium/tt0066921/img",
+      "posterShape": "poster",
+      "releaseInfo": "1971",
+      "imdbRating": "8.2",
+      "description": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please. When not destroying the lives of others, Alex swoons to the music of Beethoven. The state, eager to crack down on juvenile crime, gives an incarcerated Alex the option to undergo an invasive procedure that'll rob him of all personal agency. In a time when conscience is a commodity, can Alex change his tune?"
+    },
+    {
+      "id": "tt0084787",
+      "type": "movie",
+      "name": "The Thing",
+      "poster": "https://images.metahub.space/poster/medium/tt0084787/img",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.2",
+      "description": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
+    },
+    {
+      "id": "tt0017136",
+      "type": "movie",
+      "name": "Metropolis",
+      "poster": "https://images.metahub.space/poster/medium/tt0017136/img",
+      "posterShape": "poster",
+      "releaseInfo": "1927",
+      "imdbRating": "8.2",
+      "description": "In a futuristic city sharply divided between the rich and the poor, the son of the city's mastermind meets a prophet who predicts the coming of a savior to mediate their differences."
+    },
+    {
+      "id": "tt0107290",
+      "type": "movie",
+      "name": "Jurassic Park",
+      "poster": "https://images.metahub.space/poster/medium/tt0107290/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.2",
+      "description": "A wealthy entrepreneur secretly creates a theme park featuring living dinosaurs drawn from prehistoric DNA. Before opening day, he invites a team of experts and his two eager grandchildren to experience the park and help calm anxious investors. However, the park is anything but amusing as the security systems go off-line and the dinosaurs escape."
+    },
+    {
+      "id": "tt0056119",
+      "type": "movie",
+      "name": "La jetée",
+      "poster": "https://images.metahub.space/poster/medium/tt0056119/img",
+      "posterShape": "poster",
+      "releaseInfo": "1962",
+      "imdbRating": "8.2",
+      "description": "A man confronts his past during an experiment that attempts to find a solution to the problems of a post-apocalyptic world caused by a world war."
+    },
+    {
+      "id": "tt4983780",
+      "type": "movie",
+      "name": "Maanaadu",
+      "poster": "https://images.metahub.space/poster/medium/tt4983780/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "description": "A Muslim man, who is stuck in a time loop, has to stop a political rally from taking place in order to save the state's chief minister and prevent religious violence."
+    },
+    {
+      "id": "tt0129167",
+      "type": "movie",
+      "name": "The Iron Giant",
+      "poster": "https://images.metahub.space/poster/medium/tt0129167/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices."
+    },
+    {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Blade Runner",
+      "poster": "https://images.metahub.space/poster/medium/tt0083658/img",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.1",
+      "description": "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their short life spans."
+    },
+    {
+      "id": "tt1392190",
+      "type": "movie",
+      "name": "Mad Max: Fury Road",
+      "poster": "https://images.metahub.space/poster/medium/tt1392190/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "description": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order."
+    },
+    {
+      "id": "tt2820466",
+      "type": "movie",
+      "name": "Justice League: The Flashpoint Paradox",
+      "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.1",
+      "description": "The Flash finds himself in a war-torn alternate timeline and teams up with alternate versions of his fellow heroes to restore the timeline."
+    },
+    {
+      "id": "tt2338151",
+      "type": "movie",
+      "name": "PK",
+      "poster": "https://images.metahub.space/poster/medium/tt2338151/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "description": "A stranger in the city asks questions no one has asked before. Known only by his initials, the man's innocent questions and childlike curiosity take him on a journey of love, laughter and letting go."
+    },
+    {
+      "id": "tt3315342",
+      "type": "movie",
+      "name": "Logan",
+      "poster": "https://images.metahub.space/poster/medium/tt3315342/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "description": "In the near future, a weary Logan cares for an ailing Professor X in a hideout on the Mexican border. But Logan's attempts to hide from the world and his legacy are upended when a young mutant arrives, pursued by dark forces."
+    },
+    {
+      "id": "tt0088247",
+      "type": "movie",
+      "name": "The Terminator",
+      "poster": "https://images.metahub.space/poster/medium/tt0088247/img",
+      "posterShape": "poster",
+      "releaseInfo": "1984",
+      "imdbRating": "8.1",
+      "description": "In the post-apocalyptic future, reigning tyrannical supercomputers teleport a cyborg assassin known as the \"Terminator\" back to 1984 to kill Sarah Connor, whose unborn son is destined to lead insurgents against 21st century mechanical hegemony. Meanwhile, the human-resistance movement dispatches a lone warrior to safeguard Sarah. Can he stop the virtually indestructible killing machine?"
+    },
+    {
+      "id": "tt29623480",
+      "type": "movie",
+      "name": "The Wild Robot",
+      "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose."
+    },
+    {
+      "id": "tt10872600",
+      "type": "movie",
+      "name": "Spider-Man: No Way Home",
+      "poster": "https://images.metahub.space/poster/medium/tt10872600/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man."
+    },
+    {
+      "id": "tt0434409",
+      "type": "movie",
+      "name": "V for Vendetta",
+      "poster": "https://images.metahub.space/poster/medium/tt0434409/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.1",
+      "description": "In a world in which Great Britain has become a fascist state, a masked vigilante known only as “V” conducts guerrilla warfare against the oppressive British government. When V rescues a young woman from the secret police, he finds in her an ally with whom he can continue his fight to free the people of Britain."
+    },
+    {
+      "id": "tt0169858",
+      "type": "movie",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.1",
+      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity."
+    },
+    {
+      "id": "tt0000417",
+      "type": "movie",
+      "name": "A Trip to the Moon",
+      "poster": "https://images.metahub.space/poster/medium/tt0000417/img",
+      "posterShape": "poster",
+      "releaseInfo": "1902",
+      "imdbRating": "8.1",
+      "description": "Professor Barbenfouillis and five of his colleagues from the Academy of Astronomy travel to the Moon aboard a rocket propelled by a giant cannon. Once on the lunar surface, the bold explorers face the many perils hidden in the caves of the mysterious planet."
+    },
+    {
+      "id": "tt1569923",
+      "type": "movie",
+      "name": "Batman: Under the Red Hood",
+      "poster": "https://images.metahub.space/poster/medium/tt1569923/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.0",
+      "description": "One part vigilante, one part criminal kingpin, Red Hood begins cleaning up Gotham with the efficiency of Batman, but without following the same ethical code."
+    },
+    {
+      "id": "tt0848228",
+      "type": "movie",
+      "name": "The Avengers",
+      "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.0",
+      "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!"
+    },
+    {
+      "id": "tt0079944",
+      "type": "movie",
+      "name": "Stalker",
+      "poster": "https://images.metahub.space/poster/medium/tt0079944/img",
+      "posterShape": "poster",
+      "releaseInfo": "1979",
+      "imdbRating": "8.0",
+      "description": "Near a gray and unnamed city is the Zone, a place guarded by barbed wire and soldiers, and where the normal laws of physics are victim to frequent anomalies. A stalker guides two men into the Zone, specifically to an area in which deep-seated desires are granted."
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.0",
+      "description": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop."
+    },
+    {
+      "id": "tt0063442",
+      "type": "movie",
+      "name": "Planet of the Apes",
+      "poster": "https://images.metahub.space/poster/medium/tt0063442/img",
+      "posterShape": "poster",
+      "releaseInfo": "1968",
+      "imdbRating": "8.0",
+      "description": "Astronaut Taylor crash lands on a distant planet ruled by apes who use a primitive race of humans for experimentation and sport. Soon Taylor finds himself among the hunted, his life in the hands of a benevolent chimpanzee scientist."
+    },
+    {
+      "id": "tt3659388",
+      "type": "movie",
+      "name": "The Martian",
+      "poster": "https://images.metahub.space/poster/medium/tt3659388/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "description": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meager supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive."
+    },
+    {
+      "id": "tt2015381",
+      "type": "movie",
+      "name": "Guardians of the Galaxy",
+      "poster": "https://images.metahub.space/poster/medium/tt2015381/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.0",
+      "description": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser."
+    },
+    {
+      "id": "tt0246578",
+      "type": "movie",
+      "name": "Donnie Darko",
+      "poster": "https://images.metahub.space/poster/medium/tt0246578/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.0",
+      "description": "After narrowly escaping a bizarre accident, a troubled teenager is plagued by visions of a large bunny rabbit that manipulates him to commit a series of crimes."
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Dune",
+      "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive."
+    },
+    {
+      "id": "tt0087544",
+      "type": "movie",
+      "name": "Warriors of the Wind",
+      "poster": "https://images.metahub.space/poster/medium/tt0087544/img",
+      "posterShape": "poster",
+      "releaseInfo": "1984",
+      "imdbRating": "8.0",
+      "description": "After a global war, the seaside kingdom known as the Valley of the Wind remains one of the last strongholds on Earth untouched by a poisonous jungle and the powerful insects that guard it. Led by the courageous Princess Nausicaä, the people of the Valley engage in an epic struggle to restore the bond between humanity and Earth."
+    },
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "poster": "https://images.metahub.space/poster/medium/tt1431045/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "description": "The origin story of former Special Forces operative turned mercenary Wade Wilson, who, after being subjected to a rogue experiment that leaves him with accelerated healing powers, adopts the alter ego Deadpool. Armed with his new abilities and a dark, twisted sense of humor, Deadpool hunts down the man who nearly destroyed his life."
+    },
+    {
+      "id": "tt1856101",
+      "type": "movie",
+      "name": "Blade Runner 2049",
+      "poster": "https://images.metahub.space/poster/medium/tt1856101/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0",
+      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
+    },
+    {
+      "id": "tt0384116",
+      "type": "movie",
+      "name": "G.O.R.A.",
+      "poster": "https://images.metahub.space/poster/medium/tt0384116/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
+      "description": "Carpet dealer and UFO photo forger Arif is abducted by aliens and must outwit the evil commander-in-chief of G.O.R.A., the planet where he is being held."
+    },
+    {
+      "id": "tt3472226",
+      "type": "movie",
+      "name": "Kung Fury",
+      "poster": "https://images.metahub.space/poster/medium/tt3472226/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.9",
+      "description": "During an unfortunate series of events, a friend of Kung Fury is assassinated by the most dangerous kung fu master criminal of all time, Adolf Hitler, a.k.a Kung Führer.  Kung Fury decides to travel back in time to Nazi Germany in order to kill Hitler and end the Nazi empire once and for all."
+    },
+    {
+      "id": "tt0860906",
+      "type": "movie",
+      "name": "Evangelion: 2.0 You Can (Not) Advance",
+      "poster": "https://images.metahub.space/poster/medium/tt0860906/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "description": "Under constant attack by monstrous creatures called Angels that seek to eradicate humankind, U.N. Special Agency NERV introduces two new EVA pilots to help defend the city of Tokyo-3: the mysterious Makinami Mari Illustrous and the intense Asuka Langley Shikinami. Meanwhile, Gendo Ikari and SEELE proceed with a secret project that involves both Rei and Shinji."
+    },
+    {
+      "id": "tt3501632",
+      "type": "movie",
+      "name": "Thor: Ragnarok",
+      "poster": "https://images.metahub.space/poster/medium/tt3501632/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "description": "Thor is imprisoned on the other side of the universe and finds himself in a race against time to get back to Asgard to stop Ragnarok, the destruction of his home-world and the end of Asgardian civilization, at the hands of a powerful new threat, the ruthless Hela."
+    },
+    {
+      "id": "tt1631867",
+      "type": "movie",
+      "name": "Edge of Tomorrow",
+      "poster": "https://images.metahub.space/poster/medium/tt1631867/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.9",
+      "description": "Major Bill Cage is an officer who has never seen a day of combat when he is unceremoniously demoted and dropped into combat. Cage is killed within minutes, managing to take an alpha alien down with him. He awakens back at the beginning of the same day and is forced to fight and die again... and again - as physical contact with the alien has thrown him into a time loop."
+    },
+    {
+      "id": "tt0796366",
+      "type": "movie",
+      "name": "Star Trek",
+      "poster": "https://images.metahub.space/poster/medium/tt0796366/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "description": "The fate of the galaxy rests in the hands of bitter rivals. One, James Kirk, is a delinquent, thrill-seeking Iowa farm boy. The other, Spock, a Vulcan, was raised in a logic-based society that rejects all emotion. As fiery instinct clashes with calm reason, their unlikely but powerful partnership is the only thing capable of leading their crew through unimaginable danger, boldly going where no one has gone before. The human adventure has begun again."
+    },
+    {
+      "id": "tt0206634",
+      "type": "movie",
+      "name": "Children of Men",
+      "poster": "https://images.metahub.space/poster/medium/tt0206634/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.9",
+      "description": "In 2027, in a chaotic world in which humans can no longer procreate, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea, where her child's birth may help scientists save the future of humankind."
+    },
+    {
+      "id": "tt2375559",
+      "type": "movie",
+      "name": "1: Nenokkadine",
+      "poster": "https://images.metahub.space/poster/medium/tt2375559/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.9",
+      "description": "A rock star must overcome his psychological inhibitions to seek revenge for his parents' death."
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "metas": [
+    {
+      "id": "tt0816692",
+      "type": "movie",
+      "name": "Interstellar",
+      "poster": "https://images.metahub.space/poster/medium/tt0816692/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "In a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity."
+    },
+    {
+      "id": "tt0059026",
+      "type": "movie",
+      "name": "A Charlie Brown Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0059026/img",
+      "posterShape": "poster",
+      "releaseInfo": "1965",
+      "imdbRating": "8.3",
+      "description": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas."
+    },
+    {
+      "id": "tt14372240",
+      "type": "movie",
+      "name": "The Year Earth Changed",
+      "poster": "https://images.metahub.space/poster/medium/tt14372240/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "description": "Never-before-seen footage shows how our living in lockdown opened the door for nature to bounce back and thrive. Across the seas, skies, and lands, Earth found its rhythm when we came to a stop."
+    },
+    {
+      "id": "tt1130884",
+      "type": "movie",
+      "name": "Shutter Island",
+      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.2",
+      "description": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor."
+    },
+    {
+      "id": "tt0097165",
+      "type": "movie",
+      "name": "Dead Poets Society",
+      "poster": "https://images.metahub.space/poster/medium/tt0097165/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.1",
+      "description": "At an elite, old-fashioned boarding school in New England, a passionate English teacher inspires his students to rebel against convention and seize the potential of every day, courting the disdain of the stern headmaster."
+    },
+    {
+      "id": "tt15446248",
+      "type": "movie",
+      "name": "It's the Great Pumpkin, Charlie Brown",
+      "poster": "https://images.metahub.space/poster/medium/tt15446248/img",
+      "posterShape": "poster",
+      "releaseInfo": "1966",
+      "imdbRating": "8.1",
+      "description": "Join the Peanuts gang for a timeless adventure as Charlie Brown preps for a party, Snoopy sets his sights on the Red Baron, and Linus patiently awaits a pumpkin patch miracle."
+    },
+    {
+      "id": "tt19853258",
+      "type": "movie",
+      "name": "Still: A Michael J. Fox Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt19853258/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "description": "Follows the life of beloved actor and advocate Michael J. Fox, exploring his personal and professional triumphs and travails, and what happens when an incurable optimist confronts an incurable disease."
+    },
+    {
+      "id": "tt5198068",
+      "type": "movie",
+      "name": "Wolfwalkers",
+      "poster": "https://images.metahub.space/poster/medium/tt5198068/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "In a time of superstition and magic, when wolves are seen as demonic and nature an evil to be tamed, a young apprentice hunter comes to Ireland with her father to wipe out the last pack. But when she saves a wild native girl, their friendship leads her to discover the world of the Wolfwalkers and transform her into the very thing her father is tasked to destroy."
+    },
+    {
+      "id": "tt10366460",
+      "type": "movie",
+      "name": "CODA",
+      "poster": "https://images.metahub.space/poster/medium/tt10366460/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "description": "As a CODA (Child of Deaf Adults), Ruby is the only hearing person in her deaf family. When the family's fishing business is threatened, Ruby finds herself torn between pursuing her love of music and her fear of abandoning her parents."
+    },
+    {
+      "id": "tt0120338",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://images.metahub.space/poster/medium/tt0120338/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.0",
+      "description": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912."
+    },
+    {
+      "id": "tt0175880",
+      "type": "movie",
+      "name": "Magnolia",
+      "poster": "https://images.metahub.space/poster/medium/tt0175880/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.0",
+      "description": "On one random day in the San Fernando Valley, a dying father, a young wife, a male caretaker, a famous lost son, a police officer in love, a boy genius, an ex-boy genius, a game show host and an estranged daughter will each become part of a dazzling multiplicity of plots, but one story."
+    },
+    {
+      "id": "tt0114746",
+      "type": "movie",
+      "name": "Twelve Monkeys",
+      "poster": "https://images.metahub.space/poster/medium/tt0114746/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "7.9",
+      "description": "In the year 2035, convict James Cole reluctantly volunteers to be sent back in time to discover the origin of a deadly virus that wiped out nearly all of the earth's population and forced the survivors into underground communities. But when Cole is mistakenly sent to 1990 instead of 1996, he's arrested and locked up in a mental hospital. There he meets psychiatrist Dr. Kathryn Railly and the son of a famous virus expert who may hold the key to the Army of the 12 Monkeys; thought to be responsible for unleashing the killer disease."
+    },
+    {
+      "id": "tt22667880",
+      "type": "movie",
+      "name": "The Boy, the Mole, the Fox and the Horse",
+      "poster": "https://images.metahub.space/poster/medium/tt22667880/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "description": "The unlikely friendship of a boy, a mole, a fox and a horse traveling together in the boy's search for home."
+    },
+    {
+      "id": "tt0325710",
+      "type": "movie",
+      "name": "The Last Samurai",
+      "poster": "https://images.metahub.space/poster/medium/tt0325710/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.8",
+      "description": "Nathan Algren is an American hired to instruct the Japanese army in the ways of modern warfare, which finds him learning to respect the samurai and the honorable principles that rule them. Pressed to destroy the samurai's way of life in the name of modernization and open trade, Algren decides to become an ultimate warrior himself and to fight for their right to exist."
+    },
+    {
+      "id": "tt0104257",
+      "type": "movie",
+      "name": "A Few Good Men",
+      "poster": "https://images.metahub.space/poster/medium/tt0104257/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "7.8",
+      "description": "When cocky military lawyer Lt. Daniel Kaffee and his co-counsel, Lt. Cmdr. JoAnne Galloway, are assigned to a murder case, they uncover a hazing ritual that could implicate high-ranking officials such as shady Col. Nathan Jessep."
+    },
+    {
+      "id": "tt0332280",
+      "type": "movie",
+      "name": "The Notebook",
+      "poster": "https://images.metahub.space/poster/medium/tt0332280/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.8",
+      "description": "An epic love story centered around an older man who reads aloud to a woman with Alzheimer's. From a faded notebook, the old man's words bring to life the story about a couple who is separated by World War II, and is then passionately reunited, seven years later, after they have taken different paths."
+    },
+    {
+      "id": "tt11459366",
+      "type": "movie",
+      "name": "Billie Eilish: The World's a Little Blurry",
+      "poster": "https://images.metahub.space/poster/medium/tt11459366/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "description": "This documentary offers a deeply intimate look at extraordinary teenager Billie Eilish. Award-winning filmmaker R.J. Cutler follows her journey on the road, onstage, and at home with her family as the writing and recording of her debut album changes her life."
+    },
+    {
+      "id": "tt0068359",
+      "type": "movie",
+      "name": "A Charlie Brown Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt0068359/img",
+      "posterShape": "poster",
+      "releaseInfo": "1973",
+      "imdbRating": "7.7",
+      "description": "Turkey, cranberries, pumpkin pie...and the Peanuts gang to share them with. This is going to be the greatest Thanksgiving ever! With such good friends, Charlie Brown has many reasons to be thankful."
+    },
+    {
+      "id": "tt11615290",
+      "type": "movie",
+      "name": "Beastie Boys Story",
+      "poster": "https://images.metahub.space/poster/medium/tt11615290/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "description": "Here's a little story they're about to tell... Mike Diamond and Adam Horovitz share the story of their band and 40 years of friendship in a live documentary experience directed by friend, collaborator, and their former grandfather, Spike Jonze."
+    },
+    {
+      "id": "tt16311594",
+      "type": "movie",
+      "name": "F1",
+      "poster": "https://images.metahub.space/poster/medium/tt16311594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "description": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory."
+    },
+    {
+      "id": "tt0118884",
+      "type": "movie",
+      "name": "Contact",
+      "poster": "https://images.metahub.space/poster/medium/tt0118884/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "7.5",
+      "description": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to decipher the message and decide upon a course of action, she must make some difficult decisions between her beliefs, the truth, and reality."
+    },
+    {
+      "id": "tt11095742",
+      "type": "movie",
+      "name": "Boys State",
+      "poster": "https://images.metahub.space/poster/medium/tt11095742/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.5",
+      "description": "This raucous journey into the heart of democracy captures an unusual rite of passage: 1,100 teenage boys from across Texas coming together to build a representative government from the ground up."
+    },
+    {
+      "id": "tt5537002",
+      "type": "movie",
+      "name": "Killers of the Flower Moon",
+      "poster": "https://images.metahub.space/poster/medium/tt5537002/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "description": "When oil is discovered in 1920s Oklahoma under Osage Nation land, the Osage people are murdered one by one—until the FBI steps in to unravel the mystery."
+    },
+    {
+      "id": "tt0087538",
+      "type": "movie",
+      "name": "The Karate Kid",
+      "poster": "https://images.metahub.space/poster/medium/tt0087538/img",
+      "posterShape": "poster",
+      "releaseInfo": "1984",
+      "imdbRating": "7.4",
+      "description": "New Jersey teen Daniel LaRusso moves to Los Angeles with his mother, and soon strikes up a relationship with Ali. He quickly finds himself the target of bullying by a group of thugs, led by Ali's ex-boyfriend Johnny, who study karate at the Cobra Kai dojo under ruthless sensei John Kreese. Fortunately, Daniel befriends Mr. Miyagi, an unassuming repairman who just happens to be a martial arts master himself. Miyagi takes Daniel under his wing, training him in a more compassionate form of karate for self-defense and, later, preparing him to compete against the brutal Cobra Kai."
+    },
+    {
+      "id": "tt6262770",
+      "type": "movie",
+      "name": "Tenzing",
+      "poster": "https://images.metahub.space/poster/medium/tt6262770/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "The untold and inspiring tale of one of the most important mountain climbers in history who, with Edmund Hillary, became the first person to reach the summit of Mount Everest."
+    },
+    {
+      "id": "tt12758060",
+      "type": "movie",
+      "name": "Tetris",
+      "poster": "https://images.metahub.space/poster/medium/tt12758060/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "description": "Video game designer Henk Rogers seeks to secure global rights for Tetris (1984), leading to tense negotiations in the Soviet Union, involving creators, government, and corporate intrigues."
+    },
+    {
+      "id": "tt3799694",
+      "type": "movie",
+      "name": "The Nice Guys",
+      "poster": "https://images.metahub.space/poster/medium/tt3799694/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "description": "A private eye investigates the apparent suicide of a fading porn star in 1970s Los Angeles and uncovers a conspiracy."
+    },
+    {
+      "id": "tt21819250",
+      "type": "movie",
+      "name": "Selena Gomez: My Mind & Me",
+      "poster": "https://images.metahub.space/poster/medium/tt21819250/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "description": "After years in the limelight, Selena Gomez achieves unimaginable stardom. But just as she reaches a new peak, an unexpected turn pulls her into darkness. This uniquely raw and intimate documentary spans her six-year journey into a new light."
+    },
+    {
+      "id": "tt15210256",
+      "type": "movie",
+      "name": "Stephen Curry: Underrated",
+      "poster": "https://images.metahub.space/poster/medium/tt15210256/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "description": "The remarkable coming-of-age story of Stephen Curry—one of the most influential, dynamic, and unexpected players in basketball history—and his rise from an undersized college player to a four-time NBA champion."
+    },
+    {
+      "id": "tt0094737",
+      "type": "movie",
+      "name": "Big",
+      "poster": "https://images.metahub.space/poster/medium/tt0094737/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "7.3",
+      "description": "When a young boy makes a wish at a carnival machine to be big, he wakes up the following morning to find that it has been granted and his body has grown older overnight, but he is still the same 13-year-old boy inside. Now he must learn how to cope with the unfamiliar world of grown-ups, including getting a job and having his first romantic encounter with a woman."
+    },
+    {
+      "id": "tt6285944",
+      "type": "movie",
+      "name": "The Banker",
+      "poster": "https://images.metahub.space/poster/medium/tt6285944/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "description": "In the 1960s, two African-American entrepreneurs hire a working-class white man to pretend to be the head of their business empire while they pose as a janitor and chauffeur."
+    },
+    {
+      "id": "tt6857376",
+      "type": "movie",
+      "name": "Palmer",
+      "poster": "https://images.metahub.space/poster/medium/tt6857376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "description": "After 12 years in prison, former high school football star Eddie Palmer returns home to put his life back together—and forms an unlikely bond with Sam, an outcast boy from a troubled home. But Eddie's past threatens to ruin his new life and family."
+    },
+    {
+      "id": "tt7230750",
+      "type": "movie",
+      "name": "The Velvet Underground",
+      "poster": "https://images.metahub.space/poster/medium/tt7230750/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "description": "Experience the iconic rock band's legacy in the first major documentary to tell their story. Directed with the era’s avant-garde spirit by Todd Haynes, this kaleidoscopic oral history combines exclusive interviews with dazzling archival footage."
+    },
+    {
+      "id": "tt14376344",
+      "type": "movie",
+      "name": "Cha Cha Real Smooth",
+      "poster": "https://images.metahub.space/poster/medium/tt14376344/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "description": "Fresh out of college and stuck at his New Jersey home without a clear path forward, 22-year-old Andrew begins working as a party starter for bar/bat mitzvahs—where he strikes up a unique friendship with a young mom and her teenage daughter."
+    },
+    {
+      "id": "tt1343092",
+      "type": "movie",
+      "name": "The Great Gatsby",
+      "poster": "https://images.metahub.space/poster/medium/tt1343092/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.2",
+      "description": "Nick Carraway arrives in New York in 1922, an era of loose morals, glittering jazz and bootleg kings. Chasing his own American Dream, Nick encounters the mysterious millionaire Gatsby and his bewitching cousin Daisy. Soon, Nick is drawn into the captivating world of the super-rich, their illusions, loves and deceits. Bearing witness to this new world, Nick pens a tale of impossible love, incorruptible dreams and unforgettable tragedy -- mirroring our own times and struggles.​"
+    },
+    {
+      "id": "tt10095582",
+      "type": "movie",
+      "name": "The Tragedy of Macbeth",
+      "poster": "https://images.metahub.space/poster/medium/tt10095582/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1",
+      "description": "Macbeth, the Thane of Glamis, receives a prophecy from a trio of witches that one day he will become King of Scotland. Consumed by ambition and spurred to action by his wife, Macbeth murders his king and takes the throne for himself."
+    },
+    {
+      "id": "tt25471950",
+      "type": "movie",
+      "name": "Flora and Son",
+      "poster": "https://images.metahub.space/poster/medium/tt25471950/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "description": "Single mom Flora is at a loss about what to do with her rebellious teenage son, Max. Her efforts to keep him out of trouble lead to a beat-up acoustic guitar, a washed-up LA musician, and harmony for this frayed Dublin family."
+    },
+    {
+      "id": "tt0118655",
+      "type": "movie",
+      "name": "Austin Powers: International Man of Mystery",
+      "poster": "https://images.metahub.space/poster/medium/tt0118655/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "7.0",
+      "description": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might."
+    },
+    {
+      "id": "tt6048922",
+      "type": "movie",
+      "name": "Greyhound",
+      "poster": "https://images.metahub.space/poster/medium/tt6048922/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.0",
+      "description": "A first-time captain leads a convoy of allied ships carrying thousands of soldiers across the treacherous waters of the \"Black Pit\" to the front lines of WWII. With no air cover protection for 5 days, the captain and his convoy must battle the surrounding enemy Nazi U-boats in order to give the allies a chance to win the war."
+    },
+    {
+      "id": "tt1355644",
+      "type": "movie",
+      "name": "Passengers",
+      "poster": "https://images.metahub.space/poster/medium/tt1355644/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.0",
+      "description": "A spacecraft traveling to a distant colony planet and transporting thousands of people has a malfunction in its sleep chambers. As a result, two passengers are awakened 90 years early."
+    }
+  ]
+}

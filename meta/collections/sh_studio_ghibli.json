@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "sh_studio_ghibli",
+    "type": "collections",
+    "name": "Studio Ghibli",
+    "description": "Beloved animated masterpieces from Studio Ghibli.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-ghibli.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-ghibli.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-ghibli-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-ghibli-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-ghibli_popular",
+          "name": "Studio Ghibli — Popular Movies"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-ghibli_latest",
+          "name": "Studio Ghibli — Latest Releases"
+        }
+      ]
+    }
+  }
+}

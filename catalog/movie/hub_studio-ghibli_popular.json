@@ -1,0 +1,363 @@
+{
+  "metas": [
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "Spirited Away",
+      "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997"
+    },
+    {
+      "id": "tt0096283",
+      "type": "movie",
+      "name": "My Neighbor Totoro",
+      "poster": "https://images.metahub.space/poster/medium/tt0096283/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0347149",
+      "type": "movie",
+      "name": "Howl's Moving Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tt0095327",
+      "type": "movie",
+      "name": "Grave of the Fireflies",
+      "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0092067",
+      "type": "movie",
+      "name": "Castle in the Sky",
+      "poster": "https://images.metahub.space/poster/medium/tt0092067/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986"
+    },
+    {
+      "id": "tt0876563",
+      "type": "movie",
+      "name": "Ponyo",
+      "poster": "https://images.metahub.space/poster/medium/tt0876563/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt0097814",
+      "type": "movie",
+      "name": "Kiki's Delivery Service",
+      "poster": "https://images.metahub.space/poster/medium/tt0097814/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989"
+    },
+    {
+      "id": "tt0104652",
+      "type": "movie",
+      "name": "Porco Rosso",
+      "poster": "https://images.metahub.space/poster/medium/tt0104652/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992"
+    },
+    {
+      "id": "tt2013293",
+      "type": "movie",
+      "name": "The Wind Rises",
+      "poster": "https://images.metahub.space/poster/medium/tt2013293/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt0347618",
+      "type": "movie",
+      "name": "The Cat Returns",
+      "poster": "https://images.metahub.space/poster/medium/tt0347618/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt1568921",
+      "type": "movie",
+      "name": "Arrietty",
+      "poster": "https://images.metahub.space/poster/medium/tt1568921/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt6587046",
+      "type": "movie",
+      "name": "The Boy and the Heron",
+      "poster": "https://images.metahub.space/poster/medium/tt6587046/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt0113824",
+      "type": "movie",
+      "name": "Whisper of the Heart",
+      "poster": "https://images.metahub.space/poster/medium/tt0113824/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "tt0102587",
+      "type": "movie",
+      "name": "Only Yesterday",
+      "poster": "https://images.metahub.space/poster/medium/tt0102587/img",
+      "posterShape": "poster",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "tt0495596",
+      "type": "movie",
+      "name": "Tales from Earthsea",
+      "poster": "https://images.metahub.space/poster/medium/tt0495596/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "The Tale of the Princess Kaguya",
+      "poster": "https://images.metahub.space/poster/medium/tt2576852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
+    },
+    {
+      "id": "tt3398268",
+      "type": "movie",
+      "name": "When Marnie Was There",
+      "poster": "https://images.metahub.space/poster/medium/tt3398268/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt0110008",
+      "type": "movie",
+      "name": "Pom Poko",
+      "poster": "https://images.metahub.space/poster/medium/tt0110008/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994"
+    },
+    {
+      "id": "tt1798188",
+      "type": "movie",
+      "name": "From Up on Poppy Hill",
+      "poster": "https://images.metahub.space/poster/medium/tt1798188/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011"
+    },
+    {
+      "id": "tt0347246",
+      "type": "movie",
+      "name": "Ghost in the Shell 2: Innocence",
+      "poster": "https://images.metahub.space/poster/medium/tt0347246/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tt0206013",
+      "type": "movie",
+      "name": "My Neighbors the Yamadas",
+      "poster": "https://images.metahub.space/poster/medium/tt0206013/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999"
+    },
+    {
+      "id": "tt3666024",
+      "type": "movie",
+      "name": "The Red Turtle",
+      "poster": "https://images.metahub.space/poster/medium/tt3666024/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt0108432",
+      "type": "movie",
+      "name": "Ocean Waves",
+      "poster": "https://images.metahub.space/poster/medium/tt0108432/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "tt12441478",
+      "type": "movie",
+      "name": "Earwig and the Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt12441478/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt0114038",
+      "type": "movie",
+      "name": "On Your Mark",
+      "poster": "https://images.metahub.space/poster/medium/tt0114038/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995"
+    },
+    {
+      "id": "tt6572002",
+      "type": "movie",
+      "name": "Boro the Caterpillar",
+      "poster": "https://images.metahub.space/poster/medium/tt6572002/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt0768132",
+      "type": "movie",
+      "name": "Mizugumo Monmon",
+      "poster": "https://images.metahub.space/poster/medium/tt0768132/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt3100322",
+      "type": "movie",
+      "name": "Kūsō no Sora Tobu Kikaitachi",
+      "poster": "https://images.metahub.space/poster/medium/tt3100322/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt0416898",
+      "type": "movie",
+      "name": "Kujiratori",
+      "poster": "https://images.metahub.space/poster/medium/tt0416898/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001"
+    },
+    {
+      "id": "tt0756260",
+      "type": "movie",
+      "name": "Looking for a Home",
+      "poster": "https://images.metahub.space/poster/medium/tt0756260/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0803038",
+      "type": "movie",
+      "name": "Mei and the Kitten Bus",
+      "poster": "https://images.metahub.space/poster/medium/tt0803038/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt1161426",
+      "type": "movie",
+      "name": "Iblard Jikan",
+      "poster": "https://images.metahub.space/poster/medium/tt1161426/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007"
+    },
+    {
+      "id": "tt0094345",
+      "type": "movie",
+      "name": "The Story of Yanagawa's Canals",
+      "poster": "https://images.metahub.space/poster/medium/tt0094345/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987"
+    },
+    {
+      "id": "tt0756217",
+      "type": "movie",
+      "name": "Hoshi o Katta Hi",
+      "poster": "https://images.metahub.space/poster/medium/tt0756217/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0803021",
+      "type": "movie",
+      "name": "Koro's Big Day Out",
+      "poster": "https://images.metahub.space/poster/medium/tt0803021/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt0810464",
+      "type": "movie",
+      "name": "The Night of Taneyamagahara",
+      "poster": "https://images.metahub.space/poster/medium/tt0810464/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0893523",
+      "type": "movie",
+      "name": "Ghiblies",
+      "poster": "https://images.metahub.space/poster/medium/tt0893523/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000"
+    },
+    {
+      "id": "tt3588462",
+      "type": "movie",
+      "name": "A Sumo Wrestler's Tail",
+      "poster": "https://images.metahub.space/poster/medium/tt3588462/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt0412769",
+      "type": "movie",
+      "name": "Ghiblies Episode 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0412769/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt1857816",
+      "type": "movie",
+      "name": "Mr. Dough and the Egg Princess",
+      "poster": "https://images.metahub.space/poster/medium/tt1857816/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt0853209",
+      "type": "movie",
+      "name": "Kūsō no Kikaitachi no Naka no Hakai no Hatsumei",
+      "poster": "https://images.metahub.space/poster/medium/tt0853209/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt23626160",
+      "type": "movie",
+      "name": "Zen - Grogu and Dust Bunnies",
+      "poster": "https://images.metahub.space/poster/medium/tt23626160/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt42167146",
+      "type": "movie",
+      "name": "A Night in the Valley of Witches",
+      "poster": "https://images.metahub.space/poster/medium/tt42167146/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt2140421",
+      "type": "movie",
+      "name": "Sora Iro no Tane",
+      "poster": "https://images.metahub.space/poster/medium/tt2140421/img",
+      "posterShape": "poster"
+    }
+  ]
+}

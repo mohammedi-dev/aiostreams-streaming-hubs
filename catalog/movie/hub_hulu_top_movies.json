@@ -1,0 +1,604 @@
+{
+  "metas": [
+    {
+      "id": "tt23849204",
+      "type": "movie",
+      "name": "12th Fail",
+      "poster": "https://images.metahub.space/poster/medium/tt23849204/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "Based on the true story of IPS officer Manoj Kumar Sharma, 12th Fail sheds limelight on fearlessly embracing the idea of restarting the academic journey despite the setbacks and challenges and reclaiming one's destiny at a place where millions of students attempt the world's toughest competitive exam: UPSC."
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "The Prestige",
+      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
+    },
+    {
+      "id": "tt9900782",
+      "type": "movie",
+      "name": "Kaithi",
+      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
+    },
+    {
+      "id": "tt5959980",
+      "type": "movie",
+      "name": "Vada Chennai",
+      "poster": "https://images.metahub.space/poster/medium/tt5959980/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "description": "Anbu, a young carrom player in North Chennai becomes inadvertently involved in an ongoing conflict between two local gangsters."
+    },
+    {
+      "id": "tt0090605",
+      "type": "movie",
+      "name": "Aliens",
+      "poster": "https://images.metahub.space/poster/medium/tt0090605/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.4",
+      "description": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426."
+    },
+    {
+      "id": "tt0209144",
+      "type": "movie",
+      "name": "Memento",
+      "poster": "https://images.metahub.space/poster/medium/tt0209144/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.4",
+      "description": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why."
+    },
+    {
+      "id": "tt9052870",
+      "type": "movie",
+      "name": "Chhichhore",
+      "poster": "https://images.metahub.space/poster/medium/tt9052870/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "description": "A young man who is hospitalized learns about his parents' college life."
+    },
+    {
+      "id": "tt32820897",
+      "type": "movie",
+      "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt32820897/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
+    },
+    {
+      "id": "tt0095016",
+      "type": "movie",
+      "name": "Die Hard",
+      "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.2",
+      "description": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got."
+    },
+    {
+      "id": "tt4849438",
+      "type": "movie",
+      "name": "Bāhubali 2: The Conclusion",
+      "poster": "https://images.metahub.space/poster/medium/tt4849438/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2",
+      "description": "When Mahendra, the son of Bāhubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom."
+    },
+    {
+      "id": "tt27540185",
+      "type": "movie",
+      "name": "Chithha",
+      "poster": "https://images.metahub.space/poster/medium/tt27540185/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.2",
+      "description": "A man is raising his niece like his own daughter, and everything appears normal in their life until the little girl goes missing."
+    },
+    {
+      "id": "tt26458038",
+      "type": "movie",
+      "name": "Manjummel Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt26458038/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.2",
+      "description": "A group of friends get into a daring rescue mission to save their friend from Guna Caves, a perilously deep pit from where nobody has ever been brought back."
+    },
+    {
+      "id": "tt6148156",
+      "type": "movie",
+      "name": "Vikram Vedha",
+      "poster": "https://images.metahub.space/poster/medium/tt6148156/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.2",
+      "description": "A notorious gangster Vedha surrenders himself to encounter specialist Vikram whom he challenges every step of the way by narrating his life events in the form of riddles that needs to be solved in order to capture him."
+    },
+    {
+      "id": "tt36943034",
+      "type": "movie",
+      "name": "The Voice of Hind Rajab",
+      "poster": "https://images.metahub.space/poster/medium/tt36943034/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.2",
+      "description": "January 29, 2024. Red Crescent volunteers receive an emergency call. A five-year old girl is trapped in a car under fire in Gaza, pleading for rescue. While trying to keep her on the line, they do everything they can to get an ambulance to her. Her name was Hind Rajab."
+    },
+    {
+      "id": "tt2278388",
+      "type": "movie",
+      "name": "The Grand Budapest Hotel",
+      "poster": "https://images.metahub.space/poster/medium/tt2278388/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "description": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century."
+    },
+    {
+      "id": "tt14961016",
+      "type": "movie",
+      "name": "I'm Still Here",
+      "poster": "https://images.metahub.space/poster/medium/tt14961016/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "A woman married to a former politician during the 1971 military dictatorship in Brazil is forced to reinvent herself and chart a new course for her family after a violent and arbitrary act."
+    },
+    {
+      "id": "tt2187153",
+      "type": "movie",
+      "name": "Thuppakki",
+      "poster": "https://images.metahub.space/poster/medium/tt2187153/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1",
+      "description": "An army officer sets out to save the people of his country when he learns that an entire network of terrorists are operating in the city and are planning to carry out multiple terror attacks."
+    },
+    {
+      "id": "tt7775622",
+      "type": "movie",
+      "name": "Free Solo",
+      "poster": "https://images.metahub.space/poster/medium/tt7775622/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "description": "Follow Alex Honnold as he attempts to become the first person to ever free solo climb Yosemite's 3,000 foot high El Capitan wall. With no ropes or safety gear, this would arguably be the greatest feat in rock climbing history."
+    },
+    {
+      "id": "tt27007466",
+      "type": "movie",
+      "name": "Lubber Pandhu",
+      "poster": "https://images.metahub.space/poster/medium/tt27007466/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "Set against the rural backdrop, explores gully cricket stars Gethu and Anbu's intense rivalry. Anbu's romantic involvement with Gethu's daughter escalates the clash. Their skills and emotions are put to the ultimate test."
+    },
+    {
+      "id": "tt7378922",
+      "type": "movie",
+      "name": "Summer of Soul (...Or, When the Revolution Could Not Be Televised)",
+      "poster": "https://images.metahub.space/poster/medium/tt7378922/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "description": "During the same summer as Woodstock, over 300,000 people attended the Harlem Cultural Festival, celebrating African American music and culture, and promoting Black pride and unity. The footage from the festival sat in a basement, unseen for over 50 years, keeping this incredible event in America's history lost — until now."
+    },
+    {
+      "id": "tt0093779",
+      "type": "movie",
+      "name": "The Princess Bride",
+      "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "8.0",
+      "description": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing."
+    },
+    {
+      "id": "tt3659388",
+      "type": "movie",
+      "name": "The Martian",
+      "poster": "https://images.metahub.space/poster/medium/tt3659388/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "description": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meager supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive."
+    },
+    {
+      "id": "tt0816258",
+      "type": "movie",
+      "name": "Pokiri",
+      "poster": "https://images.metahub.space/poster/medium/tt0816258/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.0",
+      "description": "Pandu is a contract killer and will accept any contract provided the amount is right. The police want him for questioning, while the underworld needs him to silence their opponents. No one really knows this assassin's background. It is only Pandu who knows his real identity, and he has no intention of sharing it with anyone."
+    },
+    {
+      "id": "tt2631186",
+      "type": "movie",
+      "name": "Bāhubali: The Beginning",
+      "poster": "https://images.metahub.space/poster/medium/tt2631186/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "description": "The young Shivudu is left as a foundling in a small village by his mother. By the time he’s grown up, it has become apparent that he possesses exceptional gifts. He meets the beautiful warrior princess Avanthika and learns that her queen has been held captive for the last 25 years. Shividu sets off to rescue her, discovering his own origins in the process."
+    },
+    {
+      "id": "tt7476236",
+      "type": "movie",
+      "name": "Minding the Gap",
+      "poster": "https://images.metahub.space/poster/medium/tt7476236/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "description": "Three young men bond together to escape volatile families in their Rust Belt hometown. As they face adult responsibilities, unexpected revelations threaten their decade-long friendship."
+    },
+    {
+      "id": "tt33245761",
+      "type": "movie",
+      "name": "Vaazha II: Biopic of a Billion Bros",
+      "poster": "https://images.metahub.space/poster/medium/tt33245761/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "description": "Four friends labeled as losers and troublemakers embark on an emotional journey of self-discovery as they face mounting social pressure. They learn to embrace their responsibilities and find success on their own terms."
+    },
+    {
+      "id": "tt0472043",
+      "type": "movie",
+      "name": "Apocalypto",
+      "poster": "https://images.metahub.space/poster/medium/tt0472043/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "7.9",
+      "description": "Set in the Mayan civilization, when a man's idyllic presence is brutally disrupted by a violent invading force, he is taken on a perilous journey to a world ruled by fear and oppression where a harrowing end awaits him. Through a twist of fate and spurred by the power of his love for his woman and his family he will make a desperate break to return home and to ultimately save his way of life."
+    },
+    {
+      "id": "tt0085334",
+      "type": "movie",
+      "name": "A Christmas Story",
+      "poster": "https://images.metahub.space/poster/medium/tt0085334/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "7.9",
+      "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift."
+    },
+    {
+      "id": "tt0039628",
+      "type": "movie",
+      "name": "Miracle on 34th Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
+      "posterShape": "poster",
+      "releaseInfo": "1947",
+      "imdbRating": "7.9",
+      "description": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
+    },
+    {
+      "id": "tt7294534",
+      "type": "movie",
+      "name": "Arjun Reddy",
+      "poster": "https://images.metahub.space/poster/medium/tt7294534/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "description": "A brilliant but impulsive young surgeon spirals into self-destruction after a painful breakup, struggling to cope with love, loss, and the consequences of his own temper."
+    },
+    {
+      "id": "tt7725596",
+      "type": "movie",
+      "name": "Badhaai Ho",
+      "poster": "https://images.metahub.space/poster/medium/tt7725596/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.9",
+      "description": "A 25-year-old man tries to suppress his embarrassment when his mother announces that she is pregnant."
+    },
+    {
+      "id": "tt3562110",
+      "type": "movie",
+      "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
+      "poster": "https://images.metahub.space/poster/medium/tt3562110/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "description": "A dramatization of the life story of C. Sankaran Nair, the lawyer who fought for the truth behind the Jallianwala Bagh massacre."
+    },
+    {
+      "id": "tt4981966",
+      "type": "movie",
+      "name": "24",
+      "poster": "https://images.metahub.space/poster/medium/tt4981966/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.9",
+      "description": "Scientist turned Entrepreneur Dr. Sethuraman tries to safeguard his newly invented time travel device from falling into the hands of his Evil Twin Brother Aathreya."
+    },
+    {
+      "id": "tt26660021",
+      "type": "movie",
+      "name": "Aavesham",
+      "poster": "https://images.metahub.space/poster/medium/tt26660021/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "description": "Three college freshmen in Bangalore befriend an eccentric gangster to get revenge on their senior bullies."
+    },
+    {
+      "id": "tt2180477",
+      "type": "movie",
+      "name": "Nanban",
+      "poster": "https://images.metahub.space/poster/medium/tt2180477/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "description": "Two friends and their rival set out to find a third friend from engineering college, who taught them how to be more than just victims of circumstances. During the journey, they recall their college memories."
+    },
+    {
+      "id": "tt0087332",
+      "type": "movie",
+      "name": "Ghostbusters",
+      "poster": "https://images.metahub.space/poster/medium/tt0087332/img",
+      "posterShape": "poster",
+      "releaseInfo": "1984",
+      "imdbRating": "7.8",
+      "description": "After losing their university jobs, three parapsychologists start a ghost-catching business in New York City and uncover a supernatural threat that could destroy the world."
+    },
+    {
+      "id": "tt0162222",
+      "type": "movie",
+      "name": "Cast Away",
+      "poster": "https://images.metahub.space/poster/medium/tt0162222/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "7.8",
+      "description": "Chuck Noland, a top international manager for FedEx, and Kelly, a Ph.D. student, are in love and heading towards marriage. Then Chuck's plane to Malaysia crashes at sea during a terrible storm. He's the only survivor, and finds himself marooned on a desolate island. With no way to escape, Chuck must find ways to survive in his new home."
+    },
+    {
+      "id": "tt23770030",
+      "type": "movie",
+      "name": "Memoir of a Snail",
+      "poster": "https://images.metahub.space/poster/medium/tt23770030/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "description": "Forcibly separated from her twin brother when they are orphaned, a melancholic misfit learns how to find confidence within herself amid the clutter of misfortunes and everyday life."
+    },
+    {
+      "id": "tt28288786",
+      "type": "movie",
+      "name": "Premalu",
+      "poster": "https://images.metahub.space/poster/medium/tt28288786/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "description": "Sachin's quest for love takes unexpected turns, creating a laughter-filled love triangle."
+    },
+    {
+      "id": "tt0099487",
+      "type": "movie",
+      "name": "Edward Scissorhands",
+      "poster": "https://images.metahub.space/poster/medium/tt0099487/img",
+      "posterShape": "poster",
+      "releaseInfo": "1990",
+      "imdbRating": "7.8",
+      "description": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward."
+    },
+    {
+      "id": "tt14331144",
+      "type": "movie",
+      "name": "Jujutsu Kaisen 0",
+      "poster": "https://images.metahub.space/poster/medium/tt14331144/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8",
+      "description": "Yuta Okkotsu is a nervous high school student who is suffering from a serious problem—his childhood friend Rika has turned into a curse and won't leave him alone. Since Rika is no ordinary curse, his plight is noticed by Satoru Gojo, a teacher at Jujutsu High, a school where fledgling exorcists learn how to combat curses. Gojo convinces Yuta to enroll, but can he learn enough in time to confront the curse that haunts him?"
+    },
+    {
+      "id": "tt28184712",
+      "type": "movie",
+      "name": "Parking",
+      "poster": "https://images.metahub.space/poster/medium/tt28184712/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.8",
+      "description": "An elderly man and a youngster, fight over a much-coveted parking spot, let their egos get the better of them and the clash brings out their ugliest sides."
+    },
+    {
+      "id": "tt7961060",
+      "type": "movie",
+      "name": "Dragon Ball Super: Broly",
+      "poster": "https://images.metahub.space/poster/medium/tt7961060/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "description": "Earth is peaceful following the Tournament of Power. Realizing that the universes still hold many more strong people yet to see, Goku spends all his days training to reach even greater heights. Then one day, Goku and Vegeta are faced by a Saiyan called 'Broly' who they've never seen before. The Saiyans were supposed to have been almost completely wiped out in the destruction of Planet Vegeta, so what's this one doing on Earth? This encounter between the three Saiyans who have followed completely different destinies turns into a stupendous battle, with even Frieza (back from Hell) getting caught up in the mix."
+    },
+    {
+      "id": "tt0371735",
+      "type": "movie",
+      "name": "Hungama",
+      "poster": "https://images.metahub.space/poster/medium/tt0371735/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.7",
+      "description": "A case of mistaken identities featuring a young woman, an electronics business owner and an aspiring musician which leads to chaotic yet hilarious situations."
+    },
+    {
+      "id": "tt27714581",
+      "type": "movie",
+      "name": "Sentimental Value",
+      "poster": "https://images.metahub.space/poster/medium/tt27714581/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star. Suddenly, the two sisters must navigate their complicated relationship with their father -- and deal with an American star dropped right into the middle of their complex family dynamics."
+    },
+    {
+      "id": "tt6027478",
+      "type": "movie",
+      "name": "Dhruva",
+      "poster": "https://images.metahub.space/poster/medium/tt6027478/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.7",
+      "description": "A committed police officer is on a very dangerous mission to destroy the most corrupt person in the country, Siddharth Abhimanyu."
+    },
+    {
+      "id": "tt0066327",
+      "type": "movie",
+      "name": "Santa Claus Is Comin' to Town",
+      "poster": "https://images.metahub.space/poster/medium/tt0066327/img",
+      "posterShape": "poster",
+      "releaseInfo": "1970",
+      "imdbRating": "7.7",
+      "description": "A postman, S.D. Kluger, decides to answer some of the most common questions about Santa Claus, and tells us about a baby named Kris who is raised by a family of elf toymakers named Kringle. When Kris grows up, he wants to deliver toys to the children of Sombertown. But its Mayor is too mean to let that happen. And to make things worse, the Winter Warlock lives between the Kringles and Sombertown."
+    },
+    {
+      "id": "tt2802144",
+      "type": "movie",
+      "name": "Kingsman: The Secret Service",
+      "poster": "https://images.metahub.space/poster/medium/tt2802144/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.7",
+      "description": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius."
+    },
+    {
+      "id": "tt10515852",
+      "type": "movie",
+      "name": "Steven Universe: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt10515852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "description": "Steven thinks his time defending the Earth is over, but when a new threat comes to Beach City, Steven faces his biggest challenge yet."
+    },
+    {
+      "id": "tt14230458",
+      "type": "movie",
+      "name": "Poor Things",
+      "poster": "https://images.metahub.space/poster/medium/tt14230458/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "description": "Brought back to life by an unorthodox scientist, a young woman runs off with a lawyer on a whirlwind adventure across the continents. Free from the prejudices of her times, she grows steadfast in her purpose to stand for equality and liberation."
+    },
+    {
+      "id": "tt3281548",
+      "type": "movie",
+      "name": "Little Women",
+      "poster": "https://images.metahub.space/poster/medium/tt3281548/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "description": "Four sisters come of age in America in the aftermath of the Civil War."
+    },
+    {
+      "id": "tt15433956",
+      "type": "movie",
+      "name": "Hanu-Man",
+      "poster": "https://images.metahub.space/poster/medium/tt15433956/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "description": "In a small village, Hanumanthu, a petty thief, finds a mysterious gem, that gives him god-like powers. Will he succeed in keeping these powers from falling into the wrong hands and save his village?"
+    },
+    {
+      "id": "tt20561198",
+      "type": "movie",
+      "name": "The Promised Land",
+      "poster": "https://images.metahub.space/poster/medium/tt20561198/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "description": "Denmark, 1755. Captain Ludvig Kahlen sets out to conquer a Danish heath reputed to be uncultivable, with an impossible goal: to establish a colony in the name of the king, in exchange for a royal title. A single-minded ambition that the ruthless lord of the region will relentlessly seek to put down. Kahlen's fate hangs in the balance: will his endevours bring him wealth and honour, or cost him his life...?"
+    },
+    {
+      "id": "tt37629310",
+      "type": "movie",
+      "name": "Su from So",
+      "poster": "https://images.metahub.space/poster/medium/tt37629310/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "description": "In a peaceful village full of joy, laughter, and vibrant life, everything seems perfect—until one day, the devil arrives. What follows is a hilarious chain of events that flips the entire village upside down!"
+    },
+    {
+      "id": "tt16227014",
+      "type": "movie",
+      "name": "Fire of Love",
+      "poster": "https://images.metahub.space/poster/medium/tt16227014/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "description": "Intrepid scientists and lovers Katia and Maurice Krafft died in a volcanic explosion doing the very thing that brought them together: unraveling the mysteries of volcanoes by capturing the most explosive imagery ever recorded."
+    },
+    {
+      "id": "tt11813216",
+      "type": "movie",
+      "name": "The Banshees of Inisherin",
+      "poster": "https://images.metahub.space/poster/medium/tt11813216/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "description": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them."
+    },
+    {
+      "id": "tt11314148",
+      "type": "movie",
+      "name": "Shiddat",
+      "poster": "https://images.metahub.space/poster/medium/tt11314148/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
+      "description": "Love-struck Jaggi can cross the seven seas for his dream girl, Kartika. Even if it means stopping her wedding as he doesn't want to be friend-zoned."
+    },
+    {
+      "id": "tt6452574",
+      "type": "movie",
+      "name": "Sanju",
+      "poster": "https://images.metahub.space/poster/medium/tt6452574/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "description": "Sanju explores some of the most crucial chapters from movie star Sanjay Dutt’s dramatic and controversial real life. It gives a lowdown on his tryst with drugs and his trials and tribulations in the Arms Acts case and the 1993 Mumbai blasts."
+    },
+    {
+      "id": "tt5247302",
+      "type": "movie",
+      "name": "Die Hard: With a Vengeance",
+      "poster": "https://images.metahub.space/poster/medium/tt5247302/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "7.6",
+      "description": "New York detective John McClane is back and kicking bad-guy butt in the third installment of this action-packed series, which finds him teaming with civilian Zeus Carver to prevent the loss of innocent lives. McClane thought he'd seen it all, until a genius named Simon engages McClane, his new \"partner\" -- and his beloved city -- in a deadly game that demands their concentration."
+    },
+    {
+      "id": "tt35522483",
+      "type": "movie",
+      "name": "Nirvanna the Band the Show the Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt35522483/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008."
+    }
+  ]
+}

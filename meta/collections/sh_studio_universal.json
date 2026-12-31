@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "id": "sh_studio_universal",
+    "type": "collections",
+    "name": "Universal",
+    "description": "Iconic movies from Universal Pictures.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-universal.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-universal.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-universal-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-universal-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-universal_popular",
+          "name": "Universal — Popular Movies"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-universal_latest",
+          "name": "Universal — Latest Releases"
+        }
+      ]
+    }
+  }
+}

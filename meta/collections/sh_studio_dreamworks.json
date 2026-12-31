@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "sh_studio_dreamworks",
+    "type": "collections",
+    "name": "DreamWorks",
+    "description": "Animated films and shows from DreamWorks Animation.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dreamworks.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dreamworks.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dreamworks-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dreamworks-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-dreamworks_popular",
+          "name": "DreamWorks — Popular Movies"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-dreamworks_latest",
+          "name": "DreamWorks — Latest Releases"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_studio-dreamworks_series",
+          "name": "DreamWorks — Series"
+        }
+      ]
+    }
+  }
+}

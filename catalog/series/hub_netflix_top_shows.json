@@ -1,0 +1,604 @@
+{
+  "metas": [
+    {
+      "id": "tt0903747",
+      "type": "series",
+      "name": "Breaking Bad",
+      "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "9.5",
+      "description": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime."
+    },
+    {
+      "id": "tt0417299",
+      "type": "series",
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "9.3",
+      "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
+    },
+    {
+      "id": "tt9253866",
+      "type": "series",
+      "name": "Our Planet",
+      "poster": "https://images.metahub.space/poster/medium/tt9253866/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "9.2",
+      "description": "Experience our planet's natural beauty and examine how climate change impacts all living creatures in this ambitious documentary of spectacular scope."
+    },
+    {
+      "id": "tt38268282",
+      "type": "series",
+      "name": "Steel Ball Run: JoJo's Bizarre Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt38268282/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "9.2",
+      "description": "A paraplegic ex-jockey joins forces with an outlaw to compete in the first cross-continental horse race across North America in the 1800s."
+    },
+    {
+      "id": "tt1355642",
+      "type": "series",
+      "name": "Fullmetal Alchemist: Brotherhood",
+      "poster": "https://images.metahub.space/poster/medium/tt1355642/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "9.1",
+      "description": "Disregard for alchemy’s laws ripped half of Edward Elric’s limbs from his body and left his brother Alphonse’s soul clinging to a suit of armor. To restore what was lost, the brothers seek the Philosopher’s Stone. Enemies and allies – the corrupt military, the Homunculi, and foreign alchemists – will alter the Elric brothers course, but their purpose will remain unchanged and their bond unbreakable."
+    },
+    {
+      "id": "tt7923710",
+      "type": "series",
+      "name": "My Mister",
+      "poster": "https://images.metahub.space/poster/medium/tt7923710/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "9.0",
+      "description": "In a world that is less than kind, a young woman and a middle-aged man develop a sense of kinship as they find warmth and comfort in one another."
+    },
+    {
+      "id": "tt5182866",
+      "type": "series",
+      "name": "Reply 1988",
+      "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "9.0",
+      "description": "Take a nostalgic trip back to the late 1980s through the lives of five families and their five teenage kids living in a small neighbourhood in Seoul."
+    },
+    {
+      "id": "tt26471411",
+      "type": "series",
+      "name": "When Life Gives You Tangerines",
+      "poster": "https://images.metahub.space/poster/medium/tt26471411/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "9.0",
+      "description": "In Jeju, a spirited girl and a steadfast boy's island story blossoms into a lifelong tale of setbacks and triumphs — proving love endures across time."
+    },
+    {
+      "id": "tt9432978",
+      "type": "series",
+      "name": "Kota Factory",
+      "poster": "https://images.metahub.space/poster/medium/tt9432978/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "9.0",
+      "description": "In a city of coaching centers known to train India’s finest collegiate minds, an earnest but unexceptional student and his friends navigate campus life."
+    },
+    {
+      "id": "tt11126994",
+      "type": "series",
+      "name": "Arcane: League of Legends",
+      "poster": "https://images.metahub.space/poster/medium/tt11126994/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "9.0",
+      "description": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions."
+    },
+    {
+      "id": "tt3032476",
+      "type": "series",
+      "name": "Better Call Saul",
+      "poster": "https://images.metahub.space/poster/medium/tt3032476/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "9.0",
+      "description": "Six years before Saul Goodman meets Walter White. We meet him when the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make ends meet. Working alongside, and, often, against Jimmy, is “fixer” Mike Ehrmantraut. The series tracks Jimmy’s transformation into Saul Goodman, the man who puts “criminal” in “criminal lawyer\"."
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "9.0",
+      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
+    },
+    {
+      "id": "tt8420184",
+      "type": "series",
+      "name": "The Last Dance",
+      "poster": "https://images.metahub.space/poster/medium/tt8420184/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "9.0",
+      "description": "A 10-part documentary chronicling the untold story of Michael Jordan and the Chicago Bulls dynasty with rare, never-before-seen footage and sound from the 1997-98 championship season – plus over 100 interviews with famous figures and basketball’s biggest names."
+    },
+    {
+      "id": "tt2098220",
+      "type": "series",
+      "name": "Hunter x Hunter",
+      "poster": "https://images.metahub.space/poster/medium/tt2098220/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "9.0",
+      "description": "Gon, a young boy who lives on Whale Island, dreams of becoming a Hunter like his father, who left when Gon was still young."
+    },
+    {
+      "id": "tt0200276",
+      "type": "series",
+      "name": "The West Wing",
+      "poster": "https://images.metahub.space/poster/medium/tt0200276/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.9",
+      "description": "The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life."
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.9",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://images.metahub.space/poster/medium/tt0877057/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.9",
+      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?"
+    },
+    {
+      "id": "tt10233448",
+      "type": "series",
+      "name": "Vinland Saga",
+      "poster": "https://images.metahub.space/poster/medium/tt10233448/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.9",
+      "description": "For a thousand years, the Vikings have made quite a name and reputation for themselves as the strongest families with a thirst for violence. Thorfinn, the son of one of the Vikings' greatest warriors, spends his boyhood in a battlefield enhancing his skills in his adventure to redeem his most-desired revenge after his father was murdered."
+    },
+    {
+      "id": "tt0434706",
+      "type": "series",
+      "name": "Monster",
+      "poster": "https://images.metahub.space/poster/medium/tt0434706/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.8",
+      "description": "Kenzou Tenma, a Japanese brain surgeon in Germany, finds his life in utter turmoil after getting involved with a psychopath that was once a former patient."
+    },
+    {
+      "id": "tt33094114",
+      "type": "series",
+      "name": "India's Got Latent",
+      "poster": "https://images.metahub.space/poster/medium/tt33094114/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.8",
+      "description": "India's Got Latent is an Indian Hindi comedy talent show hosted by Samay Raina on YouTube. Inspired by the international Got Talent franchise and Kill Tony, it features a wide variety of acts including singing, dancing, magic, and comedy."
+    },
+    {
+      "id": "tt0098904",
+      "type": "series",
+      "name": "Seinfeld",
+      "poster": "https://images.metahub.space/poster/medium/tt0098904/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.8",
+      "description": "A stand-up comedian and his three offbeat friends weather the pitfalls and payoffs of life in New York City in the '90s. It's a show about nothing."
+    },
+    {
+      "id": "tt3398228",
+      "type": "series",
+      "name": "BoJack Horseman",
+      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.8",
+      "description": "Meet the most beloved sitcom horse of the '90s , 20 years later. He's a curmudgeon with a heart of...not quite gold...but something like gold. Copper?"
+    },
+    {
+      "id": "tt38235589",
+      "type": "series",
+      "name": "Telugu",
+      "poster": "https://images.metahub.space/poster/medium/tt38235589/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.8",
+      "description": "An epic 18-day battle unfolds through the perspectives of 18 warriors, revealing their inner struggles and ethical challenges during a war between brothers."
+    },
+    {
+      "id": "tt7137906",
+      "type": "series",
+      "name": "When They See Us",
+      "poster": "https://images.metahub.space/poster/medium/tt7137906/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.8",
+      "description": "Five teens from Harlem become trapped in a nightmare when they're falsely accused of a brutal attack in Central Park."
+    },
+    {
+      "id": "tt0481256",
+      "type": "series",
+      "name": "Fighting Spirit",
+      "poster": "https://images.metahub.space/poster/medium/tt0481256/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.8",
+      "description": "Makunouchi Ippo is an ordinary high school student in Japan. Since he spends most of his time away from school helping his mother run the family business, he doesn't get to enjoy his younger years like most teenagers. Always a target for bullying at school (the family fishing business grants him a distinct odor), Ippo's life is one of hardship. One of these after-school bullying sessions turns Ippo's life around for the better, as he is saved by a boxer named Takamura. He decides to follow in Takamura's footsteps and train to become a boxer, giving his life direction and purpose. Ippo's path to perfecting his pugilistic prowess is just beginning..."
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "poster": "https://images.metahub.space/poster/medium/tt39395275/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super."
+    },
+    {
+      "id": "tt2707408",
+      "type": "series",
+      "name": "Narcos",
+      "poster": "https://images.metahub.space/poster/medium/tt2707408/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.7",
+      "description": "A gritty chronicle of the war against Colombia's infamously violent and powerful drug cartels."
+    },
+    {
+      "id": "tt7094780",
+      "type": "series",
+      "name": "Mr. Sunshine",
+      "poster": "https://images.metahub.space/poster/medium/tt7094780/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.7",
+      "description": "Set in the early 1900s, this drama tells the story of a young man from Korea who grows up in the United States. When he returns to Korea as a US Marine Corps officer, he meets and falls in love with a noblewoman who is fighting for Korean independence. Their romance is complicated by social class and political ideology."
+    },
+    {
+      "id": "tt35316225",
+      "type": "series",
+      "name": "Pursuit of Jade",
+      "poster": "https://images.metahub.space/poster/medium/tt35316225/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "description": "This drama follows Fan Changyu, a butcher’s daughter, and Xie Zheng, a fallen noble seeking revenge. Their fake marriage turns into true love, but war tears them apart. Determined, Fan Changyu wields her butcher’s knife on the battlefield, searching for justice and her husband. Meanwhile, Xie Zheng reclaims his title, fighting to protect his country and love. Reunited in battle, they stand together, defying fate, uncovering the truth, and returning home without forgetting their vows."
+    },
+    {
+      "id": "tt10850932",
+      "type": "series",
+      "name": "Sarangeui bulsachak",
+      "poster": "https://images.metahub.space/poster/medium/tt10850932/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.7",
+      "description": "The absolute top secret love story of a chaebol heiress who made an emergency landing in North Korea because of a paragliding accident and a North Korean special officer who falls in love with her and who is hiding and protecting her."
+    },
+    {
+      "id": "tt14650074",
+      "type": "series",
+      "name": "Dhindora",
+      "poster": "https://images.metahub.space/poster/medium/tt14650074/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "description": "It revolves around Bhuvan and his family's everyday lives, when an unexpected purchase leads to a series of events and depicts every common man's larger than life dreams."
+    },
+    {
+      "id": "tt20859920",
+      "type": "series",
+      "name": "Alchemy of Souls",
+      "poster": "https://images.metahub.space/poster/medium/tt20859920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.7",
+      "description": "Elite assassin Naksu has her soul trapped in the physically frail body of servant Mu-deok, who becomes the secret master-teacher to noble troublemaker Jang Uk as he tries to change his fate."
+    },
+    {
+      "id": "tt0988818",
+      "type": "series",
+      "name": "Gintama",
+      "poster": "https://images.metahub.space/poster/medium/tt0988818/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.7",
+      "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions."
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.7",
+      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
+    },
+    {
+      "id": "tt2442560",
+      "type": "series",
+      "name": "Peaky Blinders",
+      "poster": "https://images.metahub.space/poster/medium/tt2442560/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.7",
+      "description": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world."
+    },
+    {
+      "id": "tt2085059",
+      "type": "series",
+      "name": "Black Mirror",
+      "poster": "https://images.metahub.space/poster/medium/tt2085059/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.7",
+      "description": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more."
+    },
+    {
+      "id": "tt11769304",
+      "type": "series",
+      "name": "Seulgiroun Euisasaenghal",
+      "poster": "https://images.metahub.space/poster/medium/tt11769304/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.7",
+      "description": "Hospital Playlist tells the story of five doctors who have been friends since they entered medical school in 1999."
+    },
+    {
+      "id": "tt10554898",
+      "type": "series",
+      "name": "The Untamed",
+      "poster": "https://images.metahub.space/poster/medium/tt10554898/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.7",
+      "description": "In a magical world of inter-clan rivalry, two soulmates face treacherous schemes and uncover a dark mystery linked to a tragic event in the past."
+    },
+    {
+      "id": "tt3398540",
+      "type": "series",
+      "name": "Haikyu!!",
+      "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "Inspired by a small-statured pro volleyball player, Hinata creates a volleyball team in his last year of middle school. Unfortunately the team is matched up against the \"King of the Court\" Tobio Kageyama’s team in their first tournament and inevitably lose. After the crushing defeat, Hinata vows to surpass Kageyama After entering high school, Hinata joins the volleyball team only to find that Tobio has also joined."
+    },
+    {
+      "id": "tt0965547",
+      "type": "series",
+      "name": "Slam Dunk",
+      "poster": "https://images.metahub.space/poster/medium/tt0965547/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.7",
+      "description": "Sakuragi Hanamichi is a junior high punk used to getting into fights and being rejected by girls but upon entering high school he meets the girl of his dreams, Haruko Akagi. He will do anything in order to win her heart including joining the school basketball team that is aiming to conquer the nation lead by Haruko's brother. The problem is that Sakuragi has never played basketball before and a freshman sensation is stealing the spotlight and Haruko's affection from him."
+    },
+    {
+      "id": "tt13309742",
+      "type": "series",
+      "name": "Blue Eye Samurai",
+      "poster": "https://images.metahub.space/poster/medium/tt13309742/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.7",
+      "description": "In Edo-period Japan, a young warrior driven by a dream of revenge cuts a bloody path toward destiny."
+    },
+    {
+      "id": "tt9103932",
+      "type": "series",
+      "name": "Greatest Events of WWII in Colour",
+      "poster": "https://images.metahub.space/poster/medium/tt9103932/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "description": "A series of colorized archive footage of important events during World War II."
+    },
+    {
+      "id": "tt6385540",
+      "type": "series",
+      "name": "Hilda",
+      "poster": "https://images.metahub.space/poster/medium/tt6385540/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.6",
+      "description": "Fearless, free-spirited Hilda finds new friends, adventure and magical creatures when she leaves her enchanted forest home and journeys to the city."
+    },
+    {
+      "id": "tt5290382",
+      "type": "series",
+      "name": "MINDHUNTER",
+      "poster": "https://images.metahub.space/poster/medium/tt5290382/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.6",
+      "description": "An agent in the FBI's Elite Serial Crime Unit develops profiling techniques as he pursues notorious serial killers and rapists."
+    },
+    {
+      "id": "tt2359704",
+      "type": "series",
+      "name": "JoJo's Bizarre Adventure",
+      "poster": "https://images.metahub.space/poster/medium/tt2359704/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers."
+    },
+    {
+      "id": "tt0367279",
+      "type": "series",
+      "name": "Arrested Development",
+      "poster": "https://images.metahub.space/poster/medium/tt0367279/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.6",
+      "description": "Level-headed son Michael Bluth takes over family affairs after his father is imprisoned. But the rest of his spoiled, dysfunctional family are making his job unbearable."
+    },
+    {
+      "id": "tt4786824",
+      "type": "series",
+      "name": "The Crown",
+      "poster": "https://images.metahub.space/poster/medium/tt4786824/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "description": "Follows the political rivalries and romances of Queen Elizabeth II's reign and the events that shaped Britain for the second half of the 20th century."
+    },
+    {
+      "id": "tt5421602",
+      "type": "series",
+      "name": "Anne with an E",
+      "poster": "https://images.metahub.space/poster/medium/tt5421602/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.6",
+      "description": "A coming-of-age story about an outsider who, against all odds and numerous challenges, fights for love and acceptance and for her place in the world. The series centers on a young orphaned girl in the late 1890s, who, after an abusive childhood spent in orphanages and the homes of strangers, is mistakenly sent to live with an elderly woman and her aging brother. Over time, 13-year-old Anne will transform their lives and eventually the small town in which they live with her unique spirit, fierce intellect and brilliant imagination."
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "poster": "https://images.metahub.space/poster/medium/tt4574334/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl."
+    },
+    {
+      "id": "tt1856010",
+      "type": "series",
+      "name": "House of Cards",
+      "poster": "https://images.metahub.space/poster/medium/tt1856010/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.6",
+      "description": "Betrayed by the White House, Congressman Frank Underwood embarks on a ruthless rise to power. Blackmail, seduction and ambition are his weapons."
+    },
+    {
+      "id": "tt1877368",
+      "type": "series",
+      "name": "The Great British Bake Off",
+      "poster": "https://images.metahub.space/poster/medium/tt1877368/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
+      "description": "This British television baking competition selects from amongst its competitors the best amateur baker. The series is credited with reinvigorating interest in baking throughout the UK, and many of its participants, including winners, have gone on to start a career based on baking."
+    },
+    {
+      "id": "tt19115260",
+      "type": "series",
+      "name": "Our Blues",
+      "poster": "https://images.metahub.space/poster/medium/tt19115260/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "description": "Romance is sweet and bitter — and life riddled with ups and downs — in multiple stories about people who live and work on bustling Jeju island."
+    },
+    {
+      "id": "tt4508902",
+      "type": "series",
+      "name": "One Punch Man: Wanpanman",
+      "poster": "https://images.metahub.space/poster/medium/tt4508902/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.6",
+      "description": "Saitama, a superhero who can defeat any foe with a single punch, battles boredom as he searches for a worthy opponent in a world plagued by monsters."
+    },
+    {
+      "id": "tt26743760",
+      "type": "series",
+      "name": "Kusuriya no hitorigoto",
+      "poster": "https://images.metahub.space/poster/medium/tt26743760/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court."
+    },
+    {
+      "id": "tt1983079",
+      "type": "series",
+      "name": "Call the Midwife",
+      "poster": "https://images.metahub.space/poster/medium/tt1983079/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "description": "Drama following the lives of a group of midwives working in the poverty-stricken East End of London during the 1950s, based on the best-selling memoirs of Jennifer Worth."
+    },
+    {
+      "id": "tt0290988",
+      "type": "series",
+      "name": "Trailer Park Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt0290988/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.5",
+      "description": "Follow the booze-fueled misadventures of three longtime pals and petty serial criminals who run scams from their Nova Scotia trailer park."
+    },
+    {
+      "id": "tt5897304",
+      "type": "series",
+      "name": "Mob Psycho 100",
+      "poster": "https://images.metahub.space/poster/medium/tt5897304/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
+    },
+    {
+      "id": "tt1586680",
+      "type": "series",
+      "name": "Shameless",
+      "poster": "https://images.metahub.space/poster/medium/tt1586680/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.5",
+      "description": "Chicagoan Frank Gallagher is the proud single dad of six smart, industrious, independent kids, who without him would be... perhaps better off. When Frank's not at the bar spending what little money they have, he's passed out on the floor. But the kids have found ways to grow up in spite of him. They may not be like any family you know, but they make no apologies for being exactly who they are."
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
+    },
+    {
+      "id": "tt36643714",
+      "type": "series",
+      "name": "Operation Safed Sagar: The Untold Story of the Kargil War",
+      "poster": "https://images.metahub.space/poster/medium/tt36643714/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "description": "As the Kargil War erupts between India and Pakistan, the Golden Arrows squadron of the Air Force takes flight on a dangerous mission behind enemy lines."
+    }
+  ]
+}

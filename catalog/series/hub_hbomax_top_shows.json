@@ -1,0 +1,24 @@
+{
+  "metas": [
+    {
+      "id": "tt8416494",
+      "type": "series",
+      "name": "Doom Patrol",
+      "poster": "https://images.metahub.space/poster/medium/tt8416494/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "description": "The Doom Patrol’s members each suffered horrible accidents that gave them superhuman abilities — but also left them scarred and disfigured. Traumatized and downtrodden, the team found purpose through The Chief, who brought them together to investigate the weirdest phenomena in existence — and to protect Earth from what they find."
+    },
+    {
+      "id": "tt9764386",
+      "type": "series",
+      "name": "30 Coins",
+      "poster": "https://images.metahub.space/poster/medium/tt9764386/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.0",
+      "description": "Father Vergara—an exorcist, boxer and ex-convict—lives in a remote village in Spain. Hoping to be lost and forgotten, Vergara’s demons catch up to him."
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "metas": [
+    {
+      "id": "tt37833661",
+      "type": "movie",
+      "name": "Man of Tomorrow",
+      "poster": "https://images.metahub.space/poster/medium/tt37833661/img",
+      "posterShape": "poster",
+      "releaseInfo": "2027"
+    },
+    {
+      "id": "tt8814476",
+      "type": "movie",
+      "name": "Supergirl",
+      "poster": "https://images.metahub.space/poster/medium/tt8814476/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt0439572",
+      "type": "movie",
+      "name": "The Flash",
+      "poster": "https://images.metahub.space/poster/medium/tt0439572/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt9663764",
+      "type": "movie",
+      "name": "Aquaman and the Lost Kingdom",
+      "poster": "https://images.metahub.space/poster/medium/tt9663764/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt9362930",
+      "type": "movie",
+      "name": "Blue Beetle",
+      "poster": "https://images.metahub.space/poster/medium/tt9362930/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt10151854",
+      "type": "movie",
+      "name": "Shazam! Fury of the Gods",
+      "poster": "https://images.metahub.space/poster/medium/tt10151854/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt15352516",
+      "type": "movie",
+      "name": "Merry Little Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt15352516/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt8912936",
+      "type": "movie",
+      "name": "DC League of Super-Pets",
+      "poster": "https://images.metahub.space/poster/medium/tt8912936/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt12361974",
+      "type": "movie",
+      "name": "Zack Snyder's Justice League",
+      "poster": "https://images.metahub.space/poster/medium/tt12361974/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt5012504",
+      "type": "movie",
+      "name": "Injustice",
+      "poster": "https://images.metahub.space/poster/medium/tt5012504/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt10985510",
+      "type": "movie",
+      "name": "Superman: Red Son",
+      "poster": "https://images.metahub.space/poster/medium/tt10985510/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt7286456",
+      "type": "movie",
+      "name": "Joker",
+      "poster": "https://images.metahub.space/poster/medium/tt7286456/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt5822564",
+      "type": "movie",
+      "name": "The Kitchen",
+      "poster": "https://images.metahub.space/poster/medium/tt5822564/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt9775360",
+      "type": "movie",
+      "name": "Batman vs. Teenage Mutant Ninja Turtles",
+      "poster": "https://images.metahub.space/poster/medium/tt9775360/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt7424200",
+      "type": "movie",
+      "name": "Teen Titans Go! To the Movies",
+      "poster": "https://images.metahub.space/poster/medium/tt7424200/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt7167602",
+      "type": "movie",
+      "name": "Suicide Squad: Hell to Pay",
+      "poster": "https://images.metahub.space/poster/medium/tt7167602/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt6556890",
+      "type": "movie",
+      "name": "Batman and Harley Quinn",
+      "poster": "https://images.metahub.space/poster/medium/tt6556890/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt2494376",
+      "type": "movie",
+      "name": "Justice League Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt2494376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt6315800",
+      "type": "movie",
+      "name": "Teen Titans: The Judas Contract",
+      "poster": "https://images.metahub.space/poster/medium/tt6315800/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt5973626",
+      "type": "movie",
+      "name": "Batman: Return of the Caped Crusaders",
+      "poster": "https://images.metahub.space/poster/medium/tt5973626/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt5836262",
+      "type": "movie",
+      "name": "DC Super Hero Girls: Hero of the Year",
+      "poster": "https://images.metahub.space/poster/medium/tt5836262/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt3878542",
+      "type": "movie",
+      "name": "Justice League: Throne of Atlantis",
+      "poster": "https://images.metahub.space/poster/medium/tt3878542/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt4324302",
+      "type": "movie",
+      "name": "Justice League: Gods and Monsters",
+      "poster": "https://images.metahub.space/poster/medium/tt4324302/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt4729754",
+      "type": "movie",
+      "name": "Batman Unlimited: Monster Mayhem",
+      "poster": "https://images.metahub.space/poster/medium/tt4729754/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt4437640",
+      "type": "movie",
+      "name": "Batman Unlimited: Animal Instincts",
+      "poster": "https://images.metahub.space/poster/medium/tt4437640/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt4189260",
+      "type": "movie",
+      "name": "Lego DC Comics Super Heroes: Justice League vs. Bizarro League",
+      "poster": "https://images.metahub.space/poster/medium/tt4189260/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015"
+    }
+  ]
+}

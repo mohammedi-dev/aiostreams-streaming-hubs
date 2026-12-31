@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "id": "sh_studio_marvel",
+    "type": "collections",
+    "name": "Marvel",
+    "description": "Marvel Studios films and series.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-marvel.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-marvel.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-marvel-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-marvel-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-marvel_popular",
+          "name": "Marvel — Popular Movies"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_studio-marvel_latest",
+          "name": "Marvel — Latest Releases"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_studio-marvel_series",
+          "name": "Marvel — Series"
+        }
+      ]
+    }
+  }
+}

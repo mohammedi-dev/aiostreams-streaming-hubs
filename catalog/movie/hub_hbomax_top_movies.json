@@ -1,0 +1,54 @@
+{
+  "metas": [
+    {
+      "id": "tt2125608",
+      "type": "movie",
+      "name": "Searching for Sugar Man",
+      "poster": "https://images.metahub.space/poster/medium/tt2125608/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.2",
+      "description": "Two South Africans set out to discover what happened to their unlikely musical hero, the mysterious 1970s rock 'n' roller, Rodriguez."
+    },
+    {
+      "id": "tt2209418",
+      "type": "movie",
+      "name": "Before Midnight",
+      "poster": "https://images.metahub.space/poster/medium/tt2209418/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.9",
+      "description": "It has been nine years since we last met Jesse and Celine, the French-American couple who once met on a train in Vienna. They now live in Paris with twin daughters but have spent a summer in Greece at the invitation of an author colleague of Jesse's. When the vacation is over and Jesse must send his teenage son off to the States, he begins to question his life decisions, and his relationship with Celine is at risk."
+    },
+    {
+      "id": "tt1322269",
+      "type": "movie",
+      "name": "August: Osage County",
+      "poster": "https://images.metahub.space/poster/medium/tt1322269/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.2",
+      "description": "An intense look at the lives of the strong-willed daughters of the Weston family, whose paths have diverged until a family crisis brings them back to the Midwest house they grew up in, and to the dysfunctional mother who raised them."
+    },
+    {
+      "id": "tt3385524",
+      "type": "movie",
+      "name": "Stan & Ollie",
+      "poster": "https://images.metahub.space/poster/medium/tt3385524/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.2",
+      "description": "With their golden era long behind them, comedy duo Stan Laurel and Oliver Hardy embark on a variety hall tour of Britain and Ireland. Despite the pressures of a hectic schedule, and with the support of their wives Lucille and Ida – a formidable double act in their own right – the pair's love of performing, as well as for each other, endures as they secure their place in the hearts of their adoring public"
+    },
+    {
+      "id": "tt1655441",
+      "type": "movie",
+      "name": "The Age of Adaline",
+      "poster": "https://images.metahub.space/poster/medium/tt1655441/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.2",
+      "description": "After 29-year-old Adaline recovers from a nearly lethal accident, she inexplicably stops growing older. As the years stretch on and on, Adaline keeps her secret to herself  until she meets a man who changes her life."
+    }
+  ]
+}

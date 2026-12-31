@@ -1,0 +1,274 @@
+{
+  "metas": [
+    {
+      "id": "tt32213169",
+      "type": "movie",
+      "name": "Way of the Warrior Kid",
+      "poster": "https://images.metahub.space/poster/medium/tt32213169/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "A self-doubting kid who gets bullied learns to find his inner warrior with the help of his uncle, an elite Navy SEAL, who uses his training to guide the youth over the summer."
+    },
+    {
+      "id": "tt28014327",
+      "type": "movie",
+      "name": "Mayday",
+      "poster": "https://images.metahub.space/poster/medium/tt28014327/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "description": "Lieutenant Troy Brennan's reconnaissance mission over Soviet territory goes awry, forcing him to crash-land and survive in Russian wilderness while evading capture or rescue."
+    },
+    {
+      "id": "tt6262770",
+      "type": "movie",
+      "name": "Tenzing",
+      "poster": "https://images.metahub.space/poster/medium/tt6262770/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "The untold and inspiring tale of one of the most important mountain climbers in history who, with Edmund Hillary, became the first person to reach the summit of Mount Everest."
+    },
+    {
+      "id": "tt15095848",
+      "type": "movie",
+      "name": "Being Heumann",
+      "poster": "https://images.metahub.space/poster/medium/tt15095848/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "description": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken—not us."
+    },
+    {
+      "id": "tt24950660",
+      "type": "movie",
+      "name": "Eternity",
+      "poster": "https://images.metahub.space/poster/medium/tt24950660/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "description": "In an afterlife where souls have one week to decide where to spend eternity, Joan is faced with the impossible choice between the man she spent her life with and her first love, who died young and has waited decades for her to arrive."
+    },
+    {
+      "id": "tt16311594",
+      "type": "movie",
+      "name": "F1",
+      "poster": "https://images.metahub.space/poster/medium/tt16311594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "description": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory."
+    },
+    {
+      "id": "tt13654226",
+      "type": "movie",
+      "name": "The Gorge",
+      "poster": "https://images.metahub.space/poster/medium/tt13654226/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "Two highly trained operatives grow close from a distance after being sent to guard opposite sides of a mysterious gorge. When an evil below emerges, they must work together to survive what lies within."
+    },
+    {
+      "id": "tt28498219",
+      "type": "movie",
+      "name": "Matchbox the Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt28498219/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.7",
+      "description": "When a group of former childhood friends reconnect, their reunion takes a wild turn as they stumble upon a dangerous international plot—and must save the world."
+    },
+    {
+      "id": "tt33499146",
+      "type": "movie",
+      "name": "The Dink",
+      "poster": "https://images.metahub.space/poster/medium/tt33499146/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "Desperate to save a struggling country club and earn his father's respect, a washed-up tennis pro is compelled to break a sacred vow and do the unthinkable: play pickleball."
+    },
+    {
+      "id": "tt39150288",
+      "type": "movie",
+      "name": "The Last First: Winter K2",
+      "poster": "https://images.metahub.space/poster/medium/tt39150288/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "K2's first winter ascent claimed 5 lives, revealing modern alpinism's struggles with commercialization, social media impact, and conflicts between marginalized climbers and traditional elites."
+    },
+    {
+      "id": "tt41367695",
+      "type": "movie",
+      "name": "Propeller One-Way Night Coach",
+      "poster": "https://images.metahub.space/poster/medium/tt41367695/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "During the golden age of aviation, a young airplane enthusiast and his mother embark on a cross-country journey to Hollywood—and their simple flight transforms into the trip of a lifetime."
+    },
+    {
+      "id": "tt37674658",
+      "type": "movie",
+      "name": "Stiller & Meara: Nothing Is Lost",
+      "poster": "https://images.metahub.space/poster/medium/tt37674658/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "Ben Stiller tells the story of his parents—comedy icons Jerry Stiller and Anne Meara—exploring their impact on popular culture and at home, where the lines between creativity, family, life, and art often blurred."
+    },
+    {
+      "id": "tt27075958",
+      "type": "movie",
+      "name": "Fountain of Youth",
+      "poster": "https://images.metahub.space/poster/medium/tt27075958/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.7",
+      "description": "Two estranged siblings join forces to seek the legendary Fountain of Youth. Using historical clues, they embark on an epic quest filled with adventure. If successful, the mythical fountain could grant them immortality."
+    },
+    {
+      "id": "tt34965967",
+      "type": "movie",
+      "name": "Deaf President Now!",
+      "poster": "https://images.metahub.space/poster/medium/tt34965967/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "description": "Discover the story of the greatest civil rights movement most people have never heard about. During eight tumultuous days in 1988 at the world's only Deaf university, four students must find a way to lead a revolution—and change the course of history."
+    },
+    {
+      "id": "tt21103218",
+      "type": "movie",
+      "name": "The Lost Bus",
+      "poster": "https://images.metahub.space/poster/medium/tt21103218/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "A determined father risks everything to rescue a dedicated teacher and her students from a raging wildfire."
+    },
+    {
+      "id": "tt23724682",
+      "type": "movie",
+      "name": "Outcome",
+      "poster": "https://images.metahub.space/poster/medium/tt23724682/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.5",
+      "description": "Reef Hawk, Hollywood's poster child since age six, is not okay. When he learns about an extortion plot tied to a mysterious video, Reef preemptively sets out on a redemption tour to make amends, confront his demons, and avoid getting canceled."
+    },
+    {
+      "id": "tt47791876",
+      "type": "movie",
+      "name": "Snoopy Presents: 12 Days of Snoopy",
+      "poster": "https://images.metahub.space/poster/medium/tt47791876/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town."
+    },
+    {
+      "id": "tt31194612",
+      "type": "movie",
+      "name": "Highest 2 Lowest",
+      "poster": "https://images.metahub.space/poster/medium/tt31194612/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.5",
+      "description": "When a titan music mogul, widely known as having the \"best ears in the business\", is targeted with a ransom plot, he is jammed up in a life-or-death moral dilemma."
+    },
+    {
+      "id": "tt34966013",
+      "type": "movie",
+      "name": "Come See Me in the Good Light",
+      "poster": "https://images.metahub.space/poster/medium/tt34966013/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "Facing an incurable diagnosis, two poet lovers embark on a poignant yet unexpectedly humorous exploration of love, mortality, and life's moments."
+    },
+    {
+      "id": "tt27052633",
+      "type": "movie",
+      "name": "Echo Valley",
+      "poster": "https://images.metahub.space/poster/medium/tt27052633/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.3",
+      "description": "Kate lives a secluded life—until her troubled daughter shows up, frightened and covered in someone else's blood. As Kate unravels the shocking truth, she learns just how far a mother will go to try to save her child."
+    },
+    {
+      "id": "tt34276058",
+      "type": "movie",
+      "name": "The Family Plan 2",
+      "poster": "https://images.metahub.space/poster/medium/tt34276058/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.6",
+      "description": "Now that Dan's assassin days are behind him, all he wants for Christmas is quality time with his kids. But when he learns his daughter has her own plans, he books a family trip to London—putting them all in the crosshairs of an unexpected enemy."
+    },
+    {
+      "id": "tt35931046",
+      "type": "movie",
+      "name": "Bono: Stories of Surrender",
+      "poster": "https://images.metahub.space/poster/medium/tt35931046/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "description": "Through words, music, and mischief, Bono pulls back the curtain on his deeply personal experiences that have shaped him as a son, father, husband, activist, and U2 frontman."
+    },
+    {
+      "id": "tt50901529",
+      "type": "movie",
+      "name": "Fraggle Rock: A Holiday Gift",
+      "poster": "https://images.metahub.space/poster/medium/tt50901529/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "description": "It's the holiday season in Fraggle Rock, and Wembley can't wait to spread cheer as the Spirit Captain. But when the festive spirit starts fading, Wembley sets out to discover what truly makes the season special."
+    },
+    {
+      "id": "tt39089423",
+      "type": "movie",
+      "name": "The First Snow of Fraggle Rock",
+      "poster": "https://images.metahub.space/poster/medium/tt39089423/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.9",
+      "description": "When the holidays are filled with unexpected adventures and challenges, the Fraggles learn to appreciate each day for being unique and special, like a snowflake."
+    },
+    {
+      "id": "tt36988583",
+      "type": "movie",
+      "name": "Snoopy Presents: A Summer Musical",
+      "poster": "https://images.metahub.space/poster/medium/tt36988583/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "Music and glee fill the air as Charlie Brown and the gang head off to summer camp. First-timer Sally doesn't get what all the hype is about. But when the camp may be forced to close, they team up to save it so more kids can make their own special memories."
+    },
+    {
+      "id": "tt42839367",
+      "type": "movie",
+      "name": "Snoopy Presents: There's No Place Like Home, Snoopy",
+      "poster": "https://images.metahub.space/poster/medium/tt42839367/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "When Snoopy's beloved doghouse goes missing, he tries to track it down, and learns what makes a house feel like home."
+    },
+    {
+      "id": "tt36789845",
+      "type": "movie",
+      "name": "Lulu Is a Rhinoceros",
+      "poster": "https://images.metahub.space/poster/medium/tt36789845/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.0",
+      "description": "On a quest to spread kindness, fun-loving Lulu embarks on the adventure of a lifetime, powered by new friends, courage, and catchy songs!"
+    }
+  ]
+}

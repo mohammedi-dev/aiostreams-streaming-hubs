@@ -1,0 +1,404 @@
+{
+  "metas": [
+    {
+      "id": "tt31289994",
+      "type": "series",
+      "name": "The Lowdown",
+      "poster": "https://images.metahub.space/poster/medium/tt31289994/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "A determined bookstore owner in Tulsa moonlights as an investigative journalist, digging into local corruption. When his reporting uncovers sinister connections, he must protect both his family and the truth."
+    },
+    {
+      "id": "tt36303968",
+      "type": "series",
+      "name": "Furious",
+      "poster": "https://images.metahub.space/poster/medium/tt36303968/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "FBI agent Alice Black is on the hunt for a mysterious and calculating female serial killer. Both walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur."
+    },
+    {
+      "id": "tt36885662",
+      "type": "series",
+      "name": "Best Medicine",
+      "poster": "https://images.metahub.space/poster/medium/tt36885662/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "description": "Martin Best is a brilliant surgeon who abruptly leaves his illustrious career in Boston to become the general practitioner in a quaint East Coast fishing village where he spent summers as a child. Unfortunately, Martin's blunt and borderline rude bedside manner rubs the quirky, needy locals the wrong way, and he quickly alienates the town, even though he's all they’ve got."
+    },
+    {
+      "id": "tt39219780",
+      "type": "series",
+      "name": "Crime in Progress",
+      "poster": "https://images.metahub.space/poster/medium/tt39219780/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "description": "Follows investigations as they unfold in real time, told exclusively through raw body cam, dash cam and surveillance footage, capturing crimes as they happened. From the first 911 call to the final verdict, every angle, split-second decision and pulse-pounding confrontation captures the weight of responsibility as officers make instant, life-altering choices, giving an unparalleled, 360-degree view of each case."
+    },
+    {
+      "id": "tt21952924",
+      "type": "series",
+      "name": "Phony",
+      "poster": "https://images.metahub.space/poster/medium/tt21952924/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor."
+    },
+    {
+      "id": "tt40197357",
+      "type": "series",
+      "name": "Scrubs",
+      "poster": "https://images.metahub.space/poster/medium/tt40197357/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "description": "J.D. & Turk scrub in together for the first time in a long time–medicine has changed, interns have changed, but their bromance has stood the test of time. Characters new and old navigate the waters of Sacred Heart with laughter, heart and some surprises along the way."
+    },
+    {
+      "id": "tt33049767",
+      "type": "series",
+      "name": "Adults",
+      "poster": "https://images.metahub.space/poster/medium/tt33049767/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "description": "A group of twenty-somethings in New York trying to be good people, despite being neither \"good\" nor \"people\" yet."
+    },
+    {
+      "id": "tt26748321",
+      "type": "series",
+      "name": "Doc",
+      "poster": "https://images.metahub.space/poster/medium/tt26748321/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "Dr. Amy Larsen must navigate an unfamiliar world after a brain injury erases the last eight years of her life. She can rely only on her estranged 17-year-old daughter, whom she remembers as a 9-year-old, and a handful of devoted friends, as she struggles to continue practicing medicine, despite having lost nearly a decade of knowledge and experience."
+    },
+    {
+      "id": "tt49910378",
+      "type": "series",
+      "name": "The Circle",
+      "poster": "https://images.metahub.space/poster/medium/tt49910378/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "“The Circle” is back with a brand-new home on Hulu, reimagined as a fast-turnaround interactive event. For the first time, celebrities enter the ultimate game of popularity, playing alongside civilians, raising the stakes and the strategy like never before. Some players compete as themselves, while others are catfishing and doing whatever it takes to win. This time, America isn’t just watching. Viewers have the power to stir the pot and influence the game in real time. This is a new era for the groundbreaking competition, where fame, strategy and popularity collide in the biggest season of “The Circle” yet."
+    },
+    {
+      "id": "tt30291387",
+      "type": "series",
+      "name": "All's Fair",
+      "poster": "https://images.metahub.space/poster/medium/tt30291387/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "3.7",
+      "description": "Follows a successful divorce lawyer and the owner of an all-female law firm in Los Angeles."
+    },
+    {
+      "id": "tt29353885",
+      "type": "series",
+      "name": "Invisible Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt29353885/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "A group of tangentially-connected gay teenagers in the remote coastal town of Geraldton encounter the thrills and devastations of first love and sexual discovery set against the backdrop of Australia voting to legalise same-sex marriage in 2017."
+    },
+    {
+      "id": "tt39395275",
+      "type": "series",
+      "name": "Dragon Ball Super: Beerus",
+      "poster": "https://images.metahub.space/poster/medium/tt39395275/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super."
+    },
+    {
+      "id": "tt31449991",
+      "type": "series",
+      "name": "Chad Powers",
+      "poster": "https://images.metahub.space/poster/medium/tt31449991/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "description": "A disgraced college quarterback named Russ Holliday disguises himself as Chad Powers and walks onto a struggling southern football team to revive his football career."
+    },
+    {
+      "id": "tt13623632",
+      "type": "series",
+      "name": "Alien: Earth",
+      "poster": "https://images.metahub.space/poster/medium/tt13623632/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "When the mysterious deep space research vessel USCSS Maginot crash-lands on Earth, Wendy and a ragtag group of tactical soldiers make a fateful discovery that puts them face-to-face with the planet's greatest threat."
+    },
+    {
+      "id": "tt37063558",
+      "type": "series",
+      "name": "R.J. Decker",
+      "poster": "https://images.metahub.space/poster/medium/tt37063558/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "Ex-con photographer RJ Decker becomes a PI in South Florida, solving strange cases with help from his journalist ex, her cop wife, and an enigmatic woman from his past who may help or destroy him."
+    },
+    {
+      "id": "tt38448408",
+      "type": "series",
+      "name": "The Killings at Parrish Station",
+      "poster": "https://images.metahub.space/poster/medium/tt38448408/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "A cosmic mystery intertwines with horror as a gruesome massacre at a remote research station plunges a detective into an inexplicable, decades-long mystery."
+    },
+    {
+      "id": "tt48307350",
+      "type": "series",
+      "name": "Love Story",
+      "poster": "https://images.metahub.space/poster/medium/tt48307350/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "An anthology of sweeping true love stories that captured the world’s attention."
+    },
+    {
+      "id": "tt42006761",
+      "type": "series",
+      "name": "The Secret Lives of Mormon Wives: Orange County",
+      "poster": "https://images.metahub.space/poster/medium/tt42006761/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "A new group of dynamic young mothers in Orange County collide in a community where beliefs are not just their religion; they are their identity. While some defend their way of life, fighting against modernity, others embrace change, becoming a platform to disrupt the status quo. Scandals and secrets will be revealed, facades will crumble, and families and friendships will change forever on both sides of the battlefield as this group of strong, game-changing influencers comes together to build their answer to #MomTok."
+    },
+    {
+      "id": "tt35855387",
+      "type": "series",
+      "name": "9-1-1: Nashville",
+      "poster": "https://images.metahub.space/poster/medium/tt35855387/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.7",
+      "description": "In Tennessee, dedicated emergency responders balance their high-stakes careers with the drama of a powerful local dynasty, where personal lives and professional duties collide."
+    },
+    {
+      "id": "tt38642046",
+      "type": "series",
+      "name": "Next Level Baker",
+      "poster": "https://images.metahub.space/poster/medium/tt38642046/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "Talented bakers compete through three challenging rounds, crafting spectacular seasonal treats. Only one will emerge victorious and be crowned the ultimate holiday champion."
+    },
+    {
+      "id": "tt10970762",
+      "type": "series",
+      "name": "The Testaments",
+      "poster": "https://images.metahub.space/poster/medium/tt10970762/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "description": "This sequel to \"The Handmaid's Tale\" follows Agnes and Daisy, two teens in Gilead who must navigate an elite preparatory school where obedience is brutally enforced. Their bond becomes the catalyst that will transform their lives."
+    },
+    {
+      "id": "tt48356732",
+      "type": "series",
+      "name": "Swipe Right on the Devil",
+      "poster": "https://images.metahub.space/poster/medium/tt48356732/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Revisits the 2017 murder of 24-year-old Sydney Loofe, who disappeared and was later found dead after going on a Tinder date with Bailey Boswell."
+    },
+    {
+      "id": "tt39602642",
+      "type": "series",
+      "name": "The Golden Life",
+      "poster": "https://images.metahub.space/poster/medium/tt39602642/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "description": "Bound by decades of shared history, fallouts and friendship, this fan-favorite group of New Yorkers are starting fresh together in the Sunshine State. In this new ‘golden’ era of life, the longtime friends are thriving in and around Palm Beach with fabulous second homes and a bustling social scene. With their signature humor and non-stop hijinks, the group navigates dating, family, and career milestones. Though skies are bright in Florida, unresolved drama looms as they reconnect after years of highs and lows."
+    },
+    {
+      "id": "tt42007258",
+      "type": "series",
+      "name": "The Mob",
+      "poster": "https://images.metahub.space/poster/medium/tt42007258/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.1",
+      "description": "Celebrities compete in mob-themed challenges at an Italian villa for $250,000. They elect a don who controls eliminations and prize money. As power demands loyalty, contestants must decide whether to support the don or overthrow them."
+    },
+    {
+      "id": "tt36210894",
+      "type": "series",
+      "name": "The Drop: A Snowfall Saga",
+      "poster": "https://images.metahub.space/poster/medium/tt36210894/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "As 1990s LA shifts from crack to rap, gang territories controlled by Bloods and Crips become ground zero for an emerging music scene in South Central."
+    },
+    {
+      "id": "tt36933520",
+      "type": "series",
+      "name": "99 to Beat",
+      "poster": "https://images.metahub.space/poster/medium/tt36933520/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1",
+      "description": "100 players compete in unique, seemingly simple, games. Last-place finishers get eliminated each round. Don't finish last to stay in. Last contestant standing wins $1,000,000."
+    },
+    {
+      "id": "tt38652227",
+      "type": "series",
+      "name": "The Terrors of Jordan Mendoza",
+      "poster": "https://images.metahub.space/poster/medium/tt38652227/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "A very scared man navigates a barrage of absurd, terrifying, and hilarious dreamscapes, exploring fears that are both deeply personal and strikingly universal."
+    },
+    {
+      "id": "tt38866811",
+      "type": "series",
+      "name": "Tournament of Champions: All-Star Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt38866811/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "description": "Guy Fieri is combining everyone's favorite culinary competition with the most wonderful time of the year by delivering the ultimate holiday present — Tournament of Champions: All-Star Christmas. For the first time ever, 32 jingle-bell-rock-star chefs are teaming up as duos to make both sweet and savory dishes in a one-of-a-kind, holly-jolly tournament. These chefs will try to \"sleigh\" the competition for a shot at the $100,000 prize and some seriously sweet cash for charity. With festive flavors, fierce battles and enough Christmas spirit to stuff a stocking, the holidays have never been this delicious"
+    },
+    {
+      "id": "tt39380586",
+      "type": "series",
+      "name": "SABAN",
+      "poster": "https://images.metahub.space/poster/medium/tt39380586/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.8",
+      "description": "The story of Nick Saban's remarkable career, highlighted by his 17 seasons at Alabama, where he led the Crimson Tide to six national championships and reestablished the program as the preeminent force in college football."
+    },
+    {
+      "id": "tt36064406",
+      "type": "series",
+      "name": "Coven Academy",
+      "poster": "https://images.metahub.space/poster/medium/tt36064406/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "In the haunted heart of New Orleans, three teenage witches and their warlock peers attend an elite magic boarding school where power is currency, secrets are lethal and attraction is a liability."
+    },
+    {
+      "id": "tt27543562",
+      "type": "series",
+      "name": "The Shards",
+      "poster": "https://images.metahub.space/poster/medium/tt27543562/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "description": "The Shards is part teenage coming of age, erotic thriller and exploration of the untamed and mysterious era of Los Angeles 1981, tracking a group of privileged high school friends as a serial killer strikes across the city."
+    },
+    {
+      "id": "tt35707374",
+      "type": "series",
+      "name": "Memory of a Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt35707374/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "description": "When hitman Angelo is hit with early onset Alzheimer's, his worlds collide, putting his family in danger."
+    },
+    {
+      "id": "tt32642114",
+      "type": "series",
+      "name": "City of Blood",
+      "poster": "https://images.metahub.space/poster/medium/tt32642114/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.8",
+      "description": "In climate-ravaged Berlin, two sisters separated since childhood reunite as elections loom. One grew up sheltered under a dome, the other survived the violent streets—where they discover vampires control the underworld."
+    },
+    {
+      "id": "tt38937897",
+      "type": "series",
+      "name": "Merry Berry Love",
+      "poster": "https://images.metahub.space/poster/medium/tt38937897/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "When star Korean spatial designer Lee Yubin loses everything, he heads off to a Japanese island. There, he meets Karin, a resilient strawberry farmer. Hailing from different worlds, their lives collide in a big misunderstanding. Buckle up for \"Merry Berry Love,\" a sweet and sour Korea-Japan rom-com."
+    },
+    {
+      "id": "tt39087958",
+      "type": "series",
+      "name": "Between Steps",
+      "poster": "https://images.metahub.space/poster/medium/tt39087958/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "Minjae, a former swimmer, lost a leg to illness. Now a PhD student, he's built a quiet, controlled life, until Yujin, a master's student starting over after losing her way, throws it off balance. In a robotics lab, their romance turns fiery, bittersweet, and tender."
+    },
+    {
+      "id": "tt35728748",
+      "type": "series",
+      "name": "Alice and Steve",
+      "poster": "https://images.metahub.space/poster/medium/tt35728748/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "description": "Alice is devastated when her best friend Steve starts dating her 26-year-old daughter Izzy. She's going to lose her best friend and her daughter in one fell swoop. Alice tries everything she can to end the relationship. Unfortunately for her, Steve's more than ready for the attack, and what begins as a perfect friendship, devolves into an all-out feud."
+    },
+    {
+      "id": "tt35823838",
+      "type": "series",
+      "name": "Not Suitable for Work",
+      "poster": "https://images.metahub.space/poster/medium/tt35823838/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "Explores the next stage in young people's lives after college. Five work-obsessed twenty-somethings professionals living in Manhattan's Murray Hill neighborhood focused on achieving career success and find time for personal happiness."
+    },
+    {
+      "id": "tt33517752",
+      "type": "series",
+      "name": "The Beauty",
+      "poster": "https://images.metahub.space/poster/medium/tt33517752/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "The world of high fashion turns dark when international supermodels begin dying in gruesome and mysterious ways. FBI Agents Cooper Madsen and Jordan Bennett are sent to Paris to uncover the truth. As they delve deeper into the case, they uncover a sexually transmitted virus that transforms ordinary people into visions of physical perfection, but with terrifying consequences."
+    },
+    {
+      "id": "tt41991040",
+      "type": "series",
+      "name": "9/11: Reunited",
+      "poster": "https://images.metahub.space/poster/medium/tt41991040/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "The story of September 11 through the eyes of survivors who experienced life-or-death moments with strangers that day and now want to meet again."
+    },
+    {
+      "id": "tt28306749",
+      "type": "series",
+      "name": "Disney Twisted-Wonderland: The Animation",
+      "poster": "https://images.metahub.space/poster/medium/tt28306749/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.8",
+      "description": "High school student Yuken is suddenly transported to Twisted Wonderland, a world of magic and wonder. Now, he must face monsters, whimsical magicians-in-training, and mysterious incidents, all without any magic of his own. Will Yu ever find a way back to his own world?"
+    }
+  ]
+}

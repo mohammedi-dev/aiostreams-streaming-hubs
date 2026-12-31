@@ -1,0 +1,240 @@
+{
+  "metas": [
+    {
+      "id": "sh_studio_a24",
+      "type": "collections",
+      "name": "A24",
+      "description": "Acclaimed films and series from A24.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-a24.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-a24.png?v=3",
+      "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-a24-logo.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-a24-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-a24_popular",
+            "name": "A24 — Popular Movies"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-a24_latest",
+            "name": "A24 — Latest Releases"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_studio-a24_series",
+            "name": "A24 — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_studio_marvel",
+      "type": "collections",
+      "name": "Marvel",
+      "description": "Marvel Studios films and series.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-marvel.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-marvel.png?v=3",
+      "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-marvel-logo.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-marvel-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-marvel_popular",
+            "name": "Marvel — Popular Movies"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-marvel_latest",
+            "name": "Marvel — Latest Releases"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_studio-marvel_series",
+            "name": "Marvel — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_studio_dc",
+      "type": "collections",
+      "name": "DC",
+      "description": "DC films and series.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dc.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dc.png?v=3",
+      "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dc-logo.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dc-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-dc_popular",
+            "name": "DC — Popular Movies"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-dc_latest",
+            "name": "DC — Latest Releases"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_studio-dc_series",
+            "name": "DC — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_studio_ghibli",
+      "type": "collections",
+      "name": "Studio Ghibli",
+      "description": "Beloved animated masterpieces from Studio Ghibli.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-ghibli.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-ghibli.png?v=3",
+      "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-ghibli-logo.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-ghibli-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-ghibli_popular",
+            "name": "Studio Ghibli — Popular Movies"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-ghibli_latest",
+            "name": "Studio Ghibli — Latest Releases"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_studio_pixar",
+      "type": "collections",
+      "name": "Pixar",
+      "description": "Feature films from Pixar Animation Studios.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-pixar.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-pixar.png?v=3",
+      "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-pixar-logo.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-pixar-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-pixar_popular",
+            "name": "Pixar — Popular Movies"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-pixar_latest",
+            "name": "Pixar — Latest Releases"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_studio_dreamworks",
+      "type": "collections",
+      "name": "DreamWorks",
+      "description": "Animated films and shows from DreamWorks Animation.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dreamworks.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dreamworks.png?v=3",
+      "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dreamworks-logo.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-dreamworks-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-dreamworks_popular",
+            "name": "DreamWorks — Popular Movies"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-dreamworks_latest",
+            "name": "DreamWorks — Latest Releases"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_studio-dreamworks_series",
+            "name": "DreamWorks — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_studio_lucasfilm",
+      "type": "collections",
+      "name": "Lucasfilm",
+      "description": "Star Wars, Indiana Jones & Lucasfilm originals.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-lucasfilm.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-lucasfilm.png?v=3",
+      "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-lucasfilm-logo.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-lucasfilm-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-lucasfilm_popular",
+            "name": "Lucasfilm — Popular Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_studio-lucasfilm_series",
+            "name": "Lucasfilm — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_studio_universal",
+      "type": "collections",
+      "name": "Universal",
+      "description": "Iconic movies from Universal Pictures.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-universal.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-universal.png?v=3",
+      "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-universal-logo.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/studio-universal-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-universal_popular",
+            "name": "Universal — Popular Movies"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_studio-universal_latest",
+            "name": "Universal — Latest Releases"
+          }
+        ]
+      }
+    }
+  ]
+}

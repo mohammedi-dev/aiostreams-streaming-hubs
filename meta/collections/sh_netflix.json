@@ -1,43 +1,71 @@
 {
-    "meta":  {
-                 "id":  "sh_netflix",
-                 "type":  "collections",
-                 "name":  "Netflix",
-                 "description":  "Browse trending movies, shows, and Global Top 10 on Netflix.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png?v=2",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png?v=2",
-                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-logo.png?v=2",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-bg.png?v=2",
-                 "posterShape":  "landscape",
-                 "collection":  {
-                                    "layout":  "rows",
-                                    "showAll":  false,
-                                    "sources":  [
-                                                    {
-                                                        "addonId":  "pw.ers.netflix-catalog",
-                                                        "catalogId":  "nfx",
-                                                        "name":  "Netflix Movies",
-                                                        "type":  "movie"
-                                                    },
-                                                    {
-                                                        "addonId":  "pw.ers.netflix-catalog",
-                                                        "catalogId":  "nfx",
-                                                        "name":  "Netflix Shows",
-                                                        "type":  "series"
-                                                    },
-                                                    {
-                                                        "addonId":  "pw.ers.netflix-catalog",
-                                                        "catalogId":  "netflix-top10-global",
-                                                        "name":  "Top 10 Movies",
-                                                        "type":  "movie"
-                                                    },
-                                                    {
-                                                        "addonId":  "pw.ers.netflix-catalog",
-                                                        "catalogId":  "netflix-top10-global",
-                                                        "name":  "Top 10 Shows",
-                                                        "type":  "series"
-                                                    }
-                                                ]
-                                }
-             }
+  "meta": {
+    "id": "sh_netflix",
+    "type": "collections",
+    "name": "Netflix",
+    "description": "Trending, Latest, Popular, Top Rated & Top 10 on Netflix.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/netflix-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "addonId": "pw.ers.netflix-catalog",
+          "type": "movie",
+          "catalogId": "netflix-top10-global",
+          "name": "Netflix Top 10 — Movies"
+        },
+        {
+          "addonId": "pw.ers.netflix-catalog",
+          "type": "series",
+          "catalogId": "netflix-top10-global",
+          "name": "Netflix Top 10 — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_netflix_trending_movies",
+          "name": "Trending Netflix — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_netflix_trending_shows",
+          "name": "Trending Netflix — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_netflix_latest_movies",
+          "name": "Latest Netflix — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_netflix_latest_shows",
+          "name": "Latest Netflix — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_netflix_popular_movies",
+          "name": "Netflix — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_netflix_popular_shows",
+          "name": "Netflix — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_netflix_top_movies",
+          "name": "Top Rated Netflix — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_netflix_top_shows",
+          "name": "Top Rated Netflix — Series"
+        }
+      ]
+    }
+  }
 }

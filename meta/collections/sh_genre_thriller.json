@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "sh_genre_thriller",
+    "type": "collections",
+    "name": "Thriller",
+    "description": "Edge-of-your-seat Thrillers.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-thriller.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-thriller.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-thriller-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-thriller_trending_movies",
+          "name": "Trending Thriller — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-thriller_trending_shows",
+          "name": "Trending Thriller — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-thriller_popular_movies",
+          "name": "Popular Thriller — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-thriller_popular_shows",
+          "name": "Popular Thriller — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-thriller_top_movies",
+          "name": "Top Rated Thriller — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-thriller_top_shows",
+          "name": "Top Rated Thriller — Series"
+        }
+      ]
+    }
+  }
+}

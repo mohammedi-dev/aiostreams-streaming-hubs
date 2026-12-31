@@ -1,0 +1,372 @@
+{
+  "metas": [
+    {
+      "id": "sh_genre_action",
+      "type": "collections",
+      "name": "Action",
+      "description": "High-octane Action movies and series.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-action.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-action.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-action-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-action_trending_movies",
+            "name": "Trending Action — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-action_trending_shows",
+            "name": "Trending Action — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-action_popular_movies",
+            "name": "Popular Action — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-action_popular_shows",
+            "name": "Popular Action — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-action_top_movies",
+            "name": "Top Rated Action — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-action_top_shows",
+            "name": "Top Rated Action — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_genre_horror",
+      "type": "collections",
+      "name": "Horror",
+      "description": "Scary and suspenseful Horror movies and series.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-horror.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-horror.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-horror-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-horror_trending_movies",
+            "name": "Trending Horror — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-horror_trending_shows",
+            "name": "Trending Horror — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-horror_popular_movies",
+            "name": "Popular Horror — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-horror_popular_shows",
+            "name": "Popular Horror — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-horror_top_movies",
+            "name": "Top Rated Horror — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-horror_top_shows",
+            "name": "Top Rated Horror — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_genre_scifi",
+      "type": "collections",
+      "name": "Sci-Fi",
+      "description": "Mind-bending Science Fiction movies and series.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-scifi.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-scifi.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-scifi-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-scifi_trending_movies",
+            "name": "Trending Sci-Fi — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-scifi_trending_shows",
+            "name": "Trending Sci-Fi — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-scifi_popular_movies",
+            "name": "Popular Sci-Fi — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-scifi_popular_shows",
+            "name": "Popular Sci-Fi — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-scifi_top_movies",
+            "name": "Top Rated Sci-Fi — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-scifi_top_shows",
+            "name": "Top Rated Sci-Fi — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_genre_thriller",
+      "type": "collections",
+      "name": "Thriller",
+      "description": "Edge-of-your-seat Thrillers.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-thriller.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-thriller.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-thriller-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-thriller_trending_movies",
+            "name": "Trending Thriller — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-thriller_trending_shows",
+            "name": "Trending Thriller — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-thriller_popular_movies",
+            "name": "Popular Thriller — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-thriller_popular_shows",
+            "name": "Popular Thriller — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-thriller_top_movies",
+            "name": "Top Rated Thriller — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-thriller_top_shows",
+            "name": "Top Rated Thriller — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_genre_comedy",
+      "type": "collections",
+      "name": "Comedy",
+      "description": "Top Comedy movies and series.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-comedy.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-comedy.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-comedy-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-comedy_trending_movies",
+            "name": "Trending Comedy — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-comedy_trending_shows",
+            "name": "Trending Comedy — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-comedy_popular_movies",
+            "name": "Popular Comedy — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-comedy_popular_shows",
+            "name": "Popular Comedy — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-comedy_top_movies",
+            "name": "Top Rated Comedy — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-comedy_top_shows",
+            "name": "Top Rated Comedy — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_genre_animation",
+      "type": "collections",
+      "name": "Animation",
+      "description": "Animated films, anime, and series.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-animation.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-animation.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-animation-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-animation_trending_movies",
+            "name": "Trending Animation — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-animation_trending_shows",
+            "name": "Trending Animation — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-animation_popular_movies",
+            "name": "Popular Animation — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-animation_popular_shows",
+            "name": "Popular Animation — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-animation_top_movies",
+            "name": "Top Rated Animation — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-animation_top_shows",
+            "name": "Top Rated Animation — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_genre_drama",
+      "type": "collections",
+      "name": "Drama",
+      "description": "Award-winning Drama movies and series.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-drama.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-drama.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-drama-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-drama_trending_movies",
+            "name": "Trending Drama — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-drama_trending_shows",
+            "name": "Trending Drama — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-drama_popular_movies",
+            "name": "Popular Drama — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-drama_popular_shows",
+            "name": "Popular Drama — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-drama_top_movies",
+            "name": "Top Rated Drama — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-drama_top_shows",
+            "name": "Top Rated Drama — Series"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh_genre_fantasy",
+      "type": "collections",
+      "name": "Fantasy",
+      "description": "Epic Fantasy worlds in film and television.",
+      "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-fantasy.png?v=3",
+      "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-fantasy.png?v=3",
+      "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-fantasy-bg.png?v=3",
+      "posterShape": "landscape",
+      "collection": {
+        "layout": "rows",
+        "showAll": false,
+        "sources": [
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-fantasy_trending_movies",
+            "name": "Trending Fantasy — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-fantasy_trending_shows",
+            "name": "Trending Fantasy — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-fantasy_popular_movies",
+            "name": "Popular Fantasy — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-fantasy_popular_shows",
+            "name": "Popular Fantasy — Series"
+          },
+          {
+            "type": "movie",
+            "catalogId": "hub_genre-fantasy_top_movies",
+            "name": "Top Rated Fantasy — Movies"
+          },
+          {
+            "type": "series",
+            "catalogId": "hub_genre-fantasy_top_shows",
+            "name": "Top Rated Fantasy — Series"
+          }
+        ]
+      }
+    }
+  ]
+}

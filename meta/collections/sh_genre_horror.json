@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "id": "sh_genre_horror",
+    "type": "collections",
+    "name": "Horror",
+    "description": "Scary and suspenseful Horror movies and series.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-horror.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-horror.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/genre-horror-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-horror_trending_movies",
+          "name": "Trending Horror — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-horror_trending_shows",
+          "name": "Trending Horror — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-horror_popular_movies",
+          "name": "Popular Horror — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-horror_popular_shows",
+          "name": "Popular Horror — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-horror_top_movies",
+          "name": "Top Rated Horror — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-horror_top_shows",
+          "name": "Top Rated Horror — Series"
+        }
+      ]
+    }
+  }
+}

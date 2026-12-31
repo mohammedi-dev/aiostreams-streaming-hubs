@@ -1,31 +1,59 @@
 {
-    "meta":  {
-                 "id":  "sh_primevideo",
-                 "type":  "collections",
-                 "name":  "Prime Video",
-                 "description":  "Browse movies and series on Amazon Prime Video.",
-                 "poster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png?v=2",
-                 "landscapePoster":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png?v=2",
-                 "logo":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-logo.png?v=2",
-                 "background":  "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-bg.png?v=2",
-                 "posterShape":  "landscape",
-                 "collection":  {
-                                    "layout":  "rows",
-                                    "showAll":  false,
-                                    "sources":  [
-                                                    {
-                                                        "addonId":  "pw.ers.netflix-catalog",
-                                                        "catalogId":  "amp",
-                                                        "name":  "Prime Video Movies",
-                                                        "type":  "movie"
-                                                    },
-                                                    {
-                                                        "addonId":  "pw.ers.netflix-catalog",
-                                                        "catalogId":  "amp",
-                                                        "name":  "Prime Video Shows",
-                                                        "type":  "series"
-                                                    }
-                                                ]
-                                }
-             }
+  "meta": {
+    "id": "sh_primevideo",
+    "type": "collections",
+    "name": "Prime Video",
+    "description": "Trending, Latest, Popular & Top Rated on Prime Video.",
+    "poster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png?v=3",
+    "landscapePoster": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo.png?v=3",
+    "logo": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-logo.png?v=3",
+    "background": "https://mohammedi-dev.github.io/aiostreams-streaming-hubs/assets/primevideo-bg.png?v=3",
+    "posterShape": "landscape",
+    "collection": {
+      "layout": "rows",
+      "showAll": false,
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_primevideo_trending_movies",
+          "name": "Trending Prime Video — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_primevideo_trending_shows",
+          "name": "Trending Prime Video — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_primevideo_latest_movies",
+          "name": "Latest Prime Video — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_primevideo_latest_shows",
+          "name": "Latest Prime Video — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_primevideo_popular_movies",
+          "name": "Prime Video — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_primevideo_popular_shows",
+          "name": "Prime Video — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_primevideo_top_movies",
+          "name": "Top Rated Prime Video — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_primevideo_top_shows",
+          "name": "Top Rated Prime Video — Series"
+        }
+      ]
+    }
+  }
 }

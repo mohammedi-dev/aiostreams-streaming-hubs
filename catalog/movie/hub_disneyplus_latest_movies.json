@@ -1,0 +1,404 @@
+{
+  "metas": [
+    {
+      "id": "tt10676052",
+      "type": "movie",
+      "name": "The Fantastic 4: First Steps",
+      "poster": "https://images.metahub.space/poster/medium/tt10676052/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer."
+    },
+    {
+      "id": "tt29355505",
+      "type": "movie",
+      "name": "Toy Story 5",
+      "poster": "https://images.metahub.space/poster/medium/tt29355505/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
+    },
+    {
+      "id": "tt20969586",
+      "type": "movie",
+      "name": "Thunderbolts*",
+      "poster": "https://images.metahub.space/poster/medium/tt20969586/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts."
+    },
+    {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "The Mandalorian and Grogu",
+      "poster": "https://images.metahub.space/poster/medium/tt30825738/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Once a lone bounty hunter, Mandalorian Din Djarin and his apprentice Grogu embark on an exciting new Star Wars adventure."
+    },
+    {
+      "id": "tt33978029",
+      "type": "movie",
+      "name": "Ready or Not 2: Here I Come",
+      "poster": "https://images.metahub.space/poster/medium/tt33978029/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all."
+    },
+    {
+      "id": "tt26443616",
+      "type": "movie",
+      "name": "Hoppers",
+      "poster": "https://images.metahub.space/poster/medium/tt26443616/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined."
+    },
+    {
+      "id": "tt1757678",
+      "type": "movie",
+      "name": "Avatar: Fire and Ash",
+      "poster": "https://images.metahub.space/poster/medium/tt1757678/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
+    },
+    {
+      "id": "tt36150957",
+      "type": "movie",
+      "name": "Oasis: Don't Look Back in Anger",
+      "poster": "https://images.metahub.space/poster/medium/tt36150957/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom."
+    },
+    {
+      "id": "tt27552099",
+      "type": "movie",
+      "name": "Mike & Nick & Nick & Alice",
+      "poster": "https://images.metahub.space/poster/medium/tt27552099/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine."
+    },
+    {
+      "id": "tt27419466",
+      "type": "movie",
+      "name": "Moana",
+      "poster": "https://images.metahub.space/poster/medium/tt27419466/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people."
+    },
+    {
+      "id": "tt14513804",
+      "type": "movie",
+      "name": "Captain America: Brave New World",
+      "poster": "https://images.metahub.space/poster/medium/tt14513804/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.6",
+      "description": "Sam Wilson, the new Captain America, finds himself in the middle of an international incident and must discover the motive behind a nefarious global plan."
+    },
+    {
+      "id": "tt36042156",
+      "type": "movie",
+      "name": "The Punisher: One Last Kill",
+      "poster": "https://images.metahub.space/poster/medium/tt36042156/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight."
+    },
+    {
+      "id": "tt26443597",
+      "type": "movie",
+      "name": "Zootopia 2",
+      "poster": "https://images.metahub.space/poster/medium/tt26443597/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "Brave rabbit cop Judy Hopps and her friend, the fox Nick Wilde, team up again to crack a new case, the most perilous and intricate of their careers."
+    },
+    {
+      "id": "tt42221705",
+      "type": "movie",
+      "name": "Cardboard Wars",
+      "poster": "https://images.metahub.space/poster/medium/tt42221705/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "Star Wars is remade by Zach Kings' friends and family out of cardboard."
+    },
+    {
+      "id": "tt32743685",
+      "type": "movie",
+      "name": "Jaws @ 50: The Definitive Inside Story",
+      "poster": "https://images.metahub.space/poster/medium/tt32743685/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "description": "The authorized documentary celebrating the film that redefined Hollywood, 50 years after its premiere. Featuring rare archival footage and interviews with acclaimed Hollywood directors alongside Steven Spielberg, top shark scientists, and conservationists, the film uncovers the behind-the-scenes chaos and how the film launched the summer blockbuster, inspired a new wave of filmmakers, and paved the way for shark conservation that continues today."
+    },
+    {
+      "id": "tt53055982",
+      "type": "movie",
+      "name": "Avengers vs Doctor Doom",
+      "poster": "https://images.metahub.space/poster/medium/tt53055982/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "3.7",
+      "description": "Doctor Doom has captured Reed, and the Fantastic Four are ready to fight back. With the Avengers joining the battle, can they rescue their friend and stop Doom before it's too late?"
+    },
+    {
+      "id": "tt6743524",
+      "type": "movie",
+      "name": "Camp Rock 3",
+      "poster": "https://images.metahub.space/poster/medium/tt6743524/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.1",
+      "description": "When pop group Connect 3 returns to Camp Rock to search for an opening act for their reunion tour, rising tensions and fierce competition among campers test old friendships and spark unexpected romances."
+    },
+    {
+      "id": "tt35600079",
+      "type": "movie",
+      "name": "A Very Jonas Christmas Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt35600079/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.7",
+      "description": "Kevin, Nick, and Joe Jonas face a series of escalating obstacles as they struggle to make it from London to New York in time to spend Christmas with their families."
+    },
+    {
+      "id": "tt37232950",
+      "type": "movie",
+      "name": "Dasher",
+      "poster": "https://images.metahub.space/poster/medium/tt37232950/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "description": "Dasher is a 2026 Disney Jr. holiday special that tells the origin story of Santa's reindeer, focusing on a brave little doe named Dasher who escapes a traveling circus, helps Santa's sleigh, and eventually joins his team of reindeer."
+    },
+    {
+      "id": "tt40233113",
+      "type": "movie",
+      "name": "Orangutan",
+      "poster": "https://images.metahub.space/poster/medium/tt40233113/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Narrated by Josh Gad, journey high into the rainforest canopy of Southeast Asia where a magnificent and mysterious community filled with playful personalities lives. Witness the exhilarating action, heartwarming encounters, and a closeup look at a stunning jungle teeming with wildlife as the inquisitive adolescent orangutan Indah prepares to leave her family and venture out on her own for the first time."
+    },
+    {
+      "id": "tt31241595",
+      "type": "movie",
+      "name": "Z-O-M-B-I-E-S 4: Dawn of the Vampires",
+      "poster": "https://images.metahub.space/poster/medium/tt31241595/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.5",
+      "description": "A new adventure dawns for Zed and Addison when their summer road trip takes an unexpected detour, landing them in the middle of yet another monster rivalry: Daywalkers vs. Vampires. Tensions flare when Zed and Addison find themselves acting as camp counselors between the two opposing supernatural factions. With the help of Eliza and Willa, they must convince sworn enemies Nova and Victor to try to unite their warring worlds before an even greater threat endangers them all."
+    },
+    {
+      "id": "tt32989896",
+      "type": "movie",
+      "name": "Not Just a Goof",
+      "poster": "https://images.metahub.space/poster/medium/tt32989896/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "description": "Documentary exploring the untold story of A Goofy Movie. Follow a young creative team tackling their first Disney feature, its initial disappointment, and its surprising resurgence decades later. Featuring key interviews and rare footage, this documentary reveals the film's impact and why it remains a beloved classic for a generation."
+    },
+    {
+      "id": "tt6604188",
+      "type": "movie",
+      "name": "Tron: Ares",
+      "poster": "https://images.metahub.space/poster/medium/tt6604188/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1",
+      "description": "A highly sophisticated Program called Ares is sent from the digital world into the real world on a dangerous mission, marking humankind's first encounter with A.I. beings."
+    },
+    {
+      "id": "tt48503221",
+      "type": "movie",
+      "name": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "poster": "https://images.metahub.space/poster/medium/tt48503221/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.3",
+      "description": "With the stress of the holidays fast approaching, the Heffley family—to Greg's dismay—makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be."
+    },
+    {
+      "id": "tt43679852",
+      "type": "movie",
+      "name": "LEGO Star Wars: The Mandalorian",
+      "poster": "https://images.metahub.space/poster/medium/tt43679852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "The Mandalorian and Grogu join their misfit allies for an epic party, celebrating their heroism. As friends regale the crowd with tales of their adventures, a pirate threat looms."
+    },
+    {
+      "id": "tt4900148",
+      "type": "movie",
+      "name": "Elio",
+      "poster": "https://images.metahub.space/poster/medium/tt4900148/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "Elio, a space fanatic with an active imagination, finds himself on a cosmic misadventure where he must form new bonds with alien lifeforms, navigate a crisis of intergalactic proportions and somehow discover who he is truly meant to be."
+    },
+    {
+      "id": "tt39389429",
+      "type": "movie",
+      "name": "Hannah Montana 20th Anniversary Special",
+      "poster": "https://images.metahub.space/poster/medium/tt39389429/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "Filmed in front of a live studio audience and hosted by Alex Cooper of 'Call Her Daddy' fame, Miley Cyrus reflects on the creation and impact of the series with never-before-seen archival footage, all the while interacting and reminiscing on some of the show's most memorable sets 'brought back to life' — including the Stewart family living room and the legendary Hannah Montana closet."
+    },
+    {
+      "id": "tt31956415",
+      "type": "movie",
+      "name": "Freakier Friday",
+      "poster": "https://images.metahub.space/poster/medium/tt31956415/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "description": "22 years after Tess and Anna endured an identity crisis, Anna now has a daughter and a soon-to-be stepdaughter. As they navigate the challenges that come when two families merge, Tess and Anna discover that lightning might strike twice."
+    },
+    {
+      "id": "tt36985837",
+      "type": "movie",
+      "name": "Frozen: The Hit Broadway Musical",
+      "poster": "https://images.metahub.space/poster/medium/tt36985837/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "description": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa’s coronation. Fate takes her on a dangerous journey in an attempt to end the eternal winter that has fallen over the kingdom. She's accompanied by ice delivery man Kristoff, his reindeer Sven, and snowman Olaf. On an adventure where she will find out what friendship, courage, family, and true love really means."
+    },
+    {
+      "id": "tt39308381",
+      "type": "movie",
+      "name": "Disneyland Handcrafted",
+      "poster": "https://images.metahub.space/poster/medium/tt39308381/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "Oscar and Emmy nominated filmmaker Leslie Iwerks returns with an all-new Disney documentary giving viewers an up-close look at the dedication, effort, and passion that was required to realize a dream that would go on to inspire millions around the world."
+    },
+    {
+      "id": "tt34477910",
+      "type": "movie",
+      "name": "Descendants: Wicked Wonderland",
+      "poster": "https://images.metahub.space/poster/medium/tt34477910/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.3",
+      "description": "Now that the Queen of Hearts is nice and Cinderella is safe, things seem perfect for Red and Chloe… But little do they know that changing the past created a new villain — Maddox Hatter. When Maddox captures the Queen of Hearts, Red and Chloe must work alongside Red’s new sister Pink, Luisa Madrigal’s son Luis, and Maddox’s son Max to save her and Wonderland."
+    },
+    {
+      "id": "tt13782222",
+      "type": "movie",
+      "name": "Alexander and the Terrible, Horrible, No Good, Very Bad Road Trip",
+      "poster": "https://images.metahub.space/poster/medium/tt13782222/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.0",
+      "description": "Eleven-year-old Alexander and his family embark on a dream Spring Break vacation to Mexico City only to have all their plans go terribly wrong when they discover a cursed idol."
+    },
+    {
+      "id": "tt43596156",
+      "type": "movie",
+      "name": "A Proud Family Wizmas",
+      "poster": "https://images.metahub.space/poster/medium/tt43596156/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "description": "When Penny Proud’s rant about Wizmas and the commercialization of Christmas causes Santa to quit on Christmas eve, Penny finds herself guilted into putting on the red suit and replacing him. And in the process of delivering Yuletide cheer with the help of Santa’s irreverent elves, she discovers that indeed the Christmas spirit is still alive."
+    },
+    {
+      "id": "tt43589736",
+      "type": "movie",
+      "name": "Mickey's Home Alone",
+      "poster": "https://images.metahub.space/poster/medium/tt43589736/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "Mickey's Christmas plans change when Minnie gifts Ice Palace tickets. Left behind in the rush, Mickey and Pluto defend their home from a raccoon and weasel eyeing their holiday feast, while Minnie races back to reunite with them."
+    },
+    {
+      "id": "tt38673135",
+      "type": "movie",
+      "name": "Taylor Swift | The Eras Tour | The Final Show",
+      "poster": "https://images.metahub.space/poster/medium/tt38673135/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.8",
+      "description": "Filmed at the end of Taylor Swift's record-breaking Eras Tour in Vancouver, B.C., this complete, in-depth 45-song concert includes the complete 'The Tortured Poets Department' set and special mashups."
+    },
+    {
+      "id": "tt36120468",
+      "type": "movie",
+      "name": "Pets",
+      "poster": "https://images.metahub.space/poster/medium/tt36120468/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "Worldwide stories of human-animal bonds, following pet owners and rescuers with dogs, cats, pigs, goats and birds of prey. Features interviews, archives and viral clips showing people's connections with their animals."
+    },
+    {
+      "id": "tt38691426",
+      "type": "movie",
+      "name": "Chris Hemsworth: A Road Trip to Remember",
+      "poster": "https://images.metahub.space/poster/medium/tt38691426/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "description": "In his most personal documentary yet, Chris Hemsworth turns the camera on his own family after his dad’s recent Alzheimer’s diagnosis. They embark on a road trip into their past, exploring the science of social connection and how it can support memory function. They revisit meaningful places and faces, capturing it all as a home movie, and reviving treasured recollections."
+    },
+    {
+      "id": "tt52718300",
+      "type": "movie",
+      "name": "When the world stands still",
+      "poster": "https://images.metahub.space/poster/medium/tt52718300/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "When the World Stands Still is an epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, revealing why it means so much more than a game. A breathtaking cinematic experience that immerses audiences in the extraordinary power of football."
+    },
+    {
+      "id": "tt43961446",
+      "type": "movie",
+      "name": "9/11: United We Stand -- 25 Years Later",
+      "poster": "https://images.metahub.space/poster/medium/tt43961446/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "Explore how sports, music, Broadway and comedy helped Americans rediscover joy and begin to heal in the wake of the 9/11 attacks."
+    },
+    {
+      "id": "tt36462222",
+      "type": "movie",
+      "name": "Titanic: The Digital Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt36462222/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "Reveals most detailed Titanic model ever, using advanced underwater scans and 715,000 digital images to create exact 1:1 digital twin of the legendary shipwreck."
+    }
+  ]
+}
