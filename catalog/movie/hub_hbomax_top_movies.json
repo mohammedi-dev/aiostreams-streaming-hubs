@@ -1,54 +1,604 @@
 {
   "metas": [
     {
-      "id": "tt2125608",
+      "id": "tt0468569",
       "type": "movie",
-      "name": "Searching for Sugar Man",
-      "poster": "https://images.metahub.space/poster/medium/tt2125608/img",
+      "name": "The Dark Knight",
+      "poster": "https://images.metahub.space/poster/medium/tt0468569/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "9.1",
+      "description": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker."
+    },
+    {
+      "id": "tt0167260",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Return of the King",
+      "poster": "https://images.metahub.space/poster/medium/tt0167260/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "9.0",
+      "description": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
+    },
+    {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Fellowship of the Ring",
+      "poster": "https://images.metahub.space/poster/medium/tt0120737/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
+      "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed."
+    },
+    {
+      "id": "tt0167261",
+      "type": "movie",
+      "name": "The Lord of the Rings: The Two Towers",
+      "poster": "https://images.metahub.space/poster/medium/tt0167261/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.8",
+      "description": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor."
+    },
+    {
+      "id": "tt0251654",
+      "type": "movie",
+      "name": "Dave Chappelle: Killin' Them Softly",
+      "poster": "https://images.metahub.space/poster/medium/tt0251654/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.7",
+      "description": "Dave Chappelle returns for a stand-up to D.C. and riffs on politics, police, race relations, drugs, Sesame Street and more."
+    },
+    {
+      "id": "tt0245429",
+      "type": "movie",
+      "name": "Spirited Away",
+      "poster": "https://images.metahub.space/poster/medium/tt0245429/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.6",
+      "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family."
+    },
+    {
+      "id": "tt0047478",
+      "type": "movie",
+      "name": "Seven Samurai",
+      "poster": "https://images.metahub.space/poster/medium/tt0047478/img",
+      "posterShape": "poster",
+      "releaseInfo": "1954",
+      "imdbRating": "8.6",
+      "description": "A samurai answers a village's request for protection after he falls on hard times. The town needs protection from bandits, so the samurai gathers six others to help him teach the people how to defend themselves, and the villagers provide the soldiers with food."
+    },
+    {
+      "id": "tt0048434",
+      "type": "movie",
+      "name": "Night and Fog",
+      "poster": "https://images.metahub.space/poster/medium/tt0048434/img",
+      "posterShape": "poster",
+      "releaseInfo": "1956",
+      "imdbRating": "8.6",
+      "description": "Filmmaker Alain Resnais documents the atrocities behind the walls of Hitler's concentration camps."
+    },
+    {
+      "id": "tt0021749",
+      "type": "movie",
+      "name": "City Lights",
+      "poster": "https://images.metahub.space/poster/medium/tt0021749/img",
+      "posterShape": "poster",
+      "releaseInfo": "1931",
+      "imdbRating": "8.5",
+      "description": "A tramp falls in love with a beautiful blind flower girl. His on-and-off friendship with a wealthy man allows him to be the girl's benefactor and suitor."
+    },
+    {
+      "id": "tt0114814",
+      "type": "movie",
+      "name": "The Usual Suspects",
+      "poster": "https://images.metahub.space/poster/medium/tt0114814/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "8.5",
+      "description": "The lone survivor of an explosive heist gone wrong recounts for interrogators the events that began with five disparate criminals assembled for a police lineup - with alleged criminal mastermind Keyser Soze at the center of it all."
+    },
+    {
+      "id": "tt0027977",
+      "type": "movie",
+      "name": "Modern Times",
+      "poster": "https://images.metahub.space/poster/medium/tt0027977/img",
+      "posterShape": "poster",
+      "releaseInfo": "1936",
+      "imdbRating": "8.5",
+      "description": "A bumbling tramp desires to build a home with a young woman, yet is thwarted time and time again by his lack of experience and habit of being in the wrong place at the wrong time..."
+    },
+    {
+      "id": "tt0034583",
+      "type": "movie",
+      "name": "Casablanca",
+      "poster": "https://images.metahub.space/poster/medium/tt0034583/img",
+      "posterShape": "poster",
+      "releaseInfo": "1943",
+      "imdbRating": "8.5",
+      "description": "A cynical expatriate American cafe owner struggles to decide whether or not to help his former lover and her fugitive husband escape the Nazis in French Morocco."
+    },
+    {
+      "id": "tt0052572",
+      "type": "movie",
+      "name": "The World of Apu",
+      "poster": "https://images.metahub.space/poster/medium/tt0052572/img",
+      "posterShape": "poster",
+      "releaseInfo": "1959",
+      "imdbRating": "8.4",
+      "description": "Apu, now a jobless ex-student dreaming vaguely of a future as a writer, is invited to join an old college friend on a trip up-country to a village wedding."
+    },
+    {
+      "id": "tt1345836",
+      "type": "movie",
+      "name": "The Dark Knight Rises",
+      "poster": "https://images.metahub.space/poster/medium/tt1345836/img",
       "posterShape": "poster",
       "releaseInfo": "2012",
+      "imdbRating": "8.4",
+      "description": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy."
+    },
+    {
+      "id": "tt0057565",
+      "type": "movie",
+      "name": "High and Low",
+      "poster": "https://images.metahub.space/poster/medium/tt0057565/img",
+      "posterShape": "poster",
+      "releaseInfo": "1963",
+      "imdbRating": "8.4",
+      "description": "A Yokohama shoe executive faces a wrenching choice when kidnappers mistakenly seize his chauffeur’s son but demand the ransom anyway."
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee."
+    },
+    {
+      "id": "tt0032553",
+      "type": "movie",
+      "name": "The Great Dictator",
+      "poster": "https://images.metahub.space/poster/medium/tt0032553/img",
+      "posterShape": "poster",
+      "releaseInfo": "1940",
+      "imdbRating": "8.4",
+      "description": "Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime."
+    },
+    {
+      "id": "tt5311514",
+      "type": "movie",
+      "name": "Your Name.",
+      "poster": "https://images.metahub.space/poster/medium/tt5311514/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.4",
+      "description": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other."
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict."
+    },
+    {
+      "id": "tt0045152",
+      "type": "movie",
+      "name": "Singin' in the Rain",
+      "poster": "https://images.metahub.space/poster/medium/tt0045152/img",
+      "posterShape": "poster",
+      "releaseInfo": "1952",
+      "imdbRating": "8.3",
+      "description": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
+    },
+    {
+      "id": "tt0044741",
+      "type": "movie",
+      "name": "Ikiru",
+      "poster": "https://images.metahub.space/poster/medium/tt0044741/img",
+      "posterShape": "poster",
+      "releaseInfo": "1952",
+      "imdbRating": "8.3",
+      "description": "Kanji Watanabe is a middle-aged man who has worked in the same monotonous bureaucratic position for decades. Learning he has cancer, he starts to look for the meaning of his life."
+    },
+    {
+      "id": "tt0110057",
+      "type": "movie",
+      "name": "Hoop Dreams",
+      "poster": "https://images.metahub.space/poster/medium/tt0110057/img",
+      "posterShape": "poster",
+      "releaseInfo": "1994",
+      "imdbRating": "8.3",
+      "description": "Every school day, African-American teenagers William Gates and Arthur Agee travel 90 minutes each way from inner-city Chicago to St. Joseph High School in Westchester, Illinois, a predominately white suburban school well-known for the excellence of its basketball program. Gates and Agee dream of NBA stardom, and with the support of their close-knit families, they battle the social and physical obstacles that stand in their way. This acclaimed documentary was shot over the course of five years."
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: A Space Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
+      "posterShape": "poster",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
+      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
+    },
+    {
+      "id": "tt7286456",
+      "type": "movie",
+      "name": "Joker",
+      "poster": "https://images.metahub.space/poster/medium/tt7286456/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "description": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure."
+    },
+    {
+      "id": "tt6725014",
+      "type": "movie",
+      "name": "Scenes from a Marriage",
+      "poster": "https://images.metahub.space/poster/medium/tt6725014/img",
+      "posterShape": "poster",
+      "releaseInfo": "1974",
+      "imdbRating": "8.3",
+      "description": "Johan and Marianne are married and seem to have it all. Their happiness, however, is a façade for a troubled relationship, which becomes even rockier when Johan admits that he's having an affair. Before long, the spouses separate and move towards finalizing their divorce, but they make attempts at reconciling. Even as they pursue other relationships, Johan and Marianne realize that they have a significant bond, but also many issues that hinder that connection."
+    },
+    {
+      "id": "tt0022100",
+      "type": "movie",
+      "name": "M",
+      "poster": "https://images.metahub.space/poster/medium/tt0022100/img",
+      "posterShape": "poster",
+      "releaseInfo": "1931",
+      "imdbRating": "8.3",
+      "description": "In this classic German thriller, Hans Beckert, a serial killer who preys on children, becomes the focus of a massive Berlin police manhunt. Beckert's heinous crimes are so repellant and disruptive to city life that he is even targeted by others in the seedy underworld network. With both cops and criminals in pursuit, the murderer soon realizes that people are on his trail, sending him into a tense, panicked attempt to escape justice."
+    },
+    {
+      "id": "tt0058888",
+      "type": "movie",
+      "name": "Red Beard",
+      "poster": "https://images.metahub.space/poster/medium/tt0058888/img",
+      "posterShape": "poster",
+      "releaseInfo": "1965",
+      "imdbRating": "8.3",
+      "description": "Aspiring to an easy job as personal physician to a wealthy family, Noboru Yasumoto is disappointed when his first post after medical school takes him to a small country clinic under the gruff doctor Red Beard. Yasumoto rebels in numerous ways, but Red Beard proves a wise and patient teacher. He gradually introduces his student to the unglamorous side of the profession, ultimately assigning him to care for a prostitute rescued from a local brothel."
+    },
+    {
+      "id": "tt0031381",
+      "type": "movie",
+      "name": "Gone with the Wind",
+      "poster": "https://images.metahub.space/poster/medium/tt0031381/img",
+      "posterShape": "poster",
+      "releaseInfo": "1939",
       "imdbRating": "8.2",
-      "description": "Two South Africans set out to discover what happened to their unlikely musical hero, the mysterious 1970s rock 'n' roller, Rodriguez."
+      "description": "The spoiled daughter of a Georgia plantation owner conducts a tumultuous romance with a cynical profiteer during the American Civil War and Reconstruction Era."
     },
     {
-      "id": "tt2209418",
+      "id": "tt0048956",
       "type": "movie",
-      "name": "Before Midnight",
-      "poster": "https://images.metahub.space/poster/medium/tt2209418/img",
+      "name": "Aparajito",
+      "poster": "https://images.metahub.space/poster/medium/tt0048956/img",
+      "posterShape": "poster",
+      "releaseInfo": "1956",
+      "imdbRating": "8.2",
+      "description": "Apu and his family have moved away from the country to live in the bustling holy city of Benares. As he progresses from wide-eyed child to intellectually curious teenager, eventually studying in Kolkata, we witness his academic and moral education, as well as the growing complexity of his relationship with his mother."
+    },
+    {
+      "id": "tt0066921",
+      "type": "movie",
+      "name": "A Clockwork Orange",
+      "poster": "https://images.metahub.space/poster/medium/tt0066921/img",
+      "posterShape": "poster",
+      "releaseInfo": "1971",
+      "imdbRating": "8.2",
+      "description": "In a near-future Britain, young Alexander DeLarge and his pals get their kicks beating and raping anyone they please. When not destroying the lives of others, Alex swoons to the music of Beethoven. The state, eager to crack down on juvenile crime, gives an incarcerated Alex the option to undergo an invasive procedure that'll rob him of all personal agency. In a time when conscience is a commodity, can Alex change his tune?"
+    },
+    {
+      "id": "tt0093058",
+      "type": "movie",
+      "name": "Full Metal Jacket",
+      "poster": "https://images.metahub.space/poster/medium/tt0093058/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "8.2",
+      "description": "A pragmatic U.S. Marine observes the dehumanizing effects the U.S.-Vietnam War has on his fellow recruits from their brutal boot camp training to the bloody street fighting in Hue."
+    },
+    {
+      "id": "tt0012349",
+      "type": "movie",
+      "name": "The Kid",
+      "poster": "https://images.metahub.space/poster/medium/tt0012349/img",
+      "posterShape": "poster",
+      "releaseInfo": "1921",
+      "imdbRating": "8.2",
+      "description": "A tramp cares for a boy after he's abandoned as a newborn by his mother. Later the mother has a change of heart and aches to be reunited with her son."
+    },
+    {
+      "id": "tt0041154",
+      "type": "movie",
+      "name": "Late Spring",
+      "poster": "https://images.metahub.space/poster/medium/tt0041154/img",
+      "posterShape": "poster",
+      "releaseInfo": "1949",
+      "imdbRating": "8.2",
+      "description": "Noriko is perfectly happy living at home with her widowed father, Shukichi, and has no plans to marry -- that is, until her aunt Masa convinces Shukichi that unless he marries off his 27-year-old daughter soon, she will likely remain alone for the rest of her life. When Noriko resists Masa's matchmaking, Shukichi is forced to deceive his daughter and sacrifice his own happiness to do what he believes is right."
+    },
+    {
+      "id": "tt1392214",
+      "type": "movie",
+      "name": "Prisoners",
+      "poster": "https://images.metahub.space/poster/medium/tt1392214/img",
       "posterShape": "poster",
       "releaseInfo": "2013",
-      "imdbRating": "7.9",
-      "description": "It has been nine years since we last met Jesse and Celine, the French-American couple who once met on a train in Vienna. They now live in Paris with twin daughters but have spent a summer in Greece at the invitation of an author colleague of Jesse's. When the vacation is over and Jesse must send his teenage son off to the States, he begins to question his life decisions, and his relationship with Celine is at risk."
+      "imdbRating": "8.2",
+      "description": "After his six-year-old daughter is abducted, a desperate father takes justice into his own hands when he loses faith in the detective leading the investigation, setting both men on a collision course as the search descends into obsession and moral compromise."
     },
     {
-      "id": "tt1322269",
+      "id": "tt0347149",
       "type": "movie",
-      "name": "August: Osage County",
-      "poster": "https://images.metahub.space/poster/medium/tt1322269/img",
+      "name": "Hauru no ugoku shiro",
+      "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.2",
+      "description": "When an unconfident young woman is cursed with an old body by a spiteful witch, her only chance of breaking the spell lies with a self-indulgent yet insecure young wizard and his companions in his legged, walking castle."
+    },
+    {
+      "id": "tt0055630",
+      "type": "movie",
+      "name": "Yojimbo",
+      "poster": "https://images.metahub.space/poster/medium/tt0055630/img",
+      "posterShape": "poster",
+      "releaseInfo": "1961",
+      "imdbRating": "8.2",
+      "description": "A nameless ronin, or samurai with no master, enters a small village in feudal Japan where two rival businessmen are struggling for control of the local gambling trade. Taking the name Sanjuro Kuwabatake, the ronin convinces both silk merchant Tazaemon and sake merchant Tokuemon to hire him as a personal bodyguard, then artfully sets in motion a full-scale gang war between the two ambitious and unscrupulous men."
+    },
+    {
+      "id": "tt0040522",
+      "type": "movie",
+      "name": "Bicycle Thieves",
+      "poster": "https://images.metahub.space/poster/medium/tt0040522/img",
+      "posterShape": "poster",
+      "releaseInfo": "1948",
+      "imdbRating": "8.2",
+      "description": "Unemployed Antonio is elated when he finally finds work hanging posters around war-torn Rome. However on his first day, his bicycle—essential to his work—gets stolen. His job is doomed unless he can find the thief. With the help of his son, Antonio combs the city, becoming desperate for justice."
+    },
+    {
+      "id": "tt0372784",
+      "type": "movie",
+      "name": "Batman Begins",
+      "poster": "https://images.metahub.space/poster/medium/tt0372784/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.2",
+      "description": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman."
+    },
+    {
+      "id": "tt0100332",
+      "type": "movie",
+      "name": "Paris Is Burning",
+      "poster": "https://images.metahub.space/poster/medium/tt0100332/img",
+      "posterShape": "poster",
+      "releaseInfo": "1991",
+      "imdbRating": "8.2",
+      "description": "Where does voguing come from, and what, exactly, is throwing shade? This landmark documentary provides a vibrant snapshot of the 1980s through the eyes of New York City's African American and Latinx Harlem drag-ball scene. Made over seven years, PARIS IS BURNING offers an intimate portrait of rival fashion \"houses,\" from fierce contests for trophies to house mothers offering sustenance in a world rampant with homophobia, transphobia, racism, AIDS, and poverty. Featuring legendary voguers, drag queens, and trans women — including Willi Ninja, Pepper LaBeija, Dorian Corey, and Venus Xtravaganza."
+    },
+    {
+      "id": "tt0059527",
+      "type": "movie",
+      "name": "The Shop on Main Street",
+      "poster": "https://images.metahub.space/poster/medium/tt0059527/img",
+      "posterShape": "poster",
+      "releaseInfo": "1965",
+      "imdbRating": "8.2",
+      "description": "In a small town in Nazi-occupied Slovakia during World War II, decent but timid carpenter Tono is named \"Aryan comptroller\" of a button store owned by an old Jewish widow, Rozalie. Since the post comes with a salary and standing in the town's corrupt hierarchy, Tono wrestles with greed and guilt as he and Rozalie gradually befriend each other. When the authorities order all Jews in town to be rounded up, Tono faces a moral dilemma unlike any he's known before."
+    },
+    {
+      "id": "tt0117293",
+      "type": "movie",
+      "name": "Paradise Lost: The Child Murders at Robin Hood Hills",
+      "poster": "https://images.metahub.space/poster/medium/tt0117293/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "8.2",
+      "description": "A horrific triple child murder leads to an indictment and trial of three nonconformist boys based on questionable evidence."
+    },
+    {
+      "id": "tt1278469",
+      "type": "movie",
+      "name": "Temple Grandin",
+      "poster": "https://images.metahub.space/poster/medium/tt1278469/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.2",
+      "description": "A biopic of Temple Grandin, an autistic American who has become one of the leading scientists in humane livestock handling."
+    },
+    {
+      "id": "tt0048473",
+      "type": "movie",
+      "name": "Pather Panchali",
+      "poster": "https://images.metahub.space/poster/medium/tt0048473/img",
+      "posterShape": "poster",
+      "releaseInfo": "1955",
+      "imdbRating": "8.2",
+      "description": "Impoverished priest Harihar Ray, dreaming of a better life for himself and his family, leaves his rural Bengal village in search of work. Alone, his wife, Sarbojaya, looks after her rebellious daughter, Durga, and her young son, Apu, as well as Harihar's elderly aunt Indir. The children enjoy the small pleasures of their difficult life, while their parents suffer the daily indignities heaped upon them."
+    },
+    {
+      "id": "tt0046911",
+      "type": "movie",
+      "name": "Diabolique",
+      "poster": "https://images.metahub.space/poster/medium/tt0046911/img",
+      "posterShape": "poster",
+      "releaseInfo": "1955",
+      "imdbRating": "8.1",
+      "description": "The cruel and abusive headmaster of a boarding school, Michel Delassalle, is murdered by an unlikely duo -- his meek wife and the mistress he brazenly flaunts. The women become increasingly unhinged by a series of odd occurrences after Delassalle's corpse mysteriously disappears."
+    },
+    {
+      "id": "tt0032138",
+      "type": "movie",
+      "name": "The Wizard of Oz",
+      "poster": "https://images.metahub.space/poster/medium/tt0032138/img",
+      "posterShape": "poster",
+      "releaseInfo": "1939",
+      "imdbRating": "8.1",
+      "description": "Young Dorothy finds herself in a magical world where she makes friends with a lion, a scarecrow and a tin man as they make their way along the yellow brick road to talk with the Wizard and ask for the things they miss most in their lives. The Wicked Witch of the West is the only thing that could stop them."
+    },
+    {
+      "id": "tt0129167",
+      "type": "movie",
+      "name": "The Iron Giant",
+      "poster": "https://images.metahub.space/poster/medium/tt0129167/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices."
+    },
+    {
+      "id": "tt0083922",
+      "type": "movie",
+      "name": "Fanny and Alexander",
+      "poster": "https://images.metahub.space/poster/medium/tt0083922/img",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "8.1",
+      "description": "As children in the loving Ekdahl family, Fanny and Alexander enjoy a happy life with their parents, who run a theater company. After their father dies unexpectedly, however, the siblings end up in a joyless home when their mother, Emilie, marries a stern bishop. The bleak situation gradually grows worse as the bishop becomes more controlling, but dedicated relatives make a valiant attempt to aid Emilie, Fanny and Alexander."
+    },
+    {
+      "id": "tt0065234",
+      "type": "movie",
+      "name": "Z",
+      "poster": "https://images.metahub.space/poster/medium/tt0065234/img",
+      "posterShape": "poster",
+      "releaseInfo": "1969",
+      "imdbRating": "8.1",
+      "description": "A prominent politician is murdered during a demonstration. The government and army are trying to suppress the truth, but a tenacious magistrate is determined not to let them get away with it."
+    },
+    {
+      "id": "tt0042876",
+      "type": "movie",
+      "name": "Rashomon",
+      "poster": "https://images.metahub.space/poster/medium/tt0042876/img",
+      "posterShape": "poster",
+      "releaseInfo": "1950",
+      "imdbRating": "8.1",
+      "description": "Four people recount different versions of the story of a man's murder and the rape of his wife."
+    },
+    {
+      "id": "tt0050986",
+      "type": "movie",
+      "name": "Wild Strawberries",
+      "poster": "https://images.metahub.space/poster/medium/tt0050986/img",
+      "posterShape": "poster",
+      "releaseInfo": "1957",
+      "imdbRating": "8.1",
+      "description": "Crotchety retired doctor Isak Borg travels from Stockholm to Lund, Sweden, with his unhappy daughter-in-law, Marianne, in order to receive an honorary degree from his alma mater. Along the way, they encounter a series of hitchhikers, each of whom causes the elderly doctor to muse upon the pleasures and failures of his own life. These include the vivacious young Sara, a dead ringer for the doctor's own first love."
+    },
+    {
+      "id": "tt5027774",
+      "type": "movie",
+      "name": "Three Billboards Outside Ebbing, Missouri",
+      "poster": "https://images.metahub.space/poster/medium/tt5027774/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1",
+      "description": "After seven months have passed without a culprit in her daughter's murder case, Mildred Hayes makes a bold move, painting three signs leading into her town with a controversial message directed at Bill Willoughby, the town's revered chief of police. When his second-in-command Officer Jason Dixon, an immature mother's boy with a penchant for violence, gets involved, the battle between Mildred and Ebbing's law enforcement is only exacerbated."
+    },
+    {
+      "id": "tt0014429",
+      "type": "movie",
+      "name": "Safety Last!",
+      "poster": "https://images.metahub.space/poster/medium/tt0014429/img",
+      "posterShape": "poster",
+      "releaseInfo": "1923",
+      "imdbRating": "8.1",
+      "description": "When a store clerk organizes a contest to climb the outside of a tall building, circumstances force him to make the perilous climb himself."
+    },
+    {
+      "id": "tt2820466",
+      "type": "movie",
+      "name": "Justice League: The Flashpoint Paradox",
+      "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
       "posterShape": "poster",
       "releaseInfo": "2013",
-      "imdbRating": "7.2",
-      "description": "An intense look at the lives of the strong-willed daughters of the Weston family, whose paths have diverged until a family crisis brings them back to the Midwest house they grew up in, and to the dysfunctional mother who raised them."
+      "imdbRating": "8.1",
+      "description": "The Flash finds himself in a war-torn alternate timeline and teams up with alternate versions of his fellow heroes to restore the timeline."
     },
     {
-      "id": "tt3385524",
+      "id": "tt0018773",
       "type": "movie",
-      "name": "Stan & Ollie",
-      "poster": "https://images.metahub.space/poster/medium/tt3385524/img",
+      "name": "The Circus",
+      "poster": "https://images.metahub.space/poster/medium/tt0018773/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.2",
-      "description": "With their golden era long behind them, comedy duo Stan Laurel and Oliver Hardy embark on a variety hall tour of Britain and Ireland. Despite the pressures of a hectic schedule, and with the support of their wives Lucille and Ida – a formidable double act in their own right – the pair's love of performing, as well as for each other, endures as they secure their place in the hearts of their adoring public"
+      "releaseInfo": "1928",
+      "imdbRating": "8.1",
+      "description": "Charlie, a wandering tramp, becomes a circus handyman - soon the star of the show - and falls in love with the circus owner's stepdaughter."
     },
     {
-      "id": "tt1655441",
+      "id": "tt0046268",
       "type": "movie",
-      "name": "The Age of Adaline",
-      "poster": "https://images.metahub.space/poster/medium/tt1655441/img",
+      "name": "The Wages of Fear",
+      "poster": "https://images.metahub.space/poster/medium/tt0046268/img",
+      "posterShape": "poster",
+      "releaseInfo": "1953",
+      "imdbRating": "8.1",
+      "description": "In a run-down South American town, four men are paid to drive trucks loaded with nitroglycerin into the jungle through to the oil field. Friendships are tested and rivalries develop as they embark upon the perilous journey."
+    },
+    {
+      "id": "tt0046438",
+      "type": "movie",
+      "name": "Tokyo Story",
+      "poster": "https://images.metahub.space/poster/medium/tt0046438/img",
+      "posterShape": "poster",
+      "releaseInfo": "1953",
+      "imdbRating": "8.1",
+      "description": "The elderly Shukishi and his wife, Tomi, take the long journey from their small seaside village to visit their adult children in Tokyo. Their elder son, Koichi, a doctor, and their daughter, Shige, a hairdresser, don't have much time to spend with their aged parents, and so it falls to Noriko, the widow of their younger son who was killed in the war, to keep her in-laws company."
+    },
+    {
+      "id": "tt0118694",
+      "type": "movie",
+      "name": "In the Mood for Love",
+      "poster": "https://images.metahub.space/poster/medium/tt0118694/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.1",
+      "description": "In 1960s Hong Kong, two neighbors form an intimate bond after making a discovery about their spouses in this visually stunning tale of unrequited love."
+    },
+    {
+      "id": "tt0058946",
+      "type": "movie",
+      "name": "The Battle of Algiers",
+      "poster": "https://images.metahub.space/poster/medium/tt0058946/img",
+      "posterShape": "poster",
+      "releaseInfo": "1966",
+      "imdbRating": "8.1",
+      "description": "Former petty criminal Ali la Pointe becomes a commander of the Algerian Front de Liberation Nationale, directing a guerilla insurgency against the colonial French occupation. Paratrooper commander Colonel Phillippe Mathieu, a veteran of World War II and the First Indochina War, is sent to Algeria to reinforce efforts to squelch the uprisings."
+    },
+    {
+      "id": "tt0077711",
+      "type": "movie",
+      "name": "Autumn Sonata",
+      "poster": "https://images.metahub.space/poster/medium/tt0077711/img",
+      "posterShape": "poster",
+      "releaseInfo": "1978",
+      "imdbRating": "8.1",
+      "description": "After a seven-year absence, Charlotte Andergast travels to Sweden to reunite with her daughter Eva. The pair have a troubled relationship: Charlotte sacrificed the responsibilities of motherhood for a career as a classical pianist. Over an emotional night, the pair reopen the wounds of the past. Charlotte gets another shock when she finds out that her mentally impaired daughter, Helena, is out of the asylum and living with Eva."
+    },
+    {
+      "id": "tt3170832",
+      "type": "movie",
+      "name": "Room",
+      "poster": "https://images.metahub.space/poster/medium/tt3170832/img",
       "posterShape": "poster",
       "releaseInfo": "2015",
-      "imdbRating": "7.2",
-      "description": "After 29-year-old Adaline recovers from a nearly lethal accident, she inexplicably stops growing older. As the years stretch on and on, Adaline keeps her secret to herself  until she meets a man who changes her life."
+      "imdbRating": "8.1",
+      "description": "Held captive for 7 years in an enclosed space, a woman and her young son finally gain their freedom, allowing the boy to experience the outside world for the first time."
     }
   ]
 }

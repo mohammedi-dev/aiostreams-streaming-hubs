@@ -1,0 +1,404 @@
+{
+  "metas": [
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "The Invite",
+      "poster": "https://images.metahub.space/poster/medium/tt14173636/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn."
+    },
+    {
+      "id": "tt27165187",
+      "type": "movie",
+      "name": "The End of Oak Street",
+      "poster": "https://images.metahub.space/poster/medium/tt27165187/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
+    },
+    {
+      "id": "tt26657236",
+      "type": "movie",
+      "name": "Backrooms",
+      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "A strange doorway appears in the basement of a furniture showroom."
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "poster": "https://images.metahub.space/poster/medium/tt33095251/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life."
+    },
+    {
+      "id": "tt32332915",
+      "type": "movie",
+      "name": "I Want Your Sex",
+      "poster": "https://images.metahub.space/poster/medium/tt32332915/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "When a naive young man becomes the sexual muse for a renowned and provocative artist, his dream job quickly turns dangerous as he is drawn into an obsessive world of power, betrayal, and murder."
+    },
+    {
+      "id": "tt32588798",
+      "type": "movie",
+      "name": "Practical Magic 2",
+      "poster": "https://images.metahub.space/poster/medium/tt32588798/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "description": "The Owens sisters must confront the dark curse that threatens to unravel their family once and for all."
+    },
+    {
+      "id": "tt33071426",
+      "type": "movie",
+      "name": "The Drama",
+      "poster": "https://images.metahub.space/poster/medium/tt33071426/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails."
+    },
+    {
+      "id": "tt32268691",
+      "type": "movie",
+      "name": "Onslaught",
+      "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.4",
+      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter."
+    },
+    {
+      "id": "tt27543632",
+      "type": "movie",
+      "name": "The Housemaid",
+      "poster": "https://images.metahub.space/poster/medium/tt27543632/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "Millie, a struggling young woman, becomes a live-in maid for a wealthy couple, Nina and Andrew. She enters a mansion of secrets, manipulation, and escalating psychological games that pull her into a dangerous relationship dynamic."
+    },
+    {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall - Part 1: Knightfall",
+      "poster": "https://images.metahub.space/poster/medium/tt32333324/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "When the mysterious behemoth known only as Bane frees Batman's entire rogue's gallery from Arkham Asylum, the Caped Crusader is pushed to his mental and physical breaking point."
+    },
+    {
+      "id": "tt30144839",
+      "type": "movie",
+      "name": "One Battle After Another",
+      "poster": "https://images.metahub.space/poster/medium/tt30144839/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "description": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past."
+    },
+    {
+      "id": "tt26581740",
+      "type": "movie",
+      "name": "Weapons",
+      "poster": "https://images.metahub.space/poster/medium/tt26581740/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "description": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance."
+    },
+    {
+      "id": "tt32273171",
+      "type": "movie",
+      "name": "The Death of Robin Hood",
+      "poster": "https://images.metahub.space/poster/medium/tt32273171/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "description": "Grappling with his past after a life of crime and murder, Robin Hood finds himself gravely injured after a battle he thought would be his last. In the hands of a mysterious woman, he is offered a chance at salvation."
+    },
+    {
+      "id": "tt32916440",
+      "type": "movie",
+      "name": "Marty Supreme",
+      "poster": "https://images.metahub.space/poster/medium/tt32916440/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness."
+    },
+    {
+      "id": "tt8814476",
+      "type": "movie",
+      "name": "Supergirl",
+      "poster": "https://images.metahub.space/poster/medium/tt8814476/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice."
+    },
+    {
+      "id": "tt50426072",
+      "type": "movie",
+      "name": "A Story of Derry",
+      "poster": "https://images.metahub.space/poster/medium/tt50426072/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit."
+    },
+    {
+      "id": "tt31193180",
+      "type": "movie",
+      "name": "Sinners",
+      "poster": "https://images.metahub.space/poster/medium/tt31193180/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
+    },
+    {
+      "id": "tt32612507",
+      "type": "movie",
+      "name": "Lee Cronin's the Mummy",
+      "poster": "https://images.metahub.space/poster/medium/tt32612507/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "Eight years after her sudden disappearance in Egypt, a severely traumatized teenager is returned to her shattered family in New Mexico, triggering a visceral nightmare as they realize she is hosting an ancient, demonic parasite."
+    },
+    {
+      "id": "tt17490712",
+      "type": "movie",
+      "name": "Mortal Kombat II",
+      "poster": "https://images.metahub.space/poster/medium/tt17490712/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
+    },
+    {
+      "id": "tt27200708",
+      "type": "movie",
+      "name": "Mother Mary",
+      "poster": "https://images.metahub.space/poster/medium/tt27200708/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.4",
+      "description": "Long-buried wounds rise to the surface when iconic pop star Mother Mary reunites with her estranged best friend and former costume designer Sam Anselm on the eve of her comeback performance."
+    },
+    {
+      "id": "tt32897959",
+      "type": "movie",
+      "name": "Wuthering Heights",
+      "poster": "https://images.metahub.space/poster/medium/tt32897959/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England."
+    },
+    {
+      "id": "tt31728330",
+      "type": "movie",
+      "name": "They Will Kill You",
+      "poster": "https://images.metahub.space/poster/medium/tt31728330/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult."
+    },
+    {
+      "id": "tt12299608",
+      "type": "movie",
+      "name": "Mickey 17",
+      "poster": "https://images.metahub.space/poster/medium/tt12299608/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet."
+    },
+    {
+      "id": "tt31195136",
+      "type": "movie",
+      "name": "Normal",
+      "poster": "https://images.metahub.space/poster/medium/tt31195136/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "An unassuming substitute sheriff with a troubled past responds to a bank robbery in a small, sleepy town and unknowingly uncovers something far more explosive."
+    },
+    {
+      "id": "tt10374610",
+      "type": "movie",
+      "name": "The Long Walk",
+      "poster": "https://images.metahub.space/poster/medium/tt10374610/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "In a dystopian America, fifty teenage boys take part in a deadly annual walking contest, forced to maintain a minimum pace or be executed, until only one survivor remains."
+    },
+    {
+      "id": "tt32321317",
+      "type": "movie",
+      "name": "Pillion",
+      "poster": "https://images.metahub.space/poster/medium/tt32321317/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "description": "A directionless man is swept off his feet when an enigmatic, impossibly handsome biker takes him on as his submissive."
+    },
+    {
+      "id": "tt7181546",
+      "type": "movie",
+      "name": "Ballerina",
+      "poster": "https://images.metahub.space/poster/medium/tt7181546/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "Taking place during the events of John Wick: Chapter 3 – Parabellum, Eve Macarro begins her training in the assassin traditions of the Ruska Roma."
+    },
+    {
+      "id": "tt7734244",
+      "type": "movie",
+      "name": "The Magic Faraway Tree",
+      "poster": "https://images.metahub.space/poster/medium/tt7734244/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "A modern family relocates to the countryside where the children discover a magical tree with eccentric residents. They're transported to fantastical lands, rekindling their family bond through adventures."
+    },
+    {
+      "id": "tt4357198",
+      "type": "movie",
+      "name": "How to Make a Killing",
+      "poster": "https://images.metahub.space/poster/medium/tt4357198/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "Disowned at birth by his obscenely wealthy family, blue-collar Becket Redfellow will stop at nothing to reclaim his inheritance, no matter how many relatives stand in his way."
+    },
+    {
+      "id": "tt31176520",
+      "type": "movie",
+      "name": "Eddington",
+      "poster": "https://images.metahub.space/poster/medium/tt31176520/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "In May of 2020, a standoff between a small-town sheriff and mayor sparks a powder keg as neighbor is pitted against neighbor in Eddington, New Mexico."
+    },
+    {
+      "id": "tt31170389",
+      "type": "movie",
+      "name": "Evil Dead Burn",
+      "poster": "https://images.metahub.space/poster/medium/tt31170389/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death."
+    },
+    {
+      "id": "tt3566834",
+      "type": "movie",
+      "name": "A Minecraft Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt3566834/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.5",
+      "description": "Four misfits are suddenly pulled through a mysterious portal into a bizarre cubic wonderland that thrives on imagination. To get back home they'll have to master this world while embarking on a quest with an unexpected expert crafter."
+    },
+    {
+      "id": "tt26584495",
+      "type": "movie",
+      "name": "Companion",
+      "poster": "https://images.metahub.space/poster/medium/tt26584495/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "description": "During a weekend getaway at a secluded lakeside estate, a group of friends finds themselves entangled in a web of secrets, deception, and advanced technology. As tensions rise and loyalties are tested, they uncover unsettling truths about themselves and the world around them."
+    },
+    {
+      "id": "tt30850718",
+      "type": "movie",
+      "name": "April X",
+      "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.5",
+      "description": "A high octane, near future thriller about twins Bax and April. When April goes missing, Bax searches every dark corner of the post Soviet cityscape trying to find her, ultimately descending into madness."
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "poster": "https://images.metahub.space/poster/medium/tt5950044/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "description": "Superman, a journalist in Metropolis, embarks on a journey to reconcile his Kryptonian heritage with his human upbringing as Clark Kent."
+    },
+    {
+      "id": "tt35892608",
+      "type": "movie",
+      "name": "undertone",
+      "poster": "https://images.metahub.space/poster/medium/tt35892608/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "description": "The host of a popular paranormal podcast becomes haunted by terrifying recordings mysteriously sent her way."
+    },
+    {
+      "id": "tt30851137",
+      "type": "movie",
+      "name": "The Bride!",
+      "poster": "https://images.metahub.space/poster/medium/tt30851137/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "description": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined."
+    },
+    {
+      "id": "tt39132432",
+      "type": "movie",
+      "name": "Seized",
+      "poster": "https://images.metahub.space/poster/medium/tt39132432/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution."
+    },
+    {
+      "id": "tt39461889",
+      "type": "movie",
+      "name": "The Slightest Touch",
+      "poster": "https://images.metahub.space/poster/medium/tt39461889/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "description": "Emma Fogarty lives with Epidermolysis Bullosa, a rare and extremely painful genetic condition that leaves her skin so fragile it blisters and tears at the slightest touch. As she turns 40, the age doctors predicted she would never reach, she takes up an offer from her long-time friend, Colin Farrell, to complete the Dublin Marathon together, with Farrell pushing her wheelchair for the final few miles."
+    },
+    {
+      "id": "tt31973693",
+      "type": "movie",
+      "name": "The Roses",
+      "poster": "https://images.metahub.space/poster/medium/tt31973693/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "Life seems easy for picture-perfect couple Ivy and Theo: successful careers, a loving marriage, great kids. But beneath the façade of their supposed ideal life, a storm is brewing – as Theo's career nosedives while Ivy's own ambitions take off, a tinderbox of fierce competition and hidden resentment ignites."
+    }
+  ]
+}

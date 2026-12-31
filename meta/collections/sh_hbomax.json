@@ -12,7 +12,48 @@
     "collection": {
       "layout": "rows",
       "showAll": false,
-      "sources": []
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_hbomax_trending_movies",
+          "name": "Trending HBO Max — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_hbomax_trending_shows",
+          "name": "Trending HBO Max — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_hbomax_latest_movies",
+          "name": "Latest HBO Max — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_hbomax_latest_shows",
+          "name": "Latest HBO Max — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_hbomax_popular_movies",
+          "name": "HBO Max — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_hbomax_popular_shows",
+          "name": "HBO Max — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_hbomax_top_movies",
+          "name": "Top Rated HBO Max — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_hbomax_top_shows",
+          "name": "Top Rated HBO Max — Series"
+        }
+      ]
     }
   }
 }

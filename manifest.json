@@ -649,6 +649,16 @@
       "type": "series",
       "id": "hub_genre-fantasy_top_shows",
       "name": "Fantasy — Top Rated Fantasy — Series"
+    },
+    {
+      "type": "movie",
+      "id": "hub_hbomax_latest_movies",
+      "name": "HBO Max — Latest HBO Max — Movies"
+    },
+    {
+      "type": "series",
+      "id": "hub_hbomax_latest_shows",
+      "name": "HBO Max — Latest HBO Max — Series"
     }
   ]
 }
