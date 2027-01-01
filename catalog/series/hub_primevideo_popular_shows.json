@@ -41,6 +41,16 @@
       "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself."
     },
     {
+      "id": "tt37022512",
+      "type": "series",
+      "name": "The Other Bennet Sister",
+      "poster": "https://images.metahub.space/poster/medium/tt37022512/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands."
+    },
+    {
       "id": "tt6151526",
       "type": "series",
       "name": "The Rainmaker",
@@ -59,16 +69,6 @@
       "releaseInfo": "2022",
       "imdbRating": "6.8",
       "description": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone."
-    },
-    {
-      "id": "tt37022512",
-      "type": "series",
-      "name": "The Other Bennet Sister",
-      "poster": "https://images.metahub.space/poster/medium/tt37022512/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life… until Mary takes matters into her own hands."
     },
     {
       "id": "tt0436992",
@@ -121,16 +121,6 @@
       "description": "Two dysfunctional flatmates reveal all their inner thoughts - whether dark, stupid or embarrassing. Or, occasionally, all three..."
     },
     {
-      "id": "tt9288030",
-      "type": "series",
-      "name": "Reacher",
-      "poster": "https://images.metahub.space/poster/medium/tt9288030/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
-      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served."
-    },
-    {
       "id": "tt14466018",
       "type": "series",
       "name": "Blue Lights",
@@ -139,6 +129,16 @@
       "releaseInfo": "2023",
       "imdbRating": "8.2",
       "description": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers."
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Reacher",
+      "poster": "https://images.metahub.space/poster/medium/tt9288030/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served."
     },
     {
       "id": "tt0072562",
@@ -181,16 +181,6 @@
       "description": "A former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission."
     },
     {
-      "id": "tt27792190",
-      "type": "series",
-      "name": "Maxton Hall – The World Between Us",
-      "poster": "https://images.metahub.space/poster/medium/tt27792190/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark..."
-    },
-    {
       "id": "tt13589004",
       "type": "series",
       "name": "The Twelve",
@@ -199,16 +189,6 @@
       "releaseInfo": "2022",
       "imdbRating": "7.0",
       "description": "Behind the facade of their anonymity of jury duty twelve ordinary people bring with them their own histories. Lives that are as complex as the trial, full of fractured dreams, shameful secrets, hope, fears, personal trauma and prejudice."
-    },
-    {
-      "id": "tt3230854",
-      "type": "series",
-      "name": "The Expanse",
-      "poster": "https://images.metahub.space/poster/medium/tt3230854/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.5",
-      "description": "A thriller set two hundred years in the future following the case of a missing young woman who brings a hardened detective and a rogue ship's captain together in a race across the solar system to expose the greatest conspiracy in human history."
     },
     {
       "id": "tt4687880",
@@ -221,6 +201,26 @@
       "description": "Once a powerful lawyer, Billy McBride is now burned out and washed up, spending more time in a bar than a courtroom. When he reluctantly agrees to pursue a wrongful death lawsuit against the biggest client of Cooperman & McBride, the massive law firm he helped create, Billy and his ragtag team uncover a vast and deadly conspiracy, pitting them all in a life or death trial against the ultimate Goliath."
     },
     {
+      "id": "tt27792190",
+      "type": "series",
+      "name": "Maxton Hall – The World Between Us",
+      "poster": "https://images.metahub.space/poster/medium/tt27792190/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "When Ruby unwittingly witnesses an explosive secret at Maxton Hall private school, the arrogant millionaire heir James Beaufort has to deal with the quick-witted scholarship student for better or worse: He is determined to silence Ruby. Their passionate exchange of words unexpectedly ignites a spark..."
+    },
+    {
+      "id": "tt3230854",
+      "type": "series",
+      "name": "The Expanse",
+      "poster": "https://images.metahub.space/poster/medium/tt3230854/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.5",
+      "description": "A thriller set two hundred years in the future following the case of a missing young woman who brings a hardened detective and a rogue ship's captain together in a race across the solar system to expose the greatest conspiracy in human history."
+    },
+    {
       "id": "tt9340526",
       "type": "series",
       "name": "P-Valley",
@@ -229,16 +229,6 @@
       "releaseInfo": "2020",
       "imdbRating": "7.4",
       "description": "Down deep in the Mississippi Delta, Trap music meets film noir in this kaleidoscopic story of a little-strip-club-that-could and the big characters who come through its doors—the hopeful, the lost, the broken, the ballers, the beautiful, and the damned."
-    },
-    {
-      "id": "tt13138834",
-      "type": "series",
-      "name": "Time",
-      "poster": "https://images.metahub.space/poster/medium/tt13138834/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.2",
-      "description": "Guilt, violence and impossible choices – what does it take to survive?"
     },
     {
       "id": "tt33546863",
@@ -271,14 +261,14 @@
       "description": "A chronicle of the lives of the aristocratic Crawley family and their servants in the post-Edwardian era—with great events in history having an effect on their lives and on the British social hierarchy."
     },
     {
-      "id": "tt0412142",
+      "id": "tt8000638",
       "type": "series",
-      "name": "House",
-      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+      "name": "Sorry for Your Loss",
+      "poster": "https://images.metahub.space/poster/medium/tt8000638/img",
       "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "description": "The sudden death of her husband upends and transforms every relationship in Leigh Shaw’s life. It also forces her to realize there was a lot about her husband that she didn’t know."
     },
     {
       "id": "tt0238784",
@@ -291,14 +281,14 @@
       "description": "Set in the charming town of Stars Hollow, Connecticut, the series follows the captivating lives of Lorelai and Rory Gilmore, a mother/daughter pair who have a relationship most people only dream of."
     },
     {
-      "id": "tt8000638",
+      "id": "tt0412142",
       "type": "series",
-      "name": "Sorry for Your Loss",
-      "poster": "https://images.metahub.space/poster/medium/tt8000638/img",
+      "name": "House",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.3",
-      "description": "The sudden death of her husband upends and transforms every relationship in Leigh Shaw’s life. It also forces her to realize there was a lot about her husband that she didn’t know."
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
     },
     {
       "id": "tt29666911",
@@ -311,16 +301,6 @@
       "description": "To save her family, Persephone marries a cold, distant duke - never expecting to awaken a love that could change them both forever."
     },
     {
-      "id": "tt4955642",
-      "type": "series",
-      "name": "The Good Place",
-      "poster": "https://images.metahub.space/poster/medium/tt4955642/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.2",
-      "description": "Eleanor Shellstrop, an ordinary woman who, through an extraordinary string of events, enters the afterlife where she comes to realize that she hasn't been a very good person. With the help of her wise afterlife mentor, she's determined to shed her old way of living and discover the awesome (or at least the pretty good) person within."
-    },
-    {
       "id": "tt35618070",
       "type": "series",
       "name": "Sterling Point",
@@ -329,66 +309,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "description": "After discovering she's inherited a remote island in Canada from the estranged grandfather she was never allowed to meet, 17-year-old Annie Jacobson decides to investigate, pulling her into a world of buried secrets, unexpected sisterhood, and the complicated family history she was never meant to find."
-    },
-    {
-      "id": "tt0452046",
-      "type": "series",
-      "name": "Criminal Minds",
-      "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "8.1",
-      "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub."
-    },
-    {
-      "id": "tt5687612",
-      "type": "series",
-      "name": "Fleabag",
-      "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.7",
-      "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights."
-    },
-    {
-      "id": "tt1399664",
-      "type": "series",
-      "name": "The Night Manager",
-      "poster": "https://images.metahub.space/poster/medium/tt1399664/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
-      "description": "Former British soldier Jonathan Pine navigates the shadowy recesses of Whitehall and Washington where an unholy alliance operates between the intelligence community and the secret arms trade. To infiltrate the inner circle of lethal arms dealer Richard Onslow Roper, Pine must himself become a criminal."
-    },
-    {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob SquarePants",
-      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.3",
-      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
-    },
-    {
-      "id": "tt0096639",
-      "type": "series",
-      "name": "Lonesome Dove",
-      "poster": "https://images.metahub.space/poster/medium/tt0096639/img",
-      "posterShape": "poster",
-      "releaseInfo": "1989",
-      "imdbRating": "8.6",
-      "description": "A pair of longtime friends and former Texas Rangers crave one last adventure before hanging-up their spurs. After stealing over a thousand head of cattle from rustlers south of the border, they recruit an unlikely crew of hands to drive the herd 3,000 miles north to the grasslands of Montana."
-    },
-    {
-      "id": "tt1839578",
-      "type": "series",
-      "name": "Person of Interest",
-      "poster": "https://images.metahub.space/poster/medium/tt1839578/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.4",
-      "description": "John Reese, former CIA paramilitary operative, is presumed dead and teams up with reclusive billionaire Finch to prevent violent crimes in New York City by initiating their own type of justice. With the special training that Reese has had in Covert Operations and Finch's genius software inventing mind, the two are a perfect match for the job that they have to complete. With the help of surveillance equipment, they work \"outside the law\" and get the right criminal behind bars. "
     },
     {
       "id": "tt31812476",
@@ -401,24 +321,74 @@
       "description": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!"
     },
     {
-      "id": "tt1844624",
+      "id": "tt1399664",
       "type": "series",
-      "name": "American Horror Story",
-      "poster": "https://images.metahub.space/poster/medium/tt1844624/img",
+      "name": "The Night Manager",
+      "poster": "https://images.metahub.space/poster/medium/tt1399664/img",
       "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "7.9",
-      "description": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp."
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "description": "Former British soldier Jonathan Pine navigates the shadowy recesses of Whitehall and Washington where an unholy alliance operates between the intelligence community and the secret arms trade. To infiltrate the inner circle of lethal arms dealer Richard Onslow Roper, Pine must himself become a criminal."
     },
     {
-      "id": "tt8270592",
+      "id": "tt4955642",
       "type": "series",
-      "name": "Miss Scarlet",
-      "poster": "https://images.metahub.space/poster/medium/tt8270592/img",
+      "name": "The Good Place",
+      "poster": "https://images.metahub.space/poster/medium/tt4955642/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.7",
-      "description": "When Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner... step forward a detective known as the Duke. Eliza and The Duke strike up a mismatched, fiery relationship as they team up to solve crime in the murkiest depths of 1880’s London."
+      "releaseInfo": "2016",
+      "imdbRating": "8.2",
+      "description": "Eleanor Shellstrop, an ordinary woman who, through an extraordinary string of events, enters the afterlife where she comes to realize that she hasn't been a very good person. With the help of her wise afterlife mentor, she's determined to shed her old way of living and discover the awesome (or at least the pretty good) person within."
+    },
+    {
+      "id": "tt5687612",
+      "type": "series",
+      "name": "Fleabag",
+      "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.7",
+      "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights."
+    },
+    {
+      "id": "tt0452046",
+      "type": "series",
+      "name": "Criminal Minds",
+      "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.1",
+      "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub."
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3",
+      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
+    },
+    {
+      "id": "tt1839578",
+      "type": "series",
+      "name": "Person of Interest",
+      "poster": "https://images.metahub.space/poster/medium/tt1839578/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.4",
+      "description": "John Reese, former CIA paramilitary operative, is presumed dead and teams up with reclusive billionaire Finch to prevent violent crimes in New York City by initiating their own type of justice. With the special training that Reese has had in Covert Operations and Finch's genius software inventing mind, the two are a perfect match for the job that they have to complete. With the help of surveillance equipment, they work \"outside the law\" and get the right criminal behind bars. "
+    },
+    {
+      "id": "tt0096639",
+      "type": "series",
+      "name": "Lonesome Dove",
+      "poster": "https://images.metahub.space/poster/medium/tt0096639/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.6",
+      "description": "A pair of longtime friends and former Texas Rangers crave one last adventure before hanging-up their spurs. After stealing over a thousand head of cattle from rustlers south of the border, they recruit an unlikely crew of hands to drive the herd 3,000 miles north to the grasslands of Montana."
     },
     {
       "id": "tt2661044",
@@ -431,14 +401,34 @@
       "description": "100 years in the future, when the Earth has been abandoned due to radioactivity, the last surviving humans live on an ark orbiting the planet — but the ark won't last forever. So the repressive regime picks 100 expendable juvenile delinquents to send down to Earth to see if the planet is still habitable."
     },
     {
-      "id": "tt0182576",
+      "id": "tt1190634",
       "type": "series",
-      "name": "Family Guy",
-      "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+      "name": "The Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
       "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1",
-      "description": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues."
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "A group of vigilantes known informally as “The Boys” set out to take down corrupt superheroes with no more than blue-collar grit and a willingness to fight dirty."
+    },
+    {
+      "id": "tt15428778",
+      "type": "series",
+      "name": "Mayfair Witches",
+      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
+    },
+    {
+      "id": "tt1844624",
+      "type": "series",
+      "name": "American Horror Story",
+      "poster": "https://images.metahub.space/poster/medium/tt1844624/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.9",
+      "description": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp."
     },
     {
       "id": "tt12637874",
@@ -451,6 +441,26 @@
       "description": "The story of haves and have-nots in a world in which there's almost nothing left to have. 200 years after the apocalypse, the gentle denizens of luxury fallout shelters are forced to return to the irradiated hellscape their ancestors left behind — and are shocked to discover an incredibly complex, gleefully weird, and highly violent universe waiting for them."
     },
     {
+      "id": "tt0182576",
+      "type": "series",
+      "name": "Family Guy",
+      "poster": "https://images.metahub.space/poster/medium/tt0182576/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "description": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues."
+    },
+    {
+      "id": "tt8270592",
+      "type": "series",
+      "name": "Miss Scarlet",
+      "poster": "https://images.metahub.space/poster/medium/tt8270592/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "description": "When Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner... step forward a detective known as the Duke. Eliza and The Duke strike up a mismatched, fiery relationship as they team up to solve crime in the murkiest depths of 1880’s London."
+    },
+    {
       "id": "tt0487831",
       "type": "series",
       "name": "The IT Crowd",
@@ -459,16 +469,6 @@
       "releaseInfo": "2006",
       "imdbRating": "8.5",
       "description": "The comedic misadventures of Roy, Moss, and their grifting supervisor Jen, a 'motley crew' of IT support workers at a large corporation headed by a hotheaded yuppie."
-    },
-    {
-      "id": "tt1190634",
-      "type": "series",
-      "name": "The Boys",
-      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "description": "A group of vigilantes known informally as “The Boys” set out to take down corrupt superheroes with no more than blue-collar grit and a willingness to fight dirty."
     },
     {
       "id": "tt0491738",
@@ -491,24 +491,14 @@
       "description": "Neagley, drawing from her experience with Jack Reacher and the 110 Special Investigators, embarks on a perilous mission to expose a sinister threat, risking her life to unravel the mystery."
     },
     {
-      "id": "tt2396135",
+      "id": "tt32252887",
       "type": "series",
-      "name": "Shetland",
-      "poster": "https://images.metahub.space/poster/medium/tt2396135/img",
+      "name": "Bait",
+      "poster": "https://images.metahub.space/poster/medium/tt32252887/img",
       "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.3",
-      "description": "Created from the novels by award winning crime writer Ann Cleeves, Shetland follows DI Jimmy Perez and his team as they investigate crime within the close knit island community. In this isolated and sometimes inhospitable environment, the team have to rely on a uniquely resourceful style of policing."
-    },
-    {
-      "id": "tt15428778",
-      "type": "series",
-      "name": "Mayfair Witches",
-      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Shah Latif is a struggling actor on the cusp of landing the role of a lifetime, only to find himself thrust into a full blown existential crisis and trippy conspiracy thriller all at the same time."
     },
     {
       "id": "tt2805096",
@@ -521,16 +511,6 @@
       "description": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the Intelligence Unit that combats the city's major offenses - organized crime, drug trafficking, high profile murders and beyond."
     },
     {
-      "id": "tt41939482",
-      "type": "series",
-      "name": "Sacred Jewel",
-      "poster": "https://images.metahub.space/poster/medium/tt41939482/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel."
-    },
-    {
       "id": "tt2303687",
       "type": "series",
       "name": "Line of Duty",
@@ -541,74 +521,14 @@
       "description": "British crime drama series following a team of elite detectives tasked with investigating police corruption."
     },
     {
-      "id": "tt32252887",
+      "id": "tt41939482",
       "type": "series",
-      "name": "Bait",
-      "poster": "https://images.metahub.space/poster/medium/tt32252887/img",
+      "name": "Sacred Jewel",
+      "poster": "https://images.metahub.space/poster/medium/tt41939482/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "description": "Shah Latif is a struggling actor on the cusp of landing the role of a lifetime, only to find himself thrust into a full blown existential crisis and trippy conspiracy thriller all at the same time."
-    },
-    {
-      "id": "tt0118480",
-      "type": "series",
-      "name": "Stargate SG-1",
-      "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.4",
-      "description": "The story of Stargate SG-1 begins about a year after the events of the feature film, when the United States government learns that an ancient alien device called the Stargate can access a network of such devices on a multitude of planets. SG-1 is an elite Air Force special operations team, one of more than two dozen teams from Earth who explore the galaxy and defend against alien threats such as the Goa'uld, Replicators, and the Ori."
-    },
-    {
-      "id": "tt0106004",
-      "type": "series",
-      "name": "Frasier",
-      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
-      "posterShape": "poster",
-      "releaseInfo": "1993",
-      "imdbRating": "8.2",
-      "description": "After many years spent at the “Cheers” bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty."
-    },
-    {
-      "id": "tt0758745",
-      "type": "series",
-      "name": "Friday Night Lights",
-      "poster": "https://images.metahub.space/poster/medium/tt0758745/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.7",
-      "description": "The trials and triumphs of life in the small town of Dillon, Texas, where high school football is everything."
-    },
-    {
-      "id": "tt15017118",
-      "type": "series",
-      "name": "Dark Winds",
-      "poster": "https://images.metahub.space/poster/medium/tt15017118/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.7",
-      "description": "Follows Leaphorn and Chee, two Navajo police officers in the 1970s Southwest that are forced to challenge their own spiritual beliefs when they search for clues in a double murder case."
-    },
-    {
-      "id": "tt1119644",
-      "type": "series",
-      "name": "Fringe",
-      "poster": "https://images.metahub.space/poster/medium/tt1119644/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "8.4",
-      "description": "An F.B.I. agent is forced to work with an institutionalized scientist and his son in order to rationalize a brewing storm of unexplained phenomena."
-    },
-    {
-      "id": "tt4803766",
-      "type": "series",
-      "name": "Alone",
-      "poster": "https://images.metahub.space/poster/medium/tt4803766/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.4",
-      "description": "Hardcore survivalists are put by themselves in the Vancouver Island wilderness, without camera crews, teams, or producers – on a single mission to stay alive for as long as possible."
+      "imdbRating": "7.3",
+      "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel."
     },
     {
       "id": "tt0071042",
@@ -621,14 +541,44 @@
       "description": "Cranky but likable L.A. PI Jim Rockford pulls no punches (but takes plenty of them). An ex-con sent to the slammer for a crime he didn't commit, Rockford takes on cases others don't want, aided by his tough old man, his lawyer girlfriend and some shady associates from his past."
     },
     {
-      "id": "tt1466074",
+      "id": "tt1119644",
       "type": "series",
-      "name": "Columbo",
-      "poster": "https://images.metahub.space/poster/medium/tt1466074/img",
+      "name": "Fringe",
+      "poster": "https://images.metahub.space/poster/medium/tt1119644/img",
       "posterShape": "poster",
-      "releaseInfo": "1971",
-      "imdbRating": "8.3",
-      "description": "Los Angeles homicide detective, Lieutenant Columbo, uses his humble ways and ingenuous demeanor to root out even the most well-concealed crimes."
+      "releaseInfo": "2008",
+      "imdbRating": "8.4",
+      "description": "An F.B.I. agent is forced to work with an institutionalized scientist and his son in order to rationalize a brewing storm of unexplained phenomena."
+    },
+    {
+      "id": "tt0106004",
+      "type": "series",
+      "name": "Frasier",
+      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.2",
+      "description": "After many years spent at the “Cheers” bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty."
+    },
+    {
+      "id": "tt15017118",
+      "type": "series",
+      "name": "Dark Winds",
+      "poster": "https://images.metahub.space/poster/medium/tt15017118/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "description": "Follows Leaphorn and Chee, two Navajo police officers in the 1970s Southwest that are forced to challenge their own spiritual beliefs when they search for clues in a double murder case."
+    },
+    {
+      "id": "tt0758745",
+      "type": "series",
+      "name": "Friday Night Lights",
+      "poster": "https://images.metahub.space/poster/medium/tt0758745/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.7",
+      "description": "The trials and triumphs of life in the small town of Dillon, Texas, where high school football is everything."
     },
     {
       "id": "tt33305711",
@@ -639,6 +589,36 @@
       "releaseInfo": "2025",
       "imdbRating": "7.5",
       "description": "Post her divorce, Amanda has had to downsize and up sticks to South Harlesden, or as the Estate Agent calls it SoHa (definitely not the area around Wormwood Scrubs prison). With both Manus and Georgie now at secondary school, Amanda has to try and get her head around raising teenagers, dealing with modern motherhood horrors like teenage drinking, fake Instagram accounts and eco anxiety. Spin off from Motherland."
+    },
+    {
+      "id": "tt4803766",
+      "type": "series",
+      "name": "Alone",
+      "poster": "https://images.metahub.space/poster/medium/tt4803766/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "description": "Hardcore survivalists are put by themselves in the Vancouver Island wilderness, without camera crews, teams, or producers – on a single mission to stay alive for as long as possible."
+    },
+    {
+      "id": "tt0118480",
+      "type": "series",
+      "name": "Stargate SG-1",
+      "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "description": "The story of Stargate SG-1 begins about a year after the events of the feature film, when the United States government learns that an ancient alien device called the Stargate can access a network of such devices on a multitude of planets. SG-1 is an elite Air Force special operations team, one of more than two dozen teams from Earth who explore the galaxy and defend against alien threats such as the Goa'uld, Replicators, and the Ori."
+    },
+    {
+      "id": "tt1466074",
+      "type": "series",
+      "name": "Columbo",
+      "poster": "https://images.metahub.space/poster/medium/tt1466074/img",
+      "posterShape": "poster",
+      "releaseInfo": "1971",
+      "imdbRating": "8.3",
+      "description": "Los Angeles homicide detective, Lieutenant Columbo, uses his humble ways and ingenuous demeanor to root out even the most well-concealed crimes."
     },
     {
       "id": "tt0437005",
@@ -681,6 +661,16 @@
       "description": "Hotshot LA defense attorney Mickey Haller will do whatever it takes to win as he navigates the criminal justice system from his trademark Lincoln."
     },
     {
+      "id": "tt32409123",
+      "type": "series",
+      "name": "Death Valley",
+      "poster": "https://images.metahub.space/poster/medium/tt32409123/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "Thrown together by the murder of John's neighbour, John and Janie are an odd, yet hilarious duo with opposing instincts. Every week, they get to the bottom of gripping murders, with various stunning Welsh locations providing a backdrop to their investigations."
+    },
+    {
       "id": "tt0303461",
       "type": "series",
       "name": "Firefly",
@@ -689,25 +679,6 @@
       "releaseInfo": "2002",
       "imdbRating": "8.9",
       "description": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters."
-    },
-    {
-      "id": "tt26459667",
-      "type": "series",
-      "name": "The Audacity",
-      "poster": "https://images.metahub.space/poster/medium/tt26459667/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
-    },
-    {
-      "id": "tt1219024",
-      "type": "series",
-      "name": "Castle",
-      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.1",
-      "description": "Successful author Richard Castle teams up with NYPD Detective Kate Beckett to solve complex murder cases."
     },
     {
       "id": "tt6741278",
@@ -730,16 +701,6 @@
       "description": "Ben Reilly, a seasoned, down-on-his-luck private investigator in 1930s New York, is forced to grapple with his past life, following a deeply personal tragedy, as the city's one and only superhero."
     },
     {
-      "id": "tt1442464",
-      "type": "series",
-      "name": "The Middle",
-      "poster": "https://images.metahub.space/poster/medium/tt1442464/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "7.7",
-      "description": "The daily mishaps of a married woman and her semi-dysfunctional family and their attempts to survive life in general in the city of Orson, Indiana."
-    },
-    {
       "id": "tt4192812",
       "type": "series",
       "name": "Unforgotten",
@@ -750,14 +711,43 @@
       "description": "London detectives investigate crimes from the past, unravelling secrets left buried for years."
     },
     {
-      "id": "tt32409123",
+      "id": "tt1442464",
       "type": "series",
-      "name": "Death Valley",
-      "poster": "https://images.metahub.space/poster/medium/tt32409123/img",
+      "name": "The Middle",
+      "poster": "https://images.metahub.space/poster/medium/tt1442464/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "description": "Thrown together by the murder of John's neighbour, John and Janie are an odd, yet hilarious duo with opposing instincts. Every week, they get to the bottom of gripping murders, with various stunning Welsh locations providing a backdrop to their investigations."
+      "releaseInfo": "2009",
+      "imdbRating": "7.7",
+      "description": "The daily mishaps of a married woman and her semi-dysfunctional family and their attempts to survive life in general in the city of Orson, Indiana."
+    },
+    {
+      "id": "tt1219024",
+      "type": "series",
+      "name": "Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.1",
+      "description": "Successful author Richard Castle teams up with NYPD Detective Kate Beckett to solve complex murder cases."
+    },
+    {
+      "id": "tt3455408",
+      "type": "series",
+      "name": "The Curse of Oak Island",
+      "poster": "https://images.metahub.space/poster/medium/tt3455408/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "6.8",
+      "description": "Follow brothers Marty and Rick Lagina through their effort to find the speculated - and as of yet undiscovered - buried treasure believed to have been concealed through extraordinary means on Oak Island."
+    },
+    {
+      "id": "tt26459667",
+      "type": "series",
+      "name": "The Audacity",
+      "poster": "https://images.metahub.space/poster/medium/tt26459667/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
     },
     {
       "id": "tt0115167",
@@ -768,6 +758,16 @@
       "releaseInfo": "1996",
       "imdbRating": "7.3",
       "description": "Ray Barone is a successful sportswriter living on Long Island with his wife Debra, daughter Ally, and twin sons, Geoffrey and Michael. Ray's meddling parents, Frank and Marie, and brother, Robert, live directly across the street."
+    },
+    {
+      "id": "tt14016500",
+      "type": "series",
+      "name": "The Summer I Turned Pretty",
+      "poster": "https://images.metahub.space/poster/medium/tt14016500/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "description": "A love triangle between one girl and two brothers. A story about first love, first heartbreak, and the magic of that one perfect summer."
     },
     {
       "id": "tt21444192",
@@ -790,14 +790,14 @@
       "description": "The pirate adventures of Captain Flint and his men twenty years prior to Robert Louis Stevenson’s classic “Treasure Island.” Flint, the most brilliant and most feared pirate captain of his day, takes on a fast-talking young addition to his crew who goes by the name John Silver. Threatened with extinction on all sides, they fight for the survival of New Providence Island, the most notorious criminal haven of its day – a debauched paradise teeming with pirates, prostitutes, thieves and fortune seekers, a place defined by both its enlightened ideals and its stunning brutality."
     },
     {
-      "id": "tt14016500",
+      "id": "tt12004706",
       "type": "series",
-      "name": "The Summer I Turned Pretty",
-      "poster": "https://images.metahub.space/poster/medium/tt14016500/img",
+      "name": "Panchayat",
+      "poster": "https://images.metahub.space/poster/medium/tt12004706/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.2",
-      "description": "A love triangle between one girl and two brothers. A story about first love, first heartbreak, and the magic of that one perfect summer."
+      "releaseInfo": "2020",
+      "imdbRating": "9.0",
+      "description": "A comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a Panchayat office in a remote village of Uttar Pradesh."
     }
   ]
 }

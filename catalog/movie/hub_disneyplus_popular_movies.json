@@ -41,10 +41,10 @@
       "description": "Howard Langston, a salesman for a mattress company, is constantly kept busy at his job, disappointing his son. After he misses his son's karate exposition, Howard vows to make it up to him by buying an action figure of his son's favorite television hero for Christmas. Unfortunately for Howard, it is Christmas Eve, and every store is sold out of Turbo Man. Now, Howard must travel all over town and compete with everybody else to find a Turbo Man action figure."
     },
     {
-      "id": "tt0104431",
+      "id": "tt28324464",
       "type": "movie",
       "name": "Home Alone 2: Lost in New York",
-      "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+      "poster": "https://images.metahub.space/poster/medium/tt28324464/img",
       "posterShape": "poster",
       "releaseInfo": "1992",
       "imdbRating": "7.0",
@@ -59,26 +59,6 @@
       "releaseInfo": "1947",
       "imdbRating": "7.9",
       "description": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
-    },
-    {
-      "id": "tt2283362",
-      "type": "movie",
-      "name": "Jumanji: Welcome to the Jungle",
-      "poster": "https://images.metahub.space/poster/medium/tt2283362/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.9",
-      "description": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!"
-    },
-    {
-      "id": "tt7975244",
-      "type": "movie",
-      "name": "Jumanji: The Next Level",
-      "poster": "https://images.metahub.space/poster/medium/tt7975244/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "6.6",
-      "description": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game."
     },
     {
       "id": "tt0110527",
@@ -111,16 +91,6 @@
       "description": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer."
     },
     {
-      "id": "tt9362722",
-      "type": "movie",
-      "name": "Spider-Man: Across the Spider-Verse",
-      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
-      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
-    },
-    {
       "id": "tt20969586",
       "type": "movie",
       "name": "Thunderbolts*",
@@ -129,6 +99,16 @@
       "releaseInfo": "2025",
       "imdbRating": "7.1",
       "description": "After finding themselves ensnared in a death trap, an unconventional team of antiheroes must go on a dangerous mission that will force them to confront the darkest corners of their pasts."
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
     },
     {
       "id": "tt29355505",
@@ -151,14 +131,14 @@
       "description": "Kris Kringle's daughter, Noelle, sets off on a mission to find and bring back her brother, after he gets cold feet when it's his turn to take over as Santa."
     },
     {
-      "id": "tt0059742",
+      "id": "tt0093779",
       "type": "movie",
-      "name": "The Sound of Music",
-      "poster": "https://images.metahub.space/poster/medium/tt0059742/img",
+      "name": "The Princess Bride",
+      "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
       "posterShape": "poster",
-      "releaseInfo": "1965",
-      "imdbRating": "8.1",
-      "description": "In the years before World War II, a tomboyish postulant at an Austrian abbey is hired as a governess in the home of a widowed naval captain with seven children and brings a new love of life and music into the home."
+      "releaseInfo": "1987",
+      "imdbRating": "8.0",
+      "description": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing."
     },
     {
       "id": "tt1067106",
@@ -171,16 +151,6 @@
       "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
     },
     {
-      "id": "tt0093779",
-      "type": "movie",
-      "name": "The Princess Bride",
-      "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
-      "posterShape": "poster",
-      "releaseInfo": "1987",
-      "imdbRating": "8.0",
-      "description": "In this enchantingly cracked fairy tale, the beautiful Princess Buttercup and the dashing Westley must overcome staggering odds to find happiness amid six-fingered swordsmen, murderous princes, Sicilians and rodents of unusual size. But even death can't stop these true lovebirds from triumphing."
-    },
-    {
       "id": "tt10872600",
       "type": "movie",
       "name": "Spider-Man: No Way Home",
@@ -189,16 +159,6 @@
       "releaseInfo": "2021",
       "imdbRating": "8.1",
       "description": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man."
-    },
-    {
-      "id": "tt30825738",
-      "type": "movie",
-      "name": "The Mandalorian and Grogu",
-      "poster": "https://images.metahub.space/poster/medium/tt30825738/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "description": "Once a lone bounty hunter, Mandalorian Din Djarin and his apprentice Grogu embark on an exciting new Star Wars adventure."
     },
     {
       "id": "tt0363771",
@@ -211,6 +171,16 @@
       "description": "Four kids travel through a wardrobe to the land of Narnia and learn of their destiny to free it with the guidance of a mystical lion."
     },
     {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "The Mandalorian and Grogu",
+      "poster": "https://images.metahub.space/poster/medium/tt30825738/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "Once a lone bounty hunter, Mandalorian Din Djarin and his apprentice Grogu embark on an exciting new Star Wars adventure."
+    },
+    {
       "id": "tt4154796",
       "type": "movie",
       "name": "Avengers: Endgame",
@@ -221,16 +191,6 @@
       "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
     },
     {
-      "id": "tt0120903",
-      "type": "movie",
-      "name": "X-Men",
-      "poster": "https://images.metahub.space/poster/medium/tt0120903/img",
-      "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "7.3",
-      "description": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers."
-    },
-    {
       "id": "tt33978029",
       "type": "movie",
       "name": "Ready or Not 2: Here I Come",
@@ -239,6 +199,26 @@
       "releaseInfo": "2026",
       "imdbRating": "6.5",
       "description": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all."
+    },
+    {
+      "id": "tt22741810",
+      "type": "movie",
+      "name": "X-Men",
+      "poster": "https://images.metahub.space/poster/medium/tt22741810/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "7.3",
+      "description": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers."
+    },
+    {
+      "id": "tt4846340",
+      "type": "movie",
+      "name": "Hidden Figures",
+      "poster": "https://images.metahub.space/poster/medium/tt4846340/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.8",
+      "description": "The untold story of Katherine G. Johnson, Dorothy Vaughan and Mary Jackson – brilliant African-American women working at NASA and serving as the brains behind one of the greatest operations in history – the launch of astronaut John Glenn into orbit. The visionary trio crossed all gender and race lines to inspire generations to dream big."
     },
     {
       "id": "tt0099487",
@@ -261,16 +241,6 @@
       "description": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine."
     },
     {
-      "id": "tt0848228",
-      "type": "movie",
-      "name": "The Avengers",
-      "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "8.0",
-      "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!"
-    },
-    {
       "id": "tt26443616",
       "type": "movie",
       "name": "Hoppers",
@@ -279,6 +249,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.2",
       "description": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined."
+    },
+    {
+      "id": "tt0848228",
+      "type": "movie",
+      "name": "The Avengers",
+      "poster": "https://images.metahub.space/poster/medium/tt0848228/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.0",
+      "description": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!"
     },
     {
       "id": "tt0080319",
@@ -301,16 +281,6 @@
       "description": "The Fantastic Mr. Fox, bored with his current life, plans a heist against the three local farmers. The farmers, tired of sharing their chickens with the sly fox, seek revenge against him and his family."
     },
     {
-      "id": "tt4154756",
-      "type": "movie",
-      "name": "Avengers: Infinity War",
-      "poster": "https://images.metahub.space/poster/medium/tt4154756/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.4",
-      "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain."
-    },
-    {
       "id": "tt0147800",
       "type": "movie",
       "name": "10 Things I Hate About You",
@@ -319,6 +289,16 @@
       "releaseInfo": "1999",
       "imdbRating": "7.4",
       "description": "A high-school boy, Cameron, cannot date Bianca until her anti-social older sister, Kat, has a boyfriend. So, Cameron pays a mysterious boy, Patrick, to charm Kat."
+    },
+    {
+      "id": "tt4154756",
+      "type": "movie",
+      "name": "Avengers: Infinity War",
+      "poster": "https://images.metahub.space/poster/medium/tt4154756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain."
     },
     {
       "id": "tt1757678",
@@ -341,16 +321,6 @@
       "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom."
     },
     {
-      "id": "tt0371746",
-      "type": "movie",
-      "name": "Iron Man",
-      "poster": "https://images.metahub.space/poster/medium/tt0371746/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
-      "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
-    },
-    {
       "id": "tt0145487",
       "type": "movie",
       "name": "Spider-Man",
@@ -359,16 +329,6 @@
       "releaseInfo": "2002",
       "imdbRating": "7.5",
       "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man."
-    },
-    {
-      "id": "tt0085936",
-      "type": "movie",
-      "name": "Mickey's Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0085936/img",
-      "posterShape": "poster",
-      "releaseInfo": "1983",
-      "imdbRating": "8.0",
-      "description": "Ebenezer Scrooge is far too greedy to understand that Christmas is a time for kindness and generosity. But with the guidance of some new found friends, Scrooge learns to embrace the spirit of the season. A retelling of the classic Dickens tale with Disney's classic characters."
     },
     {
       "id": "tt0173886",
@@ -381,6 +341,26 @@
       "description": "On her 13th birthday, Marnie learns she's a witch, discovers a secret portal, and is transported to Halloweentown — a magical place where ghosts and ghouls, witches and werewolves live apart from the human world. But she soon finds herself battling wicked warlocks, evil curses, and endless surprises."
     },
     {
+      "id": "tt0085936",
+      "type": "movie",
+      "name": "Mickey's Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0085936/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "8.0",
+      "description": "Ebenezer Scrooge is far too greedy to understand that Christmas is a time for kindness and generosity. But with the guidance of some new found friends, Scrooge learns to embrace the spirit of the season. A retelling of the classic Dickens tale with Disney's classic characters."
+    },
+    {
+      "id": "tt0371746",
+      "type": "movie",
+      "name": "Iron Man",
+      "poster": "https://images.metahub.space/poster/medium/tt0371746/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "description": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil."
+    },
+    {
       "id": "tt0304669",
       "type": "movie",
       "name": "The Santa Clause 2",
@@ -391,16 +371,6 @@
       "description": "Better watch out! The big guy in red is coming to town once again. This time, Scott Calvin -- also known as Santa Claus -- finds out there's an obscure clause in his contract requiring him to take on a wife. He has to leave the North Pole to fulfill his obligations, or else he'll be forced to give up his Yuletide gig."
     },
     {
-      "id": "tt0311289",
-      "type": "movie",
-      "name": "Holes",
-      "poster": "https://images.metahub.space/poster/medium/tt0311289/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
-      "description": "After being wrongfully convicted for stealing a pair of shoes, Stanley Yelnats is sent away to Camp Green Lake, a boys detention facility where inmates are forced to dig holes all day in the hot desert sun as a form of character building. As he endures the brutal routine, Stanley begins to uncover a hidden truth behind the camp, one that connects to a dangerous secret—and possibly Stanley’s family itself."
-    },
-    {
       "id": "tt2250912",
       "type": "movie",
       "name": "Spider-Man: Homecoming",
@@ -409,6 +379,16 @@
       "releaseInfo": "2017",
       "imdbRating": "7.4",
       "description": "Following the events of Captain America: Civil War, Peter Parker, with the help of his mentor Tony Stark, tries to balance his life as an ordinary high school student in Queens, New York City, with fighting crime as his superhero alter ego Spider-Man as a new threat, the Vulture, emerges."
+    },
+    {
+      "id": "tt0311289",
+      "type": "movie",
+      "name": "Holes",
+      "poster": "https://images.metahub.space/poster/medium/tt0311289/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.1",
+      "description": "After being wrongfully convicted for stealing a pair of shoes, Stanley Yelnats is sent away to Camp Green Lake, a boys detention facility where inmates are forced to dig holes all day in the hot desert sun as a form of character building. As he endures the brutal routine, Stanley begins to uncover a hidden truth behind the camp, one that connects to a dangerous secret—and possibly Stanley’s family itself."
     },
     {
       "id": "tt0086336",
@@ -431,6 +411,16 @@
       "description": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history."
     },
     {
+      "id": "tt6320628",
+      "type": "movie",
+      "name": "Spider-Man: Far from Home",
+      "poster": "https://images.metahub.space/poster/medium/tt6320628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3",
+      "description": "Peter Parker heads to Europe hoping for a normal summer, but elemental attacks and a mysterious new hero pull him back into a dangerous fight he isn't ready to embrace."
+    },
+    {
       "id": "tt27552099",
       "type": "movie",
       "name": "Mike & Nick & Nick & Alice",
@@ -451,16 +441,6 @@
       "description": "Shang-Chi must confront the past he thought he left behind when he is drawn into the web of the mysterious Ten Rings organization."
     },
     {
-      "id": "tt6320628",
-      "type": "movie",
-      "name": "Spider-Man: Far from Home",
-      "poster": "https://images.metahub.space/poster/medium/tt6320628/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.3",
-      "description": "Peter Parker heads to Europe hoping for a normal summer, but elemental attacks and a mysterious new hero pull him back into a dangerous fight he isn't ready to embrace."
-    },
-    {
       "id": "tt27419466",
       "type": "movie",
       "name": "Moana",
@@ -471,16 +451,6 @@
       "description": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people."
     },
     {
-      "id": "tt0096438",
-      "type": "movie",
-      "name": "Who Framed Roger Rabbit",
-      "poster": "https://images.metahub.space/poster/medium/tt0096438/img",
-      "posterShape": "poster",
-      "releaseInfo": "1988",
-      "imdbRating": "7.7",
-      "description": "Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme is found dead and Roger is the prime suspect."
-    },
-    {
       "id": "tt0117110",
       "type": "movie",
       "name": "Muppet Treasure Island",
@@ -489,6 +459,16 @@
       "releaseInfo": "1996",
       "imdbRating": "7.0",
       "description": "Young Jim Hawkins and his two best friends, Gonzo and Rizzo, embark on a voyage across the high seas in search of buried treasure, but soon find that not everyone onboard can be trusted."
+    },
+    {
+      "id": "tt0096438",
+      "type": "movie",
+      "name": "Who Framed Roger Rabbit",
+      "poster": "https://images.metahub.space/poster/medium/tt0096438/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "7.7",
+      "description": "Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme is found dead and Roger is the prime suspect."
     },
     {
       "id": "tt0107614",
@@ -521,14 +501,14 @@
       "description": "After leading his football team to 15 winning seasons, coach Bill Yoast is demoted and replaced by Herman Boone – tough, opinionated and as different from the beloved Yoast as he could be. The two men learn to overcome their differences and turn a group of hostile young men into champions."
     },
     {
-      "id": "tt0325980",
+      "id": "tt0980970",
       "type": "movie",
-      "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
-      "poster": "https://images.metahub.space/poster/medium/tt0325980/img",
+      "name": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+      "poster": "https://images.metahub.space/poster/medium/tt0980970/img",
       "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "8.1",
-      "description": "Captain Jack Sparrow's idyllic pirate life capsizes after the cursed Captain Barbossa steals his ship, the Black Pearl, and attacks the town of Port Royal. Blacksmith Will Turner reluctantly teams with pirate Jack to rescue the governor's daughter Elizabeth Swann, only to uncover a terrifying curse that turns Barbossa’s crew into the undead."
+      "releaseInfo": "2010",
+      "imdbRating": "6.3",
+      "description": "This time around Edmund and Lucy Pevensie, along with their pesky cousin Eustace Scrubb find themselves swallowed into a painting and on to a fantastic Narnian ship headed for the very edges of the world."
     },
     {
       "id": "tt1142977",
@@ -541,6 +521,16 @@
       "description": "When a car hits young Victor's pet dog Sparky, Victor decides to bring him back to life the only way he knows how. But when the bolt-necked \"monster\" wreaks havoc and terror in the hearts of Victor's neighbors, he has to convince them that Sparky's still the good, loyal friend he was."
     },
     {
+      "id": "tt0325980",
+      "type": "movie",
+      "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "poster": "https://images.metahub.space/poster/medium/tt0325980/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "description": "Captain Jack Sparrow's idyllic pirate life capsizes after the cursed Captain Barbossa steals his ship, the Black Pearl, and attacks the town of Port Royal. Blacksmith Will Turner reluctantly teams with pirate Jack to rescue the governor's daughter Elizabeth Swann, only to uncover a terrifying curse that turns Barbossa’s crew into the undead."
+    },
+    {
       "id": "tt0096754",
       "type": "movie",
       "name": "The Abyss",
@@ -549,16 +539,6 @@
       "releaseInfo": "1989",
       "imdbRating": "7.5",
       "description": "A civilian oil rig crew is recruited to conduct a search and rescue effort when a nuclear submarine mysteriously sinks. One diver soon finds himself on a spectacular odyssey 25,000 feet below the ocean's surface where he confronts a mysterious force that has the power to change the world or destroy it."
-    },
-    {
-      "id": "tt0368891",
-      "type": "movie",
-      "name": "National Treasure",
-      "poster": "https://images.metahub.space/poster/medium/tt0368891/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "6.9",
-      "description": "Modern treasure hunters, led by archaeologist Ben Gates, search for a chest of riches rumored to have been stashed away by George Washington, Thomas Jefferson and Benjamin Franklin during the Revolutionary War. The chest's whereabouts may lie in secret clues embedded in the Constitution and the Declaration of Independence, and Gates is in a race to find the gold before his enemies do."
     },
     {
       "id": "tt16366836",
@@ -571,10 +551,20 @@
       "description": "Eddie and Venom are on the run. Hunted by both of their worlds and with the net closing in, the duo are forced into a devastating decision that will bring the curtains down on Venom and Eddie's last dance."
     },
     {
-      "id": "tt14513804",
+      "id": "tt0368891",
+      "type": "movie",
+      "name": "National Treasure",
+      "poster": "https://images.metahub.space/poster/medium/tt0368891/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "6.9",
+      "description": "Modern treasure hunters, led by archaeologist Ben Gates, search for a chest of riches rumored to have been stashed away by George Washington, Thomas Jefferson and Benjamin Franklin during the Revolutionary War. The chest's whereabouts may lie in secret clues embedded in the Constitution and the Declaration of Independence, and Gates is in a race to find the gold before his enemies do."
+    },
+    {
+      "id": "tt14513940",
       "type": "movie",
       "name": "Captain America: Brave New World",
-      "poster": "https://images.metahub.space/poster/medium/tt14513804/img",
+      "poster": "https://images.metahub.space/poster/medium/tt14513940/img",
       "posterShape": "poster",
       "releaseInfo": "2025",
       "imdbRating": "5.6",
@@ -701,16 +691,6 @@
       "description": "Kraven Kravinoff's complex relationship with his ruthless gangster father, Nikolai, starts him down a path of vengeance with brutal consequences, motivating him to become not only the greatest hunter in the world, but also one of its most feared."
     },
     {
-      "id": "tt0398808",
-      "type": "movie",
-      "name": "Bridge to Terabithia",
-      "poster": "https://images.metahub.space/poster/medium/tt0398808/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "7.2",
-      "description": "Jesse Aarons trained all summer to become the fastest runner in school. So he's very upset when newcomer Leslie Burke outruns him and everyone else. Despite this and other differences including that she's rich, he's poor, she's a city girl, and he's a country boy the two become fast friends. Together they create Terabithia, a land of monsters, trolls, ogres, and giants where they rule as king and queen."
-    },
-    {
       "id": "tt1270797",
       "type": "movie",
       "name": "Venom",
@@ -719,6 +699,16 @@
       "releaseInfo": "2018",
       "imdbRating": "6.6",
       "description": "Investigative journalist Eddie Brock attempts a comeback following a scandal, but accidentally becomes the host of Venom, a violent, super powerful alien symbiote. Soon, he must rely on his newfound powers to protect the world from a shadowy organization looking for a symbiote of their own."
+    },
+    {
+      "id": "tt0398808",
+      "type": "movie",
+      "name": "Bridge to Terabithia",
+      "poster": "https://images.metahub.space/poster/medium/tt0398808/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.2",
+      "description": "Jesse Aarons trained all summer to become the fastest runner in school. So he's very upset when newcomer Leslie Burke outruns him and everyone else. Despite this and other differences including that she's rich, he's poor, she's a city girl, and he's a country boy the two become fast friends. Together they create Terabithia, a land of monsters, trolls, ogres, and giants where they rule as king and queen."
     },
     {
       "id": "tt0076759",
@@ -799,6 +789,16 @@
       "releaseInfo": "2014",
       "imdbRating": "7.2",
       "description": "The journey of Manolo, a young man who is torn between fulfilling the expectations of his family and following his heart. Before choosing which path to follow, he embarks on an incredible adventure that spans fantastical worlds where he must face his greatest fears."
+    },
+    {
+      "id": "tt0396652",
+      "type": "movie",
+      "name": "Ice Princess",
+      "poster": "https://images.metahub.space/poster/medium/tt0396652/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "6.1",
+      "description": "With the help of her coach, her mom, and the boy who drives the Zamboni, nothing can stop Casey Carlyle from realizing her dream to be a champion figure skater."
     }
   ]
 }

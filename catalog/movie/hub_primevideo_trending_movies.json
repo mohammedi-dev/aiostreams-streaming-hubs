@@ -11,6 +11,26 @@
       "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy."
     },
     {
+      "id": "tt12042730",
+      "type": "movie",
+      "name": "Project Hail Mary",
+      "poster": "https://images.metahub.space/poster/medium/tt12042730/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
+    },
+    {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within."
+    },
+    {
       "id": "tt0095016",
       "type": "movie",
       "name": "Die Hard",
@@ -31,24 +51,14 @@
       "description": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
     },
     {
-      "id": "tt12042730",
+      "id": "tt2283362",
       "type": "movie",
-      "name": "Project Hail Mary",
-      "poster": "https://images.metahub.space/poster/medium/tt12042730/img",
+      "name": "Jumanji: Welcome to the Jungle",
+      "poster": "https://images.metahub.space/poster/medium/tt2283362/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
-    },
-    {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within."
+      "releaseInfo": "2017",
+      "imdbRating": "6.9",
+      "description": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!"
     },
     {
       "id": "tt32565993",
@@ -91,14 +101,14 @@
       "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
     },
     {
-      "id": "tt0047673",
+      "id": "tt34379307",
       "type": "movie",
-      "name": "White Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0047673/img",
+      "name": "Is God Is",
+      "poster": "https://images.metahub.space/poster/medium/tt34379307/img",
       "posterShape": "poster",
-      "releaseInfo": "1954",
-      "imdbRating": "7.6",
-      "description": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act."
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths."
     },
     {
       "id": "tt0482629",
@@ -111,14 +121,14 @@
       "description": "When his wealthy grandfather finally dies, Jason Stevens fully expects to benefit when it comes to the reading of the will. But instead of a sizable inheritance, Jason receives a test, a series of tasks he must complete before he can get any money."
     },
     {
-      "id": "tt0319343",
+      "id": "tt0053604",
       "type": "movie",
-      "name": "Elf",
-      "poster": "https://images.metahub.space/poster/medium/tt0319343/img",
+      "name": "The Apartment",
+      "poster": "https://images.metahub.space/poster/medium/tt0053604/img",
       "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
-      "description": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic."
+      "releaseInfo": "1960",
+      "imdbRating": "8.3",
+      "description": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
     },
     {
       "id": "tt19858164",
@@ -131,24 +141,24 @@
       "description": "During a stormy night in the Scottish Highlands, two criminal brothers on the run seek refuge in a desolate farmhouse. But after taking the resident family captive, they find the house holds even darker secrets of its own."
     },
     {
-      "id": "tt0075148",
+      "id": "tt5691670",
       "type": "movie",
-      "name": "Rocky",
-      "poster": "https://images.metahub.space/poster/medium/tt0075148/img",
+      "name": "Under the Silver Lake",
+      "poster": "https://images.metahub.space/poster/medium/tt5691670/img",
       "posterShape": "poster",
-      "releaseInfo": "1976",
-      "imdbRating": "8.1",
-      "description": "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-in-a-lifetime opportunity to go the distance and come out a winner!"
+      "releaseInfo": "2018",
+      "imdbRating": "6.5",
+      "description": "Young and disenchanted Sam meets a mysterious and beautiful woman who's swimming in his building's pool one night. When she suddenly vanishes the next morning, Sam embarks on a surreal quest across Los Angeles to decode the secret behind her disappearance, leading him into the murkiest depths of mystery, scandal and conspiracy."
     },
     {
-      "id": "tt34379307",
+      "id": "tt32357218",
       "type": "movie",
-      "name": "Is God Is",
-      "poster": "https://images.metahub.space/poster/medium/tt34379307/img",
+      "name": "Shelter",
+      "poster": "https://images.metahub.space/poster/medium/tt32357218/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "description": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths."
+      "imdbRating": "6.2",
+      "description": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past."
     },
     {
       "id": "tt22302170",
@@ -171,14 +181,14 @@
       "description": "A poor otter family risks everything for the chance to win the cash prize of a talent contest for Christmas."
     },
     {
-      "id": "tt0072288",
+      "id": "tt1985949",
       "type": "movie",
-      "name": "Thunderbolt and Lightfoot",
-      "poster": "https://images.metahub.space/poster/medium/tt0072288/img",
+      "name": "The Angry Birds Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt1985949/img",
       "posterShape": "poster",
-      "releaseInfo": "1974",
-      "imdbRating": "7.0",
-      "description": "With the help of an irreverent young sidekick, a bank robber gets his old gang back together to organise a daring new heist."
+      "releaseInfo": "2016",
+      "imdbRating": "6.3",
+      "description": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it’s up to these unlikely outcasts to figure out what the pigs are up to."
     },
     {
       "id": "tt5665256",
@@ -191,46 +201,6 @@
       "description": "Owing to a genetic mix-up involving stem cell research, the recently founded company Infinity Baby is able to offer a service for aspiring parents who never want to leave the baby bubble — infants that do not age."
     },
     {
-      "id": "tt16995302",
-      "type": "movie",
-      "name": "The Man with the Bag",
-      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives."
-    },
-    {
-      "id": "tt36590996",
-      "type": "movie",
-      "name": "Jebus",
-      "poster": "https://images.metahub.space/poster/medium/tt36590996/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "description": "A divine comedy about a beach bum named Jebus returning to teach America how to love during politically divisive times. A satirical second coming mocking political and religious hypocrisy."
-    },
-    {
-      "id": "tt5691670",
-      "type": "movie",
-      "name": "Under the Silver Lake",
-      "poster": "https://images.metahub.space/poster/medium/tt5691670/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.5",
-      "description": "Young and disenchanted Sam meets a mysterious and beautiful woman who's swimming in his building's pool one night. When she suddenly vanishes the next morning, Sam embarks on a surreal quest across Los Angeles to decode the secret behind her disappearance, leading him into the murkiest depths of mystery, scandal and conspiracy."
-    },
-    {
-      "id": "tt14948432",
-      "type": "movie",
-      "name": "Red One",
-      "poster": "https://images.metahub.space/poster/medium/tt14948432/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
-      "description": "After Santa Claus (codename: Red One) is kidnapped, the North Pole's Head of Security must team up with the world's most infamous tracker in a globe-trotting, action-packed mission to save Christmas."
-    },
-    {
       "id": "tt23736044",
       "type": "movie",
       "name": "Monster",
@@ -239,26 +209,6 @@
       "releaseInfo": "2023",
       "imdbRating": "7.8",
       "description": "After an outburst at school involving her son, a concerned single mother demands answers, triggering a sequence of deepening suspicion and turmoil."
-    },
-    {
-      "id": "tt0105017",
-      "type": "movie",
-      "name": "Noises Off...",
-      "poster": "https://images.metahub.space/poster/medium/tt0105017/img",
-      "posterShape": "poster",
-      "releaseInfo": "1992",
-      "imdbRating": "7.4",
-      "description": "Hired to helm an Americanized take on a British play, director Lloyd Fellowes does his best to control an eccentric group of stage actors. With a star actress quickly passing her prime, a male lead with no confidence, and a bit actor that's rarely sober, chaos ensues in the lead up to a Broadway premiere."
-    },
-    {
-      "id": "tt32357218",
-      "type": "movie",
-      "name": "Shelter",
-      "poster": "https://images.metahub.space/poster/medium/tt32357218/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past."
     },
     {
       "id": "tt38133398",
@@ -271,24 +221,44 @@
       "description": "Secrets, lies, sex games and the making of a serial killer are unearthed when a jealous mother hires a hapless conman to murder her daughter-in-law."
     },
     {
-      "id": "tt0053604",
+      "id": "tt1856101",
       "type": "movie",
-      "name": "The Apartment",
-      "poster": "https://images.metahub.space/poster/medium/tt0053604/img",
+      "name": "Blade Runner 2049",
+      "poster": "https://images.metahub.space/poster/medium/tt1856101/img",
       "posterShape": "poster",
-      "releaseInfo": "1960",
-      "imdbRating": "8.3",
-      "description": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
+      "releaseInfo": "2017",
+      "imdbRating": "8.0",
+      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
     },
     {
-      "id": "tt31145438",
+      "id": "tt0105017",
       "type": "movie",
-      "name": "The Floaters",
-      "poster": "https://images.metahub.space/poster/medium/tt31145438/img",
+      "name": "Noises Off...",
+      "poster": "https://images.metahub.space/poster/medium/tt0105017/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.5",
-      "description": "A struggling musician takes a last-resort job mentoring a group of misfit campers at her childhood summer camp, where she and her friends must overcome their differences to unite the community and save the camp from closure."
+      "releaseInfo": "1992",
+      "imdbRating": "7.4",
+      "description": "Hired to helm an Americanized take on a British play, director Lloyd Fellowes does his best to control an eccentric group of stage actors. With a star actress quickly passing her prime, a male lead with no confidence, and a bit actor that's rarely sober, chaos ensues in the lead up to a Broadway premiere."
+    },
+    {
+      "id": "tt5294550",
+      "type": "movie",
+      "name": "All the Money in the World",
+      "poster": "https://images.metahub.space/poster/medium/tt5294550/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.8",
+      "description": "The story of the kidnapping of 16-year-old John Paul Getty III and the desperate attempt by his devoted mother to convince his billionaire grandfather Jean Paul Getty to pay the ransom."
+    },
+    {
+      "id": "tt2194499",
+      "type": "movie",
+      "name": "About Time",
+      "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.8",
+      "description": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what happens and has happened in their own lives. Thus begins the start of a lesson in learning to appreciate life itself as it is, as it comes, and most importantly, the people living alongside us."
     },
     {
       "id": "tt9893084",
@@ -301,44 +271,54 @@
       "description": "A mysterious woman wanders the streets of Manhattan in a confused state. Finding herself inexplicably drawn to a group of teenagers she embarks on an adventure with them through the cityscape and into the unknown. As the night progresses, she approaches something intangible on the journey back to herself."
     },
     {
-      "id": "tt0096061",
+      "id": "tt0119217",
       "type": "movie",
-      "name": "Scrooged",
-      "poster": "https://images.metahub.space/poster/medium/tt0096061/img",
+      "name": "Good Will Hunting",
+      "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
       "posterShape": "poster",
-      "releaseInfo": "1988",
-      "imdbRating": "6.9",
-      "description": "Frank Cross is a wildly successful television executive whose cold ambition and curmudgeonly nature has driven away the love of his life. But after firing a staff member on Christmas Eve, Frank is visited by a series of ghosts who give him a chance to re-evaluate his actions and right the wrongs of his past."
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "description": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life. After one too many run-ins with the law, Will's last chance is a psychology professor, who might be the only man who can reach him."
     },
     {
-      "id": "tt0216621",
+      "id": "tt16995302",
       "type": "movie",
-      "name": "A Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0216621/img",
+      "name": "The Man with the Bag",
+      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
       "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "7.4",
-      "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives."
     },
     {
-      "id": "tt0039628",
+      "id": "tt1853728",
       "type": "movie",
-      "name": "Miracle on 34th Street",
-      "poster": "https://images.metahub.space/poster/medium/tt0039628/img",
+      "name": "Django Unchained",
+      "poster": "https://images.metahub.space/poster/medium/tt1853728/img",
       "posterShape": "poster",
-      "releaseInfo": "1947",
-      "imdbRating": "7.9",
-      "description": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
+      "releaseInfo": "2012",
+      "imdbRating": "8.5",
+      "description": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner."
     },
     {
-      "id": "tt0356680",
+      "id": "tt36590996",
       "type": "movie",
-      "name": "The Family Stone",
-      "poster": "https://images.metahub.space/poster/medium/tt0356680/img",
+      "name": "Jebus",
+      "poster": "https://images.metahub.space/poster/medium/tt36590996/img",
       "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "6.3",
-      "description": "An uptight, conservative businesswoman accompanies her boyfriend to his eccentric and outgoing family's annual Christmas celebration and finds that she's a fish out of water in their free-spirited way of life."
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "A divine comedy about a beach bum named Jebus returning to teach America how to love during politically divisive times. A satirical second coming mocking political and religious hypocrisy."
+    },
+    {
+      "id": "tt12818328",
+      "type": "movie",
+      "name": "Hundreds of Beavers",
+      "poster": "https://images.metahub.space/poster/medium/tt12818328/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
     },
     {
       "id": "tt0077838",
@@ -361,24 +341,24 @@
       "description": "Samantha Kingston has everything. Then, everything changes. After one fateful night, she wakes up with no future at all. Trapped into reliving the same day over and over, she begins to question just how perfect her life really was."
     },
     {
-      "id": "tt0119217",
+      "id": "tt31145438",
       "type": "movie",
-      "name": "Good Will Hunting",
-      "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.4",
-      "description": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life. After one too many run-ins with the law, Will's last chance is a psychology professor, who might be the only man who can reach him."
-    },
-    {
-      "id": "tt27802226",
-      "type": "movie",
-      "name": "Virginia Woolf's Night & Day",
-      "poster": "https://images.metahub.space/poster/medium/tt27802226/img",
+      "name": "The Floaters",
+      "poster": "https://images.metahub.space/poster/medium/tt31145438/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.5",
-      "description": "In 1910 London, an independent-minded young woman challenges her family’s expectations of marriage to pursue astronomy, questioning the restrictions of society, love, and tradition as she searches for a life of her own."
+      "imdbRating": "4.6",
+      "description": "A struggling musician takes a last-resort job mentoring a group of misfit campers at her childhood summer camp, where she and her friends must overcome their differences to unite the community and save the camp from closure."
+    },
+    {
+      "id": "tt4712810",
+      "type": "movie",
+      "name": "Now You See Me: Now You Don't",
+      "poster": "https://images.metahub.space/poster/medium/tt4712810/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.9",
+      "description": "The Four Horsemen reunite and team up with a new generation of young illusionists to expose a diamond heiress's global money laundering scheme for criminals."
     },
     {
       "id": "tt15426294",
@@ -391,14 +371,34 @@
       "description": "Upon arriving at a remote cabin in the redwoods, Kath and her boyfriend find a mysterious younger couple already there — the rental has apparently been double-booked. They decide to share the cabin with these strangers until the next morning, but her boyfriend disappears with the young woman, which sends Kath in a spiral to find an explanation for their sudden breakup — but the truth is far stranger than she could have imagined."
     },
     {
-      "id": "tt0061747",
+      "id": "tt41162785",
       "type": "movie",
-      "name": "Hang 'em High",
-      "poster": "https://images.metahub.space/poster/medium/tt0061747/img",
+      "name": "10 Good Men",
+      "poster": "https://images.metahub.space/poster/medium/tt41162785/img",
       "posterShape": "poster",
-      "releaseInfo": "1968",
-      "imdbRating": "7.0",
-      "description": "Marshall Jed Cooper survives a hanging, vowing revenge on the lynch mob that left him dangling. To carry out his oath for vengeance, he returns to his former job as a lawman. Before long, he's caught up with the nine men on his hit list and starts dispensing his own brand of Wild West justice."
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "The B-17 Flying Fortress became an icon of American air power in World War II, but its legacy is written by the stories of the crews who flew it. Today, of the more than 100,000 veterans who flew on board of B-17 bombers during the war, there are only a handful remaining-but through years of searching, a few of the final survivors were brought together to tell this story one more time."
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+    },
+    {
+      "id": "tt0039190",
+      "type": "movie",
+      "name": "The Bishop's Wife",
+      "poster": "https://images.metahub.space/poster/medium/tt0039190/img",
+      "posterShape": "poster",
+      "releaseInfo": "1947",
+      "imdbRating": "7.6",
+      "description": "An Episcopal Bishop, Henry Brougham, has been working for months on the plans for an elaborate new cathedral which he hopes will be paid for primarily by a wealthy, stubborn widow. He is losing sight of his family and of why he became a churchman in the first place. Enter Dudley, an angel sent to help him. Dudley does help everyone he meets, but not necessarily in the way they would have preferred. With the exception of Henry, everyone loves him, but Henry begins to believe that Dudley is there to replace him, both at work and in his family's affections, as Christmas approaches."
     }
   ]
 }

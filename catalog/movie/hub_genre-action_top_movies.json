@@ -131,10 +131,10 @@
       "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family."
     },
     {
-      "id": "tt0103064",
+      "id": "tt29868974",
       "type": "movie",
       "name": "Terminator 2: Judgment Day",
-      "poster": "https://images.metahub.space/poster/medium/tt0103064/img",
+      "poster": "https://images.metahub.space/poster/medium/tt29868974/img",
       "posterShape": "poster",
       "releaseInfo": "1991",
       "imdbRating": "8.6",
@@ -231,16 +231,6 @@
       "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
     },
     {
-      "id": "tt9900782",
-      "type": "movie",
-      "name": "Kaithi",
-      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.4",
-      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
-    },
-    {
       "id": "tt0400234",
       "type": "movie",
       "name": "Black Friday",
@@ -249,6 +239,16 @@
       "releaseInfo": "2004",
       "imdbRating": "8.4",
       "description": "Bombs tear through Bombay in 1993, wreaking havoc and polarising the citizens. With perpetrators at large, the state launches a massive man-hunt to unmask the perpetrators behind these events."
+    },
+    {
+      "id": "tt9900782",
+      "type": "movie",
+      "name": "Kaithi",
+      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
     },
     {
       "id": "tt5959980",
@@ -271,16 +271,6 @@
       "description": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy."
     },
     {
-      "id": "tt0090605",
-      "type": "movie",
-      "name": "Aliens",
-      "poster": "https://images.metahub.space/poster/medium/tt0090605/img",
-      "posterShape": "poster",
-      "releaseInfo": "1986",
-      "imdbRating": "8.4",
-      "description": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426."
-    },
-    {
       "id": "tt0078788",
       "type": "movie",
       "name": "Apocalypse Now",
@@ -289,6 +279,16 @@
       "releaseInfo": "1979",
       "imdbRating": "8.4",
       "description": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory."
+    },
+    {
+      "id": "tt0090605",
+      "type": "movie",
+      "name": "Aliens",
+      "poster": "https://images.metahub.space/poster/medium/tt0090605/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.4",
+      "description": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426."
     },
     {
       "id": "tt4154796",
@@ -301,14 +301,14 @@
       "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
     },
     {
-      "id": "tt0376127",
+      "id": "tt15239678",
       "type": "movie",
-      "name": "Anniyan",
-      "poster": "https://images.metahub.space/poster/medium/tt0376127/img",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
       "posterShape": "poster",
-      "releaseInfo": "2005",
+      "releaseInfo": "2024",
       "imdbRating": "8.4",
-      "description": "Unable to tolerate society's injustices and devastated by rejection from the woman he loves, a meek lawyer develops a split personality: one side a vengeful vigilante killer punishing evildoers, the other a dashing playboy capable of winning her heart. Complications arise when the three sides begin to collide."
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee."
     },
     {
       "id": "tt4633694",
@@ -321,14 +321,14 @@
       "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
     },
     {
-      "id": "tt15239678",
+      "id": "tt0376127",
       "type": "movie",
-      "name": "Dune: Part Two",
-      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "name": "Anniyan",
+      "poster": "https://images.metahub.space/poster/medium/tt0376127/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
+      "releaseInfo": "2005",
       "imdbRating": "8.4",
-      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee."
+      "description": "Unable to tolerate society's injustices and devastated by rejection from the woman he loves, a meek lawyer develops a split personality: one side a vengeful vigilante killer punishing evildoers, the other a dashing playboy capable of winning her heart. Complications arise when the three sides begin to collide."
     },
     {
       "id": "tt2380307",
@@ -341,16 +341,6 @@
       "description": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history."
     },
     {
-      "id": "tt0361748",
-      "type": "movie",
-      "name": "Inglourious Basterds",
-      "poster": "https://images.metahub.space/poster/medium/tt0361748/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.4",
-      "description": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers."
-    },
-    {
       "id": "tt9477520",
       "type": "movie",
       "name": "Asuran",
@@ -359,6 +349,16 @@
       "releaseInfo": "2019",
       "imdbRating": "8.4",
       "description": "The teenage son of a farmer from an underprivileged caste kills a rich, upper caste landlord. How the pacifist farmer saves his hot-blooded son is the rest of the story."
+    },
+    {
+      "id": "tt0361748",
+      "type": "movie",
+      "name": "Inglourious Basterds",
+      "poster": "https://images.metahub.space/poster/medium/tt0361748/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "description": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers."
     },
     {
       "id": "tt11580854",
@@ -401,16 +401,6 @@
       "description": "Dangal is an extraordinary true story based on the life of Mahavir Singh and his two daughters, Geeta and Babita Phogat. The film traces the inspirational journey of a father who trains his daughters to become world class wrestlers."
     },
     {
-      "id": "tt0113277",
-      "type": "movie",
-      "name": "Heat",
-      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "8.3",
-      "description": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence."
-    },
-    {
       "id": "tt0112573",
       "type": "movie",
       "name": "Braveheart",
@@ -419,6 +409,16 @@
       "releaseInfo": "1995",
       "imdbRating": "8.3",
       "description": "Scottish warrior William Wallace leads his countrymen in a rebellion to free his homeland from the tyranny of King Edward I of England."
+    },
+    {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Heat",
+      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "description": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence."
     },
     {
       "id": "tt7060344",
@@ -431,16 +431,6 @@
       "description": "A serial killer is murdering school girls, and a newbie cop has to track him down before the victim count increases."
     },
     {
-      "id": "tt0119698",
-      "type": "movie",
-      "name": "Princess Mononoke",
-      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.3",
-      "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict."
-    },
-    {
       "id": "tt30472557",
       "type": "movie",
       "name": "Chainsaw Man - The Movie: Reze Arc",
@@ -449,6 +439,16 @@
       "releaseInfo": "2025",
       "imdbRating": "8.3",
       "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict."
     },
     {
       "id": "tt2056785",
@@ -511,16 +511,6 @@
       "description": "A German submarine hunts allied ships during the Second World War, but it soon becomes the hunted. The crew tries to survive below the surface, while stretching both the boat and themselves to their limits."
     },
     {
-      "id": "tt0062622",
-      "type": "movie",
-      "name": "2001: A Space Odyssey",
-      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
-      "posterShape": "poster",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
-      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
-    },
-    {
       "id": "tt33764258",
       "type": "movie",
       "name": "The Odyssey",
@@ -529,6 +519,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.3",
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point."
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: A Space Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
+      "posterShape": "poster",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
+      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
     },
     {
       "id": "tt9179430",

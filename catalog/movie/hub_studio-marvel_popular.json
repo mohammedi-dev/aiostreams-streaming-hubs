@@ -51,18 +51,10 @@
     {
       "id": "tt22084616",
       "type": "movie",
-      "name": "Spider-Man: (Brand New) Brand New Day",
+      "name": "Spider-Man: Brand New Day",
       "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
       "posterShape": "poster",
       "releaseInfo": "2026"
-    },
-    {
-      "id": "tt6791350",
-      "type": "movie",
-      "name": "Guardians of the Galaxy Vol. 3",
-      "poster": "https://images.metahub.space/poster/medium/tt6791350/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023"
     },
     {
       "id": "tt9114286",
@@ -71,6 +63,14 @@
       "poster": "https://images.metahub.space/poster/medium/tt9114286/img",
       "posterShape": "poster",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tt6791350",
+      "type": "movie",
+      "name": "Guardians of the Galaxy Vol. 3",
+      "poster": "https://images.metahub.space/poster/medium/tt6791350/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023"
     },
     {
       "id": "tt6263850",
@@ -192,20 +192,20 @@
       "releaseInfo": "2009"
     },
     {
-      "id": "tt6016776",
-      "type": "movie",
-      "name": "Team Thor",
-      "poster": "https://images.metahub.space/poster/medium/tt6016776/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016"
-    },
-    {
       "id": "tt2011118",
       "type": "movie",
       "name": "The Consultant",
       "poster": "https://images.metahub.space/poster/medium/tt2011118/img",
       "posterShape": "poster",
       "releaseInfo": "2011"
+    },
+    {
+      "id": "tt6016776",
+      "type": "movie",
+      "name": "Team Thor",
+      "poster": "https://images.metahub.space/poster/medium/tt6016776/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016"
     },
     {
       "id": "tt13623128",

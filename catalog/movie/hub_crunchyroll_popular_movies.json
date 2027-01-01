@@ -131,16 +131,6 @@
       "description": "When a ghost-infecting virus known as Fire-Starter begins spreading through the system resulting in the assassination of the Japanese Prime Minister, Major Motoko Kusanagi and her elite team of special operatives are called in to track down its source."
     },
     {
-      "id": "tt0193253",
-      "type": "movie",
-      "name": "Jin-Roh: The Wolf Brigade",
-      "poster": "https://images.metahub.space/poster/medium/tt0193253/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "7.3",
-      "description": "A member of an elite paramilitary counter-terrorism unit becomes traumatized after witnessing the suicide bombing of a young girl and is forced to undergo retraining. However, unbeknownst to him, he becomes a key player in a dispute between rival police divisions, as he finds himself increasingly involved with the sister of the girl he saw die."
-    },
-    {
       "id": "tt0142237",
       "type": "movie",
       "name": "Dragon Ball Z: The Return of Cooler",
@@ -149,6 +139,16 @@
       "releaseInfo": "1992",
       "imdbRating": "6.9",
       "description": "Cooler has resurrected himself as a robot and is enslaving the people of New Namek. Goku and the gang must help."
+    },
+    {
+      "id": "tt0193253",
+      "type": "movie",
+      "name": "Jin-Roh: The Wolf Brigade",
+      "poster": "https://images.metahub.space/poster/medium/tt0193253/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "7.3",
+      "description": "A member of an elite paramilitary counter-terrorism unit becomes traumatized after witnessing the suicide bombing of a young girl and is forced to undergo retraining. However, unbeknownst to him, he becomes a key player in a dispute between rival police divisions, as he finds himself increasingly involved with the sister of the girl he saw die."
     },
     {
       "id": "tt7961060",
@@ -169,16 +169,6 @@
       "releaseInfo": "1990",
       "imdbRating": "6.4",
       "description": "A wind has swept the Earth taking all the memories from everyone. No one knows who they are, how to speak, or how to use the tools of modern civilization. Two years later, a young man who has been re-educated travels across America on a mysterious journey."
-    },
-    {
-      "id": "tt1183732",
-      "type": "movie",
-      "name": "Tokyo Gore Police",
-      "poster": "https://images.metahub.space/poster/medium/tt1183732/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "5.9",
-      "description": "In a futuristic Tokyo where police have been privatized and bitter self-mutilation is so casual that advertising is often specially geared to the 'cutter' demographic, Ruka is on a mission to avenge her father's assassination. Ruka is a cop from a squad whose goal is to destroy homicidal mutant humans known as 'engineers', that possess the ability to transform any injury to a weapon in and of itself."
     },
     {
       "id": "tt1690483",
@@ -591,16 +581,6 @@
       "description": "While sorting through a mess of books in the staff room, Ohana happens upon one of Denroku's log books from long ago. Within it, it recounts a story of Ohana's mom when she was the same age as her."
     },
     {
-      "id": "tt2322603",
-      "type": "movie",
-      "name": "Strike Witches the Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt2322603/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "6.6",
-      "description": "The year is 1939 - it was then that the Neuroi appeared. Nobody knows where they came from or what their ultimate agenda is, but the fact remains that their attacks drove people out of their towns and cities. In order to take arms against them, humanity develops a new anti-Neuroi weapon called the \"Striker Unit.\" Using the power of magic to fight against the monsters, this new device enhances and amplifies the power of female magic-wielders. To use this device, young witches from all over the world have been brought together to form an elite task force unit called the 501st Joint Fighter Wing, commonly known as the \"Strike Witches.\""
-    },
-    {
       "id": "tt1265998",
       "type": "movie",
       "name": "Afro Samurai: Resurrection",
@@ -619,6 +599,16 @@
       "releaseInfo": "2013",
       "imdbRating": "7.1",
       "description": "The story is set in 2027, one year after the end of the fourth non-nuclear war. New Port City is still reeling from the war's aftermath when it suffers a bombing caused by a self-propelled mine. Then, a military member implicated in arms-dealing bribes is gunned down.  During the investigation, Public Security Section's Daisuke Aramaki encounters Motoko Kusanagi, the cyborg, wizard-level hacker assigned to the military's 501st Secret Unit. Batou, a man with the \"eye that does not sleep,\" suspects that Kusanagi is the one behind the bombing. The Niihama Prefectural Police detective Togusa is pursuing his own dual cases of the shooting death and a prostitute's murder. Motoko herself is being watched by the 501st Secret Unit's head Kurutsu and cyborg agents."
+    },
+    {
+      "id": "tt2322603",
+      "type": "movie",
+      "name": "Strike Witches the Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt2322603/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "6.6",
+      "description": "The year is 1939 - it was then that the Neuroi appeared. Nobody knows where they came from or what their ultimate agenda is, but the fact remains that their attacks drove people out of their towns and cities. In order to take arms against them, humanity develops a new anti-Neuroi weapon called the \"Striker Unit.\" Using the power of magic to fight against the monsters, this new device enhances and amplifies the power of female magic-wielders. To use this device, young witches from all over the world have been brought together to form an elite task force unit called the 501st Joint Fighter Wing, commonly known as the \"Strike Witches.\""
     },
     {
       "id": "tt6728390",
@@ -799,6 +789,16 @@
       "releaseInfo": "2020",
       "imdbRating": "7.7",
       "description": "With dreams of diving abroad, Tsuneo gets a job assisting Josee, an artist whose imagination takes her far beyond her wheelchair. But when the tide turns against them, they push each other to places they never thought possible, and inspire a love fit for a storybook."
+    },
+    {
+      "id": "tt1125254",
+      "type": "movie",
+      "name": "Dragon Ball Z: Cooler's Revenge",
+      "poster": "https://images.metahub.space/poster/medium/tt1125254/img",
+      "posterShape": "poster",
+      "releaseInfo": "1991",
+      "imdbRating": "7.0",
+      "description": "After defeating Frieza, Goku returns to Earth and goes on a camping trip with Gohan and Krillin. Everything is normal until Cooler - Frieza's brother - sends three henchmen after Goku. A long fight ensues between our heroes and Cooler, in which he transforms into the fourth stage of his evolution and has the edge in the fight... until Goku transforms into a Super Saiyan."
     }
   ]
 }

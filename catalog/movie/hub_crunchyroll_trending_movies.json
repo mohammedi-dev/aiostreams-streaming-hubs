@@ -161,16 +161,6 @@
       "description": "While under the guise of taking his family on a weekend winter getaway, Loid's attempt to make progress on his current mission Operation Strix proves difficult when Anya mistakenly gets involved and triggers events that threaten world peace."
     },
     {
-      "id": "tt1183732",
-      "type": "movie",
-      "name": "Tokyo Gore Police",
-      "poster": "https://images.metahub.space/poster/medium/tt1183732/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "5.9",
-      "description": "In a futuristic Tokyo where police have been privatized and bitter self-mutilation is so casual that advertising is often specially geared to the 'cutter' demographic, Ruka is on a mission to avenge her father's assassination. Ruka is a cop from a squad whose goal is to destroy homicidal mutant humans known as 'engineers', that possess the ability to transform any injury to a weapon in and of itself."
-    },
-    {
       "id": "tt1002567",
       "type": "movie",
       "name": "Hansel & Gretel",
@@ -391,14 +381,24 @@
       "description": "Kuroko reunites with the \"Generation of Miracles\" when former rivals are humiliated in an exhibition game against a notorious street basketball team."
     },
     {
-      "id": "tt5251328",
+      "id": "tt0104740",
       "type": "movie",
-      "name": "One Piece Film: GOLD",
-      "poster": "https://images.metahub.space/poster/medium/tt5251328/img",
+      "name": "Little Nemo: Adventures in Slumberland",
+      "poster": "https://images.metahub.space/poster/medium/tt0104740/img",
       "posterShape": "poster",
-      "releaseInfo": "2016",
+      "releaseInfo": "1989",
       "imdbRating": "7.1",
-      "description": "The glittering Gran Tesoro, a city of entertainment beyond the laws of the government, is a sanctuary for the world’s most infamous pirates, Marines, and filthy rich millionaires. Drawn by dreams of hitting the jackpot, Captain Luffy and his crew sail straight for the gold. But behind the gilded curtains lies a powerful king whose deep pockets and deeper ambitions spell disaster for the Straw Hats and the New World alike."
+      "description": "A little boy whose dreams transcend reality is sucked into his own fantasy, which is everything he has dreamed of, until he unleashes an old secret that may not only destroy this perfect dream world but reality itself."
+    },
+    {
+      "id": "tt5815944",
+      "type": "movie",
+      "name": "Tokyo Ghoul",
+      "poster": "https://images.metahub.space/poster/medium/tt5815944/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "5.7",
+      "description": "A Tokyo college student is attacked by a ghoul, a super-powered human who feeds on human flesh. He survives, but has become part ghoul and becomes a fugitive on the run."
     }
   ]
 }

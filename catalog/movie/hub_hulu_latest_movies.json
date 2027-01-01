@@ -51,16 +51,6 @@
       "description": "The children of a once famous artist hire a forger to complete some unfinished, long ago abandoned canvases so they'll have an inheritance when he dies."
     },
     {
-      "id": "tt9362736",
-      "type": "movie",
-      "name": "Die My Love",
-      "poster": "https://images.metahub.space/poster/medium/tt9362736/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.0",
-      "description": "After inheriting a remote Montana house, Jackson moves there from New York with his partner Grace, and the couple soon welcome a child. As Jackson becomes increasingly absent and rural isolation sets in, Grace struggles with loneliness, creative frustration, and unresolved emotional wounds. What begins as an attempt at renewal gradually turns into an intense psychological descent, placing strain on their relationship and exposing the fragile balance between love, identity, and motherhood."
-    },
-    {
       "id": "tt35522483",
       "type": "movie",
       "name": "Nirvanna the Band the Show the Movie",
@@ -121,16 +111,6 @@
       "description": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell."
     },
     {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Holiday Ever After: A Disney World Wish Come True",
-      "poster": "https://images.metahub.space/poster/medium/tt39126701/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "description": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after."
-    },
-    {
       "id": "tt33612209",
       "type": "movie",
       "name": "The Devil Wears Prada 2",
@@ -141,14 +121,14 @@
       "description": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival."
     },
     {
-      "id": "tt1527793",
+      "id": "tt39126701",
       "type": "movie",
-      "name": "No Other Choice",
-      "poster": "https://images.metahub.space/poster/medium/tt1527793/img",
+      "name": "Holiday Ever After: A Disney World Wish Come True",
+      "poster": "https://images.metahub.space/poster/medium/tt39126701/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "description": "After being laid off and humiliated by a ruthless job market, a veteran paper mill manager descends into violence in a desperate bid to reclaim his dignity."
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "description": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after."
     },
     {
       "id": "tt39219651",
@@ -159,16 +139,6 @@
       "releaseInfo": "2026",
       "imdbRating": "5.1",
       "description": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right."
-    },
-    {
-      "id": "tt35520290",
-      "type": "movie",
-      "name": "The Baltimorons",
-      "poster": "https://images.metahub.space/poster/medium/tt35520290/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "description": "A newly sober man's Christmas Eve dental emergency leads to an unexpected romance with his older dentist as they explore Baltimore together."
     },
     {
       "id": "tt8820258",
@@ -201,76 +171,6 @@
       "description": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all."
     },
     {
-      "id": "tt12299608",
-      "type": "movie",
-      "name": "Mickey 17",
-      "poster": "https://images.metahub.space/poster/medium/tt12299608/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet."
-    },
-    {
-      "id": "tt27714581",
-      "type": "movie",
-      "name": "Sentimental Value",
-      "poster": "https://images.metahub.space/poster/medium/tt27714581/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star. Suddenly, the two sisters must navigate their complicated relationship with their father -- and deal with an American star dropped right into the middle of their complex family dynamics."
-    },
-    {
-      "id": "tt12908150",
-      "type": "movie",
-      "name": "The Life of Chuck",
-      "poster": "https://images.metahub.space/poster/medium/tt12908150/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "description": "In this extraordinary story of an ordinary man, Charles 'Chuck' Krantz experiences the wonder of love, the heartbreak of loss, and the multitudes contained in all of us."
-    },
-    {
-      "id": "tt27847051",
-      "type": "movie",
-      "name": "The Secret Agent",
-      "poster": "https://images.metahub.space/poster/medium/tt27847051/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "description": "Amid the political turmoil of Brazil in 1977, a technology expert is forced into hiding and seeks help from the underground resistance as he tries to flee the country with his young son."
-    },
-    {
-      "id": "tt33295741",
-      "type": "movie",
-      "name": "Redux Redux",
-      "poster": "https://images.metahub.space/poster/medium/tt33295741/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
-      "description": "In an attempt to avenge her daughter’s death, Irene Kelly travels through parallel universes, killing her daughter’s murderer again and again. As she becomes consumed by vengeance, her humanity begins to slip away—until the cycle is disrupted when she rescues Mia, a sharp-witted teenager already marked by the killer."
-    },
-    {
-      "id": "tt32298285",
-      "type": "movie",
-      "name": "Sirât",
-      "poster": "https://images.metahub.space/poster/medium/tt32298285/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "description": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there."
-    },
-    {
-      "id": "tt26584495",
-      "type": "movie",
-      "name": "Companion",
-      "poster": "https://images.metahub.space/poster/medium/tt26584495/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "description": "During a weekend getaway at a secluded lakeside estate, a group of friends finds themselves entangled in a web of secrets, deception, and advanced technology. As tensions rise and loyalties are tested, they uncover unsettling truths about themselves and the world around them."
-    },
-    {
       "id": "tt36948232",
       "type": "movie",
       "name": "Just Play Dead",
@@ -279,36 +179,6 @@
       "releaseInfo": "2026",
       "imdbRating": "4.2",
       "description": "A criminal mastermind plans to fake his death for insurance money while framing his wife's lover. His wife plots to kill him for real and take it all. Both race to outmanoeuvre each other in a deadly battle of wits."
-    },
-    {
-      "id": "tt31227572",
-      "type": "movie",
-      "name": "Predator: Badlands",
-      "poster": "https://images.metahub.space/poster/medium/tt31227572/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2",
-      "description": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary."
-    },
-    {
-      "id": "tt14142060",
-      "type": "movie",
-      "name": "Rental Family",
-      "poster": "https://images.metahub.space/poster/medium/tt14142060/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "description": "An American actor in Tokyo struggles to find purpose until he lands an unusual gig: working for a Japanese 'rental family' agency, playing stand-in roles for strangers. As he immerses himself in his clients' worlds, he begins to form genuine bonds that blur the lines between performance and reality."
-    },
-    {
-      "id": "tt30988739",
-      "type": "movie",
-      "name": "Black Bag",
-      "poster": "https://images.metahub.space/poster/medium/tt30988739/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "description": "When intelligence agent Kathryn Woodhouse is suspected of betraying the nation, her husband – also a legendary agent – faces the ultimate test of whether to be loyal to his marriage, or his country."
     },
     {
       "id": "tt36150957",
@@ -350,16 +220,6 @@
       "description": "Chris Carter’s Vrach Frankenshteyn cut features the same core plot as the original theatrical release—with Mulder and Scully pulled back into the FBI by a disgraced, psychic priest (Father Joe) to investigate the kidnapping of women. However, this version restores Carter's original, grislier medical gore and darker tone"
     },
     {
-      "id": "tt27714946",
-      "type": "movie",
-      "name": "The Monkey",
-      "poster": "https://images.metahub.space/poster/medium/tt27714946/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "5.9",
-      "description": "When twin brothers find a mysterious wind-up monkey, a series of outrageous deaths tear their family apart. Twenty-five years later, the monkey begins a new killing spree forcing the estranged brothers to confront the cursed toy."
-    },
-    {
       "id": "tt46060457",
       "type": "movie",
       "name": "The Swan: Behind the Mirror",
@@ -368,16 +228,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.3",
       "description": "A look at the controversial 2004 reality series The Swan, which took self-proclaimed 'ugly ducklings' and set out to make them... not that."
-    },
-    {
-      "id": "tt12583926",
-      "type": "movie",
-      "name": "Anniversary",
-      "poster": "https://images.metahub.space/poster/medium/tt12583926/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "description": "A close-knit family is caught in the turmoil of a controversial rising movement known as \"The Change.” Ellen and Paul witness their lives fall apart when Ellen's former student Liz reappears and starts dating their son. As Liz becomes a part of the Taylor family, tensions rise and loyalties are tested."
     },
     {
       "id": "tt29713093",
@@ -390,14 +240,164 @@
       "description": "After a catastrophic military disaster reanimates the dead, Ava searches for her missing husband amidst an increasingly hostile world."
     },
     {
-      "id": "tt32792934",
+      "id": "tt27552099",
       "type": "movie",
-      "name": "The Plague",
-      "poster": "https://images.metahub.space/poster/medium/tt32792934/img",
+      "name": "Mike & Nick & Nick & Alice",
+      "poster": "https://images.metahub.space/poster/medium/tt27552099/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.4",
-      "description": "A socially awkward tween endures the ruthless hierarchy at a water polo camp, his anxiety spiraling into psychological turmoil over the summer."
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine."
+    },
+    {
+      "id": "tt32306991",
+      "type": "movie",
+      "name": "Solo Mio",
+      "poster": "https://images.metahub.space/poster/medium/tt32306991/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Left heartbroken in Rome after a wedding disaster, a stranded groom finds his ruined honeymoon transformed by a determined local and a few meddling travelers-proving that sometimes heartbreak is only the beginning."
+    },
+    {
+      "id": "tt8637438",
+      "type": "movie",
+      "name": "Night Patrol",
+      "poster": "https://images.metahub.space/poster/medium/tt8637438/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.3",
+      "description": "An L.A. cop discovers a local task force is hiding a secret that puts the residents of his childhood neighborhood in danger."
+    },
+    {
+      "id": "tt32192973",
+      "type": "movie",
+      "name": "One Spoon of Chocolate",
+      "poster": "https://images.metahub.space/poster/medium/tt32192973/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.3",
+      "description": "After serving his country in the Army, Unique is falsely accused of assault and sent to prison. Once released, Unique sets up shop in Ohio to restart his life, linking up with his only surviving relative, Ramsey. There’s something insidious happening in this town, though, as its racist sheriff and his crew of similarly bigoted acolytes all have a knack for violence and share a gruesome secret pertaining to a recent string of missing young Black men. When they set their sights on Unique and turn his life upside down, the former soldier has no choice but to bring the ruckus down on the sheriff and his goons."
+    },
+    {
+      "id": "tt32909364",
+      "type": "movie",
+      "name": "Mookuthi Amman 2",
+      "poster": "https://images.metahub.space/poster/medium/tt32909364/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil."
+    },
+    {
+      "id": "tt37899019",
+      "type": "movie",
+      "name": "Never Change!",
+      "poster": "https://images.metahub.space/poster/medium/tt37899019/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.5",
+      "description": "Nearly two decades after a devastating tornado abruptly cut their senior year short, a group of mid-30s adults must return to their hometown high school to complete their remaining requirements and finally graduate."
+    },
+    {
+      "id": "tt39368489",
+      "type": "movie",
+      "name": "#Skyking",
+      "poster": "https://images.metahub.space/poster/medium/tt39368489/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "A troubled airport worker's impulsive decision to steal and fly a commercial plane becomes a gripping aerial drama that reflects deeper issues of mental health and working-class struggles in America."
+    },
+    {
+      "id": "tt29550683",
+      "type": "movie",
+      "name": "Whistle",
+      "poster": "https://images.metahub.space/poster/medium/tt29550683/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.2",
+      "description": "When a misfit group of unwitting high school students stumbles upon a cursed Aztec Death Whistle, they discover that blowing it unleashes a terrifying sound that summons their future deaths to hunt them down."
+    },
+    {
+      "id": "tt34688195",
+      "type": "movie",
+      "name": "Couture",
+      "poster": "https://images.metahub.space/poster/medium/tt34688195/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "description": "An American filmmaker faces challenges and self-discovery as she arrives in Paris for Fashion Week on a life-and-death journey."
+    },
+    {
+      "id": "tt21109170",
+      "type": "movie",
+      "name": "Signal One",
+      "poster": "https://images.metahub.space/poster/medium/tt21109170/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "description": "A computer scientist is invited by a tech billionaire to join his private facility on a Caribbean island to investigate extraterrestrial matter on Earth. When they make contact beyond our world, chaos erupts as we’re left to wonder: do they come in peace?"
+    },
+    {
+      "id": "tt22868010",
+      "type": "movie",
+      "name": "Return to Silent Hill",
+      "poster": "https://images.metahub.space/poster/medium/tt22868010/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.0",
+      "description": "When a man receives a mysterious letter from his lost love, he is drawn to Silent Hill, a once familiar town now consumed by darkness."
+    },
+    {
+      "id": "tt42009731",
+      "type": "movie",
+      "name": "Travis Barker: Louder Than Fear",
+      "poster": "https://images.metahub.space/poster/medium/tt42009731/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "After surviving a devastating plane crash that nearly took his life, legendary and electrifying drummer Travis Barker embarks on a raw and redemptive journey in this intimate portrait of the man behind the tattoos who transformed pain into power."
+    },
+    {
+      "id": "tt35669125",
+      "type": "movie",
+      "name": "This Is Not a Test",
+      "poster": "https://images.metahub.space/poster/medium/tt35669125/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.7",
+      "description": "Sloane and four classmates take cover in Cortege High to escape a world plagued by the infected. As danger relentlessly pounds on the doors, Sloane begins to see the world through the eyes of those who actually want to live and takes matters into her own hands."
+    },
+    {
+      "id": "tt35237771",
+      "type": "movie",
+      "name": "Ghost Elephants",
+      "poster": "https://images.metahub.space/poster/medium/tt35237771/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "In Angola's mist-shrouded highlands, three KhoiSan master trackers embark on a spiritual quest to rediscover the legendary \"ghost elephants\" of Lisima, creatures presumed lost but remembered in ancestral trance, ritual, and memory."
+    },
+    {
+      "id": "tt38551209",
+      "type": "movie",
+      "name": "Sheep in the Box",
+      "poster": "https://images.metahub.space/poster/medium/tt38551209/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "description": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son."
+    },
+    {
+      "id": "tt38265603",
+      "type": "movie",
+      "name": "Pradhama Drishtiya Kuttakkar",
+      "poster": "https://images.metahub.space/poster/medium/tt38265603/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself."
     }
   ]
 }

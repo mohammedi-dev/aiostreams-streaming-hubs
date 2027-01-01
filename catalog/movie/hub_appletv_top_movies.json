@@ -1,14 +1,14 @@
 {
   "metas": [
     {
-      "id": "tt0816692",
+      "id": "tt0081505",
       "type": "movie",
-      "name": "Interstellar",
-      "poster": "https://images.metahub.space/poster/medium/tt0816692/img",
+      "name": "The Shining",
+      "poster": "https://images.metahub.space/poster/medium/tt0081505/img",
       "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.7",
-      "description": "In a dystopian future where Earth has become near-uninhabitable, a team of astronauts embark on a mission to find a new home for humanity."
+      "releaseInfo": "1980",
+      "imdbRating": "8.4",
+      "description": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within."
     },
     {
       "id": "tt0059026",
@@ -29,16 +29,6 @@
       "releaseInfo": "2021",
       "imdbRating": "8.2",
       "description": "Never-before-seen footage shows how our living in lockdown opened the door for nature to bounce back and thrive. Across the seas, skies, and lands, Earth found its rhythm when we came to a stop."
-    },
-    {
-      "id": "tt1130884",
-      "type": "movie",
-      "name": "Shutter Island",
-      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.2",
-      "description": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor."
     },
     {
       "id": "tt0060550",
@@ -81,16 +71,6 @@
       "description": "In a time of superstition and magic, when wolves are seen as demonic and nature an evil to be tamed, a young apprentice hunter comes to Ireland with her father to wipe out the last pack. But when she saves a wild native girl, their friendship leads her to discover the world of the Wolfwalkers and transform her into the very thing her father is tasked to destroy."
     },
     {
-      "id": "tt0120338",
-      "type": "movie",
-      "name": "Titanic",
-      "poster": "https://images.metahub.space/poster/medium/tt0120338/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.0",
-      "description": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912."
-    },
-    {
       "id": "tt10366460",
       "type": "movie",
       "name": "CODA",
@@ -99,16 +79,6 @@
       "releaseInfo": "2021",
       "imdbRating": "8.0",
       "description": "As a CODA (Child of Deaf Adults), Ruby is the only hearing person in her deaf family. When the family's fishing business is threatened, Ruby finds herself torn between pursuing her love of music and her fear of abandoning her parents."
-    },
-    {
-      "id": "tt0175880",
-      "type": "movie",
-      "name": "Magnolia",
-      "poster": "https://images.metahub.space/poster/medium/tt0175880/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.0",
-      "description": "On one random day in the San Fernando Valley, a dying father, a young wife, a male caretaker, a famous lost son, a police officer in love, a boy genius, an ex-boy genius, a game show host and an estranged daughter will each become part of a dazzling multiplicity of plots, but one story."
     },
     {
       "id": "tt0114746",
@@ -131,24 +101,14 @@
       "description": "The unlikely friendship of a boy, a mole, a fox and a horse traveling together in the boy's search for home."
     },
     {
-      "id": "tt0325710",
+      "id": "tt0087332",
       "type": "movie",
-      "name": "The Last Samurai",
-      "poster": "https://images.metahub.space/poster/medium/tt0325710/img",
+      "name": "Ghostbusters",
+      "poster": "https://images.metahub.space/poster/medium/tt0087332/img",
       "posterShape": "poster",
-      "releaseInfo": "2003",
+      "releaseInfo": "1984",
       "imdbRating": "7.8",
-      "description": "Nathan Algren is an American hired to instruct the Japanese army in the ways of modern warfare, which finds him learning to respect the samurai and the honorable principles that rule them. Pressed to destroy the samurai's way of life in the name of modernization and open trade, Algren decides to become an ultimate warrior himself and to fight for their right to exist."
-    },
-    {
-      "id": "tt0104257",
-      "type": "movie",
-      "name": "A Few Good Men",
-      "poster": "https://images.metahub.space/poster/medium/tt0104257/img",
-      "posterShape": "poster",
-      "releaseInfo": "1992",
-      "imdbRating": "7.8",
-      "description": "When cocky military lawyer Lt. Daniel Kaffee and his co-counsel, Lt. Cmdr. JoAnne Galloway, are assigned to a murder case, they uncover a hazing ritual that could implicate high-ranking officials such as shady Col. Nathan Jessep."
+      "description": "After losing their university jobs, three parapsychologists start a ghost-catching business in New York City and uncover a supernatural threat that could destroy the world."
     },
     {
       "id": "tt0332280",
@@ -201,16 +161,6 @@
       "description": "Racing legend Sonny Hayes is coaxed out of retirement to lead a struggling Formula 1 team—and mentor a young hotshot driver—while chasing one more chance at glory."
     },
     {
-      "id": "tt0118884",
-      "type": "movie",
-      "name": "Contact",
-      "poster": "https://images.metahub.space/poster/medium/tt0118884/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "7.5",
-      "description": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to decipher the message and decide upon a course of action, she must make some difficult decisions between her beliefs, the truth, and reality."
-    },
-    {
       "id": "tt11095742",
       "type": "movie",
       "name": "Boys State",
@@ -219,6 +169,16 @@
       "releaseInfo": "2020",
       "imdbRating": "7.5",
       "description": "This raucous journey into the heart of democracy captures an unusual rite of passage: 1,100 teenage boys from across Texas coming together to build a representative government from the ground up."
+    },
+    {
+      "id": "tt0217505",
+      "type": "movie",
+      "name": "Gangs of New York",
+      "poster": "https://images.metahub.space/poster/medium/tt0217505/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
+      "description": "In early 1860s New York, Irish immigrant Amsterdam Vallon is released from prison and returns to the Five Points, seeking revenge against his father's killer, William Cutting, a powerful anti-immigrant gang leader. He knows that revenge can only be attained by infiltrating Cutting's inner circle. Vallon's journey becomes a fight for personal survival and to find a place for the Irish people."
     },
     {
       "id": "tt5537002",
@@ -231,24 +191,14 @@
       "description": "When oil is discovered in 1920s Oklahoma under Osage Nation land, the Osage people are murdered one by one—until the FBI steps in to unravel the mystery."
     },
     {
-      "id": "tt0087538",
+      "id": "tt1091191",
       "type": "movie",
-      "name": "The Karate Kid",
-      "poster": "https://images.metahub.space/poster/medium/tt0087538/img",
+      "name": "Lone Survivor",
+      "poster": "https://images.metahub.space/poster/medium/tt1091191/img",
       "posterShape": "poster",
-      "releaseInfo": "1984",
+      "releaseInfo": "2013",
       "imdbRating": "7.4",
-      "description": "New Jersey teen Daniel LaRusso moves to Los Angeles with his mother, and soon strikes up a relationship with Ali. He quickly finds himself the target of bullying by a group of thugs, led by Ali's ex-boyfriend Johnny, who study karate at the Cobra Kai dojo under ruthless sensei John Kreese. Fortunately, Daniel befriends Mr. Miyagi, an unassuming repairman who just happens to be a martial arts master himself. Miyagi takes Daniel under his wing, training him in a more compassionate form of karate for self-defense and, later, preparing him to compete against the brutal Cobra Kai."
-    },
-    {
-      "id": "tt12758060",
-      "type": "movie",
-      "name": "Tetris",
-      "poster": "https://images.metahub.space/poster/medium/tt12758060/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "description": "Video game designer Henk Rogers seeks to secure global rights for Tetris (1984), leading to tense negotiations in the Soviet Union, involving creators, government, and corporate intrigues."
+      "description": "Four Navy SEALs on a covert mission to neutralize a high-level Taliban operative must make an impossible moral decision in the mountains of Afghanistan that leads them into an enemy ambush. As they confront unthinkable odds, the SEALs must find reserves of strength and resilience to fight to the finish."
     },
     {
       "id": "tt6262770",
@@ -261,24 +211,14 @@
       "description": "The untold and inspiring tale of one of the most important mountain climbers in history who, with Edmund Hillary, became the first person to reach the summit of Mount Everest."
     },
     {
-      "id": "tt3799694",
+      "id": "tt12758060",
       "type": "movie",
-      "name": "The Nice Guys",
-      "poster": "https://images.metahub.space/poster/medium/tt3799694/img",
+      "name": "Tetris",
+      "poster": "https://images.metahub.space/poster/medium/tt12758060/img",
       "posterShape": "poster",
-      "releaseInfo": "2016",
+      "releaseInfo": "2023",
       "imdbRating": "7.4",
-      "description": "A private eye investigates the apparent suicide of a fading porn star in 1970s Los Angeles and uncovers a conspiracy."
-    },
-    {
-      "id": "tt0094737",
-      "type": "movie",
-      "name": "Big",
-      "poster": "https://images.metahub.space/poster/medium/tt0094737/img",
-      "posterShape": "poster",
-      "releaseInfo": "1988",
-      "imdbRating": "7.3",
-      "description": "When a young boy makes a wish at a carnival machine to be big, he wakes up the following morning to find that it has been granted and his body has grown older overnight, but he is still the same 13-year-old boy inside. Now he must learn how to cope with the unfamiliar world of grown-ups, including getting a job and having his first romantic encounter with a woman."
+      "description": "Video game designer Henk Rogers seeks to secure global rights for Tetris (1984), leading to tense negotiations in the Soviet Union, involving creators, government, and corporate intrigues."
     },
     {
       "id": "tt15210256",
@@ -289,6 +229,16 @@
       "releaseInfo": "2023",
       "imdbRating": "7.3",
       "description": "The remarkable coming-of-age story of Stephen Curry—one of the most influential, dynamic, and unexpected players in basketball history—and his rise from an undersized college player to a four-time NBA champion."
+    },
+    {
+      "id": "tt0094737",
+      "type": "movie",
+      "name": "Big",
+      "poster": "https://images.metahub.space/poster/medium/tt0094737/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "7.3",
+      "description": "When a young boy makes a wish at a carnival machine to be big, he wakes up the following morning to find that it has been granted and his body has grown older overnight, but he is still the same 13-year-old boy inside. Now he must learn how to cope with the unfamiliar world of grown-ups, including getting a job and having his first romantic encounter with a woman."
     },
     {
       "id": "tt21819250",
@@ -341,14 +291,14 @@
       "description": "Fresh out of college and stuck at his New Jersey home without a clear path forward, 22-year-old Andrew begins working as a party starter for bar/bat mitzvahs—where he strikes up a unique friendship with a young mom and her teenage daughter."
     },
     {
-      "id": "tt1343092",
+      "id": "tt0465538",
       "type": "movie",
-      "name": "The Great Gatsby",
-      "poster": "https://images.metahub.space/poster/medium/tt1343092/img",
+      "name": "Michael Clayton",
+      "poster": "https://images.metahub.space/poster/medium/tt0465538/img",
       "posterShape": "poster",
-      "releaseInfo": "2013",
+      "releaseInfo": "2007",
       "imdbRating": "7.2",
-      "description": "Nick Carraway arrives in New York in 1922, an era of loose morals, glittering jazz and bootleg kings. Chasing his own American Dream, Nick encounters the mysterious millionaire Gatsby and his bewitching cousin Daisy. Soon, Nick is drawn into the captivating world of the super-rich, their illusions, loves and deceits. Bearing witness to this new world, Nick pens a tale of impossible love, incorruptible dreams and unforgettable tragedy -- mirroring our own times and struggles.​"
+      "description": "A law firm brings in its \"fixer\" to remedy the situation after a lawyer has a breakdown while representing a chemical company that he knows is guilty in a multi-billion dollar class action suit."
     },
     {
       "id": "tt10095582",
@@ -381,24 +331,14 @@
       "description": "A first-time captain leads a convoy of allied ships carrying thousands of soldiers across the treacherous waters of the \"Black Pit\" to the front lines of WWII. With no air cover protection for 5 days, the captain and his convoy must battle the surrounding enemy Nazi U-boats in order to give the allies a chance to win the war."
     },
     {
-      "id": "tt0118655",
+      "id": "tt0212338",
       "type": "movie",
-      "name": "Austin Powers: International Man of Mystery",
-      "poster": "https://images.metahub.space/poster/medium/tt0118655/img",
+      "name": "Meet the Parents",
+      "poster": "https://images.metahub.space/poster/medium/tt0212338/img",
       "posterShape": "poster",
-      "releaseInfo": "1997",
+      "releaseInfo": "2000",
       "imdbRating": "7.0",
-      "description": "As a swinging fashion photographer by day and a groovy British superagent by night, Austin Powers is the '60s' most shagadelic spy. But can he stop megalomaniac Dr. Evil after the bald villain freezes himself and unthaws in the '90s? With the help of sexy sidekick Vanessa Kensington, he just might."
-    },
-    {
-      "id": "tt1355644",
-      "type": "movie",
-      "name": "Passengers",
-      "poster": "https://images.metahub.space/poster/medium/tt1355644/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.0",
-      "description": "A spacecraft traveling to a distant colony planet and transporting thousands of people has a malfunction in its sleep chambers. As a result, two passengers are awakened 90 years early."
+      "description": "Greg Focker is ready to marry his girlfriend, Pam, but before he pops the question, he must win over her formidable father, humorless former CIA agent Jack Byrnes, at the wedding of Pam's sister. As Greg bends over backward to make a good impression, his visit to the Byrnes home turns into a hilarious series of disasters, and everything that can go wrong does, all under Jack's critical, hawklike gaze."
     }
   ]
 }

@@ -41,16 +41,6 @@
       "description": "FBI agent Alice Black is on the hunt for a mysterious and calculating female serial killer. Both walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur."
     },
     {
-      "id": "tt14218830",
-      "type": "series",
-      "name": "Abbott Elementary",
-      "poster": "https://images.metahub.space/poster/medium/tt14218830/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.2",
-      "description": "In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children."
-    },
-    {
       "id": "tt0112130",
       "type": "series",
       "name": "Pride and Prejudice",
@@ -59,6 +49,16 @@
       "releaseInfo": "1995",
       "imdbRating": "8.8",
       "description": "Set in England in the early 19th century, Pride and Prejudice tells the story of Mr and Mrs Bennet's five unmarried daughters after the rich and eligible Mr Bingley and his status-conscious friend, Mr Darcy, have moved into their neighbourhood. While Bingley takes an immediate liking to the eldest Bennet daughter, Jane, Darcy has difficulty adapting to local society and repeatedly clashes with the second-eldest Bennet daughter, Elizabeth."
+    },
+    {
+      "id": "tt14218830",
+      "type": "series",
+      "name": "Abbott Elementary",
+      "poster": "https://images.metahub.space/poster/medium/tt14218830/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "description": "In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children."
     },
     {
       "id": "tt36885662",
@@ -121,16 +121,6 @@
       "description": "A reality show where a group of contestants are stranded in a remote location with little more than the clothes on their back. The lone survivor of this contest takes home a million dollars."
     },
     {
-      "id": "tt0387764",
-      "type": "series",
-      "name": "Peep Show",
-      "poster": "https://images.metahub.space/poster/medium/tt0387764/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "8.7",
-      "description": "Two dysfunctional flatmates reveal all their inner thoughts - whether dark, stupid or embarrassing. Or, occasionally, all three..."
-    },
-    {
       "id": "tt1196946",
       "type": "series",
       "name": "The Mentalist",
@@ -149,6 +139,16 @@
       "releaseInfo": "2013",
       "imdbRating": "8.4",
       "description": "Set during the Cold War period in the 1980s, The Americans is the story of Elizabeth and Philip Jennings, two Soviet KGB officers posing as an American married couple in the suburbs of Washington D.C. and their neighbor, Stan Beeman, an FBI Counterintelligence agent."
+    },
+    {
+      "id": "tt0387764",
+      "type": "series",
+      "name": "Peep Show",
+      "poster": "https://images.metahub.space/poster/medium/tt0387764/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.7",
+      "description": "Two dysfunctional flatmates reveal all their inner thoughts - whether dark, stupid or embarrassing. Or, occasionally, all three..."
     },
     {
       "id": "tt40197357",
@@ -211,16 +211,6 @@
       "description": "A young chef from the fine-dining world returns to Chicago to run his family's sandwich shop."
     },
     {
-      "id": "tt0106179",
-      "type": "series",
-      "name": "The X-Files",
-      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
-      "posterShape": "poster",
-      "releaseInfo": "1993",
-      "imdbRating": "8.6",
-      "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases."
-    },
-    {
       "id": "tt7587890",
       "type": "series",
       "name": "The Rookie",
@@ -229,6 +219,16 @@
       "releaseInfo": "2018",
       "imdbRating": "8.0",
       "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife crisis."
+    },
+    {
+      "id": "tt0106179",
+      "type": "series",
+      "name": "The X-Files",
+      "poster": "https://images.metahub.space/poster/medium/tt0106179/img",
+      "posterShape": "poster",
+      "releaseInfo": "1993",
+      "imdbRating": "8.6",
+      "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases."
     },
     {
       "id": "tt0203259",
@@ -241,6 +241,16 @@
       "description": "Follows the NYPD's specially trained squad of detectives known as the Special Victims Unit, who investigate sexually oriented crimes, including rape, paedophilia, human trafficking, domestic violence and abuse of children and the elderly."
     },
     {
+      "id": "tt33049767",
+      "type": "series",
+      "name": "Adults",
+      "poster": "https://images.metahub.space/poster/medium/tt33049767/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "description": "A group of twenty-somethings in New York trying to be good people, despite being neither \"good\" nor \"people\" yet."
+    },
+    {
       "id": "tt2802850",
       "type": "series",
       "name": "Fargo",
@@ -249,16 +259,6 @@
       "releaseInfo": "2014",
       "imdbRating": "8.8",
       "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota."
-    },
-    {
-      "id": "tt33049767",
-      "type": "series",
-      "name": "Adults",
-      "poster": "https://images.metahub.space/poster/medium/tt33049767/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "description": "A group of twenty-somethings in New York trying to be good people, despite being neither \"good\" nor \"people\" yet."
     },
     {
       "id": "tt3526078",
@@ -341,26 +341,6 @@
       "description": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways."
     },
     {
-      "id": "tt0413573",
-      "type": "series",
-      "name": "Grey's Anatomy",
-      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "7.6",
-      "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors."
-    },
-    {
-      "id": "tt0412142",
-      "type": "series",
-      "name": "House",
-      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
-    },
-    {
       "id": "tt0083399",
       "type": "series",
       "name": "Cheers",
@@ -369,26 +349,6 @@
       "releaseInfo": "1982",
       "imdbRating": "8.0",
       "description": "The story about a blue-collar Boston bar run by former sports star Sam Malone and the quirky and wonderful people who worked and drank there."
-    },
-    {
-      "id": "tt0238784",
-      "type": "series",
-      "name": "Gilmore Girls",
-      "poster": "https://images.metahub.space/poster/medium/tt0238784/img",
-      "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "8.2",
-      "description": "Set in the charming town of Stars Hollow, Connecticut, the series follows the captivating lives of Lorelai and Rory Gilmore, a mother/daughter pair who have a relationship most people only dream of."
-    },
-    {
-      "id": "tt26748321",
-      "type": "series",
-      "name": "Doc",
-      "poster": "https://images.metahub.space/poster/medium/tt26748321/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "description": "Dr. Amy Larsen must navigate an unfamiliar world after a brain injury erases the last eight years of her life. She can rely only on her estranged 17-year-old daughter, whom she remembers as a 9-year-old, and a handful of devoted friends, as she struggles to continue practicing medicine, despite having lost nearly a decade of knowledge and experience."
     },
     {
       "id": "tt0411008",
@@ -401,6 +361,36 @@
       "description": "Stripped of everything, the survivors of a horrific plane crash  must work together to stay alive. But the island holds many secrets."
     },
     {
+      "id": "tt0238784",
+      "type": "series",
+      "name": "Gilmore Girls",
+      "poster": "https://images.metahub.space/poster/medium/tt0238784/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.2",
+      "description": "Set in the charming town of Stars Hollow, Connecticut, the series follows the captivating lives of Lorelai and Rory Gilmore, a mother/daughter pair who have a relationship most people only dream of."
+    },
+    {
+      "id": "tt0412142",
+      "type": "series",
+      "name": "House",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
+    },
+    {
+      "id": "tt26748321",
+      "type": "series",
+      "name": "Doc",
+      "poster": "https://images.metahub.space/poster/medium/tt26748321/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "Dr. Amy Larsen must navigate an unfamiliar world after a brain injury erases the last eight years of her life. She can rely only on her estranged 17-year-old daughter, whom she remembers as a 9-year-old, and a handful of devoted friends, as she struggles to continue practicing medicine, despite having lost nearly a decade of knowledge and experience."
+    },
+    {
       "id": "tt0460649",
       "type": "series",
       "name": "How I Met Your Mother",
@@ -409,6 +399,16 @@
       "releaseInfo": "2005",
       "imdbRating": "8.3",
       "description": "A father recounts to his children - through a series of flashbacks - the journey he and his four best friends took leading up to him meeting their mother."
+    },
+    {
+      "id": "tt0413573",
+      "type": "series",
+      "name": "Grey's Anatomy",
+      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "7.6",
+      "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors."
     },
     {
       "id": "tt1475582",
@@ -451,16 +451,6 @@
       "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court."
     },
     {
-      "id": "tt0452046",
-      "type": "series",
-      "name": "Criminal Minds",
-      "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "8.1",
-      "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub."
-    },
-    {
       "id": "tt49910378",
       "type": "series",
       "name": "The Circle",
@@ -469,6 +459,16 @@
       "releaseInfo": "2026",
       "imdbRating": "5.8",
       "description": "“The Circle” is back with a brand-new home on Hulu, reimagined as a fast-turnaround interactive event. For the first time, celebrities enter the ultimate game of popularity, playing alongside civilians, raising the stakes and the strategy like never before. Some players compete as themselves, while others are catfishing and doing whatever it takes to win. This time, America isn’t just watching. Viewers have the power to stir the pot and influence the game in real time. This is a new era for the groundbreaking competition, where fame, strategy and popularity collide in the biggest season of “The Circle” yet."
+    },
+    {
+      "id": "tt0452046",
+      "type": "series",
+      "name": "Criminal Minds",
+      "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.1",
+      "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub."
     },
     {
       "id": "tt1489428",
@@ -491,16 +491,6 @@
       "description": "Jessica Day is an offbeat and adorable girl in her late 20s who, after a bad breakup, moves in with three single guys. Goofy, positive, vulnerable and honest to a fault, Jess has faith in people, even when she shouldn't. Although she's dorky and awkward, she's comfortable in her own skin. More prone to friendships with women, she's not used to hanging with the boys—especially at home."
     },
     {
-      "id": "tt7472896",
-      "type": "series",
-      "name": "Mr Inbetween",
-      "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.7",
-      "description": "Ray Shoesmith is a father, ex-husband, boyfriend and best friend: tough roles to juggle in the modern age. Even harder when you’re a criminal for hire."
-    },
-    {
       "id": "tt0496424",
       "type": "series",
       "name": "30 Rock",
@@ -509,6 +499,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.3",
       "description": "Liz Lemon, the head writer for a late-night TV variety show in New York, tries to juggle all the egos around her while chasing her own dream."
+    },
+    {
+      "id": "tt7472896",
+      "type": "series",
+      "name": "Mr Inbetween",
+      "poster": "https://images.metahub.space/poster/medium/tt7472896/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.7",
+      "description": "Ray Shoesmith is a father, ex-husband, boyfriend and best friend: tough roles to juggle in the modern age. Even harder when you’re a criminal for hire."
     },
     {
       "id": "tt1844624",
@@ -541,16 +541,6 @@
       "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus."
     },
     {
-      "id": "tt2861424",
-      "type": "series",
-      "name": "Rick and Morty",
-      "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "9.0",
-      "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures."
-    },
-    {
       "id": "tt7908628",
       "type": "series",
       "name": "What We Do in the Shadows",
@@ -561,6 +551,16 @@
       "description": "A look into the nightly lives of four vampires who have lived together on Staten Island for over a century."
     },
     {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick and Morty",
+      "poster": "https://images.metahub.space/poster/medium/tt2861424/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures."
+    },
+    {
       "id": "tt17543592",
       "type": "series",
       "name": "Will Trent",
@@ -569,6 +569,16 @@
       "releaseInfo": "2023",
       "imdbRating": "7.7",
       "description": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate."
+    },
+    {
+      "id": "tt7235466",
+      "type": "series",
+      "name": "9-1-1",
+      "poster": "https://images.metahub.space/poster/medium/tt7235466/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "description": "Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives."
     },
     {
       "id": "tt1796960",
@@ -591,26 +601,6 @@
       "description": "Into every generation a slayer is born: one girl in all the world, a chosen one. She alone will wield the strength and skill to fight the vampires, demons, and the forces of darkness; to stop the spread of their evil and the swell of their number. She is the Slayer."
     },
     {
-      "id": "tt7235466",
-      "type": "series",
-      "name": "9-1-1",
-      "poster": "https://images.metahub.space/poster/medium/tt7235466/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8",
-      "description": "Explore the high-pressure experiences of police officers, paramedics and firefighters who are thrust into the most frightening, shocking and heart-stopping situations. These emergency responders must try to balance saving those who are at their most vulnerable with solving the problems in their own lives."
-    },
-    {
-      "id": "tt0106004",
-      "type": "series",
-      "name": "Frasier",
-      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
-      "posterShape": "poster",
-      "releaseInfo": "1993",
-      "imdbRating": "8.2",
-      "description": "After many years spent at the “Cheers” bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty."
-    },
-    {
       "id": "tt2560140",
       "type": "series",
       "name": "Shingeki no Kyojin",
@@ -631,14 +621,14 @@
       "description": "An F.B.I. agent is forced to work with an institutionalized scientist and his son in order to rationalize a brewing storm of unexplained phenomena."
     },
     {
-      "id": "tt4803766",
+      "id": "tt0106004",
       "type": "series",
-      "name": "Alone",
-      "poster": "https://images.metahub.space/poster/medium/tt4803766/img",
+      "name": "Frasier",
+      "poster": "https://images.metahub.space/poster/medium/tt0106004/img",
       "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.4",
-      "description": "Hardcore survivalists are put by themselves in the Vancouver Island wilderness, without camera crews, teams, or producers – on a single mission to stay alive for as long as possible."
+      "releaseInfo": "1993",
+      "imdbRating": "8.2",
+      "description": "After many years spent at the “Cheers” bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty."
     },
     {
       "id": "tt1561755",
@@ -651,34 +641,14 @@
       "description": "Bob Belcher runs a struggling burger shop with his wife and three children."
     },
     {
-      "id": "tt0437005",
+      "id": "tt4803766",
       "type": "series",
-      "name": "Hell's Kitchen",
-      "poster": "https://images.metahub.space/poster/medium/tt0437005/img",
+      "name": "Alone",
+      "poster": "https://images.metahub.space/poster/medium/tt4803766/img",
       "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "7.2",
-      "description": "Aspiring restaurateurs brave Ramsay and his fiery command of the kitchen as he puts the competitors through an intense culinary academy to prove they possess the right combination of ingredients to win a life-changing grand prize."
-    },
-    {
-      "id": "tt1094229",
-      "type": "series",
-      "name": "Heartland",
-      "poster": "https://images.metahub.space/poster/medium/tt1094229/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
+      "releaseInfo": "2015",
       "imdbRating": "8.4",
-      "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times."
-    },
-    {
-      "id": "tt0068098",
-      "type": "series",
-      "name": "M*A*S*H",
-      "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
-      "posterShape": "poster",
-      "releaseInfo": "1972",
-      "imdbRating": "8.5",
-      "description": "The 4077th Mobile Army Surgical Hospital is stuck in the middle of the Korean war. With little help from the circumstances they find themselves in, they are forced to make their own fun. Fond of practical jokes and revenge, the doctors, nurses, administrators, and soldiers often find ways of making wartime life bearable."
+      "description": "Hardcore survivalists are put by themselves in the Vancouver Island wilderness, without camera crews, teams, or producers – on a single mission to stay alive for as long as possible."
     },
     {
       "id": "tt0388629",
@@ -691,14 +661,34 @@
       "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
     },
     {
-      "id": "tt22248376",
+      "id": "tt1094229",
       "type": "series",
-      "name": "Frieren: Beyond Journey's End",
-      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "name": "Heartland",
+      "poster": "https://images.metahub.space/poster/medium/tt1094229/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.9",
-      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+      "releaseInfo": "2007",
+      "imdbRating": "8.4",
+      "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times."
+    },
+    {
+      "id": "tt0437005",
+      "type": "series",
+      "name": "Hell's Kitchen",
+      "poster": "https://images.metahub.space/poster/medium/tt0437005/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "7.2",
+      "description": "Aspiring restaurateurs brave Ramsay and his fiery command of the kitchen as he puts the competitors through an intense culinary academy to prove they possess the right combination of ingredients to win a life-changing grand prize."
+    },
+    {
+      "id": "tt0068098",
+      "type": "series",
+      "name": "M*A*S*H",
+      "poster": "https://images.metahub.space/poster/medium/tt0068098/img",
+      "posterShape": "poster",
+      "releaseInfo": "1972",
+      "imdbRating": "8.5",
+      "description": "The 4077th Mobile Army Surgical Hospital is stuck in the middle of the Korean war. With little help from the circumstances they find themselves in, they are forced to make their own fun. Fond of practical jokes and revenge, the doctors, nurses, administrators, and soldiers often find ways of making wartime life bearable."
     },
     {
       "id": "tt0455275",
@@ -709,6 +699,16 @@
       "releaseInfo": "2005",
       "imdbRating": "8.3",
       "description": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out."
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.9",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
     },
     {
       "id": "tt2788316",
@@ -741,6 +741,16 @@
       "description": "Successful author Richard Castle teams up with NYPD Detective Kate Beckett to solve complex murder cases."
     },
     {
+      "id": "tt9059760",
+      "type": "series",
+      "name": "Normal People",
+      "poster": "https://images.metahub.space/poster/medium/tt9059760/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.4",
+      "description": "Marianne and Connell weave in and out of each other's lives in this exploration of sex, power and the desire to love and be loved."
+    },
+    {
       "id": "tt0412253",
       "type": "series",
       "name": "Veronica Mars",
@@ -751,14 +761,14 @@
       "description": "After her best friend is murdered, her father is removed as county sheriff, and her mother abruptly leaves town, Veronica Mars dedicates her life to cracking the toughest mysteries in the mostly affluent town of Neptune."
     },
     {
-      "id": "tt9059760",
+      "id": "tt3455408",
       "type": "series",
-      "name": "Normal People",
-      "poster": "https://images.metahub.space/poster/medium/tt9059760/img",
+      "name": "The Curse of Oak Island",
+      "poster": "https://images.metahub.space/poster/medium/tt3455408/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.4",
-      "description": "Marianne and Connell weave in and out of each other's lives in this exploration of sex, power and the desire to love and be loved."
+      "releaseInfo": "2014",
+      "imdbRating": "6.8",
+      "description": "Follow brothers Marty and Rick Lagina through their effort to find the speculated - and as of yet undiscovered - buried treasure believed to have been concealed through extraordinary means on Oak Island."
     },
     {
       "id": "tt1837576",
@@ -789,16 +799,6 @@
       "releaseInfo": "2024",
       "imdbRating": "7.5",
       "description": "A spectacular battle of the brains quiz show in which 100 contestants stand on 100 squares on a massive game show floor, competing for a whopping $250,000 prize."
-    },
-    {
-      "id": "tt3455408",
-      "type": "series",
-      "name": "The Curse of Oak Island",
-      "poster": "https://images.metahub.space/poster/medium/tt3455408/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.8",
-      "description": "Follow brothers Marty and Rick Lagina through their effort to find the speculated - and as of yet undiscovered - buried treasure believed to have been concealed through extraordinary means on Oak Island."
     }
   ]
 }

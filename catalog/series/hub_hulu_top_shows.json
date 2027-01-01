@@ -121,6 +121,16 @@
       "description": "Gon, a young boy who lives on Whale Island, dreams of becoming a Hunter like his father, who left when Gon was still young."
     },
     {
+      "id": "tt3212600",
+      "type": "series",
+      "name": "Mahabharatham",
+      "poster": "https://images.metahub.space/poster/medium/tt3212600/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.9",
+      "description": "Mahabharat is a 2013 drama TV series on Star Plus based on Indian legendary epic of the same name. It has been produced by Swastik Pictures and features actors such as Saurabh Raj Jain as Lord Krishna, Shaheer Sheikh as Arjuna, Pooja Sharma as Draupadi, Aham Sharma as Karna and Arav Chowdhary as Bhishma Pitamah. The producers had creative associations with writer Salim Khan, author Devdutt Pattanaik, designer Bhanu Athaiya, music directors Ajay-Atul and Ismail Darbar, action director Ram Shetty and set designer Omang Kumar. The casting of the show is done by Sahil Ansari, Mahesh Chandra Bhatt, Arun Mitra. It started broadcasting on 16 September 2013."
+    },
+    {
       "id": "tt22248376",
       "type": "series",
       "name": "Frieren: Beyond Journey's End",
@@ -211,16 +221,6 @@
       "description": "When Beerus, the God of Destruction, awakens in search of a worthy rival, Goku and his friends face an epic battle to stop him from destroying Earth.\n\nRemastered and re-edited version of Dragon Ball Super."
     },
     {
-      "id": "tt0286486",
-      "type": "series",
-      "name": "The Shield",
-      "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
-      "posterShape": "poster",
-      "releaseInfo": "2002",
-      "imdbRating": "8.7",
-      "description": "The story of an inner-city Los Angeles police precinct where some of the cops aren't above breaking the rules or working against their associates to both keep the streets safe and their self-interests intact."
-    },
-    {
       "id": "tt1934673",
       "type": "series",
       "name": "Homicide Hunter: Lt Joe Kenda",
@@ -229,6 +229,16 @@
       "releaseInfo": "2011",
       "imdbRating": "8.7",
       "description": "A non-fiction investigative series of murder cases told through the personal experience of retired detective, Lieutenant Joe Kenda. Through re-enactments, discussions with investigation teams, and interviews with victims' families and other involved persons, the show highlights Kenda's successes with his 400 homicide case history and 92 percent solution rate."
+    },
+    {
+      "id": "tt0286486",
+      "type": "series",
+      "name": "The Shield",
+      "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "8.7",
+      "description": "The story of an inner-city Los Angeles police precinct where some of the cops aren't above breaking the rules or working against their associates to both keep the streets safe and their self-interests intact."
     },
     {
       "id": "tt7472896",
@@ -249,16 +259,6 @@
       "releaseInfo": "2014",
       "imdbRating": "8.7",
       "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
-    },
-    {
-      "id": "tt3212600",
-      "type": "series",
-      "name": "Mahabharatham",
-      "poster": "https://images.metahub.space/poster/medium/tt3212600/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.7",
-      "description": "Mahabharat is a 2013 drama TV series on Star Plus based on Indian legendary epic of the same name. It has been produced by Swastik Pictures and features actors such as Saurabh Raj Jain as Lord Krishna, Shaheer Sheikh as Arjuna, Pooja Sharma as Draupadi, Aham Sharma as Karna and Arav Chowdhary as Bhishma Pitamah. The producers had creative associations with writer Salim Khan, author Devdutt Pattanaik, designer Bhanu Athaiya, music directors Ajay-Atul and Ismail Darbar, action director Ram Shetty and set designer Omang Kumar. The casting of the show is done by Sahil Ansari, Mahesh Chandra Bhatt, Arun Mitra. It started broadcasting on 16 September 2013."
     },
     {
       "id": "tt0387764",
@@ -331,16 +331,6 @@
       "description": "Finding truth at the intersection of fantasy and reality in the veiled world of professional wrestling."
     },
     {
-      "id": "tt0412142",
-      "type": "series",
-      "name": "House",
-      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
-    },
-    {
       "id": "tt3398540",
       "type": "series",
       "name": "Haikyu!!",
@@ -359,6 +349,16 @@
       "releaseInfo": "2007",
       "imdbRating": "8.7",
       "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
+    },
+    {
+      "id": "tt0412142",
+      "type": "series",
+      "name": "House",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
     },
     {
       "id": "tt0096697",
@@ -431,6 +431,16 @@
       "description": "A dance musical that explores the juxtaposition of several segments of 1980s life and society in New York: the ball culture world, the rise of the luxury Trump-era universe and the downtown social and literary scene."
     },
     {
+      "id": "tt1020116",
+      "type": "series",
+      "name": "Boris",
+      "poster": "https://images.metahub.space/poster/medium/tt1020116/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.6",
+      "description": "Boris is an Italian television series created by Luca Manzi and Carlo Mazzotta, initially produced from 2007 to 2010, with a revival season premiered in 2022.\n\nThe show brings to the stage the behind the scenes of a television set where a troupe is shooting Gli occhi del cuore 2 (The eyes of the heart 2), a satirical portrait of the many fictions airing on the Italian TV networks."
+    },
+    {
       "id": "tt2788316",
       "type": "series",
       "name": "Shōgun",
@@ -449,16 +459,6 @@
       "releaseInfo": "2010",
       "imdbRating": "8.6",
       "description": "The surreal misadventures of two best friends - a blue jay and a raccoon - as they seek to liven up their mundane jobs as groundskeepers at the local park."
-    },
-    {
-      "id": "tt1020116",
-      "type": "series",
-      "name": "Boris",
-      "poster": "https://images.metahub.space/poster/medium/tt1020116/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.6",
-      "description": "Boris is an Italian television series created by Luca Manzi and Carlo Mazzotta, initially produced from 2007 to 2010, with a revival season premiered in 2022.\n\nThe show brings to the stage the behind the scenes of a television set where a troupe is shooting Gli occhi del cuore 2 (The eyes of the heart 2), a satirical portrait of the many fictions airing on the Italian TV networks."
     },
     {
       "id": "tt4508902",
@@ -521,16 +521,6 @@
       "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court."
     },
     {
-      "id": "tt12343534",
-      "type": "series",
-      "name": "Jujutsu Kaisen",
-      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.5",
-      "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
-    },
-    {
       "id": "tt5897304",
       "type": "series",
       "name": "Mob Psycho 100",
@@ -539,6 +529,16 @@
       "releaseInfo": "2016",
       "imdbRating": "8.5",
       "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
+    },
+    {
+      "id": "tt12343534",
+      "type": "series",
+      "name": "Jujutsu Kaisen",
+      "poster": "https://images.metahub.space/poster/medium/tt12343534/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
     },
     {
       "id": "tt0810705",

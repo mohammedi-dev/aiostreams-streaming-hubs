@@ -61,16 +61,6 @@
       "description": "Matt Murdock, a blind lawyer with heightened abilities, is fighting for justice through his bustling law firm, while former mob boss Wilson Fisk pursues his own political endeavors in New York. When their past identities begin to emerge, both men find themselves on an inevitable collision course."
     },
     {
-      "id": "tt50930548",
-      "type": "series",
-      "name": "Animal Oddballs",
-      "poster": "https://images.metahub.space/poster/medium/tt50930548/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
-    },
-    {
       "id": "tt5675620",
       "type": "series",
       "name": "Marvel's The Punisher",
@@ -81,14 +71,14 @@
       "description": "A former Marine out to punish the criminals responsible for his family's murder finds himself ensnared in a military conspiracy."
     },
     {
-      "id": "tt9253284",
+      "id": "tt3322310",
       "type": "series",
-      "name": "Andor",
-      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "name": "Marvel's Iron Fist",
+      "poster": "https://images.metahub.space/poster/medium/tt3322310/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.6",
-      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
+      "releaseInfo": "2017",
+      "imdbRating": "6.4",
+      "description": "Danny Rand resurfaces 15 years after being presumed dead. Now, with the power of the Iron Fist, he seeks to reclaim his past and fulfill his destiny."
     },
     {
       "id": "tt17543592",
@@ -111,14 +101,34 @@
       "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
     },
     {
-      "id": "tt3718778",
+      "id": "tt9253284",
       "type": "series",
-      "name": "Over the Garden Wall",
-      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
       "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.7",
-      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
+    },
+    {
+      "id": "tt0212671",
+      "type": "series",
+      "name": "Malcolm in the Middle",
+      "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.2",
+      "description": "A gifted young teen tries to survive life with his dimwitted, dysfunctional family."
+    },
+    {
+      "id": "tt0437741",
+      "type": "series",
+      "name": "Project Runway",
+      "poster": "https://images.metahub.space/poster/medium/tt0437741/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.4",
+      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel."
     },
     {
       "id": "tt16026746",
@@ -131,14 +141,24 @@
       "description": "The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future."
     },
     {
-      "id": "tt3322312",
+      "id": "tt50930548",
       "type": "series",
-      "name": "Marvel's Daredevil",
-      "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
+      "name": "Animal Oddballs",
+      "poster": "https://images.metahub.space/poster/medium/tt50930548/img",
       "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.6",
-      "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil."
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
+    },
+    {
+      "id": "tt3718778",
+      "type": "series",
+      "name": "Over the Garden Wall",
+      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
     },
     {
       "id": "tt17047510",
@@ -149,16 +169,6 @@
       "releaseInfo": "2022",
       "imdbRating": "6.4",
       "description": "After nearly three decades of being Santa Claus, Scott Calvin’s magic begins to falter. As he struggles to keep up with the demands of the job, he discovers a new clause that forces him to rethink his role as Santa and as a father."
-    },
-    {
-      "id": "tt0437741",
-      "type": "series",
-      "name": "Project Runway",
-      "poster": "https://images.metahub.space/poster/medium/tt0437741/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "7.4",
-      "description": "Aspiring fashion designers compete for a chance to break into the industry in this reality competition. Each week, a designer is eliminated from the competition after exhibiting their work in front of a judges' panel."
     },
     {
       "id": "tt21066182",
@@ -181,6 +191,16 @@
       "description": "Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience."
     },
     {
+      "id": "tt0285403",
+      "type": "series",
+      "name": "Scrubs",
+      "poster": "https://images.metahub.space/poster/medium/tt0285403/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "8.4",
+      "description": "In the unreal world of Sacred Heart Hospital, John \"J.D.\" Dorian learns the ways of medicine, friendship and life."
+    },
+    {
       "id": "tt2364582",
       "type": "series",
       "name": "Marvel's Agents of S.H.I.E.L.D.",
@@ -191,24 +211,24 @@
       "description": "Agent Phil Coulson of S.H.I.E.L.D. (Strategic Homeland Intervention, Enforcement and Logistics Division) puts together a team of agents to investigate the new, the strange and the unknown around the globe, protecting the ordinary from the extraordinary."
     },
     {
-      "id": "tt0212671",
+      "id": "tt0852863",
       "type": "series",
-      "name": "Malcolm in the Middle",
-      "poster": "https://images.metahub.space/poster/medium/tt0212671/img",
+      "name": "Phineas and Ferb",
+      "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
       "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "8.2",
-      "description": "A gifted young teen tries to survive life with his dimwitted, dysfunctional family."
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz."
     },
     {
-      "id": "tt8111088",
+      "id": "tt3322312",
       "type": "series",
-      "name": "The Mandalorian",
-      "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
+      "name": "Marvel's Daredevil",
+      "poster": "https://images.metahub.space/poster/medium/tt3322312/img",
       "posterShape": "poster",
-      "releaseInfo": "2019",
+      "releaseInfo": "2015",
       "imdbRating": "8.6",
-      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter."
+      "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil."
     },
     {
       "id": "tt2357547",
@@ -231,24 +251,14 @@
       "description": "Miraculous superheroes Ladybug and Cat Noir protect the city of Paris from akumatized villains."
     },
     {
-      "id": "tt3322310",
+      "id": "tt1408430",
       "type": "series",
-      "name": "Marvel's Iron Fist",
-      "poster": "https://images.metahub.space/poster/medium/tt3322310/img",
+      "name": "30 for 30",
+      "poster": "https://images.metahub.space/poster/medium/tt1408430/img",
       "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.4",
-      "description": "Danny Rand resurfaces 15 years after being presumed dead. Now, with the power of the Iron Fist, he seeks to reclaim his past and fulfill his destiny."
-    },
-    {
-      "id": "tt0285333",
-      "type": "series",
-      "name": "Alias",
-      "poster": "https://images.metahub.space/poster/medium/tt0285333/img",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "7.6",
-      "description": "Sydney Bristow, an agent who has been tricked to believe she is working for the U.S. government, is actually working for a criminal organization named the Alliance of Twelve. Upon learning this, Sydney becomes a double agent for the real CIA."
+      "releaseInfo": "2009",
+      "imdbRating": "8.8",
+      "description": "30 for 30 is the title for a series of documentary films airing on ESPN, its sister networks, and online highlighting interesting people and events in sports history. This currently includes four \"volumes\" of 30 episodes each, a 13-episode series under the ESPN Films Presents title in 2011–2012, and a series of 30 for 30 Shorts shown through the ESPN.com website. The series has also expanded to include Soccer Stories, which aired in advance of the 2014 FIFA World Cup, and audio podcasts.  This entry refers to the main Volumes of the series presented by ESPN"
     },
     {
       "id": "tt10160804",
@@ -261,6 +271,16 @@
       "description": "Former Avenger Clint Barton has a seemingly simple mission: get back to his family for Christmas. Possible? Maybe with the help of Kate Bishop, a 22-year-old archer with dreams of becoming a superhero. The two are forced to work together when a presence from Barton’s past threatens to derail far more than the festive spirit."
     },
     {
+      "id": "tt0285333",
+      "type": "series",
+      "name": "Alias",
+      "poster": "https://images.metahub.space/poster/medium/tt0285333/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "7.6",
+      "description": "Sydney Bristow, an agent who has been tricked to believe she is working for the U.S. government, is actually working for a criminal organization named the Alliance of Twelve. Upon learning this, Sydney becomes a double agent for the real CIA."
+    },
+    {
       "id": "tt1327801",
       "type": "series",
       "name": "Glee",
@@ -269,16 +289,6 @@
       "releaseInfo": "2009",
       "imdbRating": "6.8",
       "description": "In this musical comedy, optimistic high school teacher Will Schuester tries to refuel his own passion while reinventing the high school's glee club and challenging a group of outcasts to realize their star potential as they strive to outshine their singing competition while navigating the cruel halls of McKinley High."
-    },
-    {
-      "id": "tt1408430",
-      "type": "series",
-      "name": "30 for 30",
-      "poster": "https://images.metahub.space/poster/medium/tt1408430/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.8",
-      "description": "30 for 30 is the title for a series of documentary films airing on ESPN, its sister networks, and online highlighting interesting people and events in sports history. This currently includes four \"volumes\" of 30 episodes each, a 13-episode series under the ESPN Films Presents title in 2011–2012, and a series of 30 for 30 Shorts shown through the ESPN.com website. The series has also expanded to include Soccer Stories, which aired in advance of the 2014 FIFA World Cup, and audio podcasts.  This entry refers to the main Volumes of the series presented by ESPN"
     },
     {
       "id": "tt0103584",
@@ -291,14 +301,14 @@
       "description": "The X-Men are an elite team of mutants, genetically gifted human beings with superpowers, sworn to fight for mutant rights against hostile Government agencies, whilst at the same time protecting mankind from mutant supremacist Magneto who seeks to destroy the human race in return for the atrocities committed against mutant kind."
     },
     {
-      "id": "tt0285403",
+      "id": "tt6135682",
       "type": "series",
-      "name": "Scrubs",
-      "poster": "https://images.metahub.space/poster/medium/tt0285403/img",
+      "name": "Marvel's Spider-Man",
+      "poster": "https://images.metahub.space/poster/medium/tt6135682/img",
       "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "8.4",
-      "description": "In the unreal world of Sacred Heart Hospital, John \"J.D.\" Dorian learns the ways of medicine, friendship and life."
+      "releaseInfo": "2017",
+      "imdbRating": "6.2",
+      "description": "An insecure but courageous and intelligent teen named Peter Parker, a new student of Midtown High, is bitten by a radioactive spider and given powers. He becomes a hero named Spider-Man after the death of his uncle and he must adapt to this new way of life."
     },
     {
       "id": "tt15571732",
@@ -309,16 +319,6 @@
       "releaseInfo": "2024",
       "imdbRating": "7.1",
       "description": "Agatha Harkness gathers a coven of witches and sets off down, down, down The Witches' Road."
-    },
-    {
-      "id": "tt6135682",
-      "type": "series",
-      "name": "Marvel's Spider-Man",
-      "poster": "https://images.metahub.space/poster/medium/tt6135682/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.2",
-      "description": "An insecure but courageous and intelligent teen named Peter Parker, a new student of Midtown High, is bitten by a radioactive spider and given powers. He becomes a hero named Spider-Man after the death of his uncle and he must adapt to this new way of life."
     },
     {
       "id": "tt31614348",
@@ -381,16 +381,6 @@
       "description": "Justin Russo has chosen to lead a normal, mortal life with his family, Giada, Roman and Milo. But when Justin's sister Alex brings Billie to his home seeking help, Justin realizes he must dust off his magical skills to mentor the wizard-in-training while also juggling his everyday responsibilities — and safeguarding the future of the Wizard World."
     },
     {
-      "id": "tt10234724",
-      "type": "series",
-      "name": "Moon Knight",
-      "poster": "https://images.metahub.space/poster/medium/tt10234724/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "description": "When Steven Grant, a mild-mannered gift-shop employee, becomes plagued with blackouts and memories of another life, he discovers he has dissociative identity disorder and shares a body with mercenary Marc Spector. As Steven/Marc’s enemies converge upon them, they must navigate their complex identities while thrust into a deadly mystery among the powerful gods of Egypt."
-    },
-    {
       "id": "tt13623126",
       "type": "series",
       "name": "Ironheart",
@@ -399,6 +389,16 @@
       "releaseInfo": "2025",
       "imdbRating": "4.5",
       "description": "After the events of Black Panther: Wakanda Forever, technology is pitted against magic when Riri Williams, a young, genius inventor determined to make her mark on the world, returns to her hometown of Chicago. Her unique take on building iron suits is brilliant, but in pursuit of her ambitions, she finds herself wrapped up with the mysterious yet charming Parker Robbins aka \"The Hood.\""
+    },
+    {
+      "id": "tt10234724",
+      "type": "series",
+      "name": "Moon Knight",
+      "poster": "https://images.metahub.space/poster/medium/tt10234724/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "description": "When Steven Grant, a mild-mannered gift-shop employee, becomes plagued with blackouts and memories of another life, he discovers he has dissociative identity disorder and shares a body with mercenary Marc Spector. As Steven/Marc’s enemies converge upon them, they must navigate their complex identities while thrust into a deadly mystery among the powerful gods of Egypt."
     }
   ]
 }

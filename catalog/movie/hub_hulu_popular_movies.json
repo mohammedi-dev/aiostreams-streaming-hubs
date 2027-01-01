@@ -111,10 +111,10 @@
       "description": "A discarded silk top-hat becomes the focus of a struggle between a washed-up stage magician and a group of schoolchildren, after it magically brings a snowman to life. Realizing that newly-living Frosty will melt in spring unless he takes refuge in a colder climate, the magic snowman and Karen, a young girl whom he befriends, stow away on a freight train headed for the North Pole. Little do they know that the magician is following them, and he wants his hat back!"
     },
     {
-      "id": "tt0104431",
+      "id": "tt28324464",
       "type": "movie",
       "name": "Home Alone 2: Lost in New York",
-      "poster": "https://images.metahub.space/poster/medium/tt0104431/img",
+      "poster": "https://images.metahub.space/poster/medium/tt28324464/img",
       "posterShape": "poster",
       "releaseInfo": "1992",
       "imdbRating": "7.0",
@@ -141,16 +141,6 @@
       "description": "Kris Kringle, seemingly the embodiment of Santa Claus, is asked to portray the jolly old fellow at Macy's following his performance in the Thanksgiving Day parade. His portrayal is so complete that many begin to question if he truly is Santa Claus, while others question his sanity."
     },
     {
-      "id": "tt0114924",
-      "type": "movie",
-      "name": "While You Were Sleeping",
-      "poster": "https://images.metahub.space/poster/medium/tt0114924/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "6.8",
-      "description": "A transit worker pulls commuter Peter off railway tracks after he's mugged, but—while he's in a coma—his family mistakenly thinks she's Peter's fiancée, and she doesn't correct them. Things get more complicated when she falls for his brother, who's not quite sure that she's who she claims to be."
-    },
-    {
       "id": "tt27706593",
       "type": "movie",
       "name": "The Rivals of Amziah King",
@@ -159,6 +149,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.5",
       "description": "Deep within the backwoods of rural Oklahoma, charismatic and musically gifted Amziah King herds a bluegrass-playing band of misfits while overseeing the premier honey-making operation in town. When Amziah’s estranged foster daughter unexpectedly returns, Amziah leaps at the possibility to renew connection and create a family business. But the honey game is ruthless, and Amziah’s rivals threaten to destroy everything he has built."
+    },
+    {
+      "id": "tt0114924",
+      "type": "movie",
+      "name": "While You Were Sleeping",
+      "poster": "https://images.metahub.space/poster/medium/tt0114924/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "6.8",
+      "description": "A transit worker pulls commuter Peter off railway tracks after he's mugged, but—while he's in a coma—his family mistakenly thinks she's Peter's fiancée, and she doesn't correct them. Things get more complicated when she falls for his brother, who's not quite sure that she's who she claims to be."
     },
     {
       "id": "tt34966562",
@@ -191,16 +191,6 @@
       "description": "After inheriting a remote Montana house, Jackson moves there from New York with his partner Grace, and the couple soon welcome a child. As Jackson becomes increasingly absent and rural isolation sets in, Grace struggles with loneliness, creative frustration, and unresolved emotional wounds. What begins as an attempt at renewal gradually turns into an intense psychological descent, placing strain on their relationship and exposing the fragile balance between love, identity, and motherhood."
     },
     {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "The Prestige",
-      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
-    },
-    {
       "id": "tt5040012",
       "type": "movie",
       "name": "Nosferatu",
@@ -209,6 +199,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.1",
       "description": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake."
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "The Prestige",
+      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
     },
     {
       "id": "tt35522483",
@@ -221,16 +221,6 @@
       "description": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008."
     },
     {
-      "id": "tt0099423",
-      "type": "movie",
-      "name": "Die Hard 2",
-      "poster": "https://images.metahub.space/poster/medium/tt0099423/img",
-      "posterShape": "poster",
-      "releaseInfo": "1990",
-      "imdbRating": "7.2",
-      "description": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dulles International Airport, terrorists take over the air traffic control system in a plot to free a South American army general and drug smuggler being flown into the US to face drug charges. It's now up to McClane to take on the terrorists, while coping with an inept airport police chief, an uncooperative anti-terrorist squad, and the life of his wife and everyone else trapped in planes circling overhead."
-    },
-    {
       "id": "tt2283362",
       "type": "movie",
       "name": "Jumanji: Welcome to the Jungle",
@@ -239,16 +229,6 @@
       "releaseInfo": "2017",
       "imdbRating": "6.9",
       "description": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!"
-    },
-    {
-      "id": "tt1341338",
-      "type": "movie",
-      "name": "Good Luck, Have Fun, Don't Die",
-      "poster": "https://images.metahub.space/poster/medium/tt1341338/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "description": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence."
     },
     {
       "id": "tt4263482",
@@ -269,6 +249,26 @@
       "releaseInfo": "2019",
       "imdbRating": "6.6",
       "description": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game."
+    },
+    {
+      "id": "tt0099423",
+      "type": "movie",
+      "name": "Die Hard 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0099423/img",
+      "posterShape": "poster",
+      "releaseInfo": "1990",
+      "imdbRating": "7.2",
+      "description": "One year after his heroics in Los Angeles, John McClane is an off-duty cop who is the wrong guy in the wrong place at the wrong time. On a snowy Christmas Eve, as he waits for his wife's plane to land at Washington Dulles International Airport, terrorists take over the air traffic control system in a plot to free a South American army general and drug smuggler being flown into the US to face drug charges. It's now up to McClane to take on the terrorists, while coping with an inept airport police chief, an uncooperative anti-terrorist squad, and the life of his wife and everyone else trapped in planes circling overhead."
+    },
+    {
+      "id": "tt1341338",
+      "type": "movie",
+      "name": "Good Luck, Have Fun, Don't Die",
+      "poster": "https://images.metahub.space/poster/medium/tt1341338/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence."
     },
     {
       "id": "tt35672862",
@@ -371,16 +371,6 @@
       "description": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell."
     },
     {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Holiday Ever After: A Disney World Wish Come True",
-      "poster": "https://images.metahub.space/poster/medium/tt39126701/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "description": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after."
-    },
-    {
       "id": "tt33612209",
       "type": "movie",
       "name": "The Devil Wears Prada 2",
@@ -391,6 +381,16 @@
       "description": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival."
     },
     {
+      "id": "tt39126701",
+      "type": "movie",
+      "name": "Holiday Ever After: A Disney World Wish Come True",
+      "poster": "https://images.metahub.space/poster/medium/tt39126701/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "description": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after."
+    },
+    {
       "id": "tt17526714",
       "type": "movie",
       "name": "The Substance",
@@ -399,6 +399,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.2",
       "description": "A fading celebrity takes a black-market drug: a cell-replicating substance that helps her create a younger, better version of herself."
+    },
+    {
+      "id": "tt35520290",
+      "type": "movie",
+      "name": "The Baltimorons",
+      "poster": "https://images.metahub.space/poster/medium/tt35520290/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "description": "A newly sober man's Christmas Eve dental emergency leads to an unexpected romance with his older dentist as they explore Baltimore together."
     },
     {
       "id": "tt0093779",
@@ -431,16 +441,6 @@
       "description": "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery of a priceless Renaissance painting, the battle for an enormous family fortune and the slow and then sudden upheavals that transformed Europe during the first half of the 20th century."
     },
     {
-      "id": "tt39219651",
-      "type": "movie",
-      "name": "The 12 Dates of Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt39219651/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.1",
-      "description": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right."
-    },
-    {
       "id": "tt5247302",
       "type": "movie",
       "name": "Die Hard: With a Vengeance",
@@ -449,16 +449,6 @@
       "releaseInfo": "1995",
       "imdbRating": "7.6",
       "description": "New York detective John McClane is back and kicking bad-guy butt in the third installment of this action-packed series, which finds him teaming with civilian Zeus Carver to prevent the loss of innocent lives. McClane thought he'd seen it all, until a genius named Simon engages McClane, his new \"partner\" -- and his beloved city -- in a deadly game that demands their concentration."
-    },
-    {
-      "id": "tt35520290",
-      "type": "movie",
-      "name": "The Baltimorons",
-      "poster": "https://images.metahub.space/poster/medium/tt35520290/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "description": "A newly sober man's Christmas Eve dental emergency leads to an unexpected romance with his older dentist as they explore Baltimore together."
     },
     {
       "id": "tt3659388",
@@ -471,24 +461,14 @@
       "description": "During a manned mission to Mars, Astronaut Mark Watney is presumed dead after a fierce storm and left behind by his crew. But Watney has survived and finds himself stranded and alone on the hostile planet. With only meager supplies, he must draw upon his ingenuity, wit and spirit to subsist and find a way to signal to Earth that he is alive."
     },
     {
-      "id": "tt8820258",
+      "id": "tt39219651",
       "type": "movie",
-      "name": "Super Troopers 3",
-      "poster": "https://images.metahub.space/poster/medium/tt8820258/img",
+      "name": "The 12 Dates of Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt39219651/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.7",
-      "description": "When Farva’s wildly over-the-top Indian engagement to Thorny’s sister spirals into chaos, the Super Troopers must navigate Thorny’s schemes to break up the relationship, while trying to crack a pernicious new drug ring  — all to save the day and maybe the wedding itself."
-    },
-    {
-      "id": "tt8522006",
-      "type": "movie",
-      "name": "Happiest Season",
-      "poster": "https://images.metahub.space/poster/medium/tt8522006/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "6.6",
-      "description": "A young woman's plans to propose to her girlfriend while at her family's annual holiday party are upended when she discovers her partner hasn't yet come out to her conservative parents."
+      "imdbRating": "5.1",
+      "description": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right."
     },
     {
       "id": "tt0209144",
@@ -501,14 +481,34 @@
       "description": "Leonard Shelby is tracking down the man who raped and murdered his wife. The difficulty of locating his wife's killer, however, is compounded by the fact that he suffers from a rare, untreatable form of short-term memory loss. Although he can recall details of life before his accident, Leonard cannot remember what happened fifteen minutes ago, where he's going, or why."
     },
     {
-      "id": "tt11813216",
+      "id": "tt8772262",
       "type": "movie",
-      "name": "The Banshees of Inisherin",
-      "poster": "https://images.metahub.space/poster/medium/tt11813216/img",
+      "name": "Midsommar",
+      "poster": "https://images.metahub.space/poster/medium/tt8772262/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "description": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them."
+      "releaseInfo": "2019",
+      "imdbRating": "7.1",
+      "description": "Several friends travel to Sweden to study as anthropologists a summer festival that is held every ninety years in the remote hometown of one of them. What begins as a dream vacation in a place where the sun never sets, gradually turns into a dark nightmare as the mysterious inhabitants invite them to participate in their disturbing festive activities."
+    },
+    {
+      "id": "tt8522006",
+      "type": "movie",
+      "name": "Happiest Season",
+      "poster": "https://images.metahub.space/poster/medium/tt8522006/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.6",
+      "description": "A young woman's plans to propose to her girlfriend while at her family's annual holiday party are upended when she discovers her partner hasn't yet come out to her conservative parents."
+    },
+    {
+      "id": "tt8820258",
+      "type": "movie",
+      "name": "Super Troopers 3",
+      "poster": "https://images.metahub.space/poster/medium/tt8820258/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.7",
+      "description": "When Farva’s wildly over-the-top Indian engagement to Thorny’s sister spirals into chaos, the Super Troopers must navigate Thorny’s schemes to break up the relationship, while trying to crack a pernicious new drug ring  — all to save the day and maybe the wedding itself."
     },
     {
       "id": "tt0359950",
@@ -521,24 +521,14 @@
       "description": "A timid magazine photo manager who lives life vicariously through daydreams embarks on a true-life adventure when a negative goes missing."
     },
     {
-      "id": "tt8772262",
+      "id": "tt11813216",
       "type": "movie",
-      "name": "Midsommar",
-      "poster": "https://images.metahub.space/poster/medium/tt8772262/img",
+      "name": "The Banshees of Inisherin",
+      "poster": "https://images.metahub.space/poster/medium/tt11813216/img",
       "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.1",
-      "description": "Several friends travel to Sweden to study as anthropologists a summer festival that is held every ninety years in the remote hometown of one of them. What begins as a dream vacation in a place where the sun never sets, gradually turns into a dark nightmare as the mysterious inhabitants invite them to participate in their disturbing festive activities."
-    },
-    {
-      "id": "tt1448754",
-      "type": "movie",
-      "name": "Thanksgiving",
-      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan."
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "description": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them."
     },
     {
       "id": "tt30691214",
@@ -551,24 +541,14 @@
       "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends."
     },
     {
-      "id": "tt0095107",
+      "id": "tt1448754",
       "type": "movie",
-      "name": "Ernest Saves Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0095107/img",
+      "name": "Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
       "posterShape": "poster",
-      "releaseInfo": "1988",
-      "imdbRating": "5.8",
-      "description": "When Santa Claus decides to retire and pass on his magic bag of Christmas surprises to a new Saint Nick, he enlists the aid of a hilarious assortment of characters. A perky teen runaway and hapless taxi driver Ernest P. Worrell must convince a skeptical kiddie-show host to take over the post of Father Christmas."
-    },
-    {
-      "id": "tt12593682",
-      "type": "movie",
-      "name": "Bullet Train",
-      "poster": "https://images.metahub.space/poster/medium/tt12593682/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "description": "Unlucky assassin Ladybug is determined to do his job peacefully after one too many gigs gone off the rails. Fate, however, may have other plans, as Ladybug's latest mission puts him on a collision course with lethal adversaries from around the globe—all with connected, yet conflicting, objectives—on the world's fastest train."
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan."
     },
     {
       "id": "tt33978029",
@@ -581,14 +561,14 @@
       "description": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all."
     },
     {
-      "id": "tt12299608",
+      "id": "tt0095107",
       "type": "movie",
-      "name": "Mickey 17",
-      "poster": "https://images.metahub.space/poster/medium/tt12299608/img",
+      "name": "Ernest Saves Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0095107/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet."
+      "releaseInfo": "1988",
+      "imdbRating": "5.8",
+      "description": "When Santa Claus decides to retire and pass on his magic bag of Christmas surprises to a new Saint Nick, he enlists the aid of a hilarious assortment of characters. A perky teen runaway and hapless taxi driver Ernest P. Worrell must convince a skeptical kiddie-show host to take over the post of Father Christmas."
     },
     {
       "id": "tt27714581",
@@ -601,6 +581,26 @@
       "description": "Sisters Nora and Agnes reunite with their estranged father, the charismatic Gustav, a once-renowned director who offers stage actress Nora a role in what he hopes will be his comeback film. When Nora turns it down, she soon discovers he has given her part to an eager young Hollywood star. Suddenly, the two sisters must navigate their complicated relationship with their father -- and deal with an American star dropped right into the middle of their complex family dynamics."
     },
     {
+      "id": "tt12299608",
+      "type": "movie",
+      "name": "Mickey 17",
+      "poster": "https://images.metahub.space/poster/medium/tt12299608/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "During a human expedition to colonize space, Mickey 17, a so-called \"expendable\" employee, is sent to explore an ice planet."
+    },
+    {
+      "id": "tt0114558",
+      "type": "movie",
+      "name": "Strange Days",
+      "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "7.2",
+      "description": "In the last days of 1999, ex-cop turned street hustler Lenny Nero receives a disc which contains the memories of the murder of a prostitute. With the help of bodyguard Mace, he starts to investigate and is pulled deeper and deeper in a whirl of murder, blackmail and intrigue."
+    },
+    {
       "id": "tt0099487",
       "type": "movie",
       "name": "Edward Scissorhands",
@@ -609,16 +609,6 @@
       "releaseInfo": "1990",
       "imdbRating": "7.8",
       "description": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward."
-    },
-    {
-      "id": "tt28607951",
-      "type": "movie",
-      "name": "Anora",
-      "poster": "https://images.metahub.space/poster/medium/tt28607951/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "description": "A young stripper from Brooklyn impulsively marries the son of Russian oligarchs, but her fairy tale is threatened when his parents set out for New York to get the marriage annulled."
     },
     {
       "id": "tt25052668",
@@ -631,6 +621,26 @@
       "description": "A family gathers on Christmas Eve for what could be the last holiday in their ancestral home. As the night wears on and tensions arise, one of the teenagers sneaks out with her friends to claim the wintry suburb for her own."
     },
     {
+      "id": "tt12593682",
+      "type": "movie",
+      "name": "Bullet Train",
+      "poster": "https://images.metahub.space/poster/medium/tt12593682/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "description": "Unlucky assassin Ladybug is determined to do his job peacefully after one too many gigs gone off the rails. Fate, however, may have other plans, as Ladybug's latest mission puts him on a collision course with lethal adversaries from around the globe—all with connected, yet conflicting, objectives—on the world's fastest train."
+    },
+    {
+      "id": "tt28607951",
+      "type": "movie",
+      "name": "Anora",
+      "poster": "https://images.metahub.space/poster/medium/tt28607951/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "description": "A young stripper from Brooklyn impulsively marries the son of Russian oligarchs, but her fairy tale is threatened when his parents set out for New York to get the marriage annulled."
+    },
+    {
       "id": "tt0117372",
       "type": "movie",
       "name": "The Preacher's Wife",
@@ -639,16 +649,6 @@
       "releaseInfo": "1996",
       "imdbRating": "5.8",
       "description": "Good-natured Reverend Henry Biggs finds that his marriage to choir mistress Julia is flagging, due to his constant absence caring for the deprived neighborhood they live in. On top of all this, his church is coming under threat from property developer Joe Hamilton. In desperation, Biggs prays to God for help – which arrives in the form of an angel named Dudley."
-    },
-    {
-      "id": "tt0114558",
-      "type": "movie",
-      "name": "Strange Days",
-      "poster": "https://images.metahub.space/poster/medium/tt0114558/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "7.2",
-      "description": "In the last days of 1999, ex-cop turned street hustler Lenny Nero receives a disc which contains the memories of the murder of a prostitute. With the help of bodyguard Mace, he starts to investigate and is pulled deeper and deeper in a whirl of murder, blackmail and intrigue."
     },
     {
       "id": "tt0141109",
@@ -671,14 +671,14 @@
       "description": "When the matriarch of the Graham family passes away, her daughter begins to unravel cryptic and increasingly terrifying secrets about her ancestry."
     },
     {
-      "id": "tt21823606",
+      "id": "tt12908150",
       "type": "movie",
-      "name": "A Real Pain",
-      "poster": "https://images.metahub.space/poster/medium/tt21823606/img",
+      "name": "The Life of Chuck",
+      "poster": "https://images.metahub.space/poster/medium/tt12908150/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "description": "Mismatched cousins David and Benji reunite for a tour through Poland to honor their beloved grandmother. The adventure takes a turn when the pair's old tensions resurface against the backdrop of their family history."
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "In this extraordinary story of an ordinary man, Charles 'Chuck' Krantz experiences the wonder of love, the heartbreak of loss, and the multitudes contained in all of us."
     },
     {
       "id": "tt0090605",
@@ -691,14 +691,14 @@
       "description": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426."
     },
     {
-      "id": "tt12908150",
+      "id": "tt32298285",
       "type": "movie",
-      "name": "The Life of Chuck",
-      "poster": "https://images.metahub.space/poster/medium/tt12908150/img",
+      "name": "Sirât",
+      "poster": "https://images.metahub.space/poster/medium/tt32298285/img",
       "posterShape": "poster",
       "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "description": "In this extraordinary story of an ordinary man, Charles 'Chuck' Krantz experiences the wonder of love, the heartbreak of loss, and the multitudes contained in all of us."
+      "imdbRating": "7.0",
+      "description": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there."
     },
     {
       "id": "tt15791034",
@@ -711,6 +711,16 @@
       "description": "In town for a job interview, a young woman arrives at her Airbnb late at night only to find that it has been mistakenly double-booked and a strange man is already staying there. Against her better judgement, she decides to stay the night anyway."
     },
     {
+      "id": "tt21823606",
+      "type": "movie",
+      "name": "A Real Pain",
+      "poster": "https://images.metahub.space/poster/medium/tt21823606/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "description": "Mismatched cousins David and Benji reunite for a tour through Poland to honor their beloved grandmother. The adventure takes a turn when the pair's old tensions resurface against the backdrop of their family history."
+    },
+    {
       "id": "tt27847051",
       "type": "movie",
       "name": "The Secret Agent",
@@ -719,26 +729,6 @@
       "releaseInfo": "2025",
       "imdbRating": "7.1",
       "description": "Amid the political turmoil of Brazil in 1977, a technology expert is forced into hiding and seeks help from the underground resistance as he tries to flee the country with his young son."
-    },
-    {
-      "id": "tt33295741",
-      "type": "movie",
-      "name": "Redux Redux",
-      "poster": "https://images.metahub.space/poster/medium/tt33295741/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
-      "description": "In an attempt to avenge her daughter’s death, Irene Kelly travels through parallel universes, killing her daughter’s murderer again and again. As she becomes consumed by vengeance, her humanity begins to slip away—until the cycle is disrupted when she rescues Mia, a sharp-witted teenager already marked by the killer."
-    },
-    {
-      "id": "tt32298285",
-      "type": "movie",
-      "name": "Sirât",
-      "poster": "https://images.metahub.space/poster/medium/tt32298285/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "description": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there."
     },
     {
       "id": "tt26584495",
@@ -771,14 +761,14 @@
       "description": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary."
     },
     {
-      "id": "tt21192142",
+      "id": "tt14142060",
       "type": "movie",
-      "name": "All of Us Strangers",
-      "poster": "https://images.metahub.space/poster/medium/tt21192142/img",
+      "name": "Rental Family",
+      "poster": "https://images.metahub.space/poster/medium/tt14142060/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "description": "One night in his near-empty tower block in contemporary London, Adam has a chance encounter with a mysterious neighbor, which punctures the rhythm of his everyday life."
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "An American actor in Tokyo struggles to find purpose until he lands an unusual gig: working for a Japanese 'rental family' agency, playing stand-in roles for strangers. As he immerses himself in his clients' worlds, he begins to form genuine bonds that blur the lines between performance and reality."
     },
     {
       "id": "tt1262426",
@@ -789,6 +779,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.3",
       "description": "In the land of Oz, ostracized and misunderstood green-skinned Elphaba is forced to share a room with the popular aristocrat Glinda at Shiz University, and the two's unlikely friendship is tested as they begin to fulfill their respective destinies as Glinda the Good and the Wicked Witch of the West."
+    },
+    {
+      "id": "tt21192142",
+      "type": "movie",
+      "name": "All of Us Strangers",
+      "poster": "https://images.metahub.space/poster/medium/tt21192142/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "description": "One night in his near-empty tower block in contemporary London, Adam has a chance encounter with a mysterious neighbor, which punctures the rhythm of his everyday life."
     },
     {
       "id": "tt0117509",

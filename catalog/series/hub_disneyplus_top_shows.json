@@ -251,16 +251,6 @@
       "description": "The adventures of 13-year-old, self-centered Anne Boonchuy who is magically transported to the fictitious world of Amphibia, a rural marshland full of frog-people. With the help of an excitable young frog named Sprig, Anne will become a hero and discover the first true friendship of her life."
     },
     {
-      "id": "tt21348558",
-      "type": "series",
-      "name": "In the SOOP: Friendcation",
-      "poster": "https://images.metahub.space/poster/medium/tt21348558/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.3",
-      "description": "In their first public travel record, five friends, Park Seo-joon, Peakboy, Choi Woo-shik, Park Hyung-sik, and V are sent on a four-day friendcation to Goseong."
-    },
-    {
       "id": "tt1626038",
       "type": "series",
       "name": "The Avengers: Earth's Mightiest Heroes",
@@ -269,6 +259,16 @@
       "releaseInfo": "2010",
       "imdbRating": "8.3",
       "description": "The most powerful villains on the planet escape from prison. However, none of the superheroes can stop them without help, not even S.H.I.E.L.D. The Avengers then join forces to fight evil, and discover that as a group they are stronger."
+    },
+    {
+      "id": "tt21348558",
+      "type": "series",
+      "name": "In the SOOP: Friendcation",
+      "poster": "https://images.metahub.space/poster/medium/tt21348558/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.3",
+      "description": "In their first public travel record, five friends, Park Seo-joon, Peakboy, Choi Woo-shik, Park Hyung-sik, and V are sent on a four-day friendcation to Goseong."
     },
     {
       "id": "tt0212671",
@@ -321,6 +321,16 @@
       "description": "Schoolhouse Rock! is an American interstitial programming series of animated musical educational short films that aired during the Saturday morning children's programming on the U.S. television network ABC. The topics covered included grammar, science, economics, history, mathematics, and civics. The series' original run lasted from 1973 to 1985, and was later revived with both old and new episodes airing from 1993 to 1999. Additional episodes were produced as recently as 2009 for direct-to-video release."
     },
     {
+      "id": "tt0852863",
+      "type": "series",
+      "name": "Phineas and Ferb",
+      "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz."
+    },
+    {
       "id": "tt1812523",
       "type": "series",
       "name": "Tron: Uprising",
@@ -339,16 +349,6 @@
       "releaseInfo": "2022",
       "imdbRating": "8.1",
       "description": "Journey into the lives of two distinctly different Jedi from the prequel era – Ahsoka Tano and Count Dooku. Each will be put to the test as they make choices that will define their destinies."
-    },
-    {
-      "id": "tt0852863",
-      "type": "series",
-      "name": "Phineas and Ferb",
-      "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz."
     },
     {
       "id": "tt2768802",
@@ -521,16 +521,6 @@
       "description": "The 'Bad Batch' of elite and experimental clones make their way through an ever-changing galaxy in the immediate aftermath of the Clone Wars."
     },
     {
-      "id": "tt2357547",
-      "type": "series",
-      "name": "Marvel's Jessica Jones",
-      "poster": "https://images.metahub.space/poster/medium/tt2357547/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.8",
-      "description": "After a tragic ending to her short-lived super hero stint, Jessica Jones is rebuilding her personal life and career as a detective who gets pulled into cases involving people with extraordinary abilities in New York City."
-    },
-    {
       "id": "tt3475734",
       "type": "series",
       "name": "Marvel's Agent Carter",
@@ -541,6 +531,16 @@
       "description": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers."
     },
     {
+      "id": "tt2357547",
+      "type": "series",
+      "name": "Marvel's Jessica Jones",
+      "poster": "https://images.metahub.space/poster/medium/tt2357547/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.8",
+      "description": "After a tragic ending to her short-lived super hero stint, Jessica Jones is rebuilding her personal life and career as a detective who gets pulled into cases involving people with extraordinary abilities in New York City."
+    },
+    {
       "id": "tt4902964",
       "type": "series",
       "name": "Rapunzel's Tangled Adventure",
@@ -549,6 +549,16 @@
       "releaseInfo": "2017",
       "imdbRating": "7.7",
       "description": "Set between “Tangled” and “Tangled Ever After,” this animated adventure/comedy series unfolds as Rapunzel acquaints herself with her parents, her kingdom and the people of Corona."
+    },
+    {
+      "id": "tt1943524",
+      "type": "series",
+      "name": "The Finder",
+      "poster": "https://images.metahub.space/poster/medium/tt1943524/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
+      "description": "Walter Sherman, an Iraq War veteran, has the extraordinary ability to help people find the unfindable."
     },
     {
       "id": "tt18970038",
@@ -569,16 +579,6 @@
       "releaseInfo": "2023",
       "imdbRating": "7.7",
       "description": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate."
-    },
-    {
-      "id": "tt1943524",
-      "type": "series",
-      "name": "The Finder",
-      "poster": "https://images.metahub.space/poster/medium/tt1943524/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.7",
-      "description": "Walter Sherman, an Iraq War veteran, has the extraordinary ability to help people find the unfindable."
     },
     {
       "id": "tt0165052",

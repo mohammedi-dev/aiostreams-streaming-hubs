@@ -151,16 +151,6 @@
       "description": "A Happy alien, Takopi, lands on Earth with one mission: to spread happiness! When he meets Shizuka, a lonely fourth grader, he vows to bring back her smile using his magical Happy Gadgets. But as he uncovers the pain in her life, Takopi learns that true happiness may require more than gadgets."
     },
     {
-      "id": "tt3398540",
-      "type": "series",
-      "name": "Haikyu!!",
-      "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.7",
-      "description": "Inspired by a small-statured pro volleyball player, Hinata creates a volleyball team in his last year of middle school. Unfortunately the team is matched up against the \"King of the Court\" Tobio Kageyama’s team in their first tournament and inevitably lose. After the crushing defeat, Hinata vows to surpass Kageyama After entering high school, Hinata joins the volleyball team only to find that Tobio has also joined."
-    },
-    {
       "id": "tt0988824",
       "type": "series",
       "name": "Naruto: Shippûden",
@@ -169,6 +159,16 @@
       "releaseInfo": "2007",
       "imdbRating": "8.7",
       "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
+    },
+    {
+      "id": "tt3398540",
+      "type": "series",
+      "name": "Haikyu!!",
+      "poster": "https://images.metahub.space/poster/medium/tt3398540/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "Inspired by a small-statured pro volleyball player, Hinata creates a volleyball team in his last year of middle school. Unfortunately the team is matched up against the \"King of the Court\" Tobio Kageyama’s team in their first tournament and inevitably lose. After the crushing defeat, Hinata vows to surpass Kageyama After entering high school, Hinata joins the volleyball team only to find that Tobio has also joined."
     },
     {
       "id": "tt2359704",
@@ -291,16 +291,6 @@
       "description": "The cases of a detective whose physical age was chemically reversed to that of a prepubescent boy but must hide his true mental development."
     },
     {
-      "id": "tt0088509",
-      "type": "series",
-      "name": "Dragon Ball",
-      "poster": "https://images.metahub.space/poster/medium/tt0088509/img",
-      "posterShape": "poster",
-      "releaseInfo": "1986",
-      "imdbRating": "8.5",
-      "description": "A young martial artist named Goku teams up with inventor Bulma and other quirky allies on a globe-trotting quest to find the seven Dragon Balls, mystical orbs that can summon a wish-granting dragon."
-    },
-    {
       "id": "tt21209876",
       "type": "series",
       "name": "Solo Leveling",
@@ -311,6 +301,16 @@
       "description": "Follows the adventures of Sung Jinwoo in a world that is constantly threatened by monsters and evil forces. In his battles Sung transforms himself from the weakest hunter of all mankind to one of the strongest hunters in existence."
     },
     {
+      "id": "tt0088509",
+      "type": "series",
+      "name": "Dragon Ball",
+      "poster": "https://images.metahub.space/poster/medium/tt0088509/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.5",
+      "description": "A young martial artist named Goku teams up with inventor Bulma and other quirky allies on a globe-trotting quest to find the seven Dragon Balls, mystical orbs that can summon a wish-granting dragon."
+    },
+    {
       "id": "tt9335498",
       "type": "series",
       "name": "Kimetsu no Yaiba",
@@ -319,16 +319,6 @@
       "releaseInfo": "2019",
       "imdbRating": "8.5",
       "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister."
-    },
-    {
-      "id": "tt0088595",
-      "type": "series",
-      "name": "Robotech",
-      "poster": "https://images.metahub.space/poster/medium/tt0088595/img",
-      "posterShape": "poster",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "description": "Robotech is an 85-episode adaptation of three different anime television series made between 1982-1984 in Japan; the adaptation was aired in 1985. Within the combined and edited story, Robotechnology refers to the scientific advances discovered in an alien starship that crashed on a South Pacific island. With this technology, Earth developed giant robotic machines or mecha to fight three successive extraterrestrial invasions."
     },
     {
       "id": "tt14976292",
@@ -349,6 +339,16 @@
       "releaseInfo": "2025",
       "imdbRating": "8.5",
       "description": "In a world full of brilliant heroes, it’s the trust of fans that turns heroes into superheroes. If a hero loses the people’s trust, they lose their special abilities. Trust value is collected, quantified, and used to determine a hero’s ranking, displayed on their wrist. Every two years, the top heroes go to a tournament to fight, determine new trust values, and earn their rankings."
+    },
+    {
+      "id": "tt0088595",
+      "type": "series",
+      "name": "Robotech",
+      "poster": "https://images.metahub.space/poster/medium/tt0088595/img",
+      "posterShape": "poster",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "description": "Robotech is an 85-episode adaptation of three different anime television series made between 1982-1984 in Japan; the adaptation was aired in 1985. Within the combined and edited story, Robotechnology refers to the scientific advances discovered in an alien starship that crashed on a South Pacific island. With this technology, Earth developed giant robotic machines or mecha to fight three successive extraterrestrial invasions."
     },
     {
       "id": "tt28618556",
@@ -431,16 +431,6 @@
       "description": "A comedic journey into the hilarious world of fantasy roleplaying with Dan Harmon and his Comedian Companions."
     },
     {
-      "id": "tt13409432",
-      "type": "series",
-      "name": "Ranking of Kings",
-      "poster": "https://images.metahub.space/poster/medium/tt13409432/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.3",
-      "description": "In a world where kings are ranked, a kindly little hearing-impaired prince sets off on a journey to become a powerful king, despite all odds."
-    },
-    {
       "id": "tt5607616",
       "type": "series",
       "name": "Re:Zero kara Hajimeru Isekai Seikatsu",
@@ -459,6 +449,16 @@
       "releaseInfo": "2022",
       "imdbRating": "8.3",
       "description": "Denji has a simple dream—to live a happy and peaceful life, spending time with a girl he likes. This is a far cry from reality, however, as Denji is forced by the yakuza into killing devils in order to pay off his crushing debts. Using his pet devil Pochita as a weapon, he is ready to do anything for a bit of cash."
+    },
+    {
+      "id": "tt13409432",
+      "type": "series",
+      "name": "Ranking of Kings",
+      "poster": "https://images.metahub.space/poster/medium/tt13409432/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.3",
+      "description": "In a world where kings are ranked, a kindly little hearing-impaired prince sets off on a journey to become a powerful king, despite all odds."
     },
     {
       "id": "tt14134550",
@@ -481,16 +481,6 @@
       "description": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope."
     },
     {
-      "id": "tt0948103",
-      "type": "series",
-      "name": "Gurren Lagann",
-      "poster": "https://images.metahub.space/poster/medium/tt0948103/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.3",
-      "description": "When a young laborer escapes to the world aboveground, he discovers a violent land in which humans battle robots controlled by a power-hungry noble."
-    },
-    {
       "id": "tt22445494",
       "type": "series",
       "name": "Berserk: The Golden Age Arc – Memorial Edition",
@@ -501,24 +491,14 @@
       "description": "When lone swordsman Guts is defeated in a duel by Griffith, ambitious leader of the Band of the Hawk mercenaries, he now must fight for him. Distrustful of all at first, through hard-fought battles, he soon begins to bond with his new comrades and their leader. As they rise in rank to a full-fledged army, he begins to harbor doubts about a life lived by the blade, unaware a dreadful fate that awaits."
     },
     {
-      "id": "tt4644488",
+      "id": "tt0948103",
       "type": "series",
-      "name": "Dragon Ball Super",
-      "poster": "https://images.metahub.space/poster/medium/tt4644488/img",
+      "name": "Gurren Lagann",
+      "poster": "https://images.metahub.space/poster/medium/tt0948103/img",
       "posterShape": "poster",
-      "releaseInfo": "2015",
+      "releaseInfo": "2007",
       "imdbRating": "8.3",
-      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?"
-    },
-    {
-      "id": "tt17158756",
-      "type": "series",
-      "name": "BOCCHI THE ROCK!",
-      "poster": "https://images.metahub.space/poster/medium/tt17158756/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.3",
-      "description": "Hitori Gotoh, a shy, awkward, and lonely high school student dreams of being in a band despite her doubts and worries, but when she is recruited to be the guitarist of a group looking to make it big, she realises her dream may be able to be fulfilled and come true."
+      "description": "When a young laborer escapes to the world aboveground, he discovers a violent land in which humans battle robots controlled by a power-hungry noble."
     },
     {
       "id": "tt13718450",
@@ -531,14 +511,24 @@
       "description": "Called “Juggernaut,” these are the unmanned combat drones developed by the Republic of San Magnolia in answer to the attacks by the autonomous unmanned drones of the neighboring Empire of Giad, the “Legion”. But they’re only unmanned in name. In reality, they are piloted by the Eighty-sixers—those considered to be less than human and treated as mere tools. Determined to achieve his own mysterious ends, Shin, the captain of Spearhead Squadron, which is comprised of Eighty-sixers, continues to fight a hopeless war on a battlefield where only death awaits him."
     },
     {
-      "id": "tt7441658",
+      "id": "tt17158756",
       "type": "series",
-      "name": "Black Clover",
-      "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+      "name": "BOCCHI THE ROCK!",
+      "poster": "https://images.metahub.space/poster/medium/tt17158756/img",
       "posterShape": "poster",
-      "releaseInfo": "2017",
+      "releaseInfo": "2022",
       "imdbRating": "8.3",
-      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus."
+      "description": "Hitori Gotoh, a shy, awkward, and lonely high school student dreams of being in a band despite her doubts and worries, but when she is recruited to be the guitarist of a group looking to make it big, she realises her dream may be able to be fulfilled and come true."
+    },
+    {
+      "id": "tt4644488",
+      "type": "series",
+      "name": "Dragon Ball Super",
+      "poster": "https://images.metahub.space/poster/medium/tt4644488/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.3",
+      "description": "With Majin Buu defeated, Goku has taken a completely new role as...a radish farmer?! With Earth at peace, our heroes have settled into normal lives. But they can’t get too comfortable. Far away, the powerful God of Destruction, Beerus, awakens to a prophecy revealing his demise at the hands of an even more formidable being. When his search for the Saiyan God brings him to Earth, can Goku and his friends take on their strongest foe yet?"
     },
     {
       "id": "tt2098308",
@@ -549,6 +539,16 @@
       "releaseInfo": "2011",
       "imdbRating": "8.3",
       "description": "Follow the adventures of three ordinary girls as they make life’s awkward moments a thousand times worse. Along with a colorful bunch of classmates, they learn their most important lessons the hard way. Meanwhile down the street, a pocket-sized professor makes life difficult for a robot who just wants to be normal. But normal is the last thing you can expect in a town where salmon falls from the sky. In fact, the only thing you can count on is your friends, but even they are totally weird."
+    },
+    {
+      "id": "tt7441658",
+      "type": "series",
+      "name": "Black Clover",
+      "poster": "https://images.metahub.space/poster/medium/tt7441658/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.3",
+      "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus."
     },
     {
       "id": "tt21030032",
@@ -581,16 +581,6 @@
       "description": "Izuku has dreamt of being a hero all his life—a lofty goal for anyone, but especially challenging for a kid with no superpowers. That’s right, in a world where eighty percent of the population has some kind of super-powered \"quirk,\" Izuku was unlucky enough to be born completely normal. But that’s not enough to stop him from enrolling in one of the world’s most prestigious hero academies."
     },
     {
-      "id": "tt2152368",
-      "type": "series",
-      "name": "Saint Seiya: The Lost Canvas",
-      "poster": "https://images.metahub.space/poster/medium/tt2152368/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.2",
-      "description": "The Sacred war tale that took place during the 18th century is now unveiled. Tenma, Alone and Sasha, three orphans living their childhood protecting each other and then separated at diferent ages made a pact to meet again. Find themselves again connected but now in roles they never saw as posible. Pegasus, Hades and Athena. Its now time to fight but destiny can be bitter since war between Athena and Hades forces can put old friends and families face to face."
-    },
-    {
       "id": "tt0251439",
       "type": "series",
       "name": "Trigun",
@@ -599,6 +589,16 @@
       "releaseInfo": "1998",
       "imdbRating": "8.2",
       "description": "Trigun takes place in the distant future on a desert planet. Vash the Stampede is a gunfighter with a legend so ruthless he has a $$60,000,000,000 bounty on his head. Entire towns evacuate at the rumor of his arrival. But the real Vash the Stampede, the enigmatic and conflicted lead character, is more heroic, even though he usually acts like a complete idiot."
+    },
+    {
+      "id": "tt2152368",
+      "type": "series",
+      "name": "Saint Seiya: The Lost Canvas",
+      "poster": "https://images.metahub.space/poster/medium/tt2152368/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.2",
+      "description": "The Sacred war tale that took place during the 18th century is now unveiled. Tenma, Alone and Sasha, three orphans living their childhood protecting each other and then separated at diferent ages made a pact to meet again. Find themselves again connected but now in roles they never saw as posible. Pegasus, Hades and Athena. Its now time to fight but destiny can be bitter since war between Athena and Hades forces can put old friends and families face to face."
     }
   ]
 }

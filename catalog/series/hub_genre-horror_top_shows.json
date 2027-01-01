@@ -141,16 +141,6 @@
       "description": "When the Hellmouth opens beneath Darkplace Hospital in downtown Romford, kiddy doctor, Vietnam veteran and ex-warlock Dr. Rick Dagless M.D. is the only man who can close it. Joined by best buddy Dr. Lucien Sanchez, fiery hospital boss Thornton Reed, and woman Liz Asher, Dagless must fight the forces of Darkness while dealing with the burden of day-to-day admin. From the chilling pen of best-selling horror writer Garth Marenghi comes this lost masterpiece of televisual terror. Dare you enter Garth's Darkplace?"
     },
     {
-      "id": "tt6763664",
-      "type": "series",
-      "name": "The Haunting of Hill House",
-      "poster": "https://images.metahub.space/poster/medium/tt6763664/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.5",
-      "description": "Flashing between past and present, a fractured family confronts haunting memories of their old home and the terrifying events that drove them from it."
-    },
-    {
       "id": "tt2674806",
       "type": "series",
       "name": "Inside No. 9",
@@ -159,6 +149,16 @@
       "releaseInfo": "2014",
       "imdbRating": "8.5",
       "description": "Genre-mixing anthology series, inviting viewers into some very different and enigmatic No. 9s."
+    },
+    {
+      "id": "tt6763664",
+      "type": "series",
+      "name": "The Haunting of Hill House",
+      "poster": "https://images.metahub.space/poster/medium/tt6763664/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.5",
+      "description": "Flashing between past and present, a fractured family confronts haunting memories of their old home and the terrifying events that drove them from it."
     },
     {
       "id": "tt2243973",
@@ -301,16 +301,6 @@
       "description": "In this zombie thriller set in Korea's medieval Joseon dynasty which has been defeated by corruption and famine, a mysterious rumor of the king’s death spreads, as does a strange plague that renders the infected immune to death and hungry for flesh. The crown prince, fallen victim to a conspiracy, sets out on a journey to unveil the evil scheme and save his people."
     },
     {
-      "id": "tt0220880",
-      "type": "series",
-      "name": "Courage the Cowardly Dog",
-      "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.3",
-      "description": "The bizarre misadventures of a cowardly dog named Courage and his elderly owners in a farmhouse in Nowhere, Kansas."
-    },
-    {
       "id": "tt6517102",
       "type": "series",
       "name": "Castlevania",
@@ -319,6 +309,16 @@
       "releaseInfo": "2017",
       "imdbRating": "8.3",
       "description": "A dark medieval fantasy following the last surviving member of the disgraced Belmont clan, trying to save Eastern Europe from extinction at the hand of Vlad Dracula Tepe himself. Inspired by the classic video game series."
+    },
+    {
+      "id": "tt0220880",
+      "type": "series",
+      "name": "Courage the Cowardly Dog",
+      "poster": "https://images.metahub.space/poster/medium/tt0220880/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.3",
+      "description": "The bizarre misadventures of a cowardly dog named Courage and his elderly owners in a farmhouse in Nowhere, Kansas."
     },
     {
       "id": "tt0103352",
@@ -361,16 +361,6 @@
       "description": "This incarnation of the popular cartoon series finds Scooby and the gang living in Crystal Cove, a small town with a long history of ghost sightings, monster tales and other mysteries ripe for the sleuths to solve once and for all. But the longstanding Crystal Cove residents, who bank on the town's reputation to attract tourists, are prepared to do what it takes to protect their turf."
     },
     {
-      "id": "tt2628232",
-      "type": "series",
-      "name": "Penny Dreadful",
-      "poster": "https://images.metahub.space/poster/medium/tt2628232/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.2",
-      "description": "Some of literature's most terrifying characters, including Dr. Frankenstein, Dorian Gray, and iconic figures from the novel Dracula are lurking in the darkest corners of Victorian London. Penny Dreadful is a frightening psychological thriller that weaves together these classic horror origin stories into a new adult drama."
-    },
-    {
       "id": "tt0495212",
       "type": "series",
       "name": "Hellsing Ultimate",
@@ -379,6 +369,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.2",
       "description": "For over a century, the mysterious Hellsing Organization has been secretly protecting the British Empire from the undead. When Sir Integra Hellsing succeeded as the head of the organization, she also inherited the ultimate weapon against these supernatural enemies: Alucard, a rogue vampire possessing mysterious and frightening powers. Now, Hellsing must deal with a more dangerous threat than vampires."
+    },
+    {
+      "id": "tt2628232",
+      "type": "series",
+      "name": "Penny Dreadful",
+      "poster": "https://images.metahub.space/poster/medium/tt2628232/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.2",
+      "description": "Some of literature's most terrifying characters, including Dr. Frankenstein, Dorian Gray, and iconic figures from the novel Dracula are lurking in the darkest corners of Victorian London. Penny Dreadful is a frightening psychological thriller that weaves together these classic horror origin stories into a new adult drama."
     },
     {
       "id": "tt9458304",
@@ -451,6 +451,16 @@
       "description": "After being betrayed and murdered by his employer, a government assassin is resurrected as a Hell spawn and is forced to act as the reluctant leader of Hell's army."
     },
     {
+      "id": "tt11147852",
+      "type": "series",
+      "name": "Dorohedoro",
+      "poster": "https://images.metahub.space/poster/medium/tt11147852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
+      "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat."
+    },
+    {
       "id": "tt2188671",
       "type": "series",
       "name": "Bates Motel",
@@ -461,16 +471,6 @@
       "description": "An intimate look into the unraveling of Norman Bates' psyche throughout his teenage years."
     },
     {
-      "id": "tt8788458",
-      "type": "series",
-      "name": "The Promised Neverland",
-      "poster": "https://images.metahub.space/poster/medium/tt8788458/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.1",
-      "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing."
-    },
-    {
       "id": "tt10220588",
       "type": "series",
       "name": "Hotel Del Luna",
@@ -479,6 +479,16 @@
       "releaseInfo": "2019",
       "imdbRating": "8.1",
       "description": "When he's invited to manage a hotel for dead souls, an elite hotelier gets to know the establishment's ancient owner and her strange world."
+    },
+    {
+      "id": "tt8788458",
+      "type": "series",
+      "name": "The Promised Neverland",
+      "poster": "https://images.metahub.space/poster/medium/tt8788458/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing."
     },
     {
       "id": "tt4877736",
@@ -541,6 +551,16 @@
       "description": "In the shadow of an enormous hydraulic dam, the lives of the residents of a small French town are changed to their core when hundreds of previously dead relatives all return home on the same day."
     },
     {
+      "id": "tt13273826",
+      "type": "series",
+      "name": "The Uncanny Counter",
+      "poster": "https://images.metahub.space/poster/medium/tt13273826/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "A group of supernatural demon hunters known as \"Counters,\" each with unique abilities, disguise themselves as employees of a noodle restaurant, while tracking down evil spirits that terrorize the mortal world."
+    },
+    {
       "id": "tt0108783",
       "type": "series",
       "name": "Gargoyles",
@@ -559,26 +579,6 @@
       "releaseInfo": "2022",
       "imdbRating": "8.0",
       "description": "Smart, sarcastic and a little dead inside, Wednesday Addams investigates twisted mysteries while making new friends — and foes — at Nevermore Academy."
-    },
-    {
-      "id": "tt11147852",
-      "type": "series",
-      "name": "Dorohedoro",
-      "poster": "https://images.metahub.space/poster/medium/tt11147852/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.0",
-      "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat."
-    },
-    {
-      "id": "tt13273826",
-      "type": "series",
-      "name": "The Uncanny Counter",
-      "poster": "https://images.metahub.space/poster/medium/tt13273826/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.0",
-      "description": "A group of supernatural demon hunters known as \"Counters,\" each with unique abilities, disguise themselves as employees of a noodle restaurant, while tracking down evil spirits that terrorize the mortal world."
     },
     {
       "id": "tt33332385",

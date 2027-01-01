@@ -141,6 +141,16 @@
       "description": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister."
     },
     {
+      "id": "tt32550889",
+      "type": "series",
+      "name": "Witch Hat Atelier",
+      "poster": "https://images.metahub.space/poster/medium/tt32550889/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope."
+    },
+    {
       "id": "tt2359704",
       "type": "series",
       "name": "JoJo's Bizarre Adventure",
@@ -151,14 +161,14 @@
       "description": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers."
     },
     {
-      "id": "tt32550889",
+      "id": "tt0214341",
       "type": "series",
-      "name": "Witch Hat Atelier",
-      "poster": "https://images.metahub.space/poster/medium/tt32550889/img",
+      "name": "Dragon Ball Z",
+      "poster": "https://images.metahub.space/poster/medium/tt0214341/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "description": "In a world where only witches can cast magic, they must avoid being seen by ordinary people while casting. While Coco does her chores, she daydreams of becoming a witch. When a young witch named Qifrey visits her village, Coco uncovers the “absolute secret,” becomes Qifrey’s apprentice, and begins her studies. This is the story of children who encounter despair, yet reach out toward hope."
+      "releaseInfo": "1996",
+      "imdbRating": "8.8",
+      "description": "With the help of the powerful Dragonballs, a team of fighters led by the saiyan warrior Goku defend the planet earth from extraterrestrial enemies."
     },
     {
       "id": "tt0088509",
@@ -189,26 +199,6 @@
       "releaseInfo": "2019",
       "imdbRating": "8.9",
       "description": "For a thousand years, the Vikings have made quite a name and reputation for themselves as the strongest families with a thirst for violence. Thorfinn, the son of one of the Vikings' greatest warriors, spends his boyhood in a battlefield enhancing his skills in his adventure to redeem his most-desired revenge after his father was murdered."
-    },
-    {
-      "id": "tt2098220",
-      "type": "series",
-      "name": "Hunter x Hunter",
-      "poster": "https://images.metahub.space/poster/medium/tt2098220/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "9.0",
-      "description": "Gon, a young boy who lives on Whale Island, dreams of becoming a Hunter like his father, who left when Gon was still young."
-    },
-    {
-      "id": "tt0214341",
-      "type": "series",
-      "name": "Dragon Ball Z",
-      "poster": "https://images.metahub.space/poster/medium/tt0214341/img",
-      "posterShape": "poster",
-      "releaseInfo": "1996",
-      "imdbRating": "8.8",
-      "description": "With the help of the powerful Dragonballs, a team of fighters led by the saiyan warrior Goku defend the planet earth from extraterrestrial enemies."
     },
     {
       "id": "tt13706018",
@@ -251,14 +241,14 @@
       "description": "Hanagaki Takemichi lives an unsatisfying life right up until his death. Waking up 12 years in the past, he reckons with the eventual fate of his friends and tries to prevent an unfortunate future."
     },
     {
-      "id": "tt43691412",
+      "id": "tt2098220",
       "type": "series",
-      "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "poster": "https://images.metahub.space/poster/medium/tt43691412/img",
+      "name": "Hunter x Hunter",
+      "poster": "https://images.metahub.space/poster/medium/tt2098220/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "description": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world."
+      "releaseInfo": "2011",
+      "imdbRating": "9.0",
+      "description": "Gon, a young boy who lives on Whale Island, dreams of becoming a Hunter like his father, who left when Gon was still young."
     },
     {
       "id": "tt0423731",
@@ -269,6 +259,16 @@
       "releaseInfo": "2004",
       "imdbRating": "8.5",
       "description": "Break-dancing but fierce warrior Mugen has to deal with the cold-blooded and conceited Jin, a samurai who believes he is above all. These sworn enemies are brought together by Fuu for a special task."
+    },
+    {
+      "id": "tt43691412",
+      "type": "series",
+      "name": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "poster": "https://images.metahub.space/poster/medium/tt43691412/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world."
     },
     {
       "id": "tt33334216",
@@ -411,16 +411,6 @@
       "description": "Rose, a lone witch who lives quietly by the lake, is asked by the knight she secretly loves to brew a love potion—for someone else. Though heartbroken, she cannot refuse him, choosing instead to treasure the fleeting time they spend together gathering ingredients. And as the days quietly slip by, Rose finds herself clinging to each shared moment, dreading the day the potion is finally complete."
     },
     {
-      "id": "tt37614297",
-      "type": "series",
-      "name": "Smoking Behind the Supermarket with You",
-      "poster": "https://images.metahub.space/poster/medium/tt37614297/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.”"
-    },
-    {
       "id": "tt3837246",
       "type": "series",
       "name": "Ansatsu kyôshitsu",
@@ -429,6 +419,16 @@
       "releaseInfo": "2015",
       "imdbRating": "8.0",
       "description": "A powerful creature claims that within a year, Earth will be destroyed by him, but he offers mankind a chance by becoming a homeroom teacher where he teaches his students about how to kill him. An assassination classroom begins."
+    },
+    {
+      "id": "tt37614297",
+      "type": "series",
+      "name": "Smoking Behind the Supermarket with You",
+      "poster": "https://images.metahub.space/poster/medium/tt37614297/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "description": "Sasaki is an overworked salaryman drifting through the corporate grind, sustained by cigarettes and the cheerful service and smile of Yamada, the clerk at his favorite supermarket. But one night after a grueling shift, he arrives late to find Yamada nowhere to be seen. With nowhere left to smoke, his spirits sink—until a pierced young woman calls out to him: “You can smoke here.”"
     },
     {
       "id": "tt9679542",
@@ -587,7 +587,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt11147852/img",
       "posterShape": "poster",
       "releaseInfo": "2020",
-      "imdbRating": "8.0",
+      "imdbRating": "8.1",
       "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat."
     },
     {
@@ -691,14 +691,14 @@
       "description": "In the midst of an industrial revolution, the people of Hinomoto fight hordes of undead creatures, known as Kabane, using powerful armored trains."
     },
     {
-      "id": "tt0367439",
+      "id": "tt28197251",
       "type": "series",
-      "name": "Wolf's Rain",
-      "poster": "https://images.metahub.space/poster/medium/tt0367439/img",
+      "name": "Super Cube",
+      "poster": "https://images.metahub.space/poster/medium/tt28197251/img",
       "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "7.9",
-      "description": "Paradise—a legend, a myth, and a hopeless dream in a world that has become a wasteland. It is not meant for everyone, only the wolves thought to be extinct yet still roam the lands. When the Flower Maiden awakens, the path to the end will open.\n\nKiba, a lone white wolf, wanders into a poverty stricken city on a quest. The scent of Lunar Flowers and the will to find Paradise is all he has. Along the way, he runs into other outcast wolves—Tsume, Hige, and Toboe, each with their own story and troubles. Fate bringing them together, they seek out the Flower Maiden, Cheza, and their way to Paradise. But, doing so is no simple matter. Up against a world that fears them and a man with mysterious abilities, their journey is overrun with challenges and worse—sacrifices. With limited time, they must fight to protect Cheza against everyone who seeks her and discover the hidden path to their destiny."
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "description": "In an accident, an ordinary boy, Wang Xiaoxiu, obtains a space system called \"Superpower Cube\" from a high-latitude cosmic civilization and gains extraordinary powers. When the school belle, Shen Yao, Wang Xiaoxiu’s longtime crush, confesses her love to him, the delinquent Sun Jun, who also has a crush on her, is provoked. Wang Xiaoxiu resolves the crisis with his wit and extraordinary powers, but it also brings more disasters as a result. Shen Yao is taken to the world of extraordinary beings by a mysterious person, and Wang Xiaoxiu embarks on a journey to rescue her. Fighting in the bizarre universe, he finds the meaning of fairness and justice on the path to becoming a peerless powerhouse."
     },
     {
       "id": "tt6455986",
@@ -711,14 +711,14 @@
       "description": "On the front lines of the war, Tanya Degurechaff, blond hair, blue eyes, and porcelain white skin, commands her squad with lisping voice. Actually, she is one of Japan's most elite salary men, reborn as a little girl into a world of magical warfare after angering a mysterious being who calls himself God."
     },
     {
-      "id": "tt28197251",
+      "id": "tt0367439",
       "type": "series",
-      "name": "Super Cube",
-      "poster": "https://images.metahub.space/poster/medium/tt28197251/img",
+      "name": "Wolf's Rain",
+      "poster": "https://images.metahub.space/poster/medium/tt0367439/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "description": "In an accident, an ordinary boy, Wang Xiaoxiu, obtains a space system called \"Superpower Cube\" from a high-latitude cosmic civilization and gains extraordinary powers. When the school belle, Shen Yao, Wang Xiaoxiu’s longtime crush, confesses her love to him, the delinquent Sun Jun, who also has a crush on her, is provoked. Wang Xiaoxiu resolves the crisis with his wit and extraordinary powers, but it also brings more disasters as a result. Shen Yao is taken to the world of extraordinary beings by a mysterious person, and Wang Xiaoxiu embarks on a journey to rescue her. Fighting in the bizarre universe, he finds the meaning of fairness and justice on the path to becoming a peerless powerhouse."
+      "releaseInfo": "2003",
+      "imdbRating": "7.9",
+      "description": "Paradise—a legend, a myth, and a hopeless dream in a world that has become a wasteland. It is not meant for everyone, only the wolves thought to be extinct yet still roam the lands. When the Flower Maiden awakens, the path to the end will open.\n\nKiba, a lone white wolf, wanders into a poverty stricken city on a quest. The scent of Lunar Flowers and the will to find Paradise is all he has. Along the way, he runs into other outcast wolves—Tsume, Hige, and Toboe, each with their own story and troubles. Fate bringing them together, they seek out the Flower Maiden, Cheza, and their way to Paradise. But, doing so is no simple matter. Up against a world that fears them and a man with mysterious abilities, their journey is overrun with challenges and worse—sacrifices. With limited time, they must fight to protect Cheza against everyone who seeks her and discover the hidden path to their destiny."
     },
     {
       "id": "tt32612521",
@@ -751,16 +751,6 @@
       "description": "In the middle of a ball, Scarlet's fiancé, Kyle, suddenly calls off their engagement. She's falsely accused of being a bully and people unfairly call her a \"Villainess.\" The aristocrats and noble families all denounce her. For years, she had to put up with his abuse and idiocy, but she can't take anymore of it! At her wit's end, she asks for one last favor; to give him a good fist in the face. So begins Scarlet's story of revenge against Kyle and his cronies! A fantasy about an elegant yet rebellious fighter, who doesn't let anyone take advantage of her!!"
     },
     {
-      "id": "tt8690728",
-      "type": "series",
-      "name": "Goblin Slayer",
-      "poster": "https://images.metahub.space/poster/medium/tt8690728/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.3",
-      "description": "\"I'm not saving the world. I just kill goblins.\"\n\nRumor has it that, in a certain guild in the middle of nowhere, there is an extraordinary man who has climbed all the way to the Silver rank just by killing goblins. At the same guild, a priestess who's just become a new adventurer has formed her first party... and the man who ends up rescuing that party when they get into trouble is none other than the Goblin Slayer."
-    },
-    {
       "id": "tt9307686",
       "type": "series",
       "name": "Fire Force",
@@ -769,6 +759,16 @@
       "releaseInfo": "2019",
       "imdbRating": "7.6",
       "description": "Year 198 of the Solar Era in Tokyo, special fire brigades are fighting against a phenomenon called spontaneous human combustion where humans beings are turned into living infernos called \"Infernals\". While the Infernals are first generation cases of spontaneous human combustion, later generations possess the ability to manipulate flames while retaining human form. Shinra Kusakabe, a youth who gained the nickname Devil's Footprints for his ability to ignite his feet at will, joins the Special Fire Force Company 8 which composes of other flames users as they work to extinguish any Infernals they encounter. As a faction that is creating Infernals appears, Shira begins to uncover the truth behind a mysterious fire that caused the death of his family twelve years ago."
+    },
+    {
+      "id": "tt8690728",
+      "type": "series",
+      "name": "Goblin Slayer",
+      "poster": "https://images.metahub.space/poster/medium/tt8690728/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "description": "\"I'm not saving the world. I just kill goblins.\"\n\nRumor has it that, in a certain guild in the middle of nowhere, there is an extraordinary man who has climbed all the way to the Silver rank just by killing goblins. At the same guild, a priestess who's just become a new adventurer has formed her first party... and the man who ends up rescuing that party when they get into trouble is none other than the Goblin Slayer."
     },
     {
       "id": "tt14476236",

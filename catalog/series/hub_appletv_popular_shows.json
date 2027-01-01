@@ -7,7 +7,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler."
     },
     {
@@ -21,16 +21,6 @@
       "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey."
     },
     {
-      "id": "tt32375763",
-      "type": "series",
-      "name": "12 12 12",
-      "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe."
-    },
-    {
       "id": "tt31710249",
       "type": "series",
       "name": "Stick",
@@ -39,6 +29,16 @@
       "releaseInfo": "2025",
       "imdbRating": "7.3",
       "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself."
+    },
+    {
+      "id": "tt32375763",
+      "type": "series",
+      "name": "12 12 12",
+      "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe."
     },
     {
       "id": "tt5875444",
@@ -171,16 +171,6 @@
       "description": "The daughter of a former Hooter's waitress and an ex-pro wrestler, Margo is a recent college dropout and aspiring writer. Faced with a new baby, mounting pile of bills, and dwindling number of ways to pay them, Margo must find a way forward."
     },
     {
-      "id": "tt30459041",
-      "type": "series",
-      "name": "Your Friends & Neighbors",
-      "poster": "https://images.metahub.space/poster/medium/tt30459041/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "description": "When a financial titan suddenly finds himself divorced and jobless, he starts robbing his wealthy neighbors to stay afloat. Stealing from his own social circle strangely exhilarates him—but he gradually gets tangled in a deadly web."
-    },
-    {
       "id": "tt16418808",
       "type": "series",
       "name": "Sugar",
@@ -189,6 +179,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.4",
       "description": "John Sugar is a dashing private eye navigating the dark corners of sunny LA. Though he sees only the good in humanity, Sugar is haunted by a secret too dangerous to expose."
+    },
+    {
+      "id": "tt30459041",
+      "type": "series",
+      "name": "Your Friends & Neighbors",
+      "poster": "https://images.metahub.space/poster/medium/tt30459041/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "description": "When a financial titan suddenly finds himself divorced and jobless, he starts robbing his wealthy neighbors to stay afloat. Stealing from his own social circle strangely exhilarates him—but he gradually gets tangled in a deadly web."
     },
     {
       "id": "tt0804484",
@@ -201,6 +201,16 @@
       "description": "Follow a band of exiles on their monumental journey to save humanity and rebuild civilization amid the fall of the Galactic Empire."
     },
     {
+      "id": "tt17677860",
+      "type": "series",
+      "name": "Presumed Innocent",
+      "poster": "https://images.metahub.space/poster/medium/tt17677860/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "description": "A horrific murder upends the Chicago Prosecuting Attorney's' office when one of its own is suspected of the crime."
+    },
+    {
       "id": "tt23649128",
       "type": "series",
       "name": "The Studio",
@@ -209,26 +219,6 @@
       "releaseInfo": "2025",
       "imdbRating": "8.0",
       "description": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant."
-    },
-    {
-      "id": "tt32140872",
-      "type": "series",
-      "name": "Star City",
-      "poster": "https://images.metahub.space/poster/medium/tt32140872/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "description": "Soviet cosmonauts, engineers, and intelligence officers risk everything in an ambitious space program aiming to be the first to reach the moon."
-    },
-    {
-      "id": "tt6773088",
-      "type": "series",
-      "name": "Brothers",
-      "poster": "https://images.metahub.space/poster/medium/tt6773088/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "Matthew and Woody have been best friends for years, but a shocking family secret suggests their connection might be closer."
     },
     {
       "id": "tt35946742",
@@ -241,6 +231,16 @@
       "description": "A divorced mom gets caught up in a perilous web of blackmail, murder, and youth soccer."
     },
     {
+      "id": "tt32140872",
+      "type": "series",
+      "name": "Star City",
+      "poster": "https://images.metahub.space/poster/medium/tt32140872/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "Soviet cosmonauts, engineers, and intelligence officers risk everything in an ambitious space program aiming to be the first to reach the moon."
+    },
+    {
       "id": "tt34675596",
       "type": "series",
       "name": "Cape Fear",
@@ -251,14 +251,14 @@
       "description": "A happily married couple faces a growing threat when a notorious killer from their past, Max Cady, is released from prison and seeks revenge."
     },
     {
-      "id": "tt17677860",
+      "id": "tt6773088",
       "type": "series",
-      "name": "Presumed Innocent",
-      "poster": "https://images.metahub.space/poster/medium/tt17677860/img",
+      "name": "Brothers",
+      "poster": "https://images.metahub.space/poster/medium/tt6773088/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7",
-      "description": "A horrific murder upends the Chicago Prosecuting Attorney's' office when one of its own is suspected of the crime."
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Matthew and Woody have been best friends for years, but a shocking family secret suggests their connection might be closer."
     },
     {
       "id": "tt6037988",
@@ -311,6 +311,16 @@
       "description": "After the Klatts' daughter goes missing, they take matters into their own hands and hatch a wild plan: Spy on the neighborhood. As they make their way into small-time espionage, shocking secrets come to light one by one."
     },
     {
+      "id": "tt7203552",
+      "type": "series",
+      "name": "The Morning Show",
+      "poster": "https://images.metahub.space/poster/medium/tt7203552/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "description": "A behind-the-scenes look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the men and women who carry out this daily televised ritual."
+    },
+    {
       "id": "tt17220216",
       "type": "series",
       "name": "Monarch: Legacy of Monsters",
@@ -341,16 +351,6 @@
       "description": "In a high-tech future, a rogue security robot secretly gains free will. To stay hidden, it reluctantly joins a new mission protecting scientists on a dangerous planet... even though it just wants to binge soap operas."
     },
     {
-      "id": "tt7203552",
-      "type": "series",
-      "name": "The Morning Show",
-      "poster": "https://images.metahub.space/poster/medium/tt7203552/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.1",
-      "description": "A behind-the-scenes look at the lives of the people who help America wake up in the morning, exploring the unique challenges faced by the men and women who carry out this daily televised ritual."
-    },
-    {
       "id": "tt15469618",
       "type": "series",
       "name": "Bad Sisters",
@@ -369,6 +369,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.8",
       "description": "During World War II, airmen risk their lives with the 100th Bomb Group, a brotherhood forged by courage, loss, and triumph."
+    },
+    {
+      "id": "tt16294384",
+      "type": "series",
+      "name": "Disclaimer",
+      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret."
     },
     {
       "id": "tt10982034",
@@ -391,6 +401,16 @@
       "description": "A virus has decimated humankind. Those who survived emerged blind. Centuries later when twins are born with the mythic ability to see, their father must protect his tribe against a threatened queen."
     },
     {
+      "id": "tt13745850",
+      "type": "series",
+      "name": "The Last Thing He Told Me",
+      "poster": "https://images.metahub.space/poster/medium/tt13745850/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.5",
+      "description": "A woman forms an unexpected relationship with her 16-year-old stepdaughter while searching for the truth about why her husband has mysteriously disappeared."
+    },
+    {
       "id": "tt19854762",
       "type": "series",
       "name": "Hijack",
@@ -409,16 +429,6 @@
       "releaseInfo": "2022",
       "imdbRating": "8.3",
       "description": "Based on the New York Times bestseller, this sweeping saga chronicles the hopes and dreams of a Korean immigrant family across four generations as they leave their homeland in an indomitable quest to survive and thrive."
-    },
-    {
-      "id": "tt13745850",
-      "type": "series",
-      "name": "The Last Thing He Told Me",
-      "poster": "https://images.metahub.space/poster/medium/tt13745850/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.5",
-      "description": "A woman forms an unexpected relationship with her 16-year-old stepdaughter while searching for the truth about why her husband has mysteriously disappeared."
     },
     {
       "id": "tt8068860",
@@ -621,16 +631,6 @@
       "description": "From Peruvian salt flats to Rwandan coffee forests, explore and celebrate the ingredients that built societies, shaped beliefs, and forever altered the tapestry of humanity."
     },
     {
-      "id": "tt16294384",
-      "type": "series",
-      "name": "Disclaimer",
-      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret."
-    },
-    {
       "id": "tt13820498",
       "type": "series",
       "name": "The Last Days of Ptolemy Grey",
@@ -751,16 +751,6 @@
       "description": "When a fatal accident occurs on board the International Space Station, a lone astronaut makes the heroic journey back to Earth, only to discover key pieces of her life—including her young daughter—have changed."
     },
     {
-      "id": "tt24163532",
-      "type": "series",
-      "name": "Smoke",
-      "poster": "https://images.metahub.space/poster/medium/tt24163532/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "description": "A troubled detective and an enigmatic arson investigator pursue the trails of two serial arsonists."
-    },
-    {
       "id": "tt21377088",
       "type": "series",
       "name": "The Enfield Poltergeist",
@@ -769,6 +759,16 @@
       "releaseInfo": "2023",
       "imdbRating": "6.6",
       "description": "Experience the chilling true story of the world's most famous poltergeist case through original audio recordings made inside the house as the events unfolded."
+    },
+    {
+      "id": "tt24163532",
+      "type": "series",
+      "name": "Smoke",
+      "poster": "https://images.metahub.space/poster/medium/tt24163532/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "A troubled detective and an enigmatic arson investigator pursue the trails of two serial arsonists."
     },
     {
       "id": "tt32607270",

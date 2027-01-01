@@ -16,17 +16,17 @@
       "releaseInfo": "2012"
     },
     {
-      "id": "tt1545214",
-      "type": "series",
-      "name": "Kung Fu Panda: Legends of Awesomeness",
-      "poster": "https://images.metahub.space/poster/medium/tt1545214/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt3807022",
       "type": "series",
       "name": "All Hail King Julien",
       "poster": "https://images.metahub.space/poster/medium/tt3807022/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1545214",
+      "type": "series",
+      "name": "Kung Fu Panda: Legends of Awesomeness",
+      "poster": "https://images.metahub.space/poster/medium/tt1545214/img",
       "posterShape": "poster"
     },
     {

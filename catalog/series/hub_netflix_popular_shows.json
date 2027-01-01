@@ -61,16 +61,6 @@
       "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love."
     },
     {
-      "id": "tt31038430",
-      "type": "series",
-      "name": "The Hunting Wives",
-      "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets."
-    },
-    {
       "id": "tt27995113",
       "type": "series",
       "name": "Black Doves",
@@ -79,6 +69,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.2",
       "description": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance."
+    },
+    {
+      "id": "tt31038430",
+      "type": "series",
+      "name": "The Hunting Wives",
+      "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets."
     },
     {
       "id": "tt21097264",
@@ -97,7 +97,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt36634761/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "6.3",
       "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions."
     },
     {
@@ -161,26 +161,6 @@
       "description": "An eclectic group of underfunded yet dedicated doctors and nurses navigates caring for patients — and each other — while keeping it all together at an Oregon hospital."
     },
     {
-      "id": "tt26933824",
-      "type": "series",
-      "name": "Nobody Wants This",
-      "poster": "https://images.metahub.space/poster/medium/tt26933824/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7",
-      "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman."
-    },
-    {
-      "id": "tt13210838",
-      "type": "series",
-      "name": "The Gentlemen",
-      "poster": "https://images.metahub.space/poster/medium/tt13210838/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "description": "When aristocratic Eddie inherits the family estate, he discovers that it's home to a huge weed empire, and its proprietors aren't going anywhere."
-    },
-    {
       "id": "tt8962124",
       "type": "series",
       "name": "Emily in Paris",
@@ -199,6 +179,26 @@
       "releaseInfo": "2022",
       "imdbRating": "8.2",
       "description": "The dramatised account of how the world’s greatest Special Forces unit, the SAS, was formed under extraordinary circumstances in the darkest days of World War Two."
+    },
+    {
+      "id": "tt26933824",
+      "type": "series",
+      "name": "Nobody Wants This",
+      "poster": "https://images.metahub.space/poster/medium/tt26933824/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman."
+    },
+    {
+      "id": "tt13210838",
+      "type": "series",
+      "name": "The Gentlemen",
+      "poster": "https://images.metahub.space/poster/medium/tt13210838/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "When aristocratic Eddie inherits the family estate, he discovers that it's home to a huge weed empire, and its proprietors aren't going anywhere."
     },
     {
       "id": "tt21376524",
@@ -231,26 +231,6 @@
       "description": "A stand-up comedian and his three offbeat friends weather the pitfalls and payoffs of life in New York City in the '90s. It's a show about nothing."
     },
     {
-      "id": "tt0903747",
-      "type": "series",
-      "name": "Breaking Bad",
-      "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "9.5",
-      "description": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime."
-    },
-    {
-      "id": "tt0200276",
-      "type": "series",
-      "name": "The West Wing",
-      "poster": "https://images.metahub.space/poster/medium/tt0200276/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.9",
-      "description": "The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life."
-    },
-    {
       "id": "tt4687880",
       "type": "series",
       "name": "Goliath",
@@ -261,6 +241,16 @@
       "description": "Once a powerful lawyer, Billy McBride is now burned out and washed up, spending more time in a bar than a courtroom. When he reluctantly agrees to pursue a wrongful death lawsuit against the biggest client of Cooperman & McBride, the massive law firm he helped create, Billy and his ragtag team uncover a vast and deadly conspiracy, pitting them all in a life or death trial against the ultimate Goliath."
     },
     {
+      "id": "tt0903747",
+      "type": "series",
+      "name": "Breaking Bad",
+      "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "9.5",
+      "description": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime."
+    },
+    {
       "id": "tt2467372",
       "type": "series",
       "name": "Brooklyn Nine-Nine",
@@ -269,6 +259,16 @@
       "releaseInfo": "2013",
       "imdbRating": "8.4",
       "description": "Comedy series following the exploits of Det. Jake Peralta and his diverse, lovable colleagues as they police the NYPD's 99th Precinct."
+    },
+    {
+      "id": "tt0200276",
+      "type": "series",
+      "name": "The West Wing",
+      "poster": "https://images.metahub.space/poster/medium/tt0200276/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.9",
+      "description": "The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life."
     },
     {
       "id": "tt5753856",
@@ -301,46 +301,6 @@
       "description": "A two-part drama that focuses on the New York criminal-justice system by showing a violent crime investigated by police detectives in the first half and then the trial of the accused in court by prosecutors in the second half."
     },
     {
-      "id": "tt1877368",
-      "type": "series",
-      "name": "The Great British Bake Off",
-      "poster": "https://images.metahub.space/poster/medium/tt1877368/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6",
-      "description": "This British television baking competition selects from amongst its competitors the best amateur baker. The series is credited with reinvigorating interest in baking throughout the UK, and many of its participants, including winners, have gone on to start a career based on baking."
-    },
-    {
-      "id": "tt0413573",
-      "type": "series",
-      "name": "Grey's Anatomy",
-      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "7.6",
-      "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors."
-    },
-    {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy."
-    },
-    {
-      "id": "tt26748321",
-      "type": "series",
-      "name": "Doc",
-      "poster": "https://images.metahub.space/poster/medium/tt26748321/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "description": "Dr. Amy Larsen must navigate an unfamiliar world after a brain injury erases the last eight years of her life. She can rely only on her estranged 17-year-old daughter, whom she remembers as a 9-year-old, and a handful of devoted friends, as she struggles to continue practicing medicine, despite having lost nearly a decade of knowledge and experience."
-    },
-    {
       "id": "tt13016388",
       "type": "series",
       "name": "3 Body Problem",
@@ -349,16 +309,6 @@
       "releaseInfo": "2024",
       "imdbRating": "7.5",
       "description": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges."
-    },
-    {
-      "id": "tt47021035",
-      "type": "series",
-      "name": "Cunk on Cinema",
-      "poster": "https://images.metahub.space/poster/medium/tt47021035/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence."
     },
     {
       "id": "tt8000638",
@@ -381,6 +331,56 @@
       "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master."
     },
     {
+      "id": "tt26748321",
+      "type": "series",
+      "name": "Doc",
+      "poster": "https://images.metahub.space/poster/medium/tt26748321/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "Dr. Amy Larsen must navigate an unfamiliar world after a brain injury erases the last eight years of her life. She can rely only on her estranged 17-year-old daughter, whom she remembers as a 9-year-old, and a handful of devoted friends, as she struggles to continue practicing medicine, despite having lost nearly a decade of knowledge and experience."
+    },
+    {
+      "id": "tt0413573",
+      "type": "series",
+      "name": "Grey's Anatomy",
+      "poster": "https://images.metahub.space/poster/medium/tt0413573/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "7.6",
+      "description": "A drama centered on the personal and professional lives of five surgical interns and their supervisors."
+    },
+    {
+      "id": "tt1877368",
+      "type": "series",
+      "name": "The Great British Bake Off",
+      "poster": "https://images.metahub.space/poster/medium/tt1877368/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
+      "description": "This British television baking competition selects from amongst its competitors the best amateur baker. The series is credited with reinvigorating interest in baking throughout the UK, and many of its participants, including winners, have gone on to start a career based on baking."
+    },
+    {
+      "id": "tt47021035",
+      "type": "series",
+      "name": "Cunk on Cinema",
+      "poster": "https://images.metahub.space/poster/medium/tt47021035/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "Philomena Cunk explores the history of film, from early cameras and 1960s New Wave to CGI and artificial intelligence."
+    },
+    {
+      "id": "tt43613803",
+      "type": "series",
+      "name": "Fool Night",
+      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy."
+    },
+    {
       "id": "tt2183404",
       "type": "series",
       "name": "Rectify",
@@ -401,16 +401,6 @@
       "description": "Honeymooning in 1945 Scotland, a combat nurse is suddenly transported back to the 1700s."
     },
     {
-      "id": "tt27370649",
-      "type": "series",
-      "name": "North of North",
-      "poster": "https://images.metahub.space/poster/medium/tt27370649/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "description": "A young Inuk woman wants to build a new future for herself after a spontaneous and extremely public exit from her marriage. It won't be easy in a small Arctic town where everybody knows your business."
-    },
-    {
       "id": "tt26743760",
       "type": "series",
       "name": "Kusuriya no hitorigoto",
@@ -421,6 +411,16 @@
       "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court."
     },
     {
+      "id": "tt27370649",
+      "type": "series",
+      "name": "North of North",
+      "poster": "https://images.metahub.space/poster/medium/tt27370649/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "A young Inuk woman wants to build a new future for herself after a spontaneous and extremely public exit from her marriage. It won't be easy in a small Arctic town where everybody knows your business."
+    },
+    {
       "id": "tt3032476",
       "type": "series",
       "name": "Better Call Saul",
@@ -429,6 +429,26 @@
       "releaseInfo": "2015",
       "imdbRating": "9.0",
       "description": "Six years before Saul Goodman meets Walter White. We meet him when the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make ends meet. Working alongside, and, often, against Jimmy, is “fixer” Mike Ehrmantraut. The series tracks Jimmy’s transformation into Saul Goodman, the man who puts “criminal” in “criminal lawyer\"."
+    },
+    {
+      "id": "tt15428778",
+      "type": "series",
+      "name": "Mayfair Witches",
+      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
+    },
+    {
+      "id": "tt1520211",
+      "type": "series",
+      "name": "The Walking Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.1",
+      "description": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way."
     },
     {
       "id": "tt7441658",
@@ -451,26 +471,6 @@
       "description": "Seeking redemption and a shortened prison sentence, young convict Bode Donovan joins a firefighting program that returns him to his small Northern California hometown, where he and other inmates work alongside elite firefighters to extinguish massive blazes across the region."
     },
     {
-      "id": "tt1520211",
-      "type": "series",
-      "name": "The Walking Dead",
-      "poster": "https://images.metahub.space/poster/medium/tt1520211/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.1",
-      "description": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way."
-    },
-    {
-      "id": "tt2531336",
-      "type": "series",
-      "name": "Lupin",
-      "poster": "https://images.metahub.space/poster/medium/tt2531336/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.5",
-      "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family."
-    },
-    {
       "id": "tt27995114",
       "type": "series",
       "name": "Dept. Q",
@@ -479,16 +479,6 @@
       "releaseInfo": "2025",
       "imdbRating": "8.1",
       "description": "A brash but brilliant cop becomes head of a new police department, where he leads an unlikely team of misfits in solving Edinburgh's cold cases."
-    },
-    {
-      "id": "tt15428778",
-      "type": "series",
-      "name": "Mayfair Witches",
-      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
     },
     {
       "id": "tt2442560",
@@ -501,24 +491,14 @@
       "description": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world."
     },
     {
-      "id": "tt17543592",
+      "id": "tt2531336",
       "type": "series",
-      "name": "Will Trent",
-      "poster": "https://images.metahub.space/poster/medium/tt17543592/img",
+      "name": "Lupin",
+      "poster": "https://images.metahub.space/poster/medium/tt2531336/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "description": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate."
-    },
-    {
-      "id": "tt28756872",
-      "type": "series",
-      "name": "All The Love Our Hearts Carry",
-      "poster": "https://images.metahub.space/poster/medium/tt28756872/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "description": "It revolves around Sikandar, a Harvard law student who experiences a life-changing incident that makes him keep others at bay, and Liza, a talented artist who is bursting with life but has had a troubled past. They meet in Italy."
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family."
     },
     {
       "id": "tt2741602",
@@ -531,14 +511,24 @@
       "description": "A new FBI profiler, Elizabeth Keen, has her entire life uprooted when a mysterious criminal, Raymond Reddington, who has eluded capture for decades, turns himself in and insists on speaking only to her."
     },
     {
-      "id": "tt1796960",
+      "id": "tt28756872",
       "type": "series",
-      "name": "Homeland",
-      "poster": "https://images.metahub.space/poster/medium/tt1796960/img",
+      "name": "All The Love Our Hearts Carry",
+      "poster": "https://images.metahub.space/poster/medium/tt28756872/img",
       "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.3",
-      "description": "A bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts."
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "It revolves around Sikandar, a Harvard law student who experiences a life-changing incident that makes him keep others at bay, and Liza, a talented artist who is bursting with life but has had a troubled past. They meet in Italy."
+    },
+    {
+      "id": "tt17543592",
+      "type": "series",
+      "name": "Will Trent",
+      "poster": "https://images.metahub.space/poster/medium/tt17543592/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "description": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate."
     },
     {
       "id": "tt1845307",
@@ -551,14 +541,14 @@
       "description": "Comedy about the unlikely friendship that develops between two very different young women who meet waitressing at a diner in trendy Williamsburg, Brooklyn, and form a bond over one day owning their own successful cupcake business. Only one thing stands in their way – they’re broke."
     },
     {
-      "id": "tt0118480",
+      "id": "tt1796960",
       "type": "series",
-      "name": "Stargate SG-1",
-      "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
+      "name": "Homeland",
+      "poster": "https://images.metahub.space/poster/medium/tt1796960/img",
       "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.4",
-      "description": "The story of Stargate SG-1 begins about a year after the events of the feature film, when the United States government learns that an ancient alien device called the Stargate can access a network of such devices on a multitude of planets. SG-1 is an elite Air Force special operations team, one of more than two dozen teams from Earth who explore the galaxy and defend against alien threats such as the Goa'uld, Replicators, and the Ori."
+      "releaseInfo": "2011",
+      "imdbRating": "8.3",
+      "description": "A bipolar CIA Case Officer conducts covert operations to protect her nation from terrorist acts."
     },
     {
       "id": "tt1586680",
@@ -581,6 +571,16 @@
       "description": "Follows Leaphorn and Chee, two Navajo police officers in the 1970s Southwest that are forced to challenge their own spiritual beliefs when they search for clues in a double murder case."
     },
     {
+      "id": "tt33305711",
+      "type": "series",
+      "name": "Amandaland",
+      "poster": "https://images.metahub.space/poster/medium/tt33305711/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "Post her divorce, Amanda has had to downsize and up sticks to South Harlesden, or as the Estate Agent calls it SoHa (definitely not the area around Wormwood Scrubs prison). With both Manus and Georgie now at secondary school, Amanda has to try and get her head around raising teenagers, dealing with modern motherhood horrors like teenage drinking, fake Instagram accounts and eco anxiety. Spin off from Motherland."
+    },
+    {
       "id": "tt4803766",
       "type": "series",
       "name": "Alone",
@@ -591,14 +591,24 @@
       "description": "Hardcore survivalists are put by themselves in the Vancouver Island wilderness, without camera crews, teams, or producers – on a single mission to stay alive for as long as possible."
     },
     {
-      "id": "tt33305711",
+      "id": "tt0118480",
       "type": "series",
-      "name": "Amandaland",
-      "poster": "https://images.metahub.space/poster/medium/tt33305711/img",
+      "name": "Stargate SG-1",
+      "poster": "https://images.metahub.space/poster/medium/tt0118480/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "description": "Post her divorce, Amanda has had to downsize and up sticks to South Harlesden, or as the Estate Agent calls it SoHa (definitely not the area around Wormwood Scrubs prison). With both Manus and Georgie now at secondary school, Amanda has to try and get her head around raising teenagers, dealing with modern motherhood horrors like teenage drinking, fake Instagram accounts and eco anxiety. Spin off from Motherland."
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "description": "The story of Stargate SG-1 begins about a year after the events of the feature film, when the United States government learns that an ancient alien device called the Stargate can access a network of such devices on a multitude of planets. SG-1 is an elite Air Force special operations team, one of more than two dozen teams from Earth who explore the galaxy and defend against alien threats such as the Goa'uld, Replicators, and the Ori."
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "9.0",
+      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
     },
     {
       "id": "tt1094229",
@@ -611,14 +621,24 @@
       "description": "A multi-generational saga set in Alberta, Canada and centered on a family getting through life together in both happy and trying times."
     },
     {
-      "id": "tt0388629",
+      "id": "tt33265765",
       "type": "series",
-      "name": "One Piece",
-      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+      "name": "Legends",
+      "poster": "https://images.metahub.space/poster/medium/tt33265765/img",
       "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "9.0",
-      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation."
+    },
+    {
+      "id": "tt23664162",
+      "type": "series",
+      "name": "The Åre Murders",
+      "poster": "https://images.metahub.space/poster/medium/tt23664162/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre."
     },
     {
       "id": "tt3960394",
@@ -651,16 +671,6 @@
       "description": "Level-headed son Michael Bluth takes over family affairs after his father is imprisoned. But the rest of his spoiled, dysfunctional family are making his job unbearable."
     },
     {
-      "id": "tt33265765",
-      "type": "series",
-      "name": "Legends",
-      "poster": "https://images.metahub.space/poster/medium/tt33265765/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation."
-    },
-    {
       "id": "tt0417299",
       "type": "series",
       "name": "Avatar: The Last Airbender",
@@ -669,6 +679,26 @@
       "releaseInfo": "2005",
       "imdbRating": "9.3",
       "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.9",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+    },
+    {
+      "id": "tt7765404",
+      "type": "series",
+      "name": "Wayne",
+      "poster": "https://images.metahub.space/poster/medium/tt7765404/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "description": "In this gritty and sometimes bloody tale, sixteen year-old Wayne sets out on a dirt bike with his new crush Del to take back the 1978 Pontiac Trans Am that was stolen from his father before he died. It is Wayne and Del against the world."
     },
     {
       "id": "tt14403178",
@@ -691,16 +721,6 @@
       "description": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more."
     },
     {
-      "id": "tt22248376",
-      "type": "series",
-      "name": "Frieren: Beyond Journey's End",
-      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.9",
-      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
-    },
-    {
       "id": "tt2306299",
       "type": "series",
       "name": "Vikings",
@@ -709,26 +729,6 @@
       "releaseInfo": "2013",
       "imdbRating": "8.5",
       "description": "The adventures of Ragnar Lothbrok, the greatest hero of his age. The series tells the sagas of Ragnar's band of Viking brothers and his family, as he rises to become King of the Viking tribes. As well as being a fearless warrior, Ragnar embodies the Norse traditions of devotion to the gods. Legend has it that he was a direct descendant of Odin, the god of war and warriors."
-    },
-    {
-      "id": "tt7765404",
-      "type": "series",
-      "name": "Wayne",
-      "poster": "https://images.metahub.space/poster/medium/tt7765404/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3",
-      "description": "In this gritty and sometimes bloody tale, sixteen year-old Wayne sets out on a dirt bike with his new crush Del to take back the 1978 Pontiac Trans Am that was stolen from his father before he died. It is Wayne and Del against the world."
-    },
-    {
-      "id": "tt11712058",
-      "type": "series",
-      "name": "Mayor of Kingstown",
-      "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.1",
-      "description": "In a small Michigan town where the business of incarceration is the only thriving industry, the McClusky family are the power brokers between the police, criminals, inmates, prison guards and politicians in a city completely dependent on prisons and the prisoners they contain."
     },
     {
       "id": "tt13833978",
@@ -741,6 +741,26 @@
       "description": "Hotshot LA defense attorney Mickey Haller will do whatever it takes to win as he navigates the criminal justice system from his trademark Lincoln."
     },
     {
+      "id": "tt11712058",
+      "type": "series",
+      "name": "Mayor of Kingstown",
+      "poster": "https://images.metahub.space/poster/medium/tt11712058/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1",
+      "description": "In a small Michigan town where the business of incarceration is the only thriving industry, the McClusky family are the power brokers between the police, criminals, inmates, prison guards and politicians in a city completely dependent on prisons and the prisoners they contain."
+    },
+    {
+      "id": "tt38681839",
+      "type": "series",
+      "name": "The Riot",
+      "poster": "https://images.metahub.space/poster/medium/tt38681839/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard."
+    },
+    {
       "id": "tt1632701",
       "type": "series",
       "name": "Suits",
@@ -749,15 +769,6 @@
       "releaseInfo": "2011",
       "imdbRating": "8.4",
       "description": "On the run from a drug deal gone bad, brilliant college dropout Mike Ross finds himself working with Harvey Specter, one of New York City's best lawyers."
-    },
-    {
-      "id": "tt26459667",
-      "type": "series",
-      "name": "The Audacity",
-      "poster": "https://images.metahub.space/poster/medium/tt26459667/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
     },
     {
       "id": "tt4574334",
@@ -780,24 +791,13 @@
       "description": "After her best friend is murdered, her father is removed as county sheriff, and her mother abruptly leaves town, Veronica Mars dedicates her life to cracking the toughest mysteries in the mostly affluent town of Neptune."
     },
     {
-      "id": "tt23664162",
+      "id": "tt26459667",
       "type": "series",
-      "name": "The Åre Murders",
-      "poster": "https://images.metahub.space/poster/medium/tt23664162/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre."
-    },
-    {
-      "id": "tt38681839",
-      "type": "series",
-      "name": "The Riot",
-      "poster": "https://images.metahub.space/poster/medium/tt38681839/img",
+      "name": "The Audacity",
+      "poster": "https://images.metahub.space/poster/medium/tt26459667/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard."
+      "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
     }
   ]
 }
