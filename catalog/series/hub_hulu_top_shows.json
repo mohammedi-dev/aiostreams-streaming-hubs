@@ -11,16 +11,6 @@
       "description": "The Joy of Painting was an American television show hosted by painter Bob Ross that taught its viewers techniques for landscape oil painting. Although Ross could complete a painting in half an hour, the intent of the show was not to teach viewers \"speed painting\". Rather, he intended for viewers to learn certain techniques within the time that the show was allotted. The show began on January 11, 1983, and lasted until May 17, 1994, a year before Ross' death."
     },
     {
-      "id": "tt14734548",
-      "type": "series",
-      "name": "9/11: One Day in America",
-      "poster": "https://images.metahub.space/poster/medium/tt14734548/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "9.2",
-      "description": "In official collaboration with the 9/11 Memorial & Museum, this documentary series takes viewers through harrowing moments of the historic morning of September 11, 2001."
-    },
-    {
       "id": "tt2147999",
       "type": "series",
       "name": "Devon Ke Dev...Mahadev",
@@ -29,6 +19,16 @@
       "releaseInfo": "2011",
       "imdbRating": "9.2",
       "description": "He is the supreme being and the destroyer of evil. Witness lord Shiva's story, his avatars, and a union that shaped the universe - his marriage to Parvati."
+    },
+    {
+      "id": "tt14734548",
+      "type": "series",
+      "name": "9/11: One Day in America",
+      "poster": "https://images.metahub.space/poster/medium/tt14734548/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "9.2",
+      "description": "In official collaboration with the 9/11 Memorial & Museum, this documentary series takes viewers through harrowing moments of the historic morning of September 11, 2001."
     },
     {
       "id": "tt2560140",
@@ -61,16 +61,6 @@
       "description": "When the power-hungry Ravan tore through the world to unleash evil, in his way stood a humble vaanar awoken to his divinity to become an immortal legend."
     },
     {
-      "id": "tt1475582",
-      "type": "series",
-      "name": "Sherlock",
-      "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "9.0",
-      "description": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London."
-    },
-    {
       "id": "tt2861424",
       "type": "series",
       "name": "Rick and Morty",
@@ -79,6 +69,16 @@
       "releaseInfo": "2013",
       "imdbRating": "9.0",
       "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures."
+    },
+    {
+      "id": "tt1475582",
+      "type": "series",
+      "name": "Sherlock",
+      "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "9.0",
+      "description": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London."
     },
     {
       "id": "tt4934214",
@@ -311,16 +311,6 @@
       "description": "Young Finn and his shape-shifting dog buddy, Jake, go on a series of surreal adventures as they journey through the postapocalyptic Land of Ooo."
     },
     {
-      "id": "tt13679628",
-      "type": "series",
-      "name": "McCartney 3,2,1",
-      "poster": "https://images.metahub.space/poster/medium/tt13679628/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7",
-      "description": "2021 Six Episode Series on Hulu: Producer Rick Rubin interviews Paul McCartney on his work with the Beatles, Wings, and as a solo artist, including stories about his personal relationships that inspired his songwriting."
-    },
-    {
       "id": "tt9159144",
       "type": "series",
       "name": "Dark Side of the Ring",
@@ -329,6 +319,16 @@
       "releaseInfo": "2019",
       "imdbRating": "8.7",
       "description": "Finding truth at the intersection of fantasy and reality in the veiled world of professional wrestling."
+    },
+    {
+      "id": "tt13679628",
+      "type": "series",
+      "name": "McCartney 3,2,1",
+      "poster": "https://images.metahub.space/poster/medium/tt13679628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "description": "2021 Six Episode Series on Hulu: Producer Rick Rubin interviews Paul McCartney on his work with the Beatles, Wings, and as a solo artist, including stories about his personal relationships that inspired his songwriting."
     },
     {
       "id": "tt3398540",
@@ -421,6 +421,16 @@
       "description": "Anthony Bourdain uncovers the best cuisine across the world. At each location, Tony dives headfirst into life's colorful and rich pageant, bringing his intellectual curiosity, empathy, wit and boundless appetite."
     },
     {
+      "id": "tt1710308",
+      "type": "series",
+      "name": "Regular Show",
+      "poster": "https://images.metahub.space/poster/medium/tt1710308/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
+      "description": "The surreal misadventures of two best friends - a blue jay and a raccoon - as they seek to liven up their mundane jobs as groundskeepers at the local park."
+    },
+    {
       "id": "tt7562112",
       "type": "series",
       "name": "POSE",
@@ -449,16 +459,6 @@
       "releaseInfo": "2024",
       "imdbRating": "8.6",
       "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village."
-    },
-    {
-      "id": "tt1710308",
-      "type": "series",
-      "name": "Regular Show",
-      "poster": "https://images.metahub.space/poster/medium/tt1710308/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6",
-      "description": "The surreal misadventures of two best friends - a blue jay and a raccoon - as they seek to liven up their mundane jobs as groundskeepers at the local park."
     },
     {
       "id": "tt4508902",
@@ -501,16 +501,6 @@
       "description": "Four hour-long specials that explore the unseen corners of the world of Adventure Time with both familiar and exciting brand-new characters."
     },
     {
-      "id": "tt18249282",
-      "type": "series",
-      "name": "Shoresy",
-      "poster": "https://images.metahub.space/poster/medium/tt18249282/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.6",
-      "description": "The foul-mouthed, chirp-serving, mother-loving, fan favorite character Shoresy joins a senior AAA hockey team in Sudbury to never lose again."
-    },
-    {
       "id": "tt26743760",
       "type": "series",
       "name": "Kusuriya no hitorigoto",
@@ -519,6 +509,16 @@
       "releaseInfo": "2023",
       "imdbRating": "8.6",
       "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court."
+    },
+    {
+      "id": "tt18249282",
+      "type": "series",
+      "name": "Shoresy",
+      "poster": "https://images.metahub.space/poster/medium/tt18249282/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "description": "The foul-mouthed, chirp-serving, mother-loving, fan favorite character Shoresy joins a senior AAA hockey team in Sudbury to never lose again."
     },
     {
       "id": "tt5897304",
@@ -541,16 +541,6 @@
       "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
     },
     {
-      "id": "tt0810705",
-      "type": "series",
-      "name": "Nana",
-      "poster": "https://images.metahub.space/poster/medium/tt0810705/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "description": "Nana Osaki and Nana Komatsu meet while traveling to Tokyo in pursuit of their respective dreams, and decide to be roommates. Although drastically different people, the two become very close and together they find out if their biggest dreams have room for their best friend."
-    },
-    {
       "id": "tt1442437",
       "type": "series",
       "name": "Modern Family",
@@ -561,16 +551,6 @@
       "description": "Three different, but related, families face trials and tribulations in their own uniquely comedic ways."
     },
     {
-      "id": "tt7908628",
-      "type": "series",
-      "name": "What We Do in the Shadows",
-      "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "description": "A look into the nightly lives of four vampires who have lived together on Staten Island for over a century."
-    },
-    {
       "id": "tt3895150",
       "type": "series",
       "name": "Your Lie in April",
@@ -579,6 +559,26 @@
       "releaseInfo": "2014",
       "imdbRating": "8.5",
       "description": "Kousei Arima was a genius pianist until his mother's sudden death took away his ability to play. Each day was dull for Kousei. But, then he meets a violinist named Kaori Miyazono who has an eccentric playing style. Can the heartfelt sounds of the girl's violin lead the boy to play the piano again?"
+    },
+    {
+      "id": "tt0810705",
+      "type": "series",
+      "name": "Nana",
+      "poster": "https://images.metahub.space/poster/medium/tt0810705/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "description": "Nana Osaki and Nana Komatsu meet while traveling to Tokyo in pursuit of their respective dreams, and decide to be roommates. Although drastically different people, the two become very close and together they find out if their biggest dreams have room for their best friend."
+    },
+    {
+      "id": "tt7908628",
+      "type": "series",
+      "name": "What We Do in the Shadows",
+      "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "A look into the nightly lives of four vampires who have lived together on Staten Island for over a century."
     },
     {
       "id": "tt0068098",

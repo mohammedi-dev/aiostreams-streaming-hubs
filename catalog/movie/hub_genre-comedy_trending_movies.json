@@ -1,34 +1,14 @@
 {
   "metas": [
     {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "The Further Mis-Adventures of Cliff Booth",
-      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
-    },
-    {
       "id": "tt45368240",
       "type": "movie",
       "name": "You Can See Everything",
       "poster": "https://images.metahub.space/poster/medium/tt45368240/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.6",
+      "imdbRating": "8.5",
       "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss."
-    },
-    {
-      "id": "tt0085334",
-      "type": "movie",
-      "name": "A Christmas Story",
-      "poster": "https://images.metahub.space/poster/medium/tt0085334/img",
-      "posterShape": "poster",
-      "releaseInfo": "1983",
-      "imdbRating": "7.9",
-      "description": "In the 1940s, a young boy named Ralphie Parker attempts to convince his parents, teacher, and Santa Claus that a Red Ryder Range 200 Shot BB gun really is the perfect Christmas gift."
     },
     {
       "id": "tt31450459",
@@ -41,14 +21,14 @@
       "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything."
     },
     {
-      "id": "tt0097958",
+      "id": "tt36408401",
       "type": "movie",
-      "name": "National Lampoon's Christmas Vacation",
-      "poster": "https://images.metahub.space/poster/medium/tt0097958/img",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "poster": "https://images.metahub.space/poster/medium/tt36408401/img",
       "posterShape": "poster",
-      "releaseInfo": "1989",
-      "imdbRating": "7.5",
-      "description": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon."
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
     },
     {
       "id": "tt15799564",
@@ -59,36 +39,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.1",
       "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways."
-    },
-    {
-      "id": "tt0099785",
-      "type": "movie",
-      "name": "Home Alone",
-      "poster": "https://images.metahub.space/poster/medium/tt0099785/img",
-      "posterShape": "poster",
-      "releaseInfo": "1990",
-      "imdbRating": "7.8",
-      "description": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other."
-    },
-    {
-      "id": "tt38058097",
-      "type": "movie",
-      "name": "Club Kid",
-      "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
-    },
-    {
-      "id": "tt14849194",
-      "type": "movie",
-      "name": "The Holdovers",
-      "poster": "https://images.metahub.space/poster/medium/tt14849194/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9",
-      "description": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker."
     },
     {
       "id": "tt1756855",
@@ -121,86 +71,6 @@
       "description": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director."
     },
     {
-      "id": "tt7131622",
-      "type": "movie",
-      "name": "Once Upon a Time in... Hollywood",
-      "poster": "https://images.metahub.space/poster/medium/tt7131622/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6",
-      "description": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…"
-    },
-    {
-      "id": "tt0104940",
-      "type": "movie",
-      "name": "The Muppet Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0104940/img",
-      "posterShape": "poster",
-      "releaseInfo": "1992",
-      "imdbRating": "7.8",
-      "description": "The Muppets' rendition of Charles Dickens' classic tale puts a unique twist on that fateful Christmas Eve, when Scrooge is visited by the Ghosts of Christmas Past, Present and Future. Together with kind, humble Bob Cratchit (Kermit the Frog) and his family, the Spirits open Scrooge's eyes --- and his heart --- to the true meaning of Christmas."
-    },
-    {
-      "id": "tt0170016",
-      "type": "movie",
-      "name": "How the Grinch Stole Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0170016/img",
-      "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
-      "description": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart..."
-    },
-    {
-      "id": "tt0319343",
-      "type": "movie",
-      "name": "Elf",
-      "poster": "https://images.metahub.space/poster/medium/tt0319343/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
-      "description": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic."
-    },
-    {
-      "id": "tt37171180",
-      "type": "movie",
-      "name": "Artificial",
-      "poster": "https://images.metahub.space/poster/medium/tt37171180/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "description": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
-    },
-    {
-      "id": "tt34206385",
-      "type": "movie",
-      "name": "Primetime",
-      "poster": "https://images.metahub.space/poster/medium/tt34206385/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice."
-    },
-    {
-      "id": "tt29611136",
-      "type": "movie",
-      "name": "Wicker",
-      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos."
-    },
-    {
-      "id": "tt0047673",
-      "type": "movie",
-      "name": "White Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0047673/img",
-      "posterShape": "poster",
-      "releaseInfo": "1954",
-      "imdbRating": "7.6",
-      "description": "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister act."
-    },
-    {
       "id": "tt14173636",
       "type": "movie",
       "name": "The Invite",
@@ -211,94 +81,14 @@
       "description": "Joe and Angela's marriage is on the rocks. When they invite their enigmatic upstairs neighbors over for dinner, the evening takes an unexpected turn."
     },
     {
-      "id": "tt2283362",
+      "id": "tt38058097",
       "type": "movie",
-      "name": "Jumanji: Welcome to the Jungle",
-      "poster": "https://images.metahub.space/poster/medium/tt2283362/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.9",
-      "description": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!"
-    },
-    {
-      "id": "tt38773219",
-      "type": "movie",
-      "name": "Ebenezer",
-      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
+      "name": "Club Kid",
+      "poster": "https://images.metahub.space/poster/medium/tt38058097/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption."
-    },
-    {
-      "id": "tt0058536",
-      "type": "movie",
-      "name": "Rudolph the Red-Nosed Reindeer",
-      "poster": "https://images.metahub.space/poster/medium/tt0058536/img",
-      "posterShape": "poster",
-      "releaseInfo": "1964",
-      "imdbRating": "8.0",
-      "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector."
-    },
-    {
-      "id": "tt35298123",
-      "type": "movie",
-      "name": "Teenage Sex and Death at Camp Miasma",
-      "poster": "https://images.metahub.space/poster/medium/tt35298123/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion."
-    },
-    {
-      "id": "tt26735127",
-      "type": "movie",
-      "name": "Jumanji: Open World",
-      "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "Sequel to Jumanji: The Next Level. Plot TBA"
-    },
-    {
-      "id": "tt18270542",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
-    },
-    {
-      "id": "tt0077523",
-      "type": "movie",
-      "name": "Every Which Way but Loose",
-      "poster": "https://images.metahub.space/poster/medium/tt0077523/img",
-      "posterShape": "poster",
-      "releaseInfo": "1978",
-      "imdbRating": "6.3",
-      "description": "Philo Beddoe is your regular, easygoing, truck-driving guy. He's also the best bar-room brawler west of the Rockies. And he lives with a 165-pound orangutan named Clyde. Like other guys, Philo finally falls in love - with a flighty singer who leads him on a screwball chase across the American Southwest. Nothing's in the way except a motorcycle gang, some cops, and legendary brawler Tank Murdock."
-    },
-    {
-      "id": "tt0457939",
-      "type": "movie",
-      "name": "The Holiday",
-      "poster": "https://images.metahub.space/poster/medium/tt0457939/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "7.0",
-      "description": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship."
-    },
-    {
-      "id": "tt11404286",
-      "type": "movie",
-      "name": "How the Grinch Stole Christmas!",
-      "poster": "https://images.metahub.space/poster/medium/tt11404286/img",
-      "posterShape": "poster",
-      "releaseInfo": "1966",
-      "imdbRating": "8.3",
-      "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville."
+      "imdbRating": "7.9",
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had."
     },
     {
       "id": "tt11995650",
@@ -311,24 +101,34 @@
       "description": "A true account of an unknown actor who believed he wasn't meant to just write \"Rocky\", but to play Rocky Balboa. Facing constant rejection, Sylvester Stallone risks everything, refusing to give up the lead role against impossible odds."
     },
     {
-      "id": "tt0314331",
+      "id": "tt34206385",
       "type": "movie",
-      "name": "Love Actually",
-      "poster": "https://images.metahub.space/poster/medium/tt0314331/img",
+      "name": "Primetime",
+      "poster": "https://images.metahub.space/poster/medium/tt34206385/img",
       "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "7.5",
-      "description": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas."
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "description": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice."
     },
     {
-      "id": "tt0059026",
+      "id": "tt35298123",
       "type": "movie",
-      "name": "A Charlie Brown Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0059026/img",
+      "name": "Teenage Sex and Death at Camp Miasma",
+      "poster": "https://images.metahub.space/poster/medium/tt35298123/img",
       "posterShape": "poster",
-      "releaseInfo": "1965",
-      "imdbRating": "8.3",
-      "description": "When Charlie Brown complains about the overwhelming materialism that he sees amongst everyone during the Christmas season, Lucy suggests that he become director of the school Christmas pageant. Charlie Brown accepts, but it is a frustrating struggle. When an attempt to restore the proper spirit with a forlorn little fir Christmas tree fails, he needs Linus' help to learn the meaning of Christmas."
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion."
+    },
+    {
+      "id": "tt37171180",
+      "type": "movie",
+      "name": "Artificial",
+      "poster": "https://images.metahub.space/poster/medium/tt37171180/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later."
     },
     {
       "id": "tt34966140",
@@ -337,8 +137,38 @@
       "poster": "https://images.metahub.space/poster/medium/tt34966140/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "description": "When Henry Focker plans to marry his strong-willed life coach girlfriend Olivia, his father Greg grows suspicious despite the family's warm welcome. His attempts to unmask her spark a rivalry that throws a family weekend into chaos."
+    },
+    {
+      "id": "tt0098635",
+      "type": "movie",
+      "name": "When Harry Met Sally...",
+      "poster": "https://images.metahub.space/poster/medium/tt0098635/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "7.7",
+      "description": "Sex always gets in the way of friendships between men and women. At least, that's what Harry Burns believes. So when Harry meets Sally Albright and a deep friendship blossoms between them, Harry's determined not to let his attraction to Sally destroy it. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?"
+    },
+    {
+      "id": "tt29611136",
+      "type": "movie",
+      "name": "Wicker",
+      "poster": "https://images.metahub.space/poster/medium/tt29611136/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos."
+    },
+    {
+      "id": "tt7131622",
+      "type": "movie",
+      "name": "Once Upon a Time in... Hollywood",
+      "poster": "https://images.metahub.space/poster/medium/tt7131622/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "description": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…"
     },
     {
       "id": "tt37281055",
@@ -351,24 +181,104 @@
       "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world."
     },
     {
-      "id": "tt32432428",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Violent Night 2",
-      "poster": "https://images.metahub.space/poster/medium/tt32432428/img",
+      "name": "Ray Gunn",
+      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus."
+      "imdbRating": "7.4",
+      "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
     },
     {
-      "id": "tt7975244",
+      "id": "tt38773219",
       "type": "movie",
-      "name": "Jumanji: The Next Level",
-      "poster": "https://images.metahub.space/poster/medium/tt7975244/img",
+      "name": "Ebenezer",
+      "poster": "https://images.metahub.space/poster/medium/tt38773219/img",
       "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "6.6",
-      "description": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game."
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption."
+    },
+    {
+      "id": "tt2283362",
+      "type": "movie",
+      "name": "Jumanji: Welcome to the Jungle",
+      "poster": "https://images.metahub.space/poster/medium/tt2283362/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.9",
+      "description": "Four teenagers in detention discover an old video game console with a game they’ve never heard of. When they decide to play, they are immediately sucked into the jungle world of Jumanji in the bodies of their avatars. They’ll have to complete the adventure of their lives filled with fun, thrills and danger or be stuck in the game forever!"
+    },
+    {
+      "id": "tt32565993",
+      "type": "movie",
+      "name": "The Sheep Detectives",
+      "poster": "https://images.metahub.space/poster/medium/tt32565993/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers."
+    },
+    {
+      "id": "tt33071426",
+      "type": "movie",
+      "name": "The Drama",
+      "poster": "https://images.metahub.space/poster/medium/tt33071426/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails."
+    },
+    {
+      "id": "tt1598822",
+      "type": "movie",
+      "name": "New Year's Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt1598822/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "5.6",
+      "description": "The lives of several couples and singles in New York intertwine over the course of New Year's Eve."
+    },
+    {
+      "id": "tt39150234",
+      "type": "movie",
+      "name": "The History of Concrete",
+      "poster": "https://images.metahub.space/poster/medium/tt39150234/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete."
+    },
+    {
+      "id": "tt26735127",
+      "type": "movie",
+      "name": "Jumanji: Open World",
+      "poster": "https://images.metahub.space/poster/medium/tt26735127/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Sequel to Jumanji: The Next Level. Plot TBA"
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "poster": "https://images.metahub.space/poster/medium/tt33095251/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life."
+    },
+    {
+      "id": "tt35638092",
+      "type": "movie",
+      "name": "Tender Loving Care",
+      "poster": "https://images.metahub.space/poster/medium/tt35638092/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "A government child protection worker moves back in with her upbeat best friend, a social services officer struggling with daily hostility, while her aging parents worry about her happiness amid their own family crisis."
     },
     {
       "id": "tt0113497",
@@ -381,6 +291,66 @@
       "description": "When siblings Judy and Peter discover an enchanted board game that opens the door to a magical world, they unwittingly invite Alan -- an adult who's been trapped inside the game for 26 years -- into their living room. Alan's only hope for freedom is to finish the game, which proves risky as all three find themselves running from giant rhinoceroses, evil monkeys and other terrifying creatures."
     },
     {
+      "id": "tt7975244",
+      "type": "movie",
+      "name": "Jumanji: The Next Level",
+      "poster": "https://images.metahub.space/poster/medium/tt7975244/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "6.6",
+      "description": "As the gang return to Jumanji to rescue one of their own, they discover that nothing is as they expect. The players will have to brave parts unknown and unexplored in order to escape the world’s most dangerous game."
+    },
+    {
+      "id": "tt31349844",
+      "type": "movie",
+      "name": "Runner",
+      "poster": "https://images.metahub.space/poster/medium/tt31349844/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthless cartel. As the mission spirals into a deadly manhunt, every detour, delay, and bullet pushes them closer to failure. With betrayal closing in from every side, they must survive the chase and deliver their cargo to save the life of a little girl."
+    },
+    {
+      "id": "tt35522483",
+      "type": "movie",
+      "name": "Nirvanna the Band the Show the Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt35522483/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "When their plan to book a show at the Rivoli goes horribly wrong, Matt and Jay accidentally travel back to the year 2008."
+    },
+    {
+      "id": "tt35519455",
+      "type": "movie",
+      "name": "It Ends",
+      "poster": "https://images.metahub.space/poster/medium/tt35519455/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "A group of recent grads head out on a late night drive for grub, hoping to enjoy one final hangout before their paths diverge. Instead, they accidentally turn onto a never-ending, two-lane hellscape surrounded by untold horrors and cosmic forces beyond their understanding. Cramped together inside a Jeep Cherokee and with the miles stretching infinitely ahead, they face a choice: embrace their new existence or fight to escape it."
+    },
+    {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "The Holdovers",
+      "poster": "https://images.metahub.space/poster/medium/tt14849194/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "description": "In 1970, a curmudgeonly history teacher at a New England boarding school remains on campus during Christmas break to supervise held over students, and ends up forming an unlikely bond with a brainy but damaged troublemaker."
+    },
+    {
+      "id": "tt36583977",
+      "type": "movie",
+      "name": "Forgotten Island",
+      "poster": "https://images.metahub.space/poster/medium/tt36583977/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever."
+    },
+    {
       "id": "tt3236120",
       "type": "movie",
       "name": "I'll See You in My Dreams",
@@ -391,14 +361,44 @@
       "description": "A sudden loss disrupts Carol’s orderly life, propelling her into the dating world for the first time in 20 years. Finally living in the present tense, she finds herself swept up in not one, but two unexpected relationships that challenge her assumptions about what it means to grow old."
     },
     {
-      "id": "tt0087363",
+      "id": "tt0137338",
       "type": "movie",
-      "name": "Gremlins",
-      "poster": "https://images.metahub.space/poster/medium/tt0087363/img",
+      "name": "200 Cigarettes",
+      "poster": "https://images.metahub.space/poster/medium/tt0137338/img",
       "posterShape": "poster",
-      "releaseInfo": "1984",
-      "imdbRating": "7.3",
-      "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve."
+      "releaseInfo": "1999",
+      "imdbRating": "6.0",
+      "description": "In 1981 New York City, a collection of twentysomethings try to cope with relationships, loneliness, desire and their individual neuroses on New Years Eve."
+    },
+    {
+      "id": "tt30827810",
+      "type": "movie",
+      "name": "I Love Boosters",
+      "poster": "https://images.metahub.space/poster/medium/tt30827810/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing her clothes and reselling them at a lower price, what they call \"fashion-forward philanthropy.\""
+    },
+    {
+      "id": "tt13652154",
+      "type": "movie",
+      "name": "Mouse",
+      "poster": "https://images.metahub.space/poster/medium/tt13652154/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief."
+    },
+    {
+      "id": "tt30691214",
+      "type": "movie",
+      "name": "Forbidden Fruits",
+      "poster": "https://images.metahub.space/poster/medium/tt30691214/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.2",
+      "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends."
     }
   ]
 }

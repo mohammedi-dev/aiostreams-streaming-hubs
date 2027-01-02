@@ -31,16 +31,6 @@
       "description": "A thriller set in New York City during the winter of 1981, statistically one of the most violent years in the city's history, and centered on the lives of an immigrant and his family trying to expand their business and capitalize on opportunities as the rampant violence, decay, and corruption of the day drag them in and threaten to destroy all they have built."
     },
     {
-      "id": "tt2709692",
-      "type": "movie",
-      "name": "The Grinch",
-      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.4",
-      "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things."
-    },
-    {
       "id": "tt36408401",
       "type": "movie",
       "name": "The Further Mis-Adventures of Cliff Booth",
@@ -51,14 +41,14 @@
       "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
     },
     {
-      "id": "tt12003946",
+      "id": "tt2709692",
       "type": "movie",
-      "name": "Violent Night",
-      "poster": "https://images.metahub.space/poster/medium/tt12003946/img",
+      "name": "The Grinch",
+      "poster": "https://images.metahub.space/poster/medium/tt2709692/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "description": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint."
+      "releaseInfo": "2018",
+      "imdbRating": "6.4",
+      "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things."
     },
     {
       "id": "tt18270542",
@@ -91,14 +81,14 @@
       "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price."
     },
     {
-      "id": "tt0314331",
+      "id": "tt12003946",
       "type": "movie",
-      "name": "Love Actually",
-      "poster": "https://images.metahub.space/poster/medium/tt0314331/img",
+      "name": "Violent Night",
+      "poster": "https://images.metahub.space/poster/medium/tt12003946/img",
       "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "7.5",
-      "description": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas."
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
+      "description": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint."
     },
     {
       "id": "tt37803364",
@@ -141,16 +131,6 @@
       "description": "The career of screenwriter Dalton Trumbo is halted by a witch hunt in the late 1940s when he defies the anti-communist HUAC committee and is blacklisted."
     },
     {
-      "id": "tt7131622",
-      "type": "movie",
-      "name": "Once Upon a Time in... Hollywood",
-      "poster": "https://images.metahub.space/poster/medium/tt7131622/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6",
-      "description": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…"
-    },
-    {
       "id": "tt37593192",
       "type": "movie",
       "name": "Bad Day",
@@ -179,6 +159,16 @@
       "releaseInfo": "2019",
       "imdbRating": "8.2",
       "description": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it."
+    },
+    {
+      "id": "tt1856101",
+      "type": "movie",
+      "name": "Blade Runner 2049",
+      "poster": "https://images.metahub.space/poster/medium/tt1856101/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0",
+      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
     },
     {
       "id": "tt37675037",
@@ -231,16 +221,6 @@
       "description": "Frank, a single man raising his child prodigy niece Mary, is drawn into a custody battle with his mother."
     },
     {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "The Prestige",
-      "poster": "https://images.metahub.space/poster/medium/tt0482571/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
-    },
-    {
       "id": "tt0113277",
       "type": "movie",
       "name": "Heat",
@@ -261,16 +241,6 @@
       "description": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants."
     },
     {
-      "id": "tt43682722",
-      "type": "movie",
-      "name": "14TH",
-      "poster": "https://images.metahub.space/poster/medium/tt43682722/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "description": "Revolves around the equal protection and citizenship-focused 14th amendment, which was ratified in 1868 in the turbulent era of Reconstruction and has been a contentious part of the American body politic ever since."
-    },
-    {
       "id": "tt38973703",
       "type": "movie",
       "name": "Proxies",
@@ -279,6 +249,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.5",
       "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder."
+    },
+    {
+      "id": "tt43682722",
+      "type": "movie",
+      "name": "14TH",
+      "poster": "https://images.metahub.space/poster/medium/tt43682722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "description": "Revolves around the equal protection and citizenship-focused 14th amendment, which was ratified in 1868 in the turbulent era of Reconstruction and has been a contentious part of the American body politic ever since."
     },
     {
       "id": "tt28650488",
@@ -331,16 +311,6 @@
       "description": "Blamed for magical mischief at the Royal Ball, stepsister Lilith turns her sister into a frog. She must work with Cinderella and a troll to save the kingdom and prove villains deserve happy endings too."
     },
     {
-      "id": "tt0086250",
-      "type": "movie",
-      "name": "Scarface",
-      "poster": "https://images.metahub.space/poster/medium/tt0086250/img",
-      "posterShape": "poster",
-      "releaseInfo": "1983",
-      "imdbRating": "8.3",
-      "description": "After getting a green card in exchange for assassinating a Cuban government official, Tony Montana stakes a claim on the drug trade in Miami. Viciously murdering anyone who stands in his way, Tony eventually becomes the biggest drug lord in the state, controlling nearly all the cocaine that comes through Miami. But increased pressure from the police, wars with Colombian drug cartels and his own drug-fueled paranoia serve to fuel the flames of his eventual downfall."
-    },
-    {
       "id": "tt37020296",
       "type": "movie",
       "name": "Gentle Monster",
@@ -361,14 +331,14 @@
       "description": "After her fiance sleeps with his celebrity crush, Kansas hairdresser Gail heads to Hollywood to even the score with her own famous fantasy — Jon Hamm."
     },
     {
-      "id": "tt23468450",
+      "id": "tt3236120",
       "type": "movie",
-      "name": "Longlegs",
-      "poster": "https://images.metahub.space/poster/medium/tt23468450/img",
+      "name": "I'll See You in My Dreams",
+      "poster": "https://images.metahub.space/poster/medium/tt3236120/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.5",
-      "description": "In pursuit of a serial killer, an FBI agent uncovers a series of occult clues that she must solve to end his terrifying killing spree."
+      "releaseInfo": "2015",
+      "imdbRating": "6.7",
+      "description": "A sudden loss disrupts Carol’s orderly life, propelling her into the dating world for the first time in 20 years. Finally living in the present tense, she finds herself swept up in not one, but two unexpected relationships that challenge her assumptions about what it means to grow old."
     },
     {
       "id": "tt38884617",
@@ -381,34 +351,14 @@
       "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities."
     },
     {
-      "id": "tt3236120",
+      "id": "tt23468450",
       "type": "movie",
-      "name": "I'll See You in My Dreams",
-      "poster": "https://images.metahub.space/poster/medium/tt3236120/img",
+      "name": "Longlegs",
+      "poster": "https://images.metahub.space/poster/medium/tt23468450/img",
       "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "6.7",
-      "description": "A sudden loss disrupts Carol’s orderly life, propelling her into the dating world for the first time in 20 years. Finally living in the present tense, she finds herself swept up in not one, but two unexpected relationships that challenge her assumptions about what it means to grow old."
-    },
-    {
-      "id": "tt2194499",
-      "type": "movie",
-      "name": "About Time",
-      "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.8",
-      "description": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what happens and has happened in their own lives. Thus begins the start of a lesson in learning to appreciate life itself as it is, as it comes, and most importantly, the people living alongside us."
-    },
-    {
-      "id": "tt32393988",
-      "type": "movie",
-      "name": "Insidious: Out of the Further",
-      "poster": "https://images.metahub.space/poster/medium/tt32393988/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "description": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world."
+      "releaseInfo": "2024",
+      "imdbRating": "6.5",
+      "description": "In pursuit of a serial killer, an FBI agent uncovers a series of occult clues that she must solve to end his terrifying killing spree."
     },
     {
       "id": "tt32141377",
@@ -431,14 +381,24 @@
       "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
     },
     {
-      "id": "tt2990140",
+      "id": "tt32393988",
       "type": "movie",
-      "name": "The Christmas Chronicles",
-      "poster": "https://images.metahub.space/poster/medium/tt2990140/img",
+      "name": "Insidious: Out of the Further",
+      "poster": "https://images.metahub.space/poster/medium/tt32393988/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.0",
-      "description": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas."
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "description": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world."
+    },
+    {
+      "id": "tt8946378",
+      "type": "movie",
+      "name": "Knives Out",
+      "poster": "https://images.metahub.space/poster/medium/tt8946378/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "description": "When renowned crime novelist Harlan Thrombey is found dead at his estate just after his 85th birthday, the inquisitive and debonair Detective Benoit Blanc is mysteriously enlisted to investigate. From Harlan's dysfunctional family to his devoted staff, Blanc sifts through a web of red herrings and self-serving lies to uncover the truth behind Harlan's untimely death."
     },
     {
       "id": "tt12300742",
@@ -449,6 +409,16 @@
       "releaseInfo": "2025",
       "imdbRating": "7.4",
       "description": "Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth."
+    },
+    {
+      "id": "tt2990140",
+      "type": "movie",
+      "name": "The Christmas Chronicles",
+      "poster": "https://images.metahub.space/poster/medium/tt2990140/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.0",
+      "description": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas."
     },
     {
       "id": "tt0118571",
@@ -471,16 +441,6 @@
       "description": "Determined to unseat Steve Finch's reign as the town's holiday season king, Buddy Hall plasters his house with so many decorative lights that it'll be visible from space! When their wives bond, and their kids follow suit, the two men only escalate their rivalry - and their decorating."
     },
     {
-      "id": "tt8367814",
-      "type": "movie",
-      "name": "The Gentlemen",
-      "poster": "https://images.metahub.space/poster/medium/tt8367814/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.8",
-      "description": "American expat Mickey Pearson has built a highly profitable marijuana empire in London. When word gets out that he’s looking to cash out of the business forever it triggers plots, schemes, bribery and blackmail in an attempt to steal his domain out from under him."
-    },
-    {
       "id": "tt31514146",
       "type": "movie",
       "name": "I Swear",
@@ -501,6 +461,16 @@
       "description": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity."
     },
     {
+      "id": "tt8367814",
+      "type": "movie",
+      "name": "The Gentlemen",
+      "poster": "https://images.metahub.space/poster/medium/tt8367814/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.8",
+      "description": "American expat Mickey Pearson has built a highly profitable marijuana empire in London. When word gets out that he’s looking to cash out of the business forever it triggers plots, schemes, bribery and blackmail in an attempt to steal his domain out from under him."
+    },
+    {
       "id": "tt5177120",
       "type": "movie",
       "name": "The Ministry of Ungentlemanly Warfare",
@@ -511,14 +481,14 @@
       "description": "The British military recruits a small group of highly skilled soldiers to strike against German forces behind enemy lines during World War II."
     },
     {
-      "id": "tt0126029",
+      "id": "tt0114369",
       "type": "movie",
-      "name": "Shrek",
-      "poster": "https://images.metahub.space/poster/medium/tt0126029/img",
+      "name": "Se7en",
+      "poster": "https://images.metahub.space/poster/medium/tt0114369/img",
       "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "7.9",
-      "description": "It ain't easy bein' green -- especially if you're a likable (albeit smelly) ogre named Shrek. On a mission to retrieve a gorgeous princess from the clutches of a fire-breathing dragon, Shrek teams up with an unlikely compatriot -- a wisecracking donkey."
+      "releaseInfo": "1995",
+      "imdbRating": "8.6",
+      "description": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Somerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case."
     },
     {
       "id": "tt14905854",
@@ -541,16 +511,6 @@
       "description": "When Ashley and her young daughter Sarah get caught up in a criminal enterprise that puts their lives at risk, she turns to the only person who can help: her estranged father Matt, currently living the life of a retired beach bum in the Cayman Islands. Their reunion is fleeting as they are soon tracked down on the island by crime boss Donnie and his lieutenant Bobo. As Ashley, Sarah, and Matt become entangled in an increasingly dangerous web, Ashley quickly learns her father had a secret past that she knew nothing about and that there is more to her father than meets the eye."
     },
     {
-      "id": "tt0098554",
-      "type": "movie",
-      "name": "Uncle Buck",
-      "poster": "https://images.metahub.space/poster/medium/tt0098554/img",
-      "posterShape": "poster",
-      "releaseInfo": "1989",
-      "imdbRating": "7.1",
-      "description": "Buck Russell, a lovable but slovenly bachelor, suddenly becomes the temporary caretaker of his nephew and nieces after a family emergency. His freewheeling attitude soon causes tension with his older niece Tia, loyal girlfriend Chanice, and just about everyone else who crosses his path."
-    },
-    {
       "id": "tt41593493",
       "type": "movie",
       "name": "Avedon",
@@ -571,16 +531,6 @@
       "description": "Comedian Dane Cook revisits his climb from stand-up stardom—and a devastating family betrayal that cost him millions—in this candid documentary."
     },
     {
-      "id": "tt2279339",
-      "type": "movie",
-      "name": "Love the Coopers",
-      "poster": "https://images.metahub.space/poster/medium/tt2279339/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "5.8",
-      "description": "When four generations of the Cooper clan come together for their annual Christmas Eve celebration, a series of unexpected visitors and unlikely events turn the night upside down, leading them all toward a surprising rediscovery of family bonds and the spirit of the holiday."
-    },
-    {
       "id": "tt34385184",
       "type": "movie",
       "name": "Misty Green",
@@ -591,34 +541,14 @@
       "description": "Years after her Hollywood breakthrough, a talented actress whose career has stalled fights for her second act."
     },
     {
-      "id": "tt9764362",
+      "id": "tt2279339",
       "type": "movie",
-      "name": "The Menu",
-      "poster": "https://images.metahub.space/poster/medium/tt9764362/img",
+      "name": "Love the Coopers",
+      "poster": "https://images.metahub.space/poster/medium/tt2279339/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.1",
-      "description": "A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises."
-    },
-    {
-      "id": "tt5362988",
-      "type": "movie",
-      "name": "Wind River",
-      "poster": "https://images.metahub.space/poster/medium/tt5362988/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.7",
-      "description": "An FBI agent teams with the town's veteran game tracker to investigate a murder that occurred on a Native American reservation."
-    },
-    {
-      "id": "tt1232829",
-      "type": "movie",
-      "name": "21 Jump Street",
-      "poster": "https://images.metahub.space/poster/medium/tt1232829/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "description": "When cops Schmidt and Jenko join the secret Jump Street unit, they use their youthful appearances to go undercover as high school students. They trade in their guns and badges for backpacks, and set out to shut down a dangerous drug ring. But, as time goes on, Schmidt and Jenko discover that high school is nothing like it was just a few years earlier -- and, what's more, they must again confront the teenage terror and anxiety they thought they had left behind."
+      "releaseInfo": "2015",
+      "imdbRating": "5.8",
+      "description": "When four generations of the Cooper clan come together for their annual Christmas Eve celebration, a series of unexpected visitors and unlikely events turn the night upside down, leading them all toward a surprising rediscovery of family bonds and the spirit of the holiday."
     },
     {
       "id": "tt0258463",
@@ -631,34 +561,14 @@
       "description": "Wounded to the brink of death and suffering from amnesia, Jason Bourne is rescued at sea by a fisherman. With nothing to go on but a Swiss bank account number, he starts to reconstruct his life, but finds that many people he encounters want him dead. However, Bourne realizes that he has the combat and mental skills of a world-class spy—but who does he work for?"
     },
     {
-      "id": "tt2935510",
+      "id": "tt28996126",
       "type": "movie",
-      "name": "Ad Astra",
-      "poster": "https://images.metahub.space/poster/medium/tt2935510/img",
+      "name": "Nobody 2",
+      "poster": "https://images.metahub.space/poster/medium/tt28996126/img",
       "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "6.5",
-      "description": "The near future, a time when both hope and hardships drive humanity to look to the stars and beyond. While a mysterious phenomenon menaces to destroy life on planet Earth, astronaut Roy McBride undertakes a mission across the immensity of space and its many perils to uncover the truth about a lost expedition that decades before boldly faced emptiness and silence in search of the unknown."
-    },
-    {
-      "id": "tt0298130",
-      "type": "movie",
-      "name": "The Ring",
-      "poster": "https://images.metahub.space/poster/medium/tt0298130/img",
-      "posterShape": "poster",
-      "releaseInfo": "2002",
-      "imdbRating": "7.1",
-      "description": "Journalist Rachel Keller investigates a strange videotape that may be behind the untimely deaths of four teenagers. There is an urban legend about this tape: the viewer will die seven days after watching it. Rachel tracks down the video... and watches it. Now she has just seven days to unravel the mystery of the Ring in order to save herself and her son."
-    },
-    {
-      "id": "tt1670345",
-      "type": "movie",
-      "name": "Now You See Me",
-      "poster": "https://images.metahub.space/poster/medium/tt1670345/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "7.2",
-      "description": "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money."
+      "releaseInfo": "2025",
+      "imdbRating": "6.3",
+      "description": "Former assassin Hutch Mansell takes his family on a nostalgic vacation to a small-town theme park, only to be pulled back into violence when they clash with a corrupt operator, a crooked sheriff, and a ruthless crime boss."
     },
     {
       "id": "tt38192494",
@@ -671,16 +581,6 @@
       "description": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride."
     },
     {
-      "id": "tt28996126",
-      "type": "movie",
-      "name": "Nobody 2",
-      "poster": "https://images.metahub.space/poster/medium/tt28996126/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.3",
-      "description": "Former assassin Hutch Mansell takes his family on a nostalgic vacation to a small-town theme park, only to be pulled back into violence when they clash with a corrupt operator, a crooked sheriff, and a ruthless crime boss."
-    },
-    {
       "id": "tt0099487",
       "type": "movie",
       "name": "Edward Scissorhands",
@@ -689,6 +589,26 @@
       "releaseInfo": "1990",
       "imdbRating": "7.8",
       "description": "A small suburban town receives a visit from a castaway unfinished science experiment named Edward."
+    },
+    {
+      "id": "tt1670345",
+      "type": "movie",
+      "name": "Now You See Me",
+      "poster": "https://images.metahub.space/poster/medium/tt1670345/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.2",
+      "description": "An FBI agent and an Interpol detective track a team of illusionists who pull off bank heists during their performances and reward their audiences with the money."
+    },
+    {
+      "id": "tt5362988",
+      "type": "movie",
+      "name": "Wind River",
+      "poster": "https://images.metahub.space/poster/medium/tt5362988/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.7",
+      "description": "An FBI agent teams with the town's veteran game tracker to investigate a murder that occurred on a Native American reservation."
     },
     {
       "id": "tt37267166",
@@ -701,16 +621,6 @@
       "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love."
     },
     {
-      "id": "tt1099212",
-      "type": "movie",
-      "name": "Twilight",
-      "poster": "https://images.metahub.space/poster/medium/tt1099212/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "5.4",
-      "description": "When Bella Swan moves to a small town in the Pacific Northwest, she falls in love with Edward Cullen, a mysterious classmate who reveals himself to be a 108-year-old vampire. Despite Edward's repeated cautions, Bella can't stay away from him, a fatal move that endangers her own life."
-    },
-    {
       "id": "tt38515310",
       "type": "movie",
       "name": "A Dog's Perfect Christmas",
@@ -719,16 +629,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.4",
       "description": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve."
-    },
-    {
-      "id": "tt19847976",
-      "type": "movie",
-      "name": "Wicked: For Good",
-      "poster": "https://images.metahub.space/poster/medium/tt19847976/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "description": "Elphaba, the future Wicked Witch of the West and her relationship with Glinda, the Good Witch of the North. The second of a two-part feature film adaptation of the Broadway musical."
     },
     {
       "id": "tt33100314",
@@ -741,14 +641,14 @@
       "description": "Through unlikely bonds formed during night shifts at a local aquarium, Tova, an elderly widow, learns of a life-changing discovery that may bring her joy and wonder once again."
     },
     {
-      "id": "tt39396318",
+      "id": "tt19847976",
       "type": "movie",
-      "name": "Permafrost",
-      "poster": "https://images.metahub.space/poster/medium/tt39396318/img",
+      "name": "Wicked: For Good",
+      "poster": "https://images.metahub.space/poster/medium/tt19847976/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony."
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "description": "Elphaba, the future Wicked Witch of the West and her relationship with Glinda, the Good Witch of the North. The second of a two-part feature film adaptation of the Broadway musical."
     },
     {
       "id": "tt10548174",
@@ -761,6 +661,36 @@
       "description": "A group of survivors of the rage virus live on a small island. When one of the group leaves the island on a mission into the mainland, he discovers secrets, wonders, and horrors that have mutated not only the infected but other survivors."
     },
     {
+      "id": "tt2802144",
+      "type": "movie",
+      "name": "Kingsman: The Secret Service",
+      "poster": "https://images.metahub.space/poster/medium/tt2802144/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "7.7",
+      "description": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius."
+    },
+    {
+      "id": "tt0119174",
+      "type": "movie",
+      "name": "The Game",
+      "poster": "https://images.metahub.space/poster/medium/tt0119174/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "7.7",
+      "description": "In honor of his birthday, San Francisco banker Nicholas Van Orton, a financial genius and a cold-hearted loner, receives an unusual present from his younger brother, Conrad: a gift certificate to play a unique kind of game. In nary a nanosecond, Nicholas finds himself consumed by a dangerous set of ever-changing rules, unable to distinguish where the charade ends and reality begins."
+    },
+    {
+      "id": "tt39396318",
+      "type": "movie",
+      "name": "Permafrost",
+      "poster": "https://images.metahub.space/poster/medium/tt39396318/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony."
+    },
+    {
       "id": "tt12747748",
       "type": "movie",
       "name": "Leave the World Behind",
@@ -771,24 +701,44 @@
       "description": "A family's getaway to a luxurious rental home takes an ominous turn when a cyberattack knocks out their devices—and two strangers appear at their door."
     },
     {
-      "id": "tt0054215",
+      "id": "tt0218839",
       "type": "movie",
-      "name": "Psycho",
-      "poster": "https://images.metahub.space/poster/medium/tt0054215/img",
+      "name": "Best in Show",
+      "poster": "https://images.metahub.space/poster/medium/tt0218839/img",
       "posterShape": "poster",
-      "releaseInfo": "1960",
-      "imdbRating": "8.5",
-      "description": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother."
+      "releaseInfo": "2000",
+      "imdbRating": "7.5",
+      "description": "A behind-the-scenes look into the highly competitive and cut-throat world of dog shows through the eyes of a group of ruthless dog owners."
     },
     {
-      "id": "tt0098627",
+      "id": "tt0108052",
       "type": "movie",
-      "name": "Weekend at Bernie's",
-      "poster": "https://images.metahub.space/poster/medium/tt0098627/img",
+      "name": "Schindler's List",
+      "poster": "https://images.metahub.space/poster/medium/tt0108052/img",
       "posterShape": "poster",
-      "releaseInfo": "1989",
-      "imdbRating": "6.5",
-      "description": "Two young insurance corporation employees try to pretend that their murdered employer is alive by puppeteering his dead body, leading a hitman to attempt to track him down to finish him off."
+      "releaseInfo": "1993",
+      "imdbRating": "9.0",
+      "description": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II."
+    },
+    {
+      "id": "tt2906216",
+      "type": "movie",
+      "name": "Dungeons & Dragons: Honor Among Thieves",
+      "poster": "https://images.metahub.space/poster/medium/tt2906216/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
+      "description": "A charming thief and a band of unlikely adventurers undertake an epic heist to retrieve a lost relic, but things go dangerously awry when they run afoul of the wrong people."
+    },
+    {
+      "id": "tt0167404",
+      "type": "movie",
+      "name": "The Sixth Sense",
+      "poster": "https://images.metahub.space/poster/medium/tt0167404/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
+      "description": "Following an unexpected tragedy, child psychologist Malcolm Crowe meets a nine year old boy named Cole Sear, who is hiding a dark secret."
     },
     {
       "id": "tt2388715",
@@ -799,6 +749,56 @@
       "releaseInfo": "2014",
       "imdbRating": "6.6",
       "description": "A woman tries to exonerate her brother's murder conviction by proving that the crime was committed by a supernatural phenomenon."
+    },
+    {
+      "id": "tt14364480",
+      "type": "movie",
+      "name": "Wake Up Dead Man: A Knives Out Mystery",
+      "poster": "https://images.metahub.space/poster/medium/tt14364480/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "description": "When young priest Jud Duplenticy is sent to assist charismatic firebrand Monsignor Jefferson Wicks, it’s clear that all is not well in the pews. After a sudden and seemingly impossible murder rocks the town, the lack of an obvious suspect prompts local police chief Geraldine Scott to join forces with renowned detective Benoit Blanc to unravel a mystery that defies all logic."
+    },
+    {
+      "id": "tt0119654",
+      "type": "movie",
+      "name": "Men in Black",
+      "poster": "https://images.metahub.space/poster/medium/tt0119654/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "7.3",
+      "description": "After a police chase with an otherworldly being, a New York City cop is recruited as an agent in a top-secret organization established to monitor and police alien activity on Earth: the Men in Black. Agent K and new recruit Agent J find themselves in the middle of a deadly plot by an intergalactic terrorist who has arrived on Earth to assassinate two ambassadors from opposing galaxies."
+    },
+    {
+      "id": "tt1745960",
+      "type": "movie",
+      "name": "Top Gun: Maverick",
+      "poster": "https://images.metahub.space/poster/medium/tt1745960/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "description": "After more than thirty years of service as one of the Navy’s top aviators, and dodging the advancement in rank that would ground him, Pete “Maverick” Mitchell finds himself training a detachment of TOP GUN graduates for a specialized mission the likes of which no living pilot has ever seen."
+    },
+    {
+      "id": "tt6966692",
+      "type": "movie",
+      "name": "Green Book",
+      "poster": "https://images.metahub.space/poster/medium/tt6966692/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2",
+      "description": "Tony Lip, a bouncer in 1962, is hired to drive pianist Don Shirley on a tour through the Deep South in the days when African Americans, forced to find alternate accommodations and services due to segregation laws below the Mason-Dixon Line, relied on a guide called The Negro Motorist Green Book."
+    },
+    {
+      "id": "tt0415306",
+      "type": "movie",
+      "name": "Talladega Nights: The Ballad of Ricky Bobby",
+      "poster": "https://images.metahub.space/poster/medium/tt0415306/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "6.6",
+      "description": "The fastest man on four wheels, Ricky Bobby, is one of the greatest drivers in NASCAR history. A big, hairy American winning machine, Ricky has everything a dimwitted daredevil could want, a luxurious mansion, a smokin' hot wife, and all the fast food he can eat. But Ricky's turbo-charged lifestyle hits an unexpected speed bump when he's bested by flamboyant Euro-idiot Jean Girard and reduced to a fear-ridden wreck."
     }
   ]
 }

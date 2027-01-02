@@ -251,16 +251,6 @@
       "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds."
     },
     {
-      "id": "tt6025022",
-      "type": "series",
-      "name": "Justice League Unlimited",
-      "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "The galaxy's most powerful superheroes return to battle the allied villains and criminal plots that endanger the universe."
-    },
-    {
       "id": "tt20859920",
       "type": "series",
       "name": "Alchemy of Souls",
@@ -281,6 +271,16 @@
       "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions."
     },
     {
+      "id": "tt6025022",
+      "type": "series",
+      "name": "Justice League Unlimited",
+      "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "The galaxy's most powerful superheroes return to battle the allied villains and criminal plots that endanger the universe."
+    },
+    {
       "id": "tt2085059",
       "type": "series",
       "name": "Black Mirror",
@@ -291,16 +291,6 @@
       "description": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more."
     },
     {
-      "id": "tt5753856",
-      "type": "series",
-      "name": "Dark",
-      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "8.7",
-      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
-    },
-    {
       "id": "tt1305826",
       "type": "series",
       "name": "Adventure Time",
@@ -309,6 +299,16 @@
       "releaseInfo": "2010",
       "imdbRating": "8.7",
       "description": "Young Finn and his shape-shifting dog buddy, Jake, go on a series of surreal adventures as they journey through the postapocalyptic Land of Ooo."
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.7",
+      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
     },
     {
       "id": "tt36988358",
@@ -381,16 +381,6 @@
       "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases."
     },
     {
-      "id": "tt10332508",
-      "type": "series",
-      "name": "Primal",
-      "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.6",
-      "description": "A caveman and a dinosaur bond over unfortunate tragedies and become each other's only hope of survival in a treacherous world."
-    },
-    {
       "id": "tt11280740",
       "type": "series",
       "name": "Severance",
@@ -401,14 +391,14 @@
       "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs."
     },
     {
-      "id": "tt8050756",
+      "id": "tt10332508",
       "type": "series",
-      "name": "The Owl House",
-      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+      "name": "Primal",
+      "poster": "https://images.metahub.space/poster/medium/tt10332508/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
+      "releaseInfo": "2019",
       "imdbRating": "8.6",
-      "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
+      "description": "A caveman and a dinosaur bond over unfortunate tragedies and become each other's only hope of survival in a treacherous world."
     },
     {
       "id": "tt1641384",
@@ -421,6 +411,16 @@
       "description": "Teenage superheroes strive to prove themselves as members of the Justice League."
     },
     {
+      "id": "tt8050756",
+      "type": "series",
+      "name": "The Owl House",
+      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
+    },
+    {
       "id": "tt4574334",
       "type": "series",
       "name": "Stranger Things",
@@ -429,16 +429,6 @@
       "releaseInfo": "2016",
       "imdbRating": "8.6",
       "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl."
-    },
-    {
-      "id": "tt8111088",
-      "type": "series",
-      "name": "The Mandalorian",
-      "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.6",
-      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter."
     },
     {
       "id": "tt1710308",
@@ -451,6 +441,16 @@
       "description": "The surreal misadventures of two best friends - a blue jay and a raccoon - as they seek to liven up their mundane jobs as groundskeepers at the local park."
     },
     {
+      "id": "tt8111088",
+      "type": "series",
+      "name": "The Mandalorian",
+      "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter."
+    },
+    {
       "id": "tt4508902",
       "type": "series",
       "name": "One Punch Man: Wanpanman",
@@ -459,16 +459,6 @@
       "releaseInfo": "2015",
       "imdbRating": "8.6",
       "description": "Saitama, a superhero who can defeat any foe with a single punch, battles boredom as he searches for a worthy opponent in a world plagued by monsters."
-    },
-    {
-      "id": "tt0426719",
-      "type": "series",
-      "name": "Hunter × Hunter",
-      "poster": "https://images.metahub.space/poster/medium/tt0426719/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.6",
-      "description": "Hunter × Hunter is a 1999 television series and is part of the Hunter × Hunter media franchise. The story focuses on a young boy named Gon Freecss, who one day discovers that the father he had always been told was dead is in fact alive and well. He learns that his father, Ging, is a famous &#34;Hunter&#34;: an individual who has proven themself an elite member of humanity. Despite the fact that Ging left his son with his relatives in order to pursue his own dreams, Gon becomes determined to follow in his father&#39;s footsteps, pass the rigorous &#34;Hunter Examination&#34;, and eventually find his father to become a Hunter in his own right.\n\nHunter × Hunter was produced by Nippon Animation and directed by Kazuhiro Furuhashi. A total of 62 episodes were broadcast on Fuji Television from October 16, 1999 to March 31, 2001. The series has additionally aired on the satellite television station Animax. Marvelous Entertainment has released all episodes of the series in Japan on DVD in 13 separate volumes between September 20, 2000 and September 19, 2001.\n\nViz Media licensed the Hunter × Hunter anime for distribution in the Region 1 market, where it was released across four DVD boxed-sets. The first set was released on December 9, 2008 and the final was released on December 1, 2009. Starting with the second volume, Viz partnered with Warner Home Video in distributing the DVDs. Hunter × Hunter began airing in the United States on the Funimation Channel in the spring of 2009."
     },
     {
       "id": "tt21056886",
@@ -481,14 +471,24 @@
       "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued."
     },
     {
-      "id": "tt27497448",
+      "id": "tt0426719",
       "type": "series",
-      "name": "A Knight of the Seven Kingdoms",
-      "poster": "https://images.metahub.space/poster/medium/tt27497448/img",
+      "name": "Hunter × Hunter",
+      "poster": "https://images.metahub.space/poster/medium/tt0426719/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
+      "releaseInfo": "1999",
       "imdbRating": "8.6",
-      "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
+      "description": "Hunter × Hunter is a 1999 television series and is part of the Hunter × Hunter media franchise. The story focuses on a young boy named Gon Freecss, who one day discovers that the father he had always been told was dead is in fact alive and well. He learns that his father, Ging, is a famous &#34;Hunter&#34;: an individual who has proven themself an elite member of humanity. Despite the fact that Ging left his son with his relatives in order to pursue his own dreams, Gon becomes determined to follow in his father&#39;s footsteps, pass the rigorous &#34;Hunter Examination&#34;, and eventually find his father to become a Hunter in his own right.\n\nHunter × Hunter was produced by Nippon Animation and directed by Kazuhiro Furuhashi. A total of 62 episodes were broadcast on Fuji Television from October 16, 1999 to March 31, 2001. The series has additionally aired on the satellite television station Animax. Marvelous Entertainment has released all episodes of the series in Japan on DVD in 13 separate volumes between September 20, 2000 and September 19, 2001.\n\nViz Media licensed the Hunter × Hunter anime for distribution in the Region 1 market, where it was released across four DVD boxed-sets. The first set was released on December 9, 2008 and the final was released on December 1, 2009. Starting with the second volume, Viz partnered with Warner Home Video in distributing the DVDs. Hunter × Hunter began airing in the United States on the Funimation Channel in the spring of 2009."
+    },
+    {
+      "id": "tt15248880",
+      "type": "series",
+      "name": "Adventure Time: Fionna and Cake",
+      "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "Fionna and Cake – with the help of the former Ice King, Simon Petrikov - embark on a multiverse-hopping adventure and journey of self-discovery. All the while a powerful new antagonist determined to track them down and erase them from existence, lurks in the shadows."
     },
     {
       "id": "tt0417373",
@@ -501,14 +501,14 @@
       "description": "Hank and Dean Venture, with their father Doctor Venture and faithful bodyguard Brock Samson, go on wild adventures facing megalomaniacs, zombies, and suspicious ninjas, all for the glory of adventure. Or something like that."
     },
     {
-      "id": "tt15248880",
+      "id": "tt27497448",
       "type": "series",
-      "name": "Adventure Time: Fionna and Cake",
-      "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
+      "name": "A Knight of the Seven Kingdoms",
+      "poster": "https://images.metahub.space/poster/medium/tt27497448/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
+      "releaseInfo": "2026",
       "imdbRating": "8.6",
-      "description": "Fionna and Cake – with the help of the former Ice King, Simon Petrikov - embark on a multiverse-hopping adventure and journey of self-discovery. All the while a powerful new antagonist determined to track them down and erase them from existence, lurks in the shadows."
+      "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
     },
     {
       "id": "tt11165358",
@@ -551,14 +551,14 @@
       "description": "The Angry Video Game Nerd is an adult web television series of comedic retrogaming video reviews created by and starring James Rolfe. The show's format revolves around his commentary and review of older, but unsuccessful video games which are deemed to be of particularly low-quality, unfair difficulty or poor design.\n\nThe series began as a feature on YouTube and later became a program on ScrewAttack Entertainment before moving to GameTrailers exclusively. The show was renamed The Angry Video Game Nerd to prevent any trademark issues with Nintendo and due to the fact he started reviewing games from non-Nintendo consoles such as those made by Atari and Sega.\n\nRolfe's character, \"The Nerd\" is a short-tempered and foul-mouthed video game fanatic. He derives comic appeal from excessive and inventive use of anger, profanity, and habitual consumption of alcohol while reviewing video games."
     },
     {
-      "id": "tt1190634",
+      "id": "tt13634792",
       "type": "series",
-      "name": "The Boys",
-      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
+      "name": "Mouse",
+      "poster": "https://images.metahub.space/poster/medium/tt13634792/img",
       "posterShape": "poster",
-      "releaseInfo": "2019",
+      "releaseInfo": "2021",
       "imdbRating": "8.5",
-      "description": "A group of vigilantes known informally as “The Boys” set out to take down corrupt superheroes with no more than blue-collar grit and a willingness to fight dirty."
+      "description": "A psychopath's ruthless serial murders have left the entire nation gripped by fear and chaos. An honest, justice-seeking rookie police officer and a veteran detective with a tragic past, face off against the killer. After their encounter with the psychopath, their lives change completely."
     },
     {
       "id": "tt5897304",
@@ -571,24 +571,14 @@
       "description": "Shigeo Kageyama, a.k.a. \"Mob,\" is a boy who has trouble expressing himself, but who happens to be a powerful esper. Mob is determined to live a normal life and keeps his ESP suppressed, but when his emotions surge to a level of 100%, something terrible happens to him! As he's surrounded by false espers, evil spirits, and mysterious organizations, what will Mob think? What choices will he make?"
     },
     {
-      "id": "tt12074628",
+      "id": "tt1190634",
       "type": "series",
-      "name": "Smiling Friends",
-      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+      "name": "The Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
+      "releaseInfo": "2019",
       "imdbRating": "8.5",
-      "description": "Smiling Friends Inc. is a small company whose main purpose is to bring happiness and make people smile. The series follows the day-to-day lives and misadventures of its representatives, the lazy, cynical Charlie, and the cheerful, optimistic Pim, as they try to cheer up and comfort the troubled people who call their company's hotline. They receive seemingly simple requests but the jobs turn out to be more complicated than they seem, making it difficult to bring happiness to the world."
-    },
-    {
-      "id": "tt13634792",
-      "type": "series",
-      "name": "Mouse",
-      "poster": "https://images.metahub.space/poster/medium/tt13634792/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.5",
-      "description": "A psychopath's ruthless serial murders have left the entire nation gripped by fear and chaos. An honest, justice-seeking rookie police officer and a veteran detective with a tragic past, face off against the killer. After their encounter with the psychopath, their lives change completely."
+      "description": "A group of vigilantes known informally as “The Boys” set out to take down corrupt superheroes with no more than blue-collar grit and a willingness to fight dirty."
     },
     {
       "id": "tt12343534",
@@ -599,6 +589,16 @@
       "releaseInfo": "2020",
       "imdbRating": "8.5",
       "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
+    },
+    {
+      "id": "tt12074628",
+      "type": "series",
+      "name": "Smiling Friends",
+      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "Smiling Friends Inc. is a small company whose main purpose is to bring happiness and make people smile. The series follows the day-to-day lives and misadventures of its representatives, the lazy, cynical Charlie, and the cheerful, optimistic Pim, as they try to cheer up and comfort the troubled people who call their company's hotline. They receive seemingly simple requests but the jobs turn out to be more complicated than they seem, making it difficult to bring happiness to the world."
     }
   ]
 }

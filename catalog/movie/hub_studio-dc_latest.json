@@ -73,6 +73,14 @@
       "releaseInfo": "2022"
     },
     {
+      "id": "tt15248702",
+      "type": "movie",
+      "name": "Catwoman: Hunted",
+      "poster": "https://images.metahub.space/poster/medium/tt15248702/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022"
+    },
+    {
       "id": "tt12361974",
       "type": "movie",
       "name": "Zack Snyder's Justice League",
@@ -205,14 +213,6 @@
       "type": "movie",
       "name": "Batman Unlimited: Animal Instincts",
       "poster": "https://images.metahub.space/poster/medium/tt4437640/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015"
-    },
-    {
-      "id": "tt4189260",
-      "type": "movie",
-      "name": "Lego DC Comics Super Heroes: Justice League vs. Bizarro League",
-      "poster": "https://images.metahub.space/poster/medium/tt4189260/img",
       "posterShape": "poster",
       "releaseInfo": "2015"
     }

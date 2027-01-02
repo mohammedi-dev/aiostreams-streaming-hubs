@@ -11,16 +11,6 @@
       "description": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be."
     },
     {
-      "id": "tt18224594",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "description": "Takes place fifty years after the events of \"Blade Runner 2049.\""
-    },
-    {
       "id": "tt13918446",
       "type": "series",
       "name": "Harry Potter",
@@ -29,6 +19,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.1",
       "description": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past."
+    },
+    {
+      "id": "tt18224594",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Takes place fifty years after the events of \"Blade Runner 2049.\""
     },
     {
       "id": "tt11041332",
@@ -47,7 +47,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.9",
+      "imdbRating": "6.0",
       "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe."
     },
     {
@@ -111,16 +111,6 @@
       "description": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed."
     },
     {
-      "id": "tt5622316",
-      "type": "series",
-      "name": "The Chosen",
-      "poster": "https://images.metahub.space/poster/medium/tt5622316/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "9.1",
-      "description": "The life of Christ through the eyes of those who encountered him."
-    },
-    {
       "id": "tt31938062",
       "type": "series",
       "name": "The Pitt",
@@ -131,14 +121,14 @@
       "description": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department."
     },
     {
-      "id": "tt13875494",
+      "id": "tt5622316",
       "type": "series",
-      "name": "Tracker",
-      "poster": "https://images.metahub.space/poster/medium/tt13875494/img",
+      "name": "The Chosen",
+      "poster": "https://images.metahub.space/poster/medium/tt5622316/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "description": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family."
+      "releaseInfo": "2019",
+      "imdbRating": "9.1",
+      "description": "The life of Christ through the eyes of those who encountered him."
     },
     {
       "id": "tt13111078",
@@ -149,6 +139,16 @@
       "releaseInfo": "2023",
       "imdbRating": "7.9",
       "description": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives."
+    },
+    {
+      "id": "tt13875494",
+      "type": "series",
+      "name": "Tracker",
+      "poster": "https://images.metahub.space/poster/medium/tt13875494/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "description": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family."
     },
     {
       "id": "tt9288030",
@@ -181,6 +181,26 @@
       "description": "Ex-Navy SEAL Kayce Dutton leaves the Yellowstone ranch to work with an elite U.S. Marshals team."
     },
     {
+      "id": "tt9140554",
+      "type": "series",
+      "name": "Loki",
+      "poster": "https://images.metahub.space/poster/medium/tt9140554/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
+      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
+    },
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "The Rookie",
+      "poster": "https://images.metahub.space/poster/medium/tt7587890/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife crisis."
+    },
+    {
       "id": "tt0364845",
       "type": "series",
       "name": "NCIS",
@@ -201,26 +221,6 @@
       "description": "A former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission."
     },
     {
-      "id": "tt7587890",
-      "type": "series",
-      "name": "The Rookie",
-      "poster": "https://images.metahub.space/poster/medium/tt7587890/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.0",
-      "description": "Starting over isn't easy, especially for John Nolan who, after a life-altering incident, is pursuing his dream of joining the LAPD. As their oldest rookie, he's met with skepticism from those who see him as just a walking midlife crisis."
-    },
-    {
-      "id": "tt9140554",
-      "type": "series",
-      "name": "Loki",
-      "poster": "https://images.metahub.space/poster/medium/tt9140554/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.2",
-      "description": "The mercurial villain Loki resumes his role as the God of Mischief in a new series that takes place after the events of “Avengers: Endgame.”"
-    },
-    {
       "id": "tt26545992",
       "type": "series",
       "name": "Lanterns",
@@ -239,16 +239,6 @@
       "releaseInfo": "2004",
       "imdbRating": "8.7",
       "description": "When an old enemy, the Cylons, resurface and obliterate the 12 colonies, the crew of the aged Galactica protect a small civilian fleet - the last of humanity - as they journey toward the fabled 13th colony, Earth."
-    },
-    {
-      "id": "tt35515227",
-      "type": "series",
-      "name": "CIA",
-      "poster": "https://images.metahub.space/poster/medium/tt35515227/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "Follows a partnership between a C.I.A Case Officer and an F.B.I. Special Agent who work together on a clandestine task force to prevent domestic terrorism in New York."
     },
     {
       "id": "tt0086759",
@@ -281,14 +271,14 @@
       "description": "Seven noble families fight for control of the mythical land of Westeros. Friction between the houses leads to full-scale war. All while a very ancient evil awakens in the farthest north. Amidst the war, a neglected military order of misfits, the Night's Watch, is all that stands between the realms of men and icy horrors beyond."
     },
     {
-      "id": "tt7491982",
+      "id": "tt35515227",
       "type": "series",
-      "name": "FBI",
-      "poster": "https://images.metahub.space/poster/medium/tt7491982/img",
+      "name": "CIA",
+      "poster": "https://images.metahub.space/poster/medium/tt35515227/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.1",
-      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe."
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "Follows a partnership between a C.I.A Case Officer and an F.B.I. Special Agent who work together on a clandestine task force to prevent domestic terrorism in New York."
     },
     {
       "id": "tt27497448",
@@ -301,14 +291,14 @@
       "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
     },
     {
-      "id": "tt0092455",
+      "id": "tt7491982",
       "type": "series",
-      "name": "Star Trek: The Next Generation",
-      "poster": "https://images.metahub.space/poster/medium/tt0092455/img",
+      "name": "FBI",
+      "poster": "https://images.metahub.space/poster/medium/tt7491982/img",
       "posterShape": "poster",
-      "releaseInfo": "1987",
-      "imdbRating": "8.7",
-      "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds."
+      "releaseInfo": "2018",
+      "imdbRating": "7.1",
+      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe."
     },
     {
       "id": "tt0287839",
@@ -319,6 +309,16 @@
       "releaseInfo": "2003",
       "imdbRating": "7.2",
       "description": "Twelve years following the events of Dune, the Atreides family must overcome a conspiracy that threatens to destroy their legacy and undermine their House in the eyes of The Empire. Only Paul's children can prevent this catastrophe from destroying everything and saving House Atreides from this malevolent force."
+    },
+    {
+      "id": "tt0092455",
+      "type": "series",
+      "name": "Star Trek: The Next Generation",
+      "poster": "https://images.metahub.space/poster/medium/tt0092455/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "8.7",
+      "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds."
     },
     {
       "id": "tt0142032",
@@ -391,6 +391,16 @@
       "description": "100 years in the future, when the Earth has been abandoned due to radioactivity, the last surviving humans live on an ark orbiting the planet — but the ark won't last forever. So the repressive regime picks 100 expendable juvenile delinquents to send down to Earth to see if the planet is still habitable."
     },
     {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "The Boys",
+      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "A group of vigilantes known informally as “The Boys” set out to take down corrupt superheroes with no more than blue-collar grit and a willingness to fight dirty."
+    },
+    {
       "id": "tt10466872",
       "type": "series",
       "name": "Dune: Prophecy",
@@ -409,16 +419,6 @@
       "releaseInfo": "2001",
       "imdbRating": "9.4",
       "description": "Drawn from interviews with survivors of Easy Company, as well as their journals and letters, Band of Brothers chronicles the experiences of these men from paratrooper training in Georgia through the end of the war. As an elite rifle company parachuting into Normandy early on D-Day morning, participants in the Battle of the Bulge, and witness to the horrors of war, the men of Easy knew extraordinary bravery and extraordinary fear - and became the stuff of legend. Based on Stephen E. Ambrose's acclaimed book of the same name."
-    },
-    {
-      "id": "tt1190634",
-      "type": "series",
-      "name": "The Boys",
-      "poster": "https://images.metahub.space/poster/medium/tt1190634/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "description": "A group of vigilantes known informally as “The Boys” set out to take down corrupt superheroes with no more than blue-collar grit and a willingness to fight dirty."
     },
     {
       "id": "tt4179452",
@@ -461,14 +461,14 @@
       "description": "Asta and Yuno were abandoned together at the same church and have been inseparable since. As children, they promised that they would compete against each other to see who would become the next Emperor Magus."
     },
     {
-      "id": "tt41814550",
+      "id": "tt2261391",
       "type": "series",
-      "name": "NCIS: New York",
-      "poster": "https://images.metahub.space/poster/medium/tt41814550/img",
+      "name": "Chicago Fire",
+      "poster": "https://images.metahub.space/poster/medium/tt2261391/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "description": "Special Agent Sam Hanna returns to his hometown of New York City to the NCIS field office and partners with a roguish agent, Nick Schaeffer, to help lead a new team as they are tasked with high-stakes missions to defend one of the most vital cities and ports in the world."
+      "releaseInfo": "2012",
+      "imdbRating": "8.0",
+      "description": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite who forge headfirst into danger when everyone else is running the other way and whose actions make the difference between life and death."
     },
     {
       "id": "tt33539520",
@@ -491,16 +491,6 @@
       "description": "The fractured domestic lives of a nihilistic mad scientist and his anxious grandson are further complicated by their inter-dimensional misadventures."
     },
     {
-      "id": "tt2261391",
-      "type": "series",
-      "name": "Chicago Fire",
-      "poster": "https://images.metahub.space/poster/medium/tt2261391/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "8.0",
-      "description": "An edge-of-your-seat view into the lives of everyday heroes committed to one of America's noblest professions. For the firefighters, rescue squad and paramedics of Chicago Firehouse 51, no occupation is more stressful or dangerous, yet so rewarding and exhilarating. These courageous men and women are among the elite who forge headfirst into danger when everyone else is running the other way and whose actions make the difference between life and death."
-    },
-    {
       "id": "tt2805096",
       "type": "series",
       "name": "Chicago P.D.",
@@ -521,6 +511,16 @@
       "description": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family."
     },
     {
+      "id": "tt41814550",
+      "type": "series",
+      "name": "NCIS: New York",
+      "poster": "https://images.metahub.space/poster/medium/tt41814550/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "Special Agent Sam Hanna returns to his hometown of New York City to the NCIS field office and partners with a roguish agent, Nick Schaeffer, to help lead a new team as they are tasked with high-stakes missions to defend one of the most vital cities and ports in the world."
+    },
+    {
       "id": "tt41939482",
       "type": "series",
       "name": "Sacred Jewel",
@@ -539,6 +539,16 @@
       "releaseInfo": "2025",
       "imdbRating": "7.9",
       "description": "Young sailor Edmond Dantès is wrongfully imprisoned, escapes, finds treasure, and reinvents himself as the wealthy Count of Monte Cristo to exact revenge on those who betrayed him."
+    },
+    {
+      "id": "tt0118276",
+      "type": "series",
+      "name": "Buffy the Vampire Slayer",
+      "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "description": "Into every generation a slayer is born: one girl in all the world, a chosen one. She alone will wield the strength and skill to fight the vampires, demons, and the forces of darkness; to stop the spread of their evil and the swell of their number. She is the Slayer."
     },
     {
       "id": "tt4047038",
@@ -571,16 +581,6 @@
       "description": "A prequel to Star Trek (1966), this series follows the crew of the USS Enterprise under the command of Captain Christopher Pike."
     },
     {
-      "id": "tt0118276",
-      "type": "series",
-      "name": "Buffy the Vampire Slayer",
-      "poster": "https://images.metahub.space/poster/medium/tt0118276/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.3",
-      "description": "Into every generation a slayer is born: one girl in all the world, a chosen one. She alone will wield the strength and skill to fight the vampires, demons, and the forces of darkness; to stop the spread of their evil and the swell of their number. She is the Slayer."
-    },
-    {
       "id": "tt0056751",
       "type": "series",
       "name": "Doctor Who",
@@ -589,16 +589,6 @@
       "releaseInfo": "1963",
       "imdbRating": "8.4",
       "description": "The adventures of a Time Lord—a time-travelling humanoid alien known as the Doctor—who explores the universe in his TARDIS, a sentient time-travelling space ship. Its exterior appears as a blue British police box, which was a common sight in Britain in 1963 when the series first aired. Along with a succession of companions, the Doctor faces a variety of foes while working to save civilisations, help ordinary people, and right wrongs.\n\nThe show has received recognition as one of Britain's finest television programmes, winning the 2006 British Academy Television Award for Best Drama Series and five consecutive awards at the National Television Awards during Russell T Davies's tenure as Executive Producer. In 2011, Matt Smith became the first Doctor to be nominated for a BAFTA Television Award for Best Actor. In 2013, the Peabody Awards honoured Doctor Who with an Institutional Peabody \"for evolving with technology and the times like nothing else in the known television universe.\" The programme is listed in Guinness World Records as the longest-running science fiction television show in the world and as the \"most successful\" science fiction series of all time—based on its over-all broadcast ratings, DVD and book sales, and iTunes traffic. During its original run, it was recognised for its imaginative stories, creative low-budget special effects, and pioneering use of electronic music."
-    },
-    {
-      "id": "tt2560140",
-      "type": "series",
-      "name": "Shingeki no Kyojin",
-      "poster": "https://images.metahub.space/poster/medium/tt2560140/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "9.1",
-      "description": "After his hometown is destroyed, young Eren Jaeger vows to cleanse the earth of the giant humanoid Titans that have brought humanity to the brink of extinction."
     },
     {
       "id": "tt0934814",
@@ -611,14 +601,14 @@
       "description": "When Buy More computer geek Chuck Bartowski unwittingly downloads a database of government information and deadly fighting skills into his head, he becomes the CIA's most vital secret. This sets Chuck on a path to become a full-fledged spy."
     },
     {
-      "id": "tt39365612",
+      "id": "tt2560140",
       "type": "series",
-      "name": "Line of Fire",
-      "poster": "https://images.metahub.space/poster/medium/tt39365612/img",
+      "name": "Shingeki no Kyojin",
+      "poster": "https://images.metahub.space/poster/medium/tt2560140/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "description": "A family of law enforcement agents bridges personal differences and crosses professional boundaries as they tackle cases for the FBI, US Marshals, Secret Service and Department of Justice. After a seemingly cut-and-dry case turns into a deadly conspiracy, they must use the expertise from a lifetime of protecting civilians and politicians to protect one another and bring the killer to justice … even if it means betraying their sworn code."
+      "releaseInfo": "2013",
+      "imdbRating": "9.1",
+      "description": "After his hometown is destroyed, young Eren Jaeger vows to cleanse the earth of the giant humanoid Titans that have brought humanity to the brink of extinction."
     },
     {
       "id": "tt0118480",
@@ -641,16 +631,6 @@
       "description": "Follow the adventures of Steve Austin, cybernetically enhanced astronaut turned secret agent, employed by the OSI, under the command of Oscar Goldman and supervised by the scientist who created his cybernetics, Rudy Wells. Steve uses the superior strength and speed provided by his bionic arm and legs, and the enhanced vision provided by his artificial eye, to fight enemy agents, aliens, mad scientists, and a wide variety of other villains."
     },
     {
-      "id": "tt0388629",
-      "type": "series",
-      "name": "One Piece",
-      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "9.0",
-      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
-    },
-    {
       "id": "tt33265765",
       "type": "series",
       "name": "Legends",
@@ -661,24 +641,14 @@
       "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation."
     },
     {
-      "id": "tt0417299",
+      "id": "tt39365612",
       "type": "series",
-      "name": "Avatar: The Last Airbender",
-      "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
+      "name": "Line of Fire",
+      "poster": "https://images.metahub.space/poster/medium/tt39365612/img",
       "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "9.3",
-      "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
-    },
-    {
-      "id": "tt5580664",
-      "type": "series",
-      "name": "Voltron: Legendary Defender",
-      "poster": "https://images.metahub.space/poster/medium/tt5580664/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
-      "description": "Five unlikely teenage heroes and their flying robot lions unite to form the megapowerful Voltron and defend the universe from evil."
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "A family of law enforcement agents bridges personal differences and crosses professional boundaries as they tackle cases for the FBI, US Marshals, Secret Service and Department of Justice. After a seemingly cut-and-dry case turns into a deadly conspiracy, they must use the expertise from a lifetime of protecting civilians and politicians to protect one another and bring the killer to justice … even if it means betraying their sworn code."
     },
     {
       "id": "tt0455275",
@@ -691,16 +661,6 @@
       "description": "Due to a political conspiracy, an innocent man is sent to death row and his only hope is his brother, who makes it his mission to deliberately get himself sent to the same prison in order to break the both of them out, from the inside out."
     },
     {
-      "id": "tt0105946",
-      "type": "series",
-      "name": "Babylon 5",
-      "poster": "https://images.metahub.space/poster/medium/tt0105946/img",
-      "posterShape": "poster",
-      "releaseInfo": "1994",
-      "imdbRating": "8.4",
-      "description": "Babylon 5 is a five-mile long space station located in neutral space. Built by the Earth Alliance in the 2250s, its goal is to maintain peace among the various alien races by providing a sanctuary where grievances and negotiations can be worked out among duly appointed ambassadors. A council made up of representatives from the five major space-faring civilizations - the Earth Alliance, Minbari Federation, Centauri Republic, Narn Regime, and Vorlon Empire - work with the League of Non-Aligned Worlds to keep interstellar relations under control. Aside from its diplomatic function, Babylon 5 also serves as a military post for Earth and a port of call for travelers, traders, businessmen, criminals, and Rangers."
-    },
-    {
       "id": "tt22248376",
       "type": "series",
       "name": "Frieren: Beyond Journey's End",
@@ -709,6 +669,16 @@
       "releaseInfo": "2023",
       "imdbRating": "8.9",
       "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+    },
+    {
+      "id": "tt0388629",
+      "type": "series",
+      "name": "One Piece",
+      "poster": "https://images.metahub.space/poster/medium/tt0388629/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "9.0",
+      "description": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!"
     },
     {
       "id": "tt7765404",
@@ -721,34 +691,24 @@
       "description": "In this gritty and sometimes bloody tale, sixteen year-old Wayne sets out on a dirt bike with his new crush Del to take back the 1978 Pontiac Trans Am that was stolen from his father before he died. It is Wayne and Del against the world."
     },
     {
-      "id": "tt1442449",
+      "id": "tt0417299",
       "type": "series",
-      "name": "Spartacus",
-      "poster": "https://images.metahub.space/poster/medium/tt1442449/img",
+      "name": "Avatar: The Last Airbender",
+      "poster": "https://images.metahub.space/poster/medium/tt0417299/img",
       "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.4",
-      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans."
+      "releaseInfo": "2005",
+      "imdbRating": "9.3",
+      "description": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world."
     },
     {
-      "id": "tt2306299",
+      "id": "tt15507124",
       "type": "series",
-      "name": "Vikings",
-      "poster": "https://images.metahub.space/poster/medium/tt2306299/img",
+      "name": "Babylon 5",
+      "poster": "https://images.metahub.space/poster/medium/tt15507124/img",
       "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.5",
-      "description": "The adventures of Ragnar Lothbrok, the greatest hero of his age. The series tells the sagas of Ragnar's band of Viking brothers and his family, as he rises to become King of the Viking tribes. As well as being a fearless warrior, Ragnar embodies the Norse traditions of devotion to the gods. Legend has it that he was a direct descendant of Odin, the god of war and warriors."
-    },
-    {
-      "id": "tt3581920",
-      "type": "series",
-      "name": "The Last of Us",
-      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
+      "releaseInfo": "1994",
       "imdbRating": "8.4",
-      "description": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival."
+      "description": "Babylon 5 is a five-mile long space station located in neutral space. Built by the Earth Alliance in the 2250s, its goal is to maintain peace among the various alien races by providing a sanctuary where grievances and negotiations can be worked out among duly appointed ambassadors. A council made up of representatives from the five major space-faring civilizations - the Earth Alliance, Minbari Federation, Centauri Republic, Narn Regime, and Vorlon Empire - work with the League of Non-Aligned Worlds to keep interstellar relations under control. Aside from its diplomatic function, Babylon 5 also serves as a military post for Earth and a port of call for travelers, traders, businessmen, criminals, and Rangers."
     },
     {
       "id": "tt2788316",
@@ -761,6 +721,26 @@
       "description": "In Japan in the year 1600, at the dawn of a century-defining civil war, Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village."
     },
     {
+      "id": "tt3581920",
+      "type": "series",
+      "name": "The Last of Us",
+      "poster": "https://images.metahub.space/poster/medium/tt3581920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.4",
+      "description": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival."
+    },
+    {
+      "id": "tt1442449",
+      "type": "series",
+      "name": "Spartacus",
+      "poster": "https://images.metahub.space/poster/medium/tt1442449/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.4",
+      "description": "The life of Spartacus, the gladiator who led a rebellion against the Romans."
+    },
+    {
       "id": "tt0303461",
       "type": "series",
       "name": "Firefly",
@@ -771,14 +751,34 @@
       "description": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters."
     },
     {
-      "id": "tt6741278",
+      "id": "tt2306299",
       "type": "series",
-      "name": "INVINCIBLE",
-      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
+      "name": "Vikings",
+      "poster": "https://images.metahub.space/poster/medium/tt2306299/img",
       "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7",
-      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
+      "releaseInfo": "2013",
+      "imdbRating": "8.5",
+      "description": "The adventures of Ragnar Lothbrok, the greatest hero of his age. The series tells the sagas of Ragnar's band of Viking brothers and his family, as he rises to become King of the Viking tribes. As well as being a fearless warrior, Ragnar embodies the Norse traditions of devotion to the gods. Legend has it that he was a direct descendant of Odin, the god of war and warriors."
+    },
+    {
+      "id": "tt9253284",
+      "type": "series",
+      "name": "Andor",
+      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.6",
+      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
+    },
+    {
+      "id": "tt5580664",
+      "type": "series",
+      "name": "Voltron: Legendary Defender",
+      "poster": "https://images.metahub.space/poster/medium/tt5580664/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "description": "Five unlikely teenage heroes and their flying robot lions unite to form the megapowerful Voltron and defend the universe from evil."
     },
     {
       "id": "tt30460310",
@@ -791,14 +791,14 @@
       "description": "Ben Reilly, a seasoned, down-on-his-luck private investigator in 1930s New York, is forced to grapple with his past life, following a deeply personal tragedy, as the city's one and only superhero."
     },
     {
-      "id": "tt9253284",
+      "id": "tt6741278",
       "type": "series",
-      "name": "Andor",
-      "poster": "https://images.metahub.space/poster/medium/tt9253284/img",
+      "name": "INVINCIBLE",
+      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.6",
-      "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
     }
   ]
 }

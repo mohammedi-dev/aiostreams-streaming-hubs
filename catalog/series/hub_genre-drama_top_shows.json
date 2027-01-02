@@ -131,14 +131,14 @@
       "description": "Aspirants is a story of 3 friends - Abhilash, SK, and Guri. The story takes place in the past and the present where the past captures the struggle and the drama behind the making of UPSC CSE aspirants in Old Rajinder Nagar of Delhi, while the present talks about the aftermath. It is the story of three UPSC aspirants journey."
     },
     {
-      "id": "tt7923710",
+      "id": "tt12004706",
       "type": "series",
-      "name": "My Mister",
-      "poster": "https://images.metahub.space/poster/medium/tt7923710/img",
+      "name": "Panchayat",
+      "poster": "https://images.metahub.space/poster/medium/tt12004706/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
+      "releaseInfo": "2020",
       "imdbRating": "9.0",
-      "description": "In a world that is less than kind, a young woman and a middle-aged man develop a sense of kinship as they find warmth and comfort in one another."
+      "description": "A comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a Panchayat office in a remote village of Uttar Pradesh."
     },
     {
       "id": "tt1475582",
@@ -151,16 +151,6 @@
       "description": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London."
     },
     {
-      "id": "tt12004706",
-      "type": "series",
-      "name": "Panchayat",
-      "poster": "https://images.metahub.space/poster/medium/tt12004706/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "9.0",
-      "description": "A comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a Panchayat office in a remote village of Uttar Pradesh."
-    },
-    {
       "id": "tt26471411",
       "type": "series",
       "name": "When Life Gives You Tangerines",
@@ -169,16 +159,6 @@
       "releaseInfo": "2025",
       "imdbRating": "9.0",
       "description": "In Jeju, a spirited girl and a steadfast boy's island story blossoms into a lifelong tale of setbacks and triumphs — proving love endures across time."
-    },
-    {
-      "id": "tt5182866",
-      "type": "series",
-      "name": "Reply 1988",
-      "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "9.0",
-      "description": "Take a nostalgic trip back to the late 1980s through the lives of five families and their five teenage kids living in a small neighbourhood in Seoul."
     },
     {
       "id": "tt9432978",
@@ -191,14 +171,24 @@
       "description": "In a city of coaching centers known to train India’s finest collegiate minds, an earnest but unexceptional student and his friends navigate campus life."
     },
     {
-      "id": "tt11126994",
+      "id": "tt5182866",
       "type": "series",
-      "name": "Arcane: League of Legends",
-      "poster": "https://images.metahub.space/poster/medium/tt11126994/img",
+      "name": "Reply 1988",
+      "poster": "https://images.metahub.space/poster/medium/tt5182866/img",
       "posterShape": "poster",
-      "releaseInfo": "2021",
+      "releaseInfo": "2015",
       "imdbRating": "9.0",
-      "description": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions."
+      "description": "Take a nostalgic trip back to the late 1980s through the lives of five families and their five teenage kids living in a small neighbourhood in Seoul."
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Resurrection",
+      "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "9.0",
+      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami."
     },
     {
       "id": "tt3032476",
@@ -211,14 +201,14 @@
       "description": "Six years before Saul Goodman meets Walter White. We meet him when the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make ends meet. Working alongside, and, often, against Jimmy, is “fixer” Mike Ehrmantraut. The series tracks Jimmy’s transformation into Saul Goodman, the man who puts “criminal” in “criminal lawyer\"."
     },
     {
-      "id": "tt33043892",
+      "id": "tt11126994",
       "type": "series",
-      "name": "Dexter: Resurrection",
-      "poster": "https://images.metahub.space/poster/medium/tt33043892/img",
+      "name": "Arcane: League of Legends",
+      "poster": "https://images.metahub.space/poster/medium/tt11126994/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
+      "releaseInfo": "2021",
       "imdbRating": "9.0",
-      "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami."
+      "description": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions."
     },
     {
       "id": "tt0388629",
@@ -281,6 +271,16 @@
       "description": "‘Sandeep Bhaiya’ is a spinoff of the blockbuster webshow TVF Aspirants. It will have a total of eight episodes and is inspired by his iconic character in TVF Aspirants."
     },
     {
+      "id": "tt7923710",
+      "type": "series",
+      "name": "My Mister",
+      "poster": "https://images.metahub.space/poster/medium/tt7923710/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.9",
+      "description": "In a world that is less than kind, a young woman and a middle-aged man develop a sense of kinship as they find warmth and comfort in one another."
+    },
+    {
       "id": "tt2063241",
       "type": "series",
       "name": "Omar",
@@ -291,14 +291,14 @@
       "description": "A historical saga about the second caliph and Commander of the Faithful Omar Bin Al-Khattab and his pivotal role in the Islamic State."
     },
     {
-      "id": "tt22248376",
+      "id": "tt3212600",
       "type": "series",
-      "name": "Frieren: Beyond Journey's End",
-      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "name": "Mahabharatham",
+      "poster": "https://images.metahub.space/poster/medium/tt3212600/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
+      "releaseInfo": "2013",
       "imdbRating": "8.9",
-      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+      "description": "Mahabharat is a 2013 drama TV series on Star Plus based on Indian legendary epic of the same name. It has been produced by Swastik Pictures and features actors such as Saurabh Raj Jain as Lord Krishna, Shaheer Sheikh as Arjuna, Pooja Sharma as Draupadi, Aham Sharma as Karna and Arav Chowdhary as Bhishma Pitamah. The producers had creative associations with writer Salim Khan, author Devdutt Pattanaik, designer Bhanu Athaiya, music directors Ajay-Atul and Ismail Darbar, action director Ram Shetty and set designer Omang Kumar. The casting of the show is done by Sahil Ansari, Mahesh Chandra Bhatt, Arun Mitra. It started broadcasting on 16 September 2013."
     },
     {
       "id": "tt0200276",
@@ -309,6 +309,16 @@
       "releaseInfo": "1999",
       "imdbRating": "8.9",
       "description": "The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life."
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.9",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
     },
     {
       "id": "tt0092337",
@@ -351,16 +361,6 @@
       "description": "Through the lens of a 90s kid, we witness a family navigate through the ups and downs of life during this magical and nostalgic era."
     },
     {
-      "id": "tt7920978",
-      "type": "series",
-      "name": "Persona",
-      "poster": "https://images.metahub.space/poster/medium/tt7920978/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.9",
-      "description": "After being diagnosed with Alzheimer's, a retired judicial officer decides to commit a murder that he had been planning for years."
-    },
-    {
       "id": "tt0303461",
       "type": "series",
       "name": "Firefly",
@@ -371,14 +371,14 @@
       "description": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters."
     },
     {
-      "id": "tt0877057",
+      "id": "tt7920978",
       "type": "series",
-      "name": "Death Note",
-      "poster": "https://images.metahub.space/poster/medium/tt0877057/img",
+      "name": "Persona",
+      "poster": "https://images.metahub.space/poster/medium/tt7920978/img",
       "posterShape": "poster",
-      "releaseInfo": "2006",
+      "releaseInfo": "2018",
       "imdbRating": "8.9",
-      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?"
+      "description": "After being diagnosed with Alzheimer's, a retired judicial officer decides to commit a murder that he had been planning for years."
     },
     {
       "id": "tt31938062",
@@ -389,6 +389,16 @@
       "releaseInfo": "2025",
       "imdbRating": "8.9",
       "description": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department."
+    },
+    {
+      "id": "tt0877057",
+      "type": "series",
+      "name": "Death Note",
+      "poster": "https://images.metahub.space/poster/medium/tt0877057/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.9",
+      "description": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?"
     },
     {
       "id": "tt10233448",
@@ -421,16 +431,6 @@
       "description": "Kenzou Tenma, a Japanese brain surgeon in Germany, finds his life in utter turmoil after getting involved with a psychopath that was once a former patient."
     },
     {
-      "id": "tt0193676",
-      "type": "series",
-      "name": "Freaks and Geeks",
-      "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.8",
-      "description": "High school mathlete Lindsay Weir rebels and begins hanging out with a crowd of burnouts (the \"freaks\"), while her brother Sam Weir navigates a different part of the social universe with his nerdy friends (the \"geeks\")."
-    },
-    {
       "id": "tt2356777",
       "type": "series",
       "name": "True Detective",
@@ -441,14 +441,14 @@
       "description": "An American anthology police detective series utilizing multiple timelines in which investigations seem to unearth personal and professional secrets of those involved, both within or outside the law."
     },
     {
-      "id": "tt3398228",
+      "id": "tt0193676",
       "type": "series",
-      "name": "BoJack Horseman",
-      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
+      "name": "Freaks and Geeks",
+      "poster": "https://images.metahub.space/poster/medium/tt0193676/img",
       "posterShape": "poster",
-      "releaseInfo": "2014",
+      "releaseInfo": "1999",
       "imdbRating": "8.8",
-      "description": "Meet the most beloved sitcom horse of the '90s , 20 years later. He's a curmudgeon with a heart of...not quite gold...but something like gold. Copper?"
+      "description": "High school mathlete Lindsay Weir rebels and begins hanging out with a crowd of burnouts (the \"freaks\"), while her brother Sam Weir navigates a different part of the social universe with his nerdy friends (the \"geeks\")."
     },
     {
       "id": "tt0112130",
@@ -461,14 +461,14 @@
       "description": "Set in England in the early 19th century, Pride and Prejudice tells the story of Mr and Mrs Bennet's five unmarried daughters after the rich and eligible Mr Bingley and his status-conscious friend, Mr Darcy, have moved into their neighbourhood. While Bingley takes an immediate liking to the eldest Bennet daughter, Jane, Darcy has difficulty adapting to local society and repeatedly clashes with the second-eldest Bennet daughter, Elizabeth."
     },
     {
-      "id": "tt7927936",
+      "id": "tt3398228",
       "type": "series",
-      "name": "FLAMES",
-      "poster": "https://images.metahub.space/poster/medium/tt7927936/img",
+      "name": "BoJack Horseman",
+      "poster": "https://images.metahub.space/poster/medium/tt3398228/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
+      "releaseInfo": "2014",
       "imdbRating": "8.8",
-      "description": "The story of a young romance unfolding as a chemical reaction. There is no such love as 'First Love'."
+      "description": "Meet the most beloved sitcom horse of the '90s , 20 years later. He's a curmudgeon with a heart of...not quite gold...but something like gold. Copper?"
     },
     {
       "id": "tt0074006",
@@ -491,6 +491,16 @@
       "description": "\"Sparkling Watermelon\" will tell the story of a boy living a double life between a model student and a band member who gets to time slip and meets his 18-year-old father. The two will build friendships there."
     },
     {
+      "id": "tt7927936",
+      "type": "series",
+      "name": "FLAMES",
+      "poster": "https://images.metahub.space/poster/medium/tt7927936/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "8.8",
+      "description": "The story of a young romance unfolding as a chemical reaction. There is no such love as 'First Love'."
+    },
+    {
       "id": "tt13868972",
       "type": "series",
       "name": "Rocket Boys",
@@ -511,16 +521,6 @@
       "description": "Centered around a personally troubled, officially discredited police chief and his inharmonious police team in Ankara Police Force. Even though the show usually focuses on murders and other crimes that happens on a weekly basis, the undertone of the story leads to an eventual duel between Behzat Ç. and the rotten department officials and bureaucrats."
     },
     {
-      "id": "tt2802850",
-      "type": "series",
-      "name": "Fargo",
-      "poster": "https://images.metahub.space/poster/medium/tt2802850/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.8",
-      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota."
-    },
-    {
       "id": "tt1910272",
       "type": "series",
       "name": "Steins;Gate",
@@ -529,16 +529,6 @@
       "releaseInfo": "2011",
       "imdbRating": "8.8",
       "description": "A group of friends have customized their microwave so that it can send text messages to the past. As they perform different experiments, an organization named SERN who has been doing their own research on time travel tracks them down and now the characters have to find a way to avoid being captured by them."
-    },
-    {
-      "id": "tt7137906",
-      "type": "series",
-      "name": "When They See Us",
-      "poster": "https://images.metahub.space/poster/medium/tt7137906/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.8",
-      "description": "Five teens from Harlem become trapped in a nightmare when they're falsely accused of a brutal attack in Central Park."
     },
     {
       "id": "tt7660850",
@@ -551,6 +541,26 @@
       "description": "Follow the lives of the Roy family as they contemplate their future once their aging father begins to step back from the media and entertainment conglomerate they control."
     },
     {
+      "id": "tt7137906",
+      "type": "series",
+      "name": "When They See Us",
+      "poster": "https://images.metahub.space/poster/medium/tt7137906/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.8",
+      "description": "Five teens from Harlem become trapped in a nightmare when they're falsely accused of a brutal attack in Central Park."
+    },
+    {
+      "id": "tt2802850",
+      "type": "series",
+      "name": "Fargo",
+      "poster": "https://images.metahub.space/poster/medium/tt2802850/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.8",
+      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota."
+    },
+    {
       "id": "tt0081834",
       "type": "series",
       "name": "Das Boot",
@@ -559,16 +569,6 @@
       "releaseInfo": "1985",
       "imdbRating": "8.8",
       "description": "Based on an autobiographical novel by German World War II photographer Lothar-Guenther Buchheim, Das Boot follows the lives of a fearless U-Boat captain (Jurgen Prochnow) and his inexperienced crew as they patrol the Atlantic and Mediterranean in search of Allied vessels, taking turns as hunter and prey."
-    },
-    {
-      "id": "tt0481256",
-      "type": "series",
-      "name": "Fighting Spirit",
-      "poster": "https://images.metahub.space/poster/medium/tt0481256/img",
-      "posterShape": "poster",
-      "releaseInfo": "2000",
-      "imdbRating": "8.8",
-      "description": "Makunouchi Ippo is an ordinary high school student in Japan. Since he spends most of his time away from school helping his mother run the family business, he doesn't get to enjoy his younger years like most teenagers. Always a target for bullying at school (the family fishing business grants him a distinct odor), Ippo's life is one of hardship. One of these after-school bullying sessions turns Ippo's life around for the better, as he is saved by a boxer named Takamura. He decides to follow in Takamura's footsteps and train to become a boxer, giving his life direction and purpose. Ippo's path to perfecting his pugilistic prowess is just beginning..."
     },
     {
       "id": "tt6108262",
@@ -581,6 +581,16 @@
       "description": "A historical fiction drama and thriller set in the turbulent period of the late 1930s in the Balkans as a place where high politics, local interests, capital and crime all merge together."
     },
     {
+      "id": "tt0481256",
+      "type": "series",
+      "name": "Fighting Spirit",
+      "poster": "https://images.metahub.space/poster/medium/tt0481256/img",
+      "posterShape": "poster",
+      "releaseInfo": "2000",
+      "imdbRating": "8.8",
+      "description": "Makunouchi Ippo is an ordinary high school student in Japan. Since he spends most of his time away from school helping his mother run the family business, he doesn't get to enjoy his younger years like most teenagers. Always a target for bullying at school (the family fishing business grants him a distinct odor), Ippo's life is one of hardship. One of these after-school bullying sessions turns Ippo's life around for the better, as he is saved by a boxer named Takamura. He decides to follow in Takamura's footsteps and train to become a boxer, giving his life direction and purpose. Ippo's path to perfecting his pugilistic prowess is just beginning..."
+    },
+    {
       "id": "tt9471962",
       "type": "series",
       "name": "The Circle",
@@ -589,16 +599,6 @@
       "releaseInfo": "2019",
       "imdbRating": "8.7",
       "description": "Two men unite against a criminal conspiracy, pursuing a dark past of notebooks, cases, and lies. They face the mafia, money, intrigue, and the terrifying Halka."
-    },
-    {
-      "id": "tt0286486",
-      "type": "series",
-      "name": "The Shield",
-      "poster": "https://images.metahub.space/poster/medium/tt0286486/img",
-      "posterShape": "poster",
-      "releaseInfo": "2002",
-      "imdbRating": "8.7",
-      "description": "The story of an inner-city Los Angeles police precinct where some of the cops aren't above breaking the rules or working against their associates to both keep the streets safe and their self-interests intact."
     }
   ]
 }

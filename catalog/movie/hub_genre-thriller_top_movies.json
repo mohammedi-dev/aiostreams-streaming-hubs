@@ -131,16 +131,6 @@
       "description": "When larcenous real estate clerk Marion Crane goes on the lam with a wad of cash and hopes of starting a new life, she ends up at the notorious Bates Motel, where manager Norman Bates cares for his housebound mother."
     },
     {
-      "id": "tt6751668",
-      "type": "movie",
-      "name": "Parasite",
-      "poster": "https://images.metahub.space/poster/medium/tt6751668/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "description": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident."
-    },
-    {
       "id": "tt0482571",
       "type": "movie",
       "name": "The Prestige",
@@ -149,6 +139,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.5",
       "description": "A mysterious story of two magicians whose intense rivalry leads them on a life-long battle for supremacy -- full of obsession, deceit and jealousy with dangerous and deadly consequences."
+    },
+    {
+      "id": "tt6751668",
+      "type": "movie",
+      "name": "Parasite",
+      "poster": "https://images.metahub.space/poster/medium/tt6751668/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident."
     },
     {
       "id": "tt2582802",
@@ -171,26 +171,6 @@
       "description": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a career criminal rises through the police ranks. But both sides soon discover there's a mole among them."
     },
     {
-      "id": "tt10811166",
-      "type": "movie",
-      "name": "The Kashmir Files",
-      "poster": "https://images.metahub.space/poster/medium/tt10811166/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "8.4",
-      "description": "Based on a true tragedy, the emotionally triggering film sheds light on the plight of Kashmiri Pandits (Hindus), a religious minority in the 1990s Kashmir valley, who were compelled to flee their homes by the Islamic militants."
-    },
-    {
-      "id": "tt9900782",
-      "type": "movie",
-      "name": "Kaithi",
-      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.4",
-      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
-    },
-    {
       "id": "tt0400234",
       "type": "movie",
       "name": "Black Friday",
@@ -201,6 +181,16 @@
       "description": "Bombs tear through Bombay in 1993, wreaking havoc and polarising the citizens. With perpetrators at large, the state launches a massive man-hunt to unmask the perpetrators behind these events."
     },
     {
+      "id": "tt10811166",
+      "type": "movie",
+      "name": "The Kashmir Files",
+      "poster": "https://images.metahub.space/poster/medium/tt10811166/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.4",
+      "description": "Based on a true tragedy, the emotionally triggering film sheds light on the plight of Kashmiri Pandits (Hindus), a religious minority in the 1990s Kashmir valley, who were compelled to flee their homes by the Islamic militants."
+    },
+    {
       "id": "tt5959980",
       "type": "movie",
       "name": "Vada Chennai",
@@ -209,6 +199,16 @@
       "releaseInfo": "2018",
       "imdbRating": "8.4",
       "description": "Anbu, a young carrom player in North Chennai becomes inadvertently involved in an ongoing conflict between two local gangsters."
+    },
+    {
+      "id": "tt9900782",
+      "type": "movie",
+      "name": "Kaithi",
+      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
     },
     {
       "id": "tt1345836",
@@ -241,16 +241,6 @@
       "description": "A wheelchair-bound photographer spies on his neighbors from his apartment window and becomes convinced one of them has committed murder."
     },
     {
-      "id": "tt0090605",
-      "type": "movie",
-      "name": "Aliens",
-      "poster": "https://images.metahub.space/poster/medium/tt0090605/img",
-      "posterShape": "poster",
-      "releaseInfo": "1986",
-      "imdbRating": "8.4",
-      "description": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426."
-    },
-    {
       "id": "tt0057565",
       "type": "movie",
       "name": "High and Low",
@@ -259,6 +249,16 @@
       "releaseInfo": "1963",
       "imdbRating": "8.4",
       "description": "A Yokohama shoe executive faces a wrenching choice when kidnappers mistakenly seize his chauffeur’s son but demand the ransom anyway."
+    },
+    {
+      "id": "tt0090605",
+      "type": "movie",
+      "name": "Aliens",
+      "poster": "https://images.metahub.space/poster/medium/tt0090605/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.4",
+      "description": "Ripley, the sole survivor of the Nostromo's deadly encounter with the monstrous Alien, returns to Earth after drifting through space in hypersleep for 57 years. Although her story is initially met with skepticism, she agrees to accompany a team of Colonial Marines back to LV-426."
     },
     {
       "id": "tt0051201",
@@ -341,16 +341,6 @@
       "description": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers."
     },
     {
-      "id": "tt0113277",
-      "type": "movie",
-      "name": "Heat",
-      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "8.3",
-      "description": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence."
-    },
-    {
       "id": "tt0036775",
       "type": "movie",
       "name": "Double Indemnity",
@@ -361,14 +351,14 @@
       "description": "An insurance representative is seduced by a dissatisfied housewife into a scheme of insurance fraud and murder that arouses the suspicion of his colleague, a claims investigator."
     },
     {
-      "id": "tt30472557",
+      "id": "tt0113277",
       "type": "movie",
-      "name": "Chainsaw Man - The Movie: Reze Arc",
-      "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+      "name": "Heat",
+      "poster": "https://images.metahub.space/poster/medium/tt0113277/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
+      "releaseInfo": "1995",
       "imdbRating": "8.3",
-      "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
+      "description": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence."
     },
     {
       "id": "tt7060344",
@@ -381,6 +371,16 @@
       "description": "A serial killer is murdering school girls, and a newbie cop has to track him down before the victim count increases."
     },
     {
+      "id": "tt30472557",
+      "type": "movie",
+      "name": "Chainsaw Man - The Movie: Reze Arc",
+      "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
+    },
+    {
       "id": "tt26548265",
       "type": "movie",
       "name": "Maharaja",
@@ -391,16 +391,6 @@
       "description": "A barber seeks vengeance after his home is burglarized, cryptically telling police his \"lakshmi\" has been taken, leaving them uncertain if it's a person or object. His quest to recover the elusive \"lakshmi\" unfolds."
     },
     {
-      "id": "tt0364569",
-      "type": "movie",
-      "name": "Oldboy",
-      "poster": "https://images.metahub.space/poster/medium/tt0364569/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "8.3",
-      "description": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors."
-    },
-    {
       "id": "tt0091251",
       "type": "movie",
       "name": "Come and See",
@@ -409,6 +399,16 @@
       "releaseInfo": "1985",
       "imdbRating": "8.3",
       "description": "The invasion of a village in Belarus by German forces sends young Flyora into the forest to join the weary Resistance fighters, against his family's wishes. There he meets a girl, Glasha, who accompanies him back to his village. On returning home, Flyora finds his family and fellow peasants massacred. His continued survival amidst the brutal debris of war becomes increasingly nightmarish, a battle between despair and hope."
+    },
+    {
+      "id": "tt0364569",
+      "type": "movie",
+      "name": "Oldboy",
+      "poster": "https://images.metahub.space/poster/medium/tt0364569/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.3",
+      "description": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors."
     },
     {
       "id": "tt0062622",
@@ -431,6 +431,16 @@
       "description": "Amar is assigned to investigate a case of serial killings. When Amar investigates the case, he realizes it is not what it seems to be and following down this path will lead to nothing but war between everyone involved."
     },
     {
+      "id": "tt2166834",
+      "type": "movie",
+      "name": "Batman: The Dark Knight Returns, Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.3",
+      "description": "Batman has stopped the reign of terror that The Mutants had cast upon his city.  Now an old foe wants a reunion and the government wants The Man of Steel to put a stop to Batman."
+    },
+    {
       "id": "tt1255953",
       "type": "movie",
       "name": "Incendies",
@@ -449,16 +459,6 @@
       "releaseInfo": "2019",
       "imdbRating": "8.3",
       "description": "During the 1980s, a failed stand-up comedian is driven insane and turns to a life of crime and chaos in Gotham City while becoming an infamous psychopathic crime figure."
-    },
-    {
-      "id": "tt2166834",
-      "type": "movie",
-      "name": "Batman: The Dark Knight Returns, Part 2",
-      "poster": "https://images.metahub.space/poster/medium/tt2166834/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.3",
-      "description": "Batman has stopped the reign of terror that The Mutants had cast upon his city.  Now an old foe wants a reunion and the government wants The Man of Steel to put a stop to Batman."
     },
     {
       "id": "tt0022100",
@@ -511,14 +511,14 @@
       "description": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got."
     },
     {
-      "id": "tt1954470",
+      "id": "tt8108198",
       "type": "movie",
-      "name": "Gangs of Wasseypur - Part 2",
-      "poster": "https://images.metahub.space/poster/medium/tt1954470/img",
+      "name": "Andhadhun",
+      "poster": "https://images.metahub.space/poster/medium/tt8108198/img",
       "posterShape": "poster",
-      "releaseInfo": "2012",
+      "releaseInfo": "2018",
       "imdbRating": "8.2",
-      "description": "After the death of his father and brother Danish, Faizal Khan vows to take revenge by destroying Ramadhir Singh's gang."
+      "description": "A series of mysterious events changes the life of a blind pianist who now must report a crime that was actually never witnessed by him."
     },
     {
       "id": "tt15501640",

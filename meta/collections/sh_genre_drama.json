@@ -11,7 +11,38 @@
     "collection": {
       "layout": "rows",
       "showAll": false,
-      "sources": []
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-drama_trending_movies",
+          "name": "Trending Drama — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-drama_trending_shows",
+          "name": "Trending Drama — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-drama_popular_movies",
+          "name": "Popular Drama — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-drama_popular_shows",
+          "name": "Popular Drama — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-drama_top_movies",
+          "name": "Top Rated Drama — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-drama_top_shows",
+          "name": "Top Rated Drama — Series"
+        }
+      ]
     }
   }
 }

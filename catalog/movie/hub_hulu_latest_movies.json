@@ -101,16 +101,6 @@
       "description": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other."
     },
     {
-      "id": "tt36629665",
-      "type": "movie",
-      "name": "Her Private Hell",
-      "poster": "https://images.metahub.space/poster/medium/tt36629665/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.5",
-      "description": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell."
-    },
-    {
       "id": "tt33612209",
       "type": "movie",
       "name": "The Devil Wears Prada 2",
@@ -119,6 +109,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.2",
       "description": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival."
+    },
+    {
+      "id": "tt36629665",
+      "type": "movie",
+      "name": "Her Private Hell",
+      "poster": "https://images.metahub.space/poster/medium/tt36629665/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.5",
+      "description": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell."
     },
     {
       "id": "tt39126701",
@@ -141,16 +141,6 @@
       "description": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right."
     },
     {
-      "id": "tt8820258",
-      "type": "movie",
-      "name": "Super Troopers 3",
-      "poster": "https://images.metahub.space/poster/medium/tt8820258/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.7",
-      "description": "When Farva’s wildly over-the-top Indian engagement to Thorny’s sister spirals into chaos, the Super Troopers must navigate Thorny’s schemes to break up the relationship, while trying to crack a pernicious new drug ring  — all to save the day and maybe the wedding itself."
-    },
-    {
       "id": "tt30691214",
       "type": "movie",
       "name": "Forbidden Fruits",
@@ -159,6 +149,16 @@
       "releaseInfo": "2026",
       "imdbRating": "5.2",
       "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends."
+    },
+    {
+      "id": "tt8820258",
+      "type": "movie",
+      "name": "Super Troopers 3",
+      "poster": "https://images.metahub.space/poster/medium/tt8820258/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.7",
+      "description": "When Farva’s wildly over-the-top Indian engagement to Thorny’s sister spirals into chaos, the Super Troopers must navigate Thorny’s schemes to break up the relationship, while trying to crack a pernicious new drug ring  — all to save the day and maybe the wedding itself."
     },
     {
       "id": "tt33978029",
@@ -290,6 +290,16 @@
       "description": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil."
     },
     {
+      "id": "tt37209937",
+      "type": "movie",
+      "name": "Pizza Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt37209937/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "description": "High college students face an unexpectedly epic journey when they must navigate two flights of stairs to retrieve their pizza delivery, turning a simple task into a surreal adventure."
+    },
+    {
       "id": "tt37899019",
       "type": "movie",
       "name": "Never Change!",
@@ -360,16 +370,6 @@
       "description": "After surviving a devastating plane crash that nearly took his life, legendary and electrifying drummer Travis Barker embarks on a raw and redemptive journey in this intimate portrait of the man behind the tattoos who transformed pain into power."
     },
     {
-      "id": "tt35669125",
-      "type": "movie",
-      "name": "This Is Not a Test",
-      "poster": "https://images.metahub.space/poster/medium/tt35669125/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.7",
-      "description": "Sloane and four classmates take cover in Cortege High to escape a world plagued by the infected. As danger relentlessly pounds on the doors, Sloane begins to see the world through the eyes of those who actually want to live and takes matters into her own hands."
-    },
-    {
       "id": "tt35237771",
       "type": "movie",
       "name": "Ghost Elephants",
@@ -380,6 +380,16 @@
       "description": "In Angola's mist-shrouded highlands, three KhoiSan master trackers embark on a spiritual quest to rediscover the legendary \"ghost elephants\" of Lisima, creatures presumed lost but remembered in ancestral trance, ritual, and memory."
     },
     {
+      "id": "tt35669125",
+      "type": "movie",
+      "name": "This Is Not a Test",
+      "poster": "https://images.metahub.space/poster/medium/tt35669125/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.7",
+      "description": "Sloane and four classmates take cover in Cortege High to escape a world plagued by the infected. As danger relentlessly pounds on the doors, Sloane begins to see the world through the eyes of those who actually want to live and takes matters into her own hands."
+    },
+    {
       "id": "tt38551209",
       "type": "movie",
       "name": "Sheep in the Box",
@@ -388,16 +398,6 @@
       "releaseInfo": "2026",
       "imdbRating": "5.9",
       "description": "In the near future, architect Otone Komoto is married to Kensuke, who runs a construction company. The married couple decide to welcome a humanoid robot into their home as their son."
-    },
-    {
-      "id": "tt38265603",
-      "type": "movie",
-      "name": "Pradhama Drishtiya Kuttakkar",
-      "poster": "https://images.metahub.space/poster/medium/tt38265603/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "description": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself."
     }
   ]
 }

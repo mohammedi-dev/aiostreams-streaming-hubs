@@ -161,16 +161,6 @@
       "description": "Centered around a personally troubled, officially discredited police chief and his inharmonious police team in Ankara Police Force. Even though the show usually focuses on murders and other crimes that happens on a weekly basis, the undertone of the story leads to an eventual duel between Behzat Ç. and the rotten department officials and bureaucrats."
     },
     {
-      "id": "tt2802850",
-      "type": "series",
-      "name": "Fargo",
-      "poster": "https://images.metahub.space/poster/medium/tt2802850/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.8",
-      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota."
-    },
-    {
       "id": "tt1910272",
       "type": "series",
       "name": "Steins;Gate",
@@ -179,6 +169,16 @@
       "releaseInfo": "2011",
       "imdbRating": "8.8",
       "description": "A group of friends have customized their microwave so that it can send text messages to the past. As they perform different experiments, an organization named SERN who has been doing their own research on time travel tracks them down and now the characters have to find a way to avoid being captured by them."
+    },
+    {
+      "id": "tt2802850",
+      "type": "series",
+      "name": "Fargo",
+      "poster": "https://images.metahub.space/poster/medium/tt2802850/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.8",
+      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota."
     },
     {
       "id": "tt6108262",
@@ -221,16 +221,6 @@
       "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
     },
     {
-      "id": "tt0118421",
-      "type": "series",
-      "name": "Oz",
-      "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.7",
-      "description": "The daily lives of prisoners in Emerald City, an experimental unit of the Oswald Maximum Security Prison where ingroups - Muslims, Latinos, Italians, Aryans - stick close to their mutual friends and terrorize their mutual enemies."
-    },
-    {
       "id": "tt0086661",
       "type": "series",
       "name": "The Adventures of Sherlock Holmes",
@@ -241,16 +231,6 @@
       "description": "Sherlock Holmes and Dr Watson solve the mysteries of copper beeches, a Greek interpreter, the Norwood builder, a resident patient, the red-headed league, and one final problem."
     },
     {
-      "id": "tt3718778",
-      "type": "series",
-      "name": "Over the Garden Wall",
-      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.7",
-      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
-    },
-    {
       "id": "tt2303687",
       "type": "series",
       "name": "Line of Duty",
@@ -259,6 +239,26 @@
       "releaseInfo": "2012",
       "imdbRating": "8.7",
       "description": "British crime drama series following a team of elite detectives tasked with investigating police corruption."
+    },
+    {
+      "id": "tt0118421",
+      "type": "series",
+      "name": "Oz",
+      "poster": "https://images.metahub.space/poster/medium/tt0118421/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.7",
+      "description": "The daily lives of prisoners in Emerald City, an experimental unit of the Oswald Maximum Security Prison where ingroups - Muslims, Latinos, Italians, Aryans - stick close to their mutual friends and terrorize their mutual enemies."
+    },
+    {
+      "id": "tt3718778",
+      "type": "series",
+      "name": "Over the Garden Wall",
+      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.7",
+      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
     },
     {
       "id": "tt2707408",
@@ -281,16 +281,6 @@
       "description": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul."
     },
     {
-      "id": "tt4063800",
-      "type": "series",
-      "name": "The Bureau",
-      "poster": "https://images.metahub.space/poster/medium/tt4063800/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.7",
-      "description": "Within the DGSE (General Directorate for External Security), a department called the Office Of Legends (BDL) forms and remote pilot the most important agents of the French intelligence services: Clandestine. Immersion in hostile country, their mission is to identify individuals who may be recruited as sources of information. Operating \"under caption\", that is to say in a fabricated identity from scratch, they live for many years in a permanent duplicity. Our hero just returned from a clandestine mission six years in Damascus. But contrary to what is required by safety rules, he does not abandon his legend and the identity under which he lived in Syria, thus putting in danger the whole system."
-    },
-    {
       "id": "tt0994314",
       "type": "series",
       "name": "Code Geass: Lelouch of the Rebellion",
@@ -299,6 +289,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.7",
       "description": "Japan has been invaded and conquered by the Britannian Empire. Japan is now known as Area 11 and its citizens known as Elevens. The Britannian Empire takes away Japan's autonomous power and imposes its rule through the use of Knightmares. The Empire's rule has never faltered, but cracks have begun to show..."
+    },
+    {
+      "id": "tt4063800",
+      "type": "series",
+      "name": "The Bureau",
+      "poster": "https://images.metahub.space/poster/medium/tt4063800/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.7",
+      "description": "Within the DGSE (General Directorate for External Security), a department called the Office Of Legends (BDL) forms and remote pilot the most important agents of the French intelligence services: Clandestine. Immersion in hostile country, their mission is to identify individuals who may be recruited as sources of information. Operating \"under caption\", that is to say in a fabricated identity from scratch, they live for many years in a permanent duplicity. Our hero just returned from a clandestine mission six years in Damascus. But contrary to what is required by safety rules, he does not abandon his legend and the identity under which he lived in Syria, thus putting in danger the whole system."
     },
     {
       "id": "tt0092455",
@@ -321,6 +321,26 @@
       "description": "Elite assassin Naksu has her soul trapped in the physically frail body of servant Mu-deok, who becomes the secret master-teacher to noble troublemaker Jang Uk as he tries to change his fate."
     },
     {
+      "id": "tt10554898",
+      "type": "series",
+      "name": "The Untamed",
+      "poster": "https://images.metahub.space/poster/medium/tt10554898/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.7",
+      "description": "In a magical world of inter-clan rivalry, two soulmates face treacherous schemes and uncover a dark mystery linked to a tragic event in the past."
+    },
+    {
+      "id": "tt2085059",
+      "type": "series",
+      "name": "Black Mirror",
+      "poster": "https://images.metahub.space/poster/medium/tt2085059/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.7",
+      "description": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more."
+    },
+    {
       "id": "tt4269716",
       "type": "series",
       "name": "Shadows",
@@ -341,26 +361,6 @@
       "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
     },
     {
-      "id": "tt2085059",
-      "type": "series",
-      "name": "Black Mirror",
-      "poster": "https://images.metahub.space/poster/medium/tt2085059/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.7",
-      "description": "Twisted tales run wild in this mind-bending anthology series that reveals humanity's worst traits, greatest innovations and more."
-    },
-    {
-      "id": "tt10554898",
-      "type": "series",
-      "name": "The Untamed",
-      "poster": "https://images.metahub.space/poster/medium/tt10554898/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.7",
-      "description": "In a magical world of inter-clan rivalry, two soulmates face treacherous schemes and uncover a dark mystery linked to a tragic event in the past."
-    },
-    {
       "id": "tt0106028",
       "type": "series",
       "name": "Homicide: Life on the Street",
@@ -369,16 +369,6 @@
       "releaseInfo": "1993",
       "imdbRating": "8.7",
       "description": "An American police procedural chronicling the work of a fictional version of the Baltimore Police Department's Homicide Unit."
-    },
-    {
-      "id": "tt0412142",
-      "type": "series",
-      "name": "House",
-      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
     },
     {
       "id": "tt13309742",
@@ -391,14 +381,14 @@
       "description": "In Edo-period Japan, a young warrior driven by a dream of revenge cuts a bloody path toward destiny."
     },
     {
-      "id": "tt0773262",
+      "id": "tt0412142",
       "type": "series",
-      "name": "Dexter",
-      "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
+      "name": "House",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
       "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.6",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice."
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
     },
     {
       "id": "tt2433738",
@@ -411,16 +401,6 @@
       "description": "Bea Smith is locked up while awaiting trial for the attempted murder of her husband and must learn how life works in prison. A modern adaptation and sequel of the iconic Prisoner series."
     },
     {
-      "id": "tt5290382",
-      "type": "series",
-      "name": "MINDHUNTER",
-      "poster": "https://images.metahub.space/poster/medium/tt5290382/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "8.6",
-      "description": "An agent in the FBI's Elite Serial Crime Unit develops profiling techniques as he pursues notorious serial killers and rapists."
-    },
-    {
       "id": "tt2049116",
       "type": "series",
       "name": "Gomorra",
@@ -431,14 +411,24 @@
       "description": "Ciro disregards tradition in his attempt to become the next boss of his crime syndicate. The internal power struggle puts him and his entire family's life at risk."
     },
     {
-      "id": "tt1733785",
+      "id": "tt0773262",
       "type": "series",
-      "name": "The Bridge",
-      "poster": "https://images.metahub.space/poster/medium/tt1733785/img",
+      "name": "Dexter",
+      "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
       "posterShape": "poster",
-      "releaseInfo": "2011",
+      "releaseInfo": "2006",
       "imdbRating": "8.6",
-      "description": "When a body is found on the bridge between Denmark and Sweden, right on the border, Danish inspector Martin Rohde and Swedish Saga Norén have to share jurisdiction and work together to find the killer."
+      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice."
+    },
+    {
+      "id": "tt5290382",
+      "type": "series",
+      "name": "MINDHUNTER",
+      "poster": "https://images.metahub.space/poster/medium/tt5290382/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.6",
+      "description": "An agent in the FBI's Elite Serial Crime Unit develops profiling techniques as he pursues notorious serial killers and rapists."
     },
     {
       "id": "tt9253284",
@@ -449,6 +439,16 @@
       "releaseInfo": "2022",
       "imdbRating": "8.6",
       "description": "In an era filled with danger, deception and intrigue, Cassian Andor will discover the difference he can make in the struggle against the tyrannical Galactic Empire. He embarks on a path that is destined to turn him into a rebel hero."
+    },
+    {
+      "id": "tt1733785",
+      "type": "series",
+      "name": "The Bridge",
+      "poster": "https://images.metahub.space/poster/medium/tt1733785/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "8.6",
+      "description": "When a body is found on the bridge between Denmark and Sweden, right on the border, Danish inspector Martin Rohde and Swedish Saga Norén have to share jurisdiction and work together to find the killer."
     },
     {
       "id": "tt0106179",
@@ -481,6 +481,16 @@
       "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs."
     },
     {
+      "id": "tt0090509",
+      "type": "series",
+      "name": "The Return of Sherlock Holmes",
+      "poster": "https://images.metahub.space/poster/medium/tt0090509/img",
+      "posterShape": "poster",
+      "releaseInfo": "1986",
+      "imdbRating": "8.6",
+      "description": "In the second series of the widely celebrated ITV detective programme, Dr John Watson finds a mystery in an empty house, while Holmes and he later solve the mysteries of an abbey grange, the Musgrave ritual, a second stain, a man with a twisted lip, the priory school, and a half-dozen plaster busts of Bonaparte."
+    },
+    {
       "id": "tt1641384",
       "type": "series",
       "name": "Young Justice",
@@ -499,16 +509,6 @@
       "releaseInfo": "2016",
       "imdbRating": "8.6",
       "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl."
-    },
-    {
-      "id": "tt0090509",
-      "type": "series",
-      "name": "The Return of Sherlock Holmes",
-      "poster": "https://images.metahub.space/poster/medium/tt0090509/img",
-      "posterShape": "poster",
-      "releaseInfo": "1986",
-      "imdbRating": "8.6",
-      "description": "In the second series of the widely celebrated ITV detective programme, Dr John Watson finds a mystery in an empty house, while Holmes and he later solve the mysteries of an abbey grange, the Musgrave ritual, a second stain, a man with a twisted lip, the priory school, and a half-dozen plaster busts of Bonaparte."
     },
     {
       "id": "tt1856010",
@@ -541,16 +541,6 @@
       "description": "As WW2 rages around the world, DCS Foyle fights his own war on the home-front as he investigates crimes on the south coast of England. Foyle's War opens in southern England in the year 1940. Later series sees the retired detective working as an MI5 agent operating in the aftermath of the war."
     },
     {
-      "id": "tt1489428",
-      "type": "series",
-      "name": "Justified",
-      "poster": "https://images.metahub.space/poster/medium/tt1489428/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6",
-      "description": "A character drama based on the 2001 Elmore Leonard short story \"Fire in the Hole.\" Leonard's tale centers around U.S. Marshal Raylan Givens of Kentucky, a quiet but strong-willed official of the law. The tale covers his high-stakes job, as well as his strained relationships with his ex-wife and father."
-    },
-    {
       "id": "tt9544034",
       "type": "series",
       "name": "The Family Man",
@@ -561,14 +551,14 @@
       "description": "The story of a middle-class man who works for a special cell of the National Investigation Agency. While he tries to protect the nation from terrorists, he also has to protect his family from the impact of his secretive, high-pressure, and low paying job."
     },
     {
-      "id": "tt1534360",
+      "id": "tt1489428",
       "type": "series",
-      "name": "Ezel",
-      "poster": "https://images.metahub.space/poster/medium/tt1534360/img",
+      "name": "Justified",
+      "poster": "https://images.metahub.space/poster/medium/tt1489428/img",
       "posterShape": "poster",
-      "releaseInfo": "2009",
+      "releaseInfo": "2010",
       "imdbRating": "8.6",
-      "description": "Ömer, a young man returning from military service, is set up by his friends and fiancé and ends up in prison for ten years. He fakes his own death and manages to escape. He re-creates himself as ‘Ezel’, a high-end gambler who is outwardly a successful man, but inwardly driven by one thing - his determination to understand why the people he loved betrayed him, and take his revenge."
+      "description": "A character drama based on the 2001 Elmore Leonard short story \"Fire in the Hole.\" Leonard's tale centers around U.S. Marshal Raylan Givens of Kentucky, a quiet but strong-willed official of the law. The tale covers his high-stakes job, as well as his strained relationships with his ex-wife and father."
     },
     {
       "id": "tt3322312",
@@ -579,6 +569,16 @@
       "releaseInfo": "2015",
       "imdbRating": "8.6",
       "description": "Lawyer-by-day Matt Murdock uses his heightened senses from being blinded as a young boy to fight crime at night on the streets of Hell’s Kitchen as Daredevil."
+    },
+    {
+      "id": "tt1534360",
+      "type": "series",
+      "name": "Ezel",
+      "poster": "https://images.metahub.space/poster/medium/tt1534360/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.6",
+      "description": "Ömer, a young man returning from military service, is set up by his friends and fiancé and ends up in prison for ten years. He fakes his own death and manages to escape. He re-creates himself as ‘Ezel’, a high-end gambler who is outwardly a successful man, but inwardly driven by one thing - his determination to understand why the people he loved betrayed him, and take his revenge."
     },
     {
       "id": "tt13661118",

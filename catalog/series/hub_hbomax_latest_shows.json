@@ -77,7 +77,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt50688819/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "7.8",
       "description": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories."
     },
     {
@@ -121,16 +121,6 @@
       "description": "The first American to interrogate Saddam Hussein slowly starts to realize that the US invasion of Iraq is not as cut and dry, nor its outlook as positive, as Washington believes."
     },
     {
-      "id": "tt33406999",
-      "type": "series",
-      "name": "GET JIRO",
-      "poster": "https://images.metahub.space/poster/medium/tt33406999/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "description": "In a post-apocalyptic, near-future Los Angeles where culinary culture reigns supreme, the world's most powerful figures are chefs, and food is both currency and a demarcation of class, the mysterious sushi chef Jiro sets out on a quest for vengeance."
-    },
-    {
       "id": "tt39656291",
       "type": "series",
       "name": "The Dark Wizard",
@@ -139,6 +129,16 @@
       "releaseInfo": "2026",
       "imdbRating": "8.6",
       "description": "An unflinching portrait of Dean Potter, the world's most influential and controversial climber, base jumper and highline walker, who achieves jaw-dropping feats while battling his inner demons."
+    },
+    {
+      "id": "tt33406999",
+      "type": "series",
+      "name": "GET JIRO",
+      "poster": "https://images.metahub.space/poster/medium/tt33406999/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "description": "In a post-apocalyptic, near-future Los Angeles where culinary culture reigns supreme, the world's most powerful figures are chefs, and food is both currency and a demarcation of class, the mysterious sushi chef Jiro sets out on a quest for vengeance."
     },
     {
       "id": "tt46683025",
@@ -157,7 +157,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt51612504/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.0",
       "description": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos."
     },
     {
@@ -209,6 +209,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.1",
       "description": "President Andre Curtis and his eccentric staff deal with various crises that Rick Sanchez typically ignores."
+    },
+    {
+      "id": "tt35707374",
+      "type": "series",
+      "name": "Memory of a Killer",
+      "poster": "https://images.metahub.space/poster/medium/tt35707374/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "description": "When hitman Angelo is hit with early onset Alzheimer's, his worlds collide, putting his family in danger."
     },
     {
       "id": "tt47816221",
@@ -271,16 +281,6 @@
       "description": "Investigative journalist Joe Sexton looks into a 2002 double homicide case in Kansas after receiving thousands of emails from Eileen Umbehr, a homemaker turned citizen sleuth. Eileen and her husband Keen are convinced that Dana Chandler, the woman accused of killing her ex-husband and his girlfriend, did not commit the crime and devote their lives to fighting for Chandler's innocence."
     },
     {
-      "id": "tt45337087",
-      "type": "series",
-      "name": "Bobby Flay’s The Line",
-      "poster": "https://images.metahub.space/poster/medium/tt45337087/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "description": "Chef Bobby Flay is pulling back the curtain on the high-stakes realities of working on a restaurant line. In the new competition series, we get to watch Bobby lead his hand-picked home team of extraordinary chefs — Antonia Lofaso, Michael Jenkins and Claudette Zepeda — against some of the country’s most acclaimed restaurant staffs. These dueling lines must execute a flawless dinner service for real diners in real time. If the visiting restaurant team prevails, they'll win $25,000."
-    },
-    {
       "id": "tt43619474",
       "type": "series",
       "name": "Strange: Junji Ito's Tales for Sleepless Nights",
@@ -289,6 +289,16 @@
       "releaseInfo": "2026",
       "imdbRating": "5.8",
       "description": "Live-action anthology Series adapting from Junji Ito's selected works."
+    },
+    {
+      "id": "tt45337087",
+      "type": "series",
+      "name": "Bobby Flay’s The Line",
+      "poster": "https://images.metahub.space/poster/medium/tt45337087/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "description": "Chef Bobby Flay is pulling back the curtain on the high-stakes realities of working on a restaurant line. In the new competition series, we get to watch Bobby lead his hand-picked home team of extraordinary chefs — Antonia Lofaso, Michael Jenkins and Claudette Zepeda — against some of the country’s most acclaimed restaurant staffs. These dueling lines must execute a flawless dinner service for real diners in real time. If the visiting restaurant team prevails, they'll win $25,000."
     },
     {
       "id": "tt41050785",
@@ -389,16 +399,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "description": "The prequel to the award-winning gangster drama ‘4 Blocks’ tells the story of the Hamadys in 1990s Berlin: having fled Lebanon and only accepted as tolerated refugees in Germany, they struggle to gain a foothold in their new home. Who are they, how did the family become the most influential clan in the city, and how did Ali eventually become Toni?"
-    },
-    {
-      "id": "tt39387632",
-      "type": "series",
-      "name": "Song of the Samurai",
-      "poster": "https://images.metahub.space/poster/medium/tt39387632/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "description": "Follows the Shinsengumi samurai corps during late-Edo period Kyoto, centered on former street fighter Hijikata Toshizo and his brotherhood with Kondo Isami and Okita Soji as loyalty, betrayal, and war test them."
     }
   ]
 }

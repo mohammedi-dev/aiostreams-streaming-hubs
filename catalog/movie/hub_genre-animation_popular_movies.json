@@ -41,16 +41,6 @@
       "description": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things."
     },
     {
-      "id": "tt11404286",
-      "type": "movie",
-      "name": "How the Grinch Stole Christmas!",
-      "poster": "https://images.metahub.space/poster/medium/tt11404286/img",
-      "posterShape": "poster",
-      "releaseInfo": "1966",
-      "imdbRating": "8.3",
-      "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville."
-    },
-    {
       "id": "tt18270542",
       "type": "movie",
       "name": "Ray Gunn",
@@ -59,6 +49,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "description": "In Metropia, a gigantic city in an alternate future, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova."
+    },
+    {
+      "id": "tt0060345",
+      "type": "movie",
+      "name": "How the Grinch Stole Christmas!",
+      "poster": "https://images.metahub.space/poster/medium/tt0060345/img",
+      "posterShape": "poster",
+      "releaseInfo": "1966",
+      "imdbRating": "8.3",
+      "description": "A grumpy hermit hatches a plan to steal Christmas from the Whos of Whoville."
     },
     {
       "id": "tt0059026",
@@ -151,16 +151,6 @@
       "description": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live."
     },
     {
-      "id": "tt28650488",
-      "type": "movie",
-      "name": "The Super Mario Galaxy Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt28650488/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade."
-    },
-    {
       "id": "tt32333324",
       "type": "movie",
       "name": "Batman: Knightfall - Part 1: Knightfall",
@@ -189,6 +179,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.3",
       "description": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever."
+    },
+    {
+      "id": "tt28650488",
+      "type": "movie",
+      "name": "The Super Mario Galaxy Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt28650488/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade."
     },
     {
       "id": "tt0107688",
@@ -221,6 +221,16 @@
       "description": "Blamed for magical mischief at the Royal Ball, stepsister Lilith turns her sister into a frog. She must work with Cinderella and a troll to save the kingdom and prove villains deserve happy endings too."
     },
     {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+    },
+    {
       "id": "tt29355505",
       "type": "movie",
       "name": "Toy Story 5",
@@ -231,14 +241,14 @@
       "description": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
     },
     {
-      "id": "tt9362722",
+      "id": "tt4633694",
       "type": "movie",
-      "name": "Spider-Man: Across the Spider-Verse",
-      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt4633694/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
-      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
     },
     {
       "id": "tt38077943",
@@ -271,14 +281,14 @@
       "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption."
     },
     {
-      "id": "tt4633694",
+      "id": "tt32890033",
       "type": "movie",
-      "name": "Spider-Man: Into the Spider-Verse",
-      "poster": "https://images.metahub.space/poster/medium/tt4633694/img",
+      "name": "Minions & Monsters",
+      "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "8.4",
-      "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created."
     },
     {
       "id": "tt0271263",
@@ -301,16 +311,6 @@
       "description": "A young boy makes a snowman one Christmas Eve, which comes to life at midnight and takes him on a magical adventure to the North Pole to meet Santa Claus."
     },
     {
-      "id": "tt32890033",
-      "type": "movie",
-      "name": "Minions & Monsters",
-      "poster": "https://images.metahub.space/poster/medium/tt32890033/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "This is the rambunctious, ridiculous and totally true story of how the Minions conquered Hollywood, became movie stars, lost everything, unleashed monsters onto the world and then banded together to try and save the planet from the mayhem they had just created."
-    },
-    {
       "id": "tt0126029",
       "type": "movie",
       "name": "Shrek",
@@ -331,24 +331,14 @@
       "description": "Generation after generation, immortal Guardians have protected the world's children from darkness and despair. But when the malicious boogeyman Pitch Black schemes to overthrow the Guardians by obliterating children’s innocent beliefs in them, the Guardians must join forces for the first time to protect the hopes and imagination of children all over the earth."
     },
     {
-      "id": "tt0129167",
+      "id": "tt22183852",
       "type": "movie",
-      "name": "The Iron Giant",
-      "poster": "https://images.metahub.space/poster/medium/tt0129167/img",
+      "name": "Tangles",
+      "poster": "https://images.metahub.space/poster/medium/tt22183852/img",
       "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1",
-      "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices."
-    },
-    {
-      "id": "tt1623288",
-      "type": "movie",
-      "name": "ParaNorman",
-      "poster": "https://images.metahub.space/poster/medium/tt1623288/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
-      "description": "In the town of Blithe Hollow, Norman Babcock can speak to the dead, but no one other than his eccentric new friend believes his ability is real. One day, Norman's eccentric uncle tells him of a ritual he must perform to protect the town from a curse cast by a witch centuries ago."
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need."
     },
     {
       "id": "tt6718170",
@@ -361,14 +351,14 @@
       "description": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world. But when the brothers are separated, Mario embarks on an epic quest to find Luigi."
     },
     {
-      "id": "tt22183852",
+      "id": "tt1623288",
       "type": "movie",
-      "name": "Tangles",
-      "poster": "https://images.metahub.space/poster/medium/tt22183852/img",
+      "name": "ParaNorman",
+      "poster": "https://images.metahub.space/poster/medium/tt1623288/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "description": "A young San Francisco artist is forced to return to the conservative small town where her dysfunctional family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need."
+      "releaseInfo": "2012",
+      "imdbRating": "7.0",
+      "description": "In the town of Blithe Hollow, Norman Babcock can speak to the dead, but no one other than his eccentric new friend believes his ability is real. One day, Norman's eccentric uncle tells him of a ritual he must perform to protect the town from a curse cast by a witch centuries ago."
     },
     {
       "id": "tt2321555",
@@ -381,14 +371,14 @@
       "description": "Meet the Cat in the Hat you don't know in an all-new, epic adventure where mischief, magic and mayhem reign supreme."
     },
     {
-      "id": "tt1621039",
+      "id": "tt0129167",
       "type": "movie",
-      "name": "Free Birds",
-      "poster": "https://images.metahub.space/poster/medium/tt1621039/img",
+      "name": "The Iron Giant",
+      "poster": "https://images.metahub.space/poster/medium/tt0129167/img",
       "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "5.8",
-      "description": "Two turkeys from opposite sides of the tracks must put aside their differences and team up to travel back in time to change the course of history—and get turkey off the holiday menu for good."
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices."
     },
     {
       "id": "tt26743210",
@@ -401,16 +391,6 @@
       "description": "As an ancient threat endangers both Vikings and dragons alike on the isle of Berk, the friendship between Hiccup, an inventive Viking, and Toothless, a Night Fury dragon, becomes the key to both species forging a new future together."
     },
     {
-      "id": "tt0327597",
-      "type": "movie",
-      "name": "Coraline",
-      "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "7.8",
-      "description": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice."
-    },
-    {
       "id": "tt0892769",
       "type": "movie",
       "name": "How to Train Your Dragon",
@@ -421,14 +401,14 @@
       "description": "As the son of a Viking leader on the cusp of manhood, shy Hiccup Horrendous Haddock III faces a rite of passage: he must kill a dragon to prove his warrior mettle. But after downing a feared dragon, he realizes that he no longer wants to destroy it, and instead befriends the beast – which he names Toothless – much to the chagrin of his warrior father."
     },
     {
-      "id": "tt0137201",
+      "id": "tt1621039",
       "type": "movie",
-      "name": "Rudolph the Red-Nosed Reindeer: The Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt0137201/img",
+      "name": "Free Birds",
+      "poster": "https://images.metahub.space/poster/medium/tt1621039/img",
       "posterShape": "poster",
-      "releaseInfo": "1998",
-      "imdbRating": "5.9",
-      "description": "Young Rudolph suffers a childhood accident that sees his nose turn from the publicly accepted norm of black to a glowing red colour. His parents worry about him getting teased, and indeed he does in the end. When he is beaten in the reindeer games by his rival for a doe he fancies, Rudolph runs away and moves into a cave with Slyly the Fox. However can he overcome his fear and reach his true potential?"
+      "releaseInfo": "2013",
+      "imdbRating": "5.8",
+      "description": "Two turkeys from opposite sides of the tracks must put aside their differences and team up to travel back in time to change the course of history—and get turkey off the holiday menu for good."
     },
     {
       "id": "tt36639956",
@@ -441,6 +421,26 @@
       "description": "11-year-old Christophe tries to live up to his rigid and distant father on the family farm in rural France. But the young boy starts to lean over and collapse without warning — on the tractor, at school, at dinner... A doctor finds the solution: Christophe must wear an iron corset to keep himself upright. Forced to reinvent his life away from the farm, Christophe discovers a new passion for music, meets a new friend, and follows her into his first mischief."
     },
     {
+      "id": "tt1985949",
+      "type": "movie",
+      "name": "The Angry Birds Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt1985949/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.3",
+      "description": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it’s up to these unlikely outcasts to figure out what the pigs are up to."
+    },
+    {
+      "id": "tt0327597",
+      "type": "movie",
+      "name": "Coraline",
+      "poster": "https://images.metahub.space/poster/medium/tt0327597/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "7.8",
+      "description": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice."
+    },
+    {
       "id": "tt1490017",
       "type": "movie",
       "name": "The Lego Movie",
@@ -451,24 +451,14 @@
       "description": "An ordinary Lego mini-figure, mistakenly thought to be the extraordinary MasterBuilder, is recruited to join a quest to stop an evil Lego tyrant from conquering the universe."
     },
     {
-      "id": "tt4302938",
+      "id": "tt0137201",
       "type": "movie",
-      "name": "Kubo and the Two Strings",
-      "poster": "https://images.metahub.space/poster/medium/tt4302938/img",
+      "name": "Rudolph the Red-Nosed Reindeer: The Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt0137201/img",
       "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.7",
-      "description": "Kubo mesmerizes the people in his village with his magical gift for spinning wild tales with origami. When he accidentally summons an evil spirit seeking vengeance, Kubo is forced to go on a quest to solve the mystery of his fallen samurai father and his mystical weaponry, as well as discover his own magical powers."
-    },
-    {
-      "id": "tt29623480",
-      "type": "movie",
-      "name": "The Wild Robot",
-      "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose."
+      "releaseInfo": "1998",
+      "imdbRating": "5.9",
+      "description": "Young Rudolph suffers a childhood accident that sees his nose turn from the publicly accepted norm of black to a glowing red colour. His parents worry about him getting teased, and indeed he does in the end. When he is beaten in the reindeer games by his rival for a doe he fancies, Rudolph runs away and moves into a cave with Slyly the Fox. However can he overcome his fear and reach his true potential?"
     },
     {
       "id": "tt26443616",
@@ -491,24 +481,44 @@
       "description": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods."
     },
     {
-      "id": "tt29356163",
+      "id": "tt29623480",
       "type": "movie",
-      "name": "PAW Patrol: The Dino Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt29356163/img",
+      "name": "The Wild Robot",
+      "poster": "https://images.metahub.space/poster/medium/tt29623480/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "description": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island."
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose."
     },
     {
-      "id": "tt1985949",
+      "id": "tt4302938",
       "type": "movie",
-      "name": "The Angry Birds Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt1985949/img",
+      "name": "Kubo and the Two Strings",
+      "poster": "https://images.metahub.space/poster/medium/tt4302938/img",
       "posterShape": "poster",
       "releaseInfo": "2016",
-      "imdbRating": "6.3",
-      "description": "An island populated entirely by happy, flightless birds or almost entirely. In this paradise, Red, a bird with a temper problem, speedy Chuck, and the volatile Bomb have always been outsiders. But when the island is visited by mysterious green piggies, it’s up to these unlikely outcasts to figure out what the pigs are up to."
+      "imdbRating": "7.7",
+      "description": "Kubo mesmerizes the people in his village with his magical gift for spinning wild tales with origami. When he accidentally summons an evil spirit seeking vengeance, Kubo is forced to go on a quest to solve the mystery of his fallen samurai father and his mystical weaponry, as well as discover his own magical powers."
+    },
+    {
+      "id": "tt2452042",
+      "type": "movie",
+      "name": "The Peanuts Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt2452042/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.0",
+      "description": "Born loser Charlie Brown’s ordinary winter is turned upside down when the Little Red-Haired Girl arrives at school. Determined to impress her, the insecure and accident-prone Charlie Brown tries to become a winner through a series of hilarious attempts. Meanwhile, his loyal dog Snoopy takes to the skies as he writes a larger-than life story about his arch-nemesis—The Red Baron."
+    },
+    {
+      "id": "tt18259086",
+      "type": "movie",
+      "name": "Sonic the Hedgehog 3",
+      "poster": "https://images.metahub.space/poster/medium/tt18259086/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "description": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched in every way, Team Sonic must seek out an unlikely alliance in hopes of stopping Shadow and protecting the planet."
     },
     {
       "id": "tt4772188",
@@ -521,6 +531,36 @@
       "description": "Cat is a solitary animal, but as its home is devastated by a great flood, he finds refuge on a boat populated by various species, and will have to team up with them despite their differences."
     },
     {
+      "id": "tt29356163",
+      "type": "movie",
+      "name": "PAW Patrol: The Dino Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt29356163/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "The Paw Patrol lands on a mysterious dinosaur island after a storm, where they meet Rex, a stranded pup. When Humdinger's reckless mining triggers a volcano, the team faces their biggest rescue mission yet to save the island."
+    },
+    {
+      "id": "tt3566834",
+      "type": "movie",
+      "name": "A Minecraft Movie",
+      "poster": "https://images.metahub.space/poster/medium/tt3566834/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.5",
+      "description": "Four misfits are suddenly pulled through a mysterious portal into a bizarre cubic wonderland that thrives on imagination. To get back home they'll have to master this world while embarking on a quest with an unexpected expert crafter."
+    },
+    {
+      "id": "tt0441773",
+      "type": "movie",
+      "name": "Kung Fu Panda",
+      "poster": "https://images.metahub.space/poster/medium/tt0441773/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.6",
+      "description": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach."
+    },
+    {
       "id": "tt0432283",
       "type": "movie",
       "name": "Fantastic Mr. Fox",
@@ -529,16 +569,6 @@
       "releaseInfo": "2009",
       "imdbRating": "7.9",
       "description": "The Fantastic Mr. Fox, bored with his current life, plans a heist against the three local farmers. The farmers, tired of sharing their chickens with the sly fox, seek revenge against him and his family."
-    },
-    {
-      "id": "tt18259538",
-      "type": "movie",
-      "name": "Avatar Aang: The Last Airbender",
-      "poster": "https://images.metahub.space/poster/medium/tt18259538/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
     },
     {
       "id": "tt0116365",
@@ -551,14 +581,14 @@
       "description": "Once an architect, Frank Bannister now passes himself off as an exorcist of evil spirits. To bolster his facade, he claims his \"special\" gift is the result of a car accident that killed his wife. But what he does not count on is more people dying in the small town where he lives. As he tries to piece together the supernatural mystery of these killings, he falls in love with the wife of one of the victims and deals with a crazy FBI agent."
     },
     {
-      "id": "tt3566834",
+      "id": "tt18259538",
       "type": "movie",
-      "name": "A Minecraft Movie",
-      "poster": "https://images.metahub.space/poster/medium/tt3566834/img",
+      "name": "Avatar Aang: The Last Airbender",
+      "poster": "https://images.metahub.space/poster/medium/tt18259538/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "5.5",
-      "description": "Four misfits are suddenly pulled through a mysterious portal into a bizarre cubic wonderland that thrives on imagination. To get back home they'll have to master this world while embarking on a quest with an unexpected expert crafter."
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "description": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands."
     },
     {
       "id": "tt0166792",
@@ -581,16 +611,6 @@
       "description": "The Christmas tree isn't the only thing green in this new holiday classic. Shrek is back and trying to get into the spirit of the season. After promising Fiona and the kids a Christmas they'll remember, he is forced to take a crash course in the holiday. But just when he thinks he has everything for their quiet family Christmas just right, there is a knock at the door."
     },
     {
-      "id": "tt0113568",
-      "type": "movie",
-      "name": "Ghost in the Shell",
-      "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "7.9",
-      "description": "In the year 2029, the barriers of our world have been broken down by the net and by cybernetics, but this brings new vulnerability to humans in the form of brain-hacking. When a highly-wanted hacker known as 'The Puppetmaster' begins involving them in politics, Section 9, a group of cybernetically enhanced cops, are called in to investigate and stop the Puppetmaster."
-    },
-    {
       "id": "tt1051904",
       "type": "movie",
       "name": "Goosebumps",
@@ -601,14 +621,14 @@
       "description": "After moving to a small town, Zach Cooper finds a silver lining when he meets next door neighbor Hannah, the daughter of bestselling Goosebumps series author R.L. Stine. When Zach unintentionally unleashes real monsters from their manuscripts and they begin to terrorize the town, it’s suddenly up to Stine, Zach and Hannah to get all of them back in the books where they belong."
     },
     {
-      "id": "tt0123179",
+      "id": "tt0113568",
       "type": "movie",
-      "name": "Mister Magoo's Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0123179/img",
+      "name": "Ghost in the Shell",
+      "poster": "https://images.metahub.space/poster/medium/tt0113568/img",
       "posterShape": "poster",
-      "releaseInfo": "1962",
-      "imdbRating": "7.5",
-      "description": "In this animated musical version of Charles Dickens' \"A Christmas Carol\", Ebenezer Scrooge - via Mr. Magoo's starring performance in a stage production of the classic - doesn't have a ghost of a chance unless he learns the true meaning of Christmas from the three spirits who haunt him one Christmas Eve."
+      "releaseInfo": "1995",
+      "imdbRating": "7.9",
+      "description": "In the year 2029, the barriers of our world have been broken down by the net and by cybernetics, but this brings new vulnerability to humans in the form of brain-hacking. When a highly-wanted hacker known as 'The Puppetmaster' begins involving them in politics, Section 9, a group of cybernetically enhanced cops, are called in to investigate and stop the Puppetmaster."
     },
     {
       "id": "tt0061931",
@@ -621,6 +641,16 @@
       "description": "When Dr Frankenstein decides to retire from the monster-making business, he calls an international roster of monsters to a creepy convention to elect his successor. Everyone is there including Dracula, The Werewolf, The Creature, Dr Jekyll & Mr Hyde and many more. But Frankenstein's title is not all that is at stake. The famous doctor has also discovered the secret of total destruction that must not fall into the wrong hands!"
     },
     {
+      "id": "tt0123179",
+      "type": "movie",
+      "name": "Mister Magoo's Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0123179/img",
+      "posterShape": "poster",
+      "releaseInfo": "1962",
+      "imdbRating": "7.5",
+      "description": "In this animated musical version of Charles Dickens' \"A Christmas Carol\", Ebenezer Scrooge - via Mr. Magoo's starring performance in a stage production of the classic - doesn't have a ghost of a chance unless he learns the true meaning of Christmas from the three spirits who haunt him one Christmas Eve."
+    },
+    {
       "id": "tt29781139",
       "type": "movie",
       "name": "Lesbian Space Princess",
@@ -629,26 +659,6 @@
       "releaseInfo": "2025",
       "imdbRating": "4.0",
       "description": "A space princess is thrust out of her sheltered life and into a galactic quest to save her bounty hunter ex-girlfriend from the Straight White Maliens."
-    },
-    {
-      "id": "tt0208654",
-      "type": "movie",
-      "name": "'Twas the Night Before Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0208654/img",
-      "posterShape": "poster",
-      "releaseInfo": "1974",
-      "imdbRating": "7.3",
-      "description": "When a town learns that Santa Claus has struck it off his delivery schedule due to an insulting letter, a way must be found to change his mind."
-    },
-    {
-      "id": "tt0085936",
-      "type": "movie",
-      "name": "Mickey's Christmas Carol",
-      "poster": "https://images.metahub.space/poster/medium/tt0085936/img",
-      "posterShape": "poster",
-      "releaseInfo": "1983",
-      "imdbRating": "8.0",
-      "description": "Ebenezer Scrooge is far too greedy to understand that Christmas is a time for kindness and generosity. But with the guidance of some new found friends, Scrooge learns to embrace the spirit of the season. A retelling of the classic Dickens tale with Disney's classic characters."
     },
     {
       "id": "tt0227173",
@@ -661,54 +671,24 @@
       "description": "After mis-hearing a radio broadcast about Santa canceling his Christmas trip due to an injured reindeer, Olive the dog decides to travel to the North Pole and volunteer to be a replacement. Unfortunately, Olive must deal with an evil postman who's tired of handling all the extra Christmas mail. Will Martini the penguin be able to help Olive realize her dream?"
     },
     {
-      "id": "tt0302596",
+      "id": "tt0085936",
       "type": "movie",
-      "name": "A Garfield Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0302596/img",
+      "name": "Mickey's Christmas Carol",
+      "poster": "https://images.metahub.space/poster/medium/tt0085936/img",
       "posterShape": "poster",
-      "releaseInfo": "1987",
-      "imdbRating": "7.9",
-      "description": "Garfield, Jon and Odie go to Jon's family farm for Christmas, where Garfield finds a present for Grandma."
-    },
-    {
-      "id": "tt0441773",
-      "type": "movie",
-      "name": "Kung Fu Panda",
-      "poster": "https://images.metahub.space/poster/medium/tt0441773/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "7.6",
-      "description": "Chosen by prophecy but doubted by all, Po is an unlikely choice for the mystical title of the Dragon Warrior—a clumsy panda thrust into the world of kung fu as a deadly enemy threatens the Valley of Peace. Under reluctant guidance by Master Shifu and the Furious Five, Po must embrace who he is to unlock the power that no scroll can teach."
-    },
-    {
-      "id": "tt14855468",
-      "type": "movie",
-      "name": "That Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt14855468/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
-      "description": "It's an unforgettable Christmas for the townsfolk of Wellington-on-Sea when the worst snowstorm in history alters everyone's plans — including Santa's."
-    },
-    {
-      "id": "tt18259086",
-      "type": "movie",
-      "name": "Sonic the Hedgehog 3",
-      "poster": "https://images.metahub.space/poster/medium/tt18259086/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "6.9",
-      "description": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched in every way, Team Sonic must seek out an unlikely alliance in hopes of stopping Shadow and protecting the planet."
-    },
-    {
-      "id": "tt0094625",
-      "type": "movie",
-      "name": "Akira",
-      "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
-      "posterShape": "poster",
-      "releaseInfo": "1988",
+      "releaseInfo": "1983",
       "imdbRating": "8.0",
-      "description": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop."
+      "description": "Ebenezer Scrooge is far too greedy to understand that Christmas is a time for kindness and generosity. But with the guidance of some new found friends, Scrooge learns to embrace the spirit of the season. A retelling of the classic Dickens tale with Disney's classic characters."
+    },
+    {
+      "id": "tt0208654",
+      "type": "movie",
+      "name": "'Twas the Night Before Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0208654/img",
+      "posterShape": "poster",
+      "releaseInfo": "1974",
+      "imdbRating": "7.3",
+      "description": "When a town learns that Santa Claus has struck it off his delivery schedule due to an insulting letter, a way must be found to change his mind."
     },
     {
       "id": "tt1620981",
@@ -721,6 +701,36 @@
       "description": "The Addams family's lives begin to unravel when they face-off against a treacherous, greedy crafty reality-TV host while also preparing for their extended family to arrive for a major celebration."
     },
     {
+      "id": "tt0095489",
+      "type": "movie",
+      "name": "The Land Before Time",
+      "poster": "https://images.metahub.space/poster/medium/tt0095489/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "7.4",
+      "description": "An orphaned brontosaurus named Littlefoot sets off in search of the legendary Great Valley. A land of lush vegetation where the dinosaurs can thrive and live in peace. Along the way he meets four other young dinosaurs, each one a different species, and they encounter several obstacles as they learn to work together in order to survive."
+    },
+    {
+      "id": "tt0302596",
+      "type": "movie",
+      "name": "A Garfield Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0302596/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "7.9",
+      "description": "Garfield, Jon and Odie go to Jon's family farm for Christmas, where Garfield finds a present for Grandma."
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.0",
+      "description": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop."
+    },
+    {
       "id": "tt0312004",
       "type": "movie",
       "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
@@ -729,6 +739,26 @@
       "releaseInfo": "2005",
       "imdbRating": "7.5",
       "description": "Cheese-loving eccentric Wallace and his cunning canine pal Gromit run a business ridding the town of garden pests. Using only humane methods, which turns their home into a halfway house for evicted vermin, the pair stumble upon a mystery involving a voracious vegetarian monster that threatens to ruin the annual veggie-growing contest."
+    },
+    {
+      "id": "tt14855468",
+      "type": "movie",
+      "name": "That Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt14855468/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "description": "It's an unforgettable Christmas for the townsfolk of Wellington-on-Sea when the worst snowstorm in history alters everyone's plans — including Santa's."
+    },
+    {
+      "id": "tt0073640",
+      "type": "movie",
+      "name": "Rudolph's Shiny New Year",
+      "poster": "https://images.metahub.space/poster/medium/tt0073640/img",
+      "posterShape": "poster",
+      "releaseInfo": "1976",
+      "imdbRating": "6.6",
+      "description": "Rudolph must find Happy, the baby new year, before the midnight of New Year's Eve."
     },
     {
       "id": "tt35727399",
@@ -741,26 +771,6 @@
       "description": "A small mouse family plans a quiet Christmas outside the city, but their celebration is disrupted when humans unexpectedly appear. As the mice try to hide their preparations, the humans react to the noises behind the walls with determination."
     },
     {
-      "id": "tt0293913",
-      "type": "movie",
-      "name": "Rudolph the Red-Nosed Reindeer & the Island of Misfit Toys",
-      "poster": "https://images.metahub.space/poster/medium/tt0293913/img",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "5.3",
-      "description": "When the mysterious Toy Taker grabs all of Santa's toys, it looks like the children will miss out on Christmas. But everyone's favorite reindeer, Rudolph, comes to the rescue with his lovable friends: Hermey the elf, Yukon Cornelius the grizzly prospector, the abominable snow monster Bumbles and Rudolph's very special friend Clarice. Together, they promise Santa they'll track down Toy Taker and rescue Santa's toy. Their incredible quest takes them on a wild adventure with Rudolph's red nose leading the way!"
-    },
-    {
-      "id": "tt0272045",
-      "type": "movie",
-      "name": "Claymation Christmas Celebration",
-      "poster": "https://images.metahub.space/poster/medium/tt0272045/img",
-      "posterShape": "poster",
-      "releaseInfo": "1987",
-      "imdbRating": "8.0",
-      "description": "Herb and Rex, the Jurassic odd couple, guide a Christmas choral celebration in this Emmy Award-winning special, guest-starring the California Raisins! Segments feature the Three Wise Men, singing camels, ice-skating penguins, and the hilarious Paris Bellharmonic Orchestra."
-    },
-    {
       "id": "tt0245429",
       "type": "movie",
       "name": "Spirited Away",
@@ -771,34 +781,24 @@
       "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family."
     },
     {
-      "id": "tt6467266",
+      "id": "tt0090633",
       "type": "movie",
-      "name": "Sing 2",
-      "poster": "https://images.metahub.space/poster/medium/tt6467266/img",
+      "name": "An American Tail",
+      "poster": "https://images.metahub.space/poster/medium/tt0090633/img",
       "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "description": "Buster and his new cast now have their sights set on debuting a new show at the Crystal Tower Theater in glamorous Redshore City. But with no connections, he and his singers must sneak into the Crystal Entertainment offices, run by the ruthless wolf mogul Jimmy Crystal, where the gang pitches the ridiculous idea of casting the lion rock legend Clay Calloway in their show. Buster must embark on a quest to find the now-isolated Clay and persuade him to return to the stage."
+      "releaseInfo": "1986",
+      "imdbRating": "6.9",
+      "description": "A young mouse named Fievel and his family decide to migrate to America, a \"land without cats,\" at the turn of the 20th century. But somehow, Fievel ends up in the New World alone and must fend off not only the felines he never thought he'd have to deal with again but also the loneliness of being away from home."
     },
     {
-      "id": "tt5220122",
+      "id": "tt0293913",
       "type": "movie",
-      "name": "Hotel Transylvania 3: Summer Vacation",
-      "poster": "https://images.metahub.space/poster/medium/tt5220122/img",
+      "name": "Rudolph the Red-Nosed Reindeer & the Island of Misfit Toys",
+      "poster": "https://images.metahub.space/poster/medium/tt0293913/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.3",
-      "description": "Dracula, Mavis, Johnny and the rest of the Drac Pack take a vacation on a luxury Monster Cruise Ship, where Dracula falls in love with the ship’s captain, Ericka, who’s secretly a descendant of Abraham Van Helsing, the notorious monster slayer."
-    },
-    {
-      "id": "tt3470600",
-      "type": "movie",
-      "name": "Sing",
-      "poster": "https://images.metahub.space/poster/medium/tt3470600/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "7.1",
-      "description": "A koala named Buster recruits his best friend to help him drum up business for his theater by hosting a singing competition."
+      "releaseInfo": "2001",
+      "imdbRating": "5.3",
+      "description": "When the mysterious Toy Taker grabs all of Santa's toys, it looks like the children will miss out on Christmas. But everyone's favorite reindeer, Rudolph, comes to the rescue with his lovable friends: Hermey the elf, Yukon Cornelius the grizzly prospector, the abominable snow monster Bumbles and Rudolph's very special friend Clarice. Together, they promise Santa they'll track down Toy Taker and rescue Santa's toy. Their incredible quest takes them on a wild adventure with Rudolph's red nose leading the way!"
     }
   ]
 }

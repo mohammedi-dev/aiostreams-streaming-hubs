@@ -236,18 +236,8 @@
       "poster": "https://images.metahub.space/poster/medium/tt41743360/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "7.2",
       "description": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?"
-    },
-    {
-      "id": "tt45934344",
-      "type": "series",
-      "name": "Archive X: Unexplained Phenomena",
-      "poster": "https://images.metahub.space/poster/medium/tt45934344/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "description": "Hosted by Professor Jeffrey J. Kripal, one of the leading scholars of extraordinary human experiences, this docuseries builds upon Rice University's Center for the Impossible, one of the world's largest collections of paranormal research, by inviting everyday individuals, many of whom have never spoken publicly before, to reveal their new and personal encounters with unexplained phenomena."
     },
     {
       "id": "tt39163341",
@@ -256,7 +246,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt39163341/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "description": "Part teen drama, part masterclass, and part edge-of-your-seat crime investigation, follow a high school sociology class in rural Tennessee who help revive a decades-old case into a present-day hunt for a killer."
     },
     {
@@ -320,14 +310,14 @@
       "description": "A competitive captive reality show blending high-stakes strategy, economy and psychological warfare. Sixteen celebrities are split into four teams, battling through physical and mental challenges to earn points-the only currency inside a mysterious HQ run by the System. Face the Ace's power, survive weekly votes, and rebuild alliances every reset."
     },
     {
-      "id": "tt40548519",
+      "id": "tt43736405",
       "type": "series",
-      "name": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
-      "poster": "https://images.metahub.space/poster/medium/tt40548519/img",
+      "name": "A Love Other Than Yours",
+      "poster": "https://images.metahub.space/poster/medium/tt43736405/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "description": "A revolution sparked by nuclear war, natural disaster, and misrule leads to the collapse of Japanese society. The country splits into three nations vying for hegemony, and the Sangoku era begins. Aoteru Misumi, a former agricultural officer, vows to reunify Japan. He rises through the ranks with only his knowledge and eloquence. Witness the legend of the man later hailed as a genius strategist."
+      "imdbRating": "6.2",
+      "description": "A realistic, emotionally resonant romance about a couple in their tenth year together whose comfortable relationship is tested by unexpected feelings."
     },
     {
       "id": "tt33055254",
@@ -340,16 +330,6 @@
       "description": "Two lifelong friends explore the enduring question: what if your first love was destined to be your soulmate? A sweeping romantic tale about love's timeless possibilities."
     },
     {
-      "id": "tt43736405",
-      "type": "series",
-      "name": "A Love Other Than Yours",
-      "poster": "https://images.metahub.space/poster/medium/tt43736405/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "A realistic, emotionally resonant romance about a couple in their tenth year together whose comfortable relationship is tested by unexpected feelings."
-    },
-    {
       "id": "tt41956044",
       "type": "series",
       "name": "Dungeon Masters",
@@ -358,6 +338,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.9",
       "description": "A new storytelling experience from D&D where you can play along with the action."
+    },
+    {
+      "id": "tt40548519",
+      "type": "series",
+      "name": "NIPPON SANGOKU: The Three Nations of the Crimson Sun",
+      "poster": "https://images.metahub.space/poster/medium/tt40548519/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "A revolution sparked by nuclear war, natural disaster, and misrule leads to the collapse of Japanese society. The country splits into three nations vying for hegemony, and the Sangoku era begins. Aoteru Misumi, a former agricultural officer, vows to reunify Japan. He rises through the ranks with only his knowledge and eloquence. Witness the legend of the man later hailed as a genius strategist."
     },
     {
       "id": "tt43122935",
@@ -386,7 +376,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt43707668/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "4.5"
+      "imdbRating": "4.3"
     },
     {
       "id": "tt43691394",
@@ -397,6 +387,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.0",
       "description": "A legendary assassin falls into a coma after shielding his sister from gunfire. He can only awaken when someone directs murderous intent at him, so his sister drags him into battles against dangerous opponents."
+    },
+    {
+      "id": "tt38960812",
+      "type": "series",
+      "name": "See You at Work Tomorrow!",
+      "poster": "https://images.metahub.space/poster/medium/tt38960812/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "A weary office worker in a career slump ends up entangled with her cold, perfectionist boss, and through their clashes, the two unexpectedly become each other’s most important person."
     }
   ]
 }

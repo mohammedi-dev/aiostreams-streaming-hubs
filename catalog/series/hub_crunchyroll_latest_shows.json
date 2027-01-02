@@ -211,16 +211,6 @@
       "description": "In the seaside city of Riverfield stands Decelis Academy, home to seven mysterious boys sharing the same secret: They're vampires, hiding their murky pasts. When Sooha, a female student who hates vampires, transfers to the academy, the boys find themselves irresistibly drawn to her. As strange events shake the city, old sins and buried secrets resurface, and their world begins to fracture."
     },
     {
-      "id": "tt32536168",
-      "type": "series",
-      "name": "Yûsha-kei ni Shosu Chôbatsu Yûsha 9004-tai Keimu Kiroku",
-      "poster": "https://images.metahub.space/poster/medium/tt32536168/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "description": "A dark fantasy where criminals are sentenced to carry out heroic acts in a penal military unit, and wage war against a demon king's army."
-    },
-    {
       "id": "tt39229633",
       "type": "series",
       "name": "Liar Game",
@@ -229,6 +219,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.0",
       "description": "After Nao Kanzaki receives a strange letter and a suitcase containing 100 million yen, she learns that she has been selected to participate in the LIAR GAME. Nao turns to a former con artist to survive the twisted game."
+    },
+    {
+      "id": "tt32536168",
+      "type": "series",
+      "name": "Yûsha-kei ni Shosu Chôbatsu Yûsha 9004-tai Keimu Kiroku",
+      "poster": "https://images.metahub.space/poster/medium/tt32536168/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "description": "A dark fantasy where criminals are sentenced to carry out heroic acts in a penal military unit, and wage war against a demon king's army."
     },
     {
       "id": "tt41278620",
@@ -371,16 +371,6 @@
       "description": "Seven years after making a childhood promise to always be friends, Hayato is reunited with his formerly tomboyish pal Haruki at a city high school–only now, Haruki has transformed into the girl every guy dreams about! While Haruki’s looks may have changed, with Hayato, she’s still the same pal he remembers. Despite years apart, their promise and feelings remain and deepen into something stronger."
     },
     {
-      "id": "tt37015024",
-      "type": "series",
-      "name": "Young Ladies Don't Play Fighting Games",
-      "poster": "https://images.metahub.space/poster/medium/tt37015024/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "description": "Aya Mitsuki has one goal at the elite Kuromi Girls’ Academy: to become a refined young lady like the school’s flawless “White Lily,” Mio Yorue. But her image of Mio shatters when Aya accidentally catches her...playing fighting games?! Turns out, the elegant Mio is actually a hardcore gamer—and she wants to duel Aya! The battle (and their friendship) begins."
-    },
-    {
       "id": "tt37533007",
       "type": "series",
       "name": "Dead Account",
@@ -391,14 +381,24 @@
       "description": "A boy becomes an exorcist to avenge his slaughtered sister."
     },
     {
-      "id": "tt38646977",
+      "id": "tt38049145",
       "type": "series",
-      "name": "Oedo Fire Slayer -The Legend of Phoenix-",
-      "poster": "https://images.metahub.space/poster/medium/tt38646977/img",
+      "name": "Sayonara Lara",
+      "poster": "https://images.metahub.space/poster/medium/tt38049145/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "description": "Gengo Matsunaga, once known as Phoenix, was the greatest samurai fire-slayer in all of Edo. After leaving fire-slaying, Gengo is approached with an offer from the Shinjo Domain. Encouraged by his wife, Miyuki, he sets out to rebuild a fallen firefighting brigade. Gengo gathers a group of misfits, the Ragged Fire-Slayers, as they investigate mysterious fires started by the arsonist Kitsunebi."
+      "imdbRating": "7.6",
+      "description": "Mermaid princess Lara defied her world for love, becoming human through a witch's potion. Unable to find true love, she dissolved into the sea. Two centuries later, she reawakens in Lake Biwa, resuming her quest for love."
+    },
+    {
+      "id": "tt37015024",
+      "type": "series",
+      "name": "Young Ladies Don't Play Fighting Games",
+      "poster": "https://images.metahub.space/poster/medium/tt37015024/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "description": "Aya Mitsuki has one goal at the elite Kuromi Girls’ Academy: to become a refined young lady like the school’s flawless “White Lily,” Mio Yorue. But her image of Mio shatters when Aya accidentally catches her...playing fighting games?! Turns out, the elegant Mio is actually a hardcore gamer—and she wants to duel Aya! The battle (and their friendship) begins."
     }
   ]
 }

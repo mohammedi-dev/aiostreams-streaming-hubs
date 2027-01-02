@@ -291,16 +291,6 @@
       "description": "Japan has been invaded and conquered by the Britannian Empire. Japan is now known as Area 11 and its citizens known as Elevens. The Britannian Empire takes away Japan's autonomous power and imposes its rule through the use of Knightmares. The Empire's rule has never faltered, but cracks have begun to show..."
     },
     {
-      "id": "tt6025022",
-      "type": "series",
-      "name": "Justice League Unlimited",
-      "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "The galaxy's most powerful superheroes return to battle the allied villains and criminal plots that endanger the universe."
-    },
-    {
       "id": "tt0988818",
       "type": "series",
       "name": "Gintama",
@@ -309,6 +299,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.7",
       "description": "In a world where aliens have invaded Edo Period Japan, skyscrapers, trains and motor bikes have replaced the simple life of Earth inhabitants. One man however, still carries the soul of a samurai, Gintoki Sakata, otherwise known as Yorozuya Gin-san. As reckless as he is, Gintoki carries his own resolve and is ready to take on any challenge with his fellow companions."
+    },
+    {
+      "id": "tt6025022",
+      "type": "series",
+      "name": "Justice League Unlimited",
+      "poster": "https://images.metahub.space/poster/medium/tt6025022/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "The galaxy's most powerful superheroes return to battle the allied villains and criminal plots that endanger the universe."
     },
     {
       "id": "tt1305826",
@@ -341,16 +341,6 @@
       "description": "In Edo-period Japan, a young warrior driven by a dream of revenge cuts a bloody path toward destiny."
     },
     {
-      "id": "tt0988824",
-      "type": "series",
-      "name": "Naruto: Shippûden",
-      "poster": "https://images.metahub.space/poster/medium/tt0988824/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.7",
-      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
-    },
-    {
       "id": "tt3398540",
       "type": "series",
       "name": "Haikyu!!",
@@ -359,6 +349,16 @@
       "releaseInfo": "2014",
       "imdbRating": "8.7",
       "description": "Inspired by a small-statured pro volleyball player, Hinata creates a volleyball team in his last year of middle school. Unfortunately the team is matched up against the \"King of the Court\" Tobio Kageyama’s team in their first tournament and inevitably lose. After the crushing defeat, Hinata vows to surpass Kageyama After entering high school, Hinata joins the volleyball team only to find that Tobio has also joined."
+    },
+    {
+      "id": "tt0988824",
+      "type": "series",
+      "name": "Naruto: Shippûden",
+      "poster": "https://images.metahub.space/poster/medium/tt0988824/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.7",
+      "description": "Naruto Uzumaki, is a loud, hyperactive, adolescent ninja who constantly searches for approval and recognition, as well as to become Hokage, who is acknowledged as the leader and strongest of all ninja in the village."
     },
     {
       "id": "tt6385540",
@@ -401,16 +401,6 @@
       "description": "A caveman and a dinosaur bond over unfortunate tragedies and become each other's only hope of survival in a treacherous world."
     },
     {
-      "id": "tt8050756",
-      "type": "series",
-      "name": "The Owl House",
-      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.6",
-      "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
-    },
-    {
       "id": "tt1641384",
       "type": "series",
       "name": "Young Justice",
@@ -419,6 +409,16 @@
       "releaseInfo": "2010",
       "imdbRating": "8.6",
       "description": "Teenage superheroes strive to prove themselves as members of the Justice League."
+    },
+    {
+      "id": "tt8050756",
+      "type": "series",
+      "name": "The Owl House",
+      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
     },
     {
       "id": "tt1710308",
@@ -441,6 +441,16 @@
       "description": "Saitama, a superhero who can defeat any foe with a single punch, battles boredom as he searches for a worthy opponent in a world plagued by monsters."
     },
     {
+      "id": "tt21056886",
+      "type": "series",
+      "name": "Scavengers Reign",
+      "poster": "https://images.metahub.space/poster/medium/tt21056886/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued."
+    },
+    {
       "id": "tt0426719",
       "type": "series",
       "name": "Hunter × Hunter",
@@ -461,14 +471,14 @@
       "description": "Suave, confident and devastatingly handsome Sterling Archer, the world's greatest spy, and his misguided cohorts navigate the spy world."
     },
     {
-      "id": "tt21056886",
+      "id": "tt15248880",
       "type": "series",
-      "name": "Scavengers Reign",
-      "poster": "https://images.metahub.space/poster/medium/tt21056886/img",
+      "name": "Adventure Time: Fionna and Cake",
+      "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
       "posterShape": "poster",
       "releaseInfo": "2023",
       "imdbRating": "8.6",
-      "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued."
+      "description": "Fionna and Cake – with the help of the former Ice King, Simon Petrikov - embark on a multiverse-hopping adventure and journey of self-discovery. All the while a powerful new antagonist determined to track them down and erase them from existence, lurks in the shadows."
     },
     {
       "id": "tt0417373",
@@ -479,16 +489,6 @@
       "releaseInfo": "2004",
       "imdbRating": "8.6",
       "description": "Hank and Dean Venture, with their father Doctor Venture and faithful bodyguard Brock Samson, go on wild adventures facing megalomaniacs, zombies, and suspicious ninjas, all for the glory of adventure. Or something like that."
-    },
-    {
-      "id": "tt15248880",
-      "type": "series",
-      "name": "Adventure Time: Fionna and Cake",
-      "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.6",
-      "description": "Fionna and Cake – with the help of the former Ice King, Simon Petrikov - embark on a multiverse-hopping adventure and journey of self-discovery. All the while a powerful new antagonist determined to track them down and erase them from existence, lurks in the shadows."
     },
     {
       "id": "tt11165358",
@@ -511,6 +511,16 @@
       "description": "A young maiden is kidnapped and sold into servitude at the emperor's palace, where she secretly employs her pharmacist skills with the help of the head eunuch to unravel medical mysteries in the inner court."
     },
     {
+      "id": "tt9522300",
+      "type": "series",
+      "name": "Kaguya-sama wa kokurasetai ~ Tensai tachi no ren'ai zunô sen ~",
+      "poster": "https://images.metahub.space/poster/medium/tt9522300/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "description": "The proudly privileged top two students of an elite school each makes it their mission to be the first to extract a confession of love from the other."
+    },
+    {
       "id": "tt5897304",
       "type": "series",
       "name": "Mob Psycho 100",
@@ -531,26 +541,6 @@
       "description": "Break-dancing but fierce warrior Mugen has to deal with the cold-blooded and conceited Jin, a samurai who believes he is above all. These sworn enemies are brought together by Fuu for a special task."
     },
     {
-      "id": "tt12074628",
-      "type": "series",
-      "name": "Smiling Friends",
-      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.5",
-      "description": "Smiling Friends Inc. is a small company whose main purpose is to bring happiness and make people smile. The series follows the day-to-day lives and misadventures of its representatives, the lazy, cynical Charlie, and the cheerful, optimistic Pim, as they try to cheer up and comfort the troubled people who call their company's hotline. They receive seemingly simple requests but the jobs turn out to be more complicated than they seem, making it difficult to bring happiness to the world."
-    },
-    {
-      "id": "tt9522300",
-      "type": "series",
-      "name": "Kaguya-sama wa kokurasetai ~ Tensai tachi no ren'ai zunô sen ~",
-      "poster": "https://images.metahub.space/poster/medium/tt9522300/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "description": "The proudly privileged top two students of an elite school each makes it their mission to be the first to extract a confession of love from the other."
-    },
-    {
       "id": "tt12343534",
       "type": "series",
       "name": "Jujutsu Kaisen",
@@ -561,6 +551,16 @@
       "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
     },
     {
+      "id": "tt12074628",
+      "type": "series",
+      "name": "Smiling Friends",
+      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "Smiling Friends Inc. is a small company whose main purpose is to bring happiness and make people smile. The series follows the day-to-day lives and misadventures of its representatives, the lazy, cynical Charlie, and the cheerful, optimistic Pim, as they try to cheer up and comfort the troubled people who call their company's hotline. They receive seemingly simple requests but the jobs turn out to be more complicated than they seem, making it difficult to bring happiness to the world."
+    },
+    {
       "id": "tt0373732",
       "type": "series",
       "name": "The Boondocks",
@@ -569,16 +569,6 @@
       "releaseInfo": "2005",
       "imdbRating": "8.5",
       "description": "When Robert “Granddad” Freeman becomes legal guardian to his two grandsons, he moves from the tough south side of Chicago to the upscale neighborhood of Woodcrest (a.k.a. \"The Boondocks\") so he can enjoy his golden years in safety and comfort. But with Huey, a 10-year-old leftist revolutionary, and his eight-year-old misfit brother, Riley, suburbia is about to be shaken up."
-    },
-    {
-      "id": "tt0458290",
-      "type": "series",
-      "name": "Star Wars: The Clone Wars",
-      "poster": "https://images.metahub.space/poster/medium/tt0458290/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "8.5",
-      "description": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists."
     },
     {
       "id": "tt0810705",
@@ -599,6 +589,16 @@
       "releaseInfo": "2014",
       "imdbRating": "8.5",
       "description": "Kousei Arima was a genius pianist until his mother's sudden death took away his ability to play. Each day was dull for Kousei. But, then he meets a violinist named Kaori Miyazono who has an eccentric playing style. Can the heartfelt sounds of the girl's violin lead the boy to play the piano again?"
+    },
+    {
+      "id": "tt0458290",
+      "type": "series",
+      "name": "Star Wars: The Clone Wars",
+      "poster": "https://images.metahub.space/poster/medium/tt0458290/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "8.5",
+      "description": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists."
     }
   ]
 }

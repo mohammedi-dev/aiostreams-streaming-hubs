@@ -51,7 +51,7 @@
     {
       "id": "tt22084616",
       "type": "movie",
-      "name": "Spider-Man: Brand New Day",
+      "name": "Spider-Man: (Brand New) Brand New Day",
       "poster": "https://images.metahub.space/poster/medium/tt22084616/img",
       "posterShape": "poster",
       "releaseInfo": "2026"
@@ -169,19 +169,19 @@
       "releaseInfo": "2007"
     },
     {
+      "id": "tt10671440",
+      "type": "movie",
+      "name": "Blade",
+      "poster": "https://images.metahub.space/poster/medium/tt10671440/img",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt3438640",
       "type": "movie",
       "name": "All Hail the King",
       "poster": "https://images.metahub.space/poster/medium/tt3438640/img",
       "posterShape": "poster",
       "releaseInfo": "2014"
-    },
-    {
-      "id": "tt10671440",
-      "type": "movie",
-      "name": "Blade",
-      "poster": "https://images.metahub.space/poster/medium/tt10671440/img",
-      "posterShape": "poster"
     },
     {
       "id": "tt1325753",

@@ -191,16 +191,6 @@
       "description": "Ash, the stock boy, aging lothario and chainsaw-handed monster hunter, has spent the last 30 years avoiding responsibility, maturity and the terrors of the Evil Dead. When a Deadite plague threatens to destroy all of mankind, Ash is finally forced to face his demons –personal and literal. Destiny, it turns out, has no plans to release the unlikely hero from its \"Evil\" grip."
     },
     {
-      "id": "tt8146754",
-      "type": "series",
-      "name": "Infinity Train",
-      "poster": "https://images.metahub.space/poster/medium/tt8146754/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.4",
-      "description": "Various people get trapped on a mysterious train with an endless number of cars, each one being its own universe, and they must resolve their psychological trauma and emotional issues in order to get home in this animated anthology series."
-    },
-    {
       "id": "tt3581920",
       "type": "series",
       "name": "The Last of Us",
@@ -209,6 +199,16 @@
       "releaseInfo": "2023",
       "imdbRating": "8.4",
       "description": "Twenty years after modern civilization has been destroyed, Joel, a hardened survivor, is hired to smuggle Ellie, a 14-year-old girl, out of an oppressive quarantine zone. What starts as a small job soon becomes a brutal, heartbreaking journey, as they both must traverse the United States and depend on each other for survival."
+    },
+    {
+      "id": "tt8146754",
+      "type": "series",
+      "name": "Infinity Train",
+      "poster": "https://images.metahub.space/poster/medium/tt8146754/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "Various people get trapped on a mysterious train with an endless number of cars, each one being its own universe, and they must resolve their psychological trauma and emotional issues in order to get home in this animated anthology series."
     },
     {
       "id": "tt26225038",
@@ -271,16 +271,6 @@
       "description": "Into every generation a slayer is born: one girl in all the world, a chosen one. She alone will wield the strength and skill to fight the vampires, demons, and the forces of darkness; to stop the spread of their evil and the swell of their number. She is the Slayer."
     },
     {
-      "id": "tt5607616",
-      "type": "series",
-      "name": "Re:Zero kara Hajimeru Isekai Seikatsu",
-      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.3",
-      "description": "After being suddenly transported to another world, Subaru Natsuki and his new female partner are brutally murdered. However, Subaru awakens to a familiar scene, meeting the same girl again. The day begins to mysteriously repeat itself."
-    },
-    {
       "id": "tt7222086",
       "type": "series",
       "name": "Made in Abyss",
@@ -289,6 +279,16 @@
       "releaseInfo": "2017",
       "imdbRating": "8.3",
       "description": "Located in the center of a remote island, the Abyss is the last unexplored region, a huge and treacherous fathomless hole inhabited by strange creatures where only the bravest adventurers descend in search of ancient relics. In the upper levels of the Abyss, Riko, a girl who dreams of becoming an explorer, stumbles upon a mysterious little boy."
+    },
+    {
+      "id": "tt5607616",
+      "type": "series",
+      "name": "Re:Zero kara Hajimeru Isekai Seikatsu",
+      "poster": "https://images.metahub.space/poster/medium/tt5607616/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
+      "description": "After being suddenly transported to another world, Subaru Natsuki and his new female partner are brutally murdered. However, Subaru awakens to a familiar scene, meeting the same girl again. The day begins to mysteriously repeat itself."
     },
     {
       "id": "tt6611916",
@@ -301,16 +301,6 @@
       "description": "In this zombie thriller set in Korea's medieval Joseon dynasty which has been defeated by corruption and famine, a mysterious rumor of the king’s death spreads, as does a strange plague that renders the infected immune to death and hungry for flesh. The crown prince, fallen victim to a conspiracy, sets out on a journey to unveil the evil scheme and save his people."
     },
     {
-      "id": "tt6517102",
-      "type": "series",
-      "name": "Castlevania",
-      "poster": "https://images.metahub.space/poster/medium/tt6517102/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "8.3",
-      "description": "A dark medieval fantasy following the last surviving member of the disgraced Belmont clan, trying to save Eastern Europe from extinction at the hand of Vlad Dracula Tepe himself. Inspired by the classic video game series."
-    },
-    {
       "id": "tt0220880",
       "type": "series",
       "name": "Courage the Cowardly Dog",
@@ -321,14 +311,14 @@
       "description": "The bizarre misadventures of a cowardly dog named Courage and his elderly owners in a farmhouse in Nowhere, Kansas."
     },
     {
-      "id": "tt0103352",
+      "id": "tt6517102",
       "type": "series",
-      "name": "Are You Afraid of the Dark?",
-      "poster": "https://images.metahub.space/poster/medium/tt0103352/img",
+      "name": "Castlevania",
+      "poster": "https://images.metahub.space/poster/medium/tt6517102/img",
       "posterShape": "poster",
-      "releaseInfo": "1992",
-      "imdbRating": "8.2",
-      "description": "This spooky anthology series for kids recounts ghost stories told by the young members of the Midnight Society as they gather around a campfire. Each episode opens with members of the Midnight Society at their secret spot in the woods, where they prepare their fire and the night's storyteller announces the title of the his or her offering. However, the cameras soon leave the storyteller and switch to the tale being told."
+      "releaseInfo": "2017",
+      "imdbRating": "8.3",
+      "description": "A dark medieval fantasy following the last surviving member of the disgraced Belmont clan, trying to save Eastern Europe from extinction at the hand of Vlad Dracula Tepe himself. Inspired by the classic video game series."
     },
     {
       "id": "tt1773185",
@@ -339,6 +329,16 @@
       "releaseInfo": "2011",
       "imdbRating": "8.2",
       "description": "She has a loving family and best friends, laughs and cries from time to time... Madoka Kaname, an eighth grader of Mitakihara middle school, is one of those who lives such a life. One day, she had a very magical encounter. She doesn't know if it happened by chance or by fate yet. This is a fateful encounter that can change her destiny. This is a beginning of the new story of the magical witch girls."
+    },
+    {
+      "id": "tt0103352",
+      "type": "series",
+      "name": "Are You Afraid of the Dark?",
+      "poster": "https://images.metahub.space/poster/medium/tt0103352/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "8.2",
+      "description": "This spooky anthology series for kids recounts ghost stories told by the young members of the Midnight Society as they gather around a campfire. Each episode opens with members of the Midnight Society at their secret spot in the woods, where they prepare their fire and the night's storyteller announces the title of the his or her offering. However, the cameras soon leave the storyteller and switch to the tale being told."
     },
     {
       "id": "tt0108906",
@@ -391,16 +391,6 @@
       "description": "During the Warring States period, the young thief Dororo encounters Hyakkimaru, a strange, sightless boy who wields fearsome prosthetics in place of his missing limbs. Parts of Hyakkimaru’s body were traded to a group of 12 demons by his father in exchange for power, but thanks to a kindly medicine man, Hyakkimaru survived his horrifying ordeal. Now he roams the land in search of his missing body, and together he and Dororo will fight to survive in an unforgiving, demon-plagued world."
     },
     {
-      "id": "tt3358020",
-      "type": "series",
-      "name": "Parasyte -the maxim-",
-      "poster": "https://images.metahub.space/poster/medium/tt3358020/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.2",
-      "description": "A species of parasitic aliens descends on Earth and quickly infiltrates humanity by entering the brains of vulnerable targets; insatiable beings that gain total control of their host and are capable of transforming themselves to feed on unsuspecting prey. High school student Shinichi Izumi falls victim to one of these parasites, but the creature fails to take over his brain and ends up in his right hand."
-    },
-    {
       "id": "tt2632424",
       "type": "series",
       "name": "The Originals",
@@ -409,6 +399,16 @@
       "releaseInfo": "2013",
       "imdbRating": "8.2",
       "description": "The Vampire Diaries spin-off that follows the Mikaelsons, a family of millennia-old, power-hungry vampires who want to reclaim the city they built, New Orleans, and dominate all those who have wronged them."
+    },
+    {
+      "id": "tt3358020",
+      "type": "series",
+      "name": "Parasyte -the maxim-",
+      "poster": "https://images.metahub.space/poster/medium/tt3358020/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.2",
+      "description": "A species of parasitic aliens descends on Earth and quickly infiltrates humanity by entering the brains of vulnerable targets; insatiable beings that gain total control of their host and are capable of transforming themselves to feed on unsuspecting prey. High school student Shinichi Izumi falls victim to one of these parasites, but the creature fails to take over his brain and ends up in his right hand."
     },
     {
       "id": "tt27610198",
@@ -451,16 +451,6 @@
       "description": "After being betrayed and murdered by his employer, a government assassin is resurrected as a Hell spawn and is forced to act as the reluctant leader of Hell's army."
     },
     {
-      "id": "tt11147852",
-      "type": "series",
-      "name": "Dorohedoro",
-      "poster": "https://images.metahub.space/poster/medium/tt11147852/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.1",
-      "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat."
-    },
-    {
       "id": "tt2188671",
       "type": "series",
       "name": "Bates Motel",
@@ -471,16 +461,6 @@
       "description": "An intimate look into the unraveling of Norman Bates' psyche throughout his teenage years."
     },
     {
-      "id": "tt10220588",
-      "type": "series",
-      "name": "Hotel Del Luna",
-      "poster": "https://images.metahub.space/poster/medium/tt10220588/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.1",
-      "description": "When he's invited to manage a hotel for dead souls, an elite hotelier gets to know the establishment's ancient owner and her strange world."
-    },
-    {
       "id": "tt8788458",
       "type": "series",
       "name": "The Promised Neverland",
@@ -489,6 +469,16 @@
       "releaseInfo": "2019",
       "imdbRating": "8.1",
       "description": "Emma, Norman and Ray are the brightest kids at the Grace Field House orphanage. And under the care of the woman they refer to as “Mom,” all the kids have enjoyed a comfortable life. Good food, clean clothes and the perfect environment to learn—what more could an orphan ask for? One day, though, Emma and Norman uncover the dark truth of the outside world they are forbidden from seeing."
+    },
+    {
+      "id": "tt10220588",
+      "type": "series",
+      "name": "Hotel Del Luna",
+      "poster": "https://images.metahub.space/poster/medium/tt10220588/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.1",
+      "description": "When he's invited to manage a hotel for dead souls, an elite hotelier gets to know the establishment's ancient owner and her strange world."
     },
     {
       "id": "tt4877736",
@@ -531,16 +521,6 @@
       "description": "A satirical inversion of the ideal of the perfect American nuclear family, they are an eccentric wealthy family who delight in everything grotesque and macabre, and are never really aware that people find them bizarre or frightening. In fact, they themselves are often terrified by \"normal\" people.\n\nThe Addams Family is the creation of American cartoonist Charles Addams."
     },
     {
-      "id": "tt0985344",
-      "type": "series",
-      "name": "Claymore",
-      "poster": "https://images.metahub.space/poster/medium/tt0985344/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.0",
-      "description": "When a shapeshifting demon with a thirst for human flesh, known as \"youma,\" arrives in Raki's village, a lone woman with silver eyes walks into town with only a sword upon her back. She is a \"Claymore,\" a being manufactured as half-human and half-youma, for the express purpose of exterminating these monsters. After Raki's family is killed, the Claymore saves his life, but he is subsequently banished from his home. With nowhere else to go, Raki finds the Claymore, known as Clare, and decides to follow her on her journeys.\n\nAs the pair travel from town to town, defeating youma along the way, more about Clare's organization and her fellow warriors comes to light. With every town cleansed and every demon destroyed, they come closer to the youma on which Clare has sought vengeance ever since she chose to become a Claymore."
-    },
-    {
       "id": "tt2521668",
       "type": "series",
       "name": "The Returned",
@@ -549,16 +529,6 @@
       "releaseInfo": "2012",
       "imdbRating": "8.0",
       "description": "In the shadow of an enormous hydraulic dam, the lives of the residents of a small French town are changed to their core when hundreds of previously dead relatives all return home on the same day."
-    },
-    {
-      "id": "tt13273826",
-      "type": "series",
-      "name": "The Uncanny Counter",
-      "poster": "https://images.metahub.space/poster/medium/tt13273826/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.0",
-      "description": "A group of supernatural demon hunters known as \"Counters,\" each with unique abilities, disguise themselves as employees of a noodle restaurant, while tracking down evil spirits that terrorize the mortal world."
     },
     {
       "id": "tt0108783",
@@ -571,6 +541,16 @@
       "description": "In Scotland, 994 A.D. Goliath and his clan of gargoyles defend a medieval castle. In present day, David Xanatos buys the castle and moves it to New York City. When the castle is attacked the gargoyles are awakened from a 1000 year curse."
     },
     {
+      "id": "tt11147852",
+      "type": "series",
+      "name": "Dorohedoro",
+      "poster": "https://images.metahub.space/poster/medium/tt11147852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "Amnesiac Caiman seeks to undo his lizard head curse by killing the sorcerer responsible, with his friend Nikaido's help. In the Hole, that's a threat."
+    },
+    {
       "id": "tt13443470",
       "type": "series",
       "name": "Wednesday",
@@ -579,6 +559,16 @@
       "releaseInfo": "2022",
       "imdbRating": "8.0",
       "description": "Smart, sarcastic and a little dead inside, Wednesday Addams investigates twisted mysteries while making new friends — and foes — at Nevermore Academy."
+    },
+    {
+      "id": "tt13273826",
+      "type": "series",
+      "name": "The Uncanny Counter",
+      "poster": "https://images.metahub.space/poster/medium/tt13273826/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
+      "description": "A group of supernatural demon hunters known as \"Counters,\" each with unique abilities, disguise themselves as employees of a noodle restaurant, while tracking down evil spirits that terrorize the mortal world."
     },
     {
       "id": "tt33332385",
@@ -599,6 +589,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.9",
       "description": "The story of the Menéndez brothers, who were convicted in 1996 of murdering their parents José and Mary Louise “Kitty” Menéndez."
+    },
+    {
+      "id": "tt5368542",
+      "type": "series",
+      "name": "The Exorcist",
+      "poster": "https://images.metahub.space/poster/medium/tt5368542/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "7.9",
+      "description": "Follow the lives of two very different priests tackling one family’s case of terrifying demonic possession."
     }
   ]
 }

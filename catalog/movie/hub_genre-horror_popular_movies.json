@@ -101,16 +101,6 @@
       "description": "A struggling inventor gifts his son a mysterious creature for Christmas, warning him to follow three strict care rules. Once those rules are broken, the adorable pet spawns a horde of mischievous, reptilian monsters that tear apart their quiet town on Christmas Eve."
     },
     {
-      "id": "tt27369017",
-      "type": "movie",
-      "name": "Hope",
-      "poster": "https://images.metahub.space/poster/medium/tt27369017/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions."
-    },
-    {
       "id": "tt37281055",
       "type": "movie",
       "name": "Buddy",
@@ -121,14 +111,14 @@
       "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world."
     },
     {
-      "id": "tt34384661",
+      "id": "tt27369017",
       "type": "movie",
-      "name": "Godzilla Minus Zero",
-      "poster": "https://images.metahub.space/poster/medium/tt34384661/img",
+      "name": "Hope",
+      "poster": "https://images.metahub.space/poster/medium/tt27369017/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here."
+      "imdbRating": "6.5",
+      "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions."
     },
     {
       "id": "tt35514120",
@@ -139,6 +129,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.5",
       "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
+    },
+    {
+      "id": "tt34384661",
+      "type": "movie",
+      "name": "Godzilla Minus Zero",
+      "poster": "https://images.metahub.space/poster/medium/tt34384661/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here."
     },
     {
       "id": "tt3850590",
@@ -191,16 +191,6 @@
       "description": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world."
     },
     {
-      "id": "tt23289160",
-      "type": "movie",
-      "name": "Godzilla Minus One",
-      "poster": "https://images.metahub.space/poster/medium/tt23289160/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror."
-    },
-    {
       "id": "tt5040012",
       "type": "movie",
       "name": "Nosferatu",
@@ -209,6 +199,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.1",
       "description": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake."
+    },
+    {
+      "id": "tt23289160",
+      "type": "movie",
+      "name": "Godzilla Minus One",
+      "poster": "https://images.metahub.space/poster/medium/tt23289160/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror."
     },
     {
       "id": "tt0066993",
@@ -261,6 +261,16 @@
       "description": "Two colleagues become stranded on a deserted island, the only survivors of a plane crash. On the island, they must overcome past grievances and work together to survive, but ultimately, it's a battle of wills and wits to make it out alive."
     },
     {
+      "id": "tt35222590",
+      "type": "movie",
+      "name": "Exit 8",
+      "poster": "https://images.metahub.space/poster/medium/tt35222590/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.5",
+      "description": "A man trapped in an endless sterile subway passageway sets out to find Exit 8. The rules of his quest are simple: do not overlook anything out of the ordinary. If you discover an anomaly, turn back immediately. If you don’t, carry on. Then leave from Exit 8. But even a single oversight will send him back to the beginning. Will he ever reach his goal and escape this infinite corridor?"
+    },
+    {
       "id": "tt0071222",
       "type": "movie",
       "name": "Black Christmas",
@@ -271,14 +281,14 @@
       "description": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls."
     },
     {
-      "id": "tt35222590",
+      "id": "tt7984734",
       "type": "movie",
-      "name": "Exit 8",
-      "poster": "https://images.metahub.space/poster/medium/tt35222590/img",
+      "name": "The Lighthouse",
+      "poster": "https://images.metahub.space/poster/medium/tt7984734/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.5",
-      "description": "A man trapped in an endless sterile subway passageway sets out to find Exit 8. The rules of his quest are simple: do not overlook anything out of the ordinary. If you discover an anomaly, turn back immediately. If you don’t, carry on. Then leave from Exit 8. But even a single oversight will send him back to the beginning. Will he ever reach his goal and escape this infinite corridor?"
+      "releaseInfo": "2019",
+      "imdbRating": "7.3",
+      "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s."
     },
     {
       "id": "tt35674521",
@@ -301,16 +311,6 @@
       "description": "After a young couple witnesses a gruesome highway accident, they soon realize they did not leave the crash scene alone, as a demonic presence called the Passenger won't stop until it claims them both."
     },
     {
-      "id": "tt7984734",
-      "type": "movie",
-      "name": "The Lighthouse",
-      "poster": "https://images.metahub.space/poster/medium/tt7984734/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.3",
-      "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s."
-    },
-    {
       "id": "tt34374553",
       "type": "movie",
       "name": "Victorian Psycho",
@@ -319,16 +319,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.0",
       "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine."
-    },
-    {
-      "id": "tt39143902",
-      "type": "movie",
-      "name": "Leviticus",
-      "poster": "https://images.metahub.space/poster/medium/tt39143902/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "description": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other."
     },
     {
       "id": "tt38589433",
@@ -341,14 +331,14 @@
       "description": "A traveling psychic who helps lost souls cross over encounters a powerful entity at a remote house. While investigating its origins, she uncovers dark secrets and faces a deadly threat from an unexpected source."
     },
     {
-      "id": "tt1130884",
+      "id": "tt39143902",
       "type": "movie",
-      "name": "Shutter Island",
-      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+      "name": "Leviticus",
+      "poster": "https://images.metahub.space/poster/medium/tt39143902/img",
       "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.2",
-      "description": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor."
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other."
     },
     {
       "id": "tt34385135",
@@ -359,6 +349,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.5",
       "description": "Professor Se Jeong attends a biotech conference, only to witness it spiral into catastrophe when a rapidly mutating virus is unleashed. As the outbreak spreads and the infected begin to transform, authorities seal off the entire facility."
+    },
+    {
+      "id": "tt1130884",
+      "type": "movie",
+      "name": "Shutter Island",
+      "poster": "https://images.metahub.space/poster/medium/tt1130884/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.2",
+      "description": "World War II soldier-turned-U.S. Marshal Teddy Daniels investigates the disappearance of a patient from a hospital for the criminally insane, but his efforts are compromised by troubling visions and a mysterious doctor."
     },
     {
       "id": "tt34508974",
@@ -401,16 +401,6 @@
       "description": "In pursuit of a serial killer, an FBI agent uncovers a series of occult clues that she must solve to end his terrifying killing spree."
     },
     {
-      "id": "tt36629665",
-      "type": "movie",
-      "name": "Her Private Hell",
-      "poster": "https://images.metahub.space/poster/medium/tt36629665/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.5",
-      "description": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell."
-    },
-    {
       "id": "tt26581740",
       "type": "movie",
       "name": "Weapons",
@@ -421,14 +411,24 @@
       "description": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance."
     },
     {
-      "id": "tt32393988",
+      "id": "tt31192372",
       "type": "movie",
-      "name": "Insidious: Out of the Further",
-      "poster": "https://images.metahub.space/poster/medium/tt32393988/img",
+      "name": "Fall 2: Deadpoint",
+      "poster": "https://images.metahub.space/poster/medium/tt31192372/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "description": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world."
+      "imdbRating": "5.2",
+      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
+    },
+    {
+      "id": "tt36629665",
+      "type": "movie",
+      "name": "Her Private Hell",
+      "poster": "https://images.metahub.space/poster/medium/tt36629665/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.5",
+      "description": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell."
     },
     {
       "id": "tt32141377",
@@ -441,14 +441,14 @@
       "description": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape."
     },
     {
-      "id": "tt31192372",
+      "id": "tt32393988",
       "type": "movie",
-      "name": "Fall 2: Deadpoint",
-      "poster": "https://images.metahub.space/poster/medium/tt31192372/img",
+      "name": "Insidious: Out of the Further",
+      "poster": "https://images.metahub.space/poster/medium/tt32393988/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.2",
-      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
+      "imdbRating": "6.0",
+      "description": "Gemma, a young mother raising her daughter in the house she grew up in, discovers she can travel into The Further, where she possesses an ability to bring what lives there back to the real world."
     },
     {
       "id": "tt17526714",
@@ -471,16 +471,6 @@
       "description": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts."
     },
     {
-      "id": "tt3605418",
-      "type": "movie",
-      "name": "Knock Knock",
-      "poster": "https://images.metahub.space/poster/medium/tt3605418/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "4.9",
-      "description": "When a devoted husband and father is left home alone for the weekend, two stranded young women unexpectedly knock on his door for help. What starts out as a kind gesture results in a dangerous seduction and a deadly game of cat and mouse."
-    },
-    {
       "id": "tt27564844",
       "type": "movie",
       "name": "Iron Lung",
@@ -489,26 +479,6 @@
       "releaseInfo": "2026",
       "imdbRating": "5.7",
       "description": "In a post-apocalyptic future where an event known as \"The Quiet Rapture\" caused all known stars and habitable planets in the universe to disappear, a convict is sent to search an ocean of blood discovered on a desolate moon, using a small submarine nicknamed the \"Iron Lung\"."
-    },
-    {
-      "id": "tt4443658",
-      "type": "movie",
-      "name": "Better Watch Out",
-      "poster": "https://images.metahub.space/poster/medium/tt4443658/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.5",
-      "description": "On a quiet suburban street tucked within a 'safe neighborhood', a babysitter must defend a twelve-year-old boy from strangers breaking into the house, only to discover that this is far from a normal home invasion."
-    },
-    {
-      "id": "tt0082418",
-      "type": "movie",
-      "name": "Friday the 13th Part 2",
-      "poster": "https://images.metahub.space/poster/medium/tt0082418/img",
-      "posterShape": "poster",
-      "releaseInfo": "1981",
-      "imdbRating": "6.1",
-      "description": "Five years after the horrible bloodbath at Camp Crystal Lake, new counselors roam the area, not sensing the ominous lurking presence that proves that the grisly legend is real."
     },
     {
       "id": "tt0084787",
@@ -521,14 +491,34 @@
       "description": "A research team in Antarctica is hunted by a shape-shifting alien that assumes the appearance of its victims."
     },
     {
-      "id": "tt4062536",
+      "id": "tt3605418",
       "type": "movie",
-      "name": "Green Room",
-      "poster": "https://images.metahub.space/poster/medium/tt4062536/img",
+      "name": "Knock Knock",
+      "poster": "https://images.metahub.space/poster/medium/tt3605418/img",
       "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "6.9",
-      "description": "Members of a punk rock band and a tough young woman are forced to fight for survival after witnessing an act of violence at a skinhead bar."
+      "releaseInfo": "2015",
+      "imdbRating": "4.9",
+      "description": "When a devoted husband and father is left home alone for the weekend, two stranded young women unexpectedly knock on his door for help. What starts out as a kind gesture results in a dangerous seduction and a deadly game of cat and mouse."
+    },
+    {
+      "id": "tt0082418",
+      "type": "movie",
+      "name": "Friday the 13th Part 2",
+      "poster": "https://images.metahub.space/poster/medium/tt0082418/img",
+      "posterShape": "poster",
+      "releaseInfo": "1981",
+      "imdbRating": "6.1",
+      "description": "Five years after the horrible bloodbath at Camp Crystal Lake, new counselors roam the area, not sensing the ominous lurking presence that proves that the grisly legend is real."
+    },
+    {
+      "id": "tt4443658",
+      "type": "movie",
+      "name": "Better Watch Out",
+      "poster": "https://images.metahub.space/poster/medium/tt4443658/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.5",
+      "description": "On a quiet suburban street tucked within a 'safe neighborhood', a babysitter must defend a twelve-year-old boy from strangers breaking into the house, only to discover that this is far from a normal home invasion."
     },
     {
       "id": "tt50426072",
@@ -541,16 +531,6 @@
       "description": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit."
     },
     {
-      "id": "tt31193180",
-      "type": "movie",
-      "name": "Sinners",
-      "poster": "https://images.metahub.space/poster/medium/tt31193180/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
-    },
-    {
       "id": "tt0081505",
       "type": "movie",
       "name": "The Shining",
@@ -561,6 +541,26 @@
       "description": "Jack Torrance accepts a caretaker job at the Overlook Hotel, where he, along with his wife Wendy and their son Danny, must live isolated from the rest of the world for the winter. But they aren't prepared for the madness that lurks within."
     },
     {
+      "id": "tt4062536",
+      "type": "movie",
+      "name": "Green Room",
+      "poster": "https://images.metahub.space/poster/medium/tt4062536/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "6.9",
+      "description": "Members of a punk rock band and a tough young woman are forced to fight for survival after witnessing an act of violence at a skinhead bar."
+    },
+    {
+      "id": "tt31193180",
+      "type": "movie",
+      "name": "Sinners",
+      "poster": "https://images.metahub.space/poster/medium/tt31193180/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
+    },
+    {
       "id": "tt0063350",
       "type": "movie",
       "name": "Night of the Living Dead",
@@ -569,36 +569,6 @@
       "releaseInfo": "1968",
       "imdbRating": "7.8",
       "description": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast."
-    },
-    {
-      "id": "tt4262980",
-      "type": "movie",
-      "name": "Shin Godzilla",
-      "poster": "https://images.metahub.space/poster/medium/tt4262980/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "6.8",
-      "description": "When a massive, gilled monster emerges from the deep and tears through the city, the government scrambles to save its citizens. A rag-tag team of volunteers cuts through a web of red tape to uncover the monster's weakness and its mysterious ties to a foreign superpower. But time is not on their side - the greatest catastrophe to ever befall the world is about to evolve right before their very eyes."
-    },
-    {
-      "id": "tt6433880",
-      "type": "movie",
-      "name": "Anna and the Apocalypse",
-      "poster": "https://images.metahub.space/poster/medium/tt6433880/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.1",
-      "description": "A zombie apocalypse threatens the sleepy town of Little Haven—at Christmas—forcing Anna and her friends to fight, slash, and sing their way to survival. In a desperate race to reach their loved ones, they soon learn that no one is safe in this new world, and with civilization falling apart around them, the only people they can truly rely on are each other."
-    },
-    {
-      "id": "tt5606664",
-      "type": "movie",
-      "name": "Doctor Sleep",
-      "poster": "https://images.metahub.space/poster/medium/tt5606664/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.3",
-      "description": "Still scarred by the trauma he endured as a child at the Overlook Hotel, Dan Torrance faces the ghosts of the past when he meets Abra, a courageous teen who desperately needs his help -- and who possesses a powerful extrasensory ability called the \"shine\"."
     },
     {
       "id": "tt32612507",
@@ -621,14 +591,44 @@
       "description": "Several friends travel to Sweden to study as anthropologists a summer festival that is held every ninety years in the remote hometown of one of them. What begins as a dream vacation in a place where the sun never sets, gradually turns into a dark nightmare as the mysterious inhabitants invite them to participate in their disturbing festive activities."
     },
     {
-      "id": "tt0085636",
+      "id": "tt4262980",
       "type": "movie",
-      "name": "Halloween III: Season of the Witch",
-      "poster": "https://images.metahub.space/poster/medium/tt0085636/img",
+      "name": "Shin Godzilla",
+      "poster": "https://images.metahub.space/poster/medium/tt4262980/img",
       "posterShape": "poster",
-      "releaseInfo": "1982",
+      "releaseInfo": "2016",
+      "imdbRating": "6.8",
+      "description": "When a massive, gilled monster emerges from the deep and tears through the city, the government scrambles to save its citizens. A rag-tag team of volunteers cuts through a web of red tape to uncover the monster's weakness and its mysterious ties to a foreign superpower. But time is not on their side - the greatest catastrophe to ever befall the world is about to evolve right before their very eyes."
+    },
+    {
+      "id": "tt30691214",
+      "type": "movie",
+      "name": "Forbidden Fruits",
+      "poster": "https://images.metahub.space/poster/medium/tt30691214/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
       "imdbRating": "5.2",
-      "description": "After a terrified toy salesman is mysteriously attacked and brought to the hospital clutching the year's most popular Halloween mask, Dr. Daniel Challis sets out to investigate the strange events and finds himself thrust into a nightmarish conspiracy."
+      "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends."
+    },
+    {
+      "id": "tt5606664",
+      "type": "movie",
+      "name": "Doctor Sleep",
+      "poster": "https://images.metahub.space/poster/medium/tt5606664/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3",
+      "description": "Still scarred by the trauma he endured as a child at the Overlook Hotel, Dan Torrance faces the ghosts of the past when he meets Abra, a courageous teen who desperately needs his help -- and who possesses a powerful extrasensory ability called the \"shine\"."
+    },
+    {
+      "id": "tt6433880",
+      "type": "movie",
+      "name": "Anna and the Apocalypse",
+      "poster": "https://images.metahub.space/poster/medium/tt6433880/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.1",
+      "description": "A zombie apocalypse threatens the sleepy town of Little Haven—at Christmas—forcing Anna and her friends to fight, slash, and sing their way to survival. In a desperate race to reach their loved ones, they soon learn that no one is safe in this new world, and with civilization falling apart around them, the only people they can truly rely on are each other."
     },
     {
       "id": "tt2866360",
@@ -641,6 +641,26 @@
       "description": "Four couples gather for dinner the night a mysterious and powerful comet passes overhead."
     },
     {
+      "id": "tt0085636",
+      "type": "movie",
+      "name": "Halloween III: Season of the Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt0085636/img",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "imdbRating": "5.2",
+      "description": "After a terrified toy salesman is mysteriously attacked and brought to the hospital clutching the year's most popular Halloween mask, Dr. Daniel Challis sets out to investigate the strange events and finds himself thrust into a nightmarish conspiracy."
+    },
+    {
+      "id": "tt33085567",
+      "type": "movie",
+      "name": "River",
+      "poster": "https://images.metahub.space/poster/medium/tt33085567/img",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "imdbRating": "6.7",
+      "description": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat."
+    },
+    {
       "id": "tt0078748",
       "type": "movie",
       "name": "Alien",
@@ -649,16 +669,6 @@
       "releaseInfo": "1979",
       "imdbRating": "8.4",
       "description": "During its return to the earth, commercial spaceship Nostromo intercepts a distress signal from a distant planet. When a three-member team of the crew discovers a chamber containing thousands of eggs on the planet, a creature inside one of the eggs attacks an explorer. The entire crew is unaware of the impending nightmare set to descend upon them when the alien parasite planted inside its unfortunate host is birthed."
-    },
-    {
-      "id": "tt30691214",
-      "type": "movie",
-      "name": "Forbidden Fruits",
-      "poster": "https://images.metahub.space/poster/medium/tt30691214/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.2",
-      "description": "At a mall store, Apple leads a secret witch cult with coworkers Cherry and Fig. New hire Pumpkin questions their sisterhood, forcing them to confront inner darkness or meet violent ends."
     },
     {
       "id": "tt42588704",
@@ -681,16 +691,6 @@
       "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan."
     },
     {
-      "id": "tt33085567",
-      "type": "movie",
-      "name": "River",
-      "poster": "https://images.metahub.space/poster/medium/tt33085567/img",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "imdbRating": "6.7",
-      "description": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat."
-    },
-    {
       "id": "tt31728330",
       "type": "movie",
       "name": "They Will Kill You",
@@ -699,26 +699,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.3",
       "description": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult."
-    },
-    {
-      "id": "tt2798920",
-      "type": "movie",
-      "name": "Annihilation",
-      "poster": "https://images.metahub.space/poster/medium/tt2798920/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.8",
-      "description": "A biologist signs up for a dangerous, secret expedition into a mysterious zone where the laws of nature don't apply."
-    },
-    {
-      "id": "tt9764362",
-      "type": "movie",
-      "name": "The Menu",
-      "poster": "https://images.metahub.space/poster/medium/tt9764362/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.1",
-      "description": "A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises."
     },
     {
       "id": "tt0102926",
@@ -731,16 +711,6 @@
       "description": "Clarice Starling is a top student at the FBI's training academy.  Jack Crawford wants Clarice to interview Dr. Hannibal Lecter, a brilliant psychiatrist who is also a violent psychopath, serving life behind bars for various acts of murder and cannibalism.  Crawford believes that Lecter may have insight into a case and that Starling, as an attractive young woman, may be just the bait to draw him out."
     },
     {
-      "id": "tt1262416",
-      "type": "movie",
-      "name": "Scream 4",
-      "poster": "https://images.metahub.space/poster/medium/tt1262416/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "6.3",
-      "description": "Fifteen years after the original Woodsboro murders, Sidney Prescott returns home to promote her new book about surviving trauma, only for a new Ghostface killer to emerge, targeting a new group of teens."
-    },
-    {
       "id": "tt33978029",
       "type": "movie",
       "name": "Ready or Not 2: Here I Come",
@@ -751,24 +721,24 @@
       "description": "Moments after surviving an all-out attack from the Le Domas family, Grace discovers she’s reached the next level of the nightmarish game — and this time with her estranged sister Faith at her side. Grace has one chance to survive, keep her sister alive, and claim the High Seat of the Council that controls the world. Four rival families are hunting her for the throne, and whoever wins rules it all."
     },
     {
-      "id": "tt1502407",
+      "id": "tt1262416",
       "type": "movie",
-      "name": "Halloween",
-      "poster": "https://images.metahub.space/poster/medium/tt1502407/img",
+      "name": "Scream 4",
+      "poster": "https://images.metahub.space/poster/medium/tt1262416/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "6.5",
-      "description": "Laurie Strode comes to her final confrontation with Michael Myers, the masked figure who has haunted her since she narrowly escaped his killing spree on Halloween night four decades ago."
+      "releaseInfo": "2011",
+      "imdbRating": "6.3",
+      "description": "Fifteen years after the original Woodsboro murders, Sidney Prescott returns home to promote her new book about surviving trauma, only for a new Ghostface killer to emerge, targeting a new group of teens."
     },
     {
-      "id": "tt34494076",
+      "id": "tt9764362",
       "type": "movie",
-      "name": "Hungry",
-      "poster": "https://images.metahub.space/poster/medium/tt34494076/img",
+      "name": "The Menu",
+      "poster": "https://images.metahub.space/poster/medium/tt9764362/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.9",
-      "description": "A group of holidaymakers must fight for their lives against a rampaging hippo on the loose after becoming lost in the Louisiana swamplands."
+      "releaseInfo": "2022",
+      "imdbRating": "7.1",
+      "description": "A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some shocking surprises."
     },
     {
       "id": "tt37671737",
@@ -781,14 +751,44 @@
       "description": "When a massive monster buffet threatens their Alberta county, local business owners star in low-budget TV commercials that mask a dark conspiracy and unleash terrifying supernatural powers."
     },
     {
-      "id": "tt10310140",
+      "id": "tt1502407",
       "type": "movie",
-      "name": "Fatman",
-      "poster": "https://images.metahub.space/poster/medium/tt10310140/img",
+      "name": "Halloween",
+      "poster": "https://images.metahub.space/poster/medium/tt1502407/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "5.9",
-      "description": "A rowdy, unorthodox Santa Claus is fighting to save his declining business. Meanwhile, Billy, a neglected and precocious 12 year old, hires a hit man to kill Santa after receiving a lump of coal in his stocking."
+      "releaseInfo": "2018",
+      "imdbRating": "6.5",
+      "description": "Laurie Strode comes to her final confrontation with Michael Myers, the masked figure who has haunted her since she narrowly escaped his killing spree on Halloween night four decades ago."
+    },
+    {
+      "id": "tt2798920",
+      "type": "movie",
+      "name": "Annihilation",
+      "poster": "https://images.metahub.space/poster/medium/tt2798920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "6.8",
+      "description": "A biologist signs up for a dangerous, secret expedition into a mysterious zone where the laws of nature don't apply."
+    },
+    {
+      "id": "tt34494076",
+      "type": "movie",
+      "name": "Hungry",
+      "poster": "https://images.metahub.space/poster/medium/tt34494076/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.9",
+      "description": "A group of holidaymakers must fight for their lives against a rampaging hippo on the loose after becoming lost in the Louisiana swamplands."
+    },
+    {
+      "id": "tt8879928",
+      "type": "movie",
+      "name": "Cold Storage",
+      "poster": "https://images.metahub.space/poster/medium/tt8879928/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "description": "When a highly dangerous fungus escapes from a secret laboratory, a former bioterrorism agent is called back into action. Alongside two young employees, he must confront an invisible and out-of-control threat."
     },
     {
       "id": "tt0298130",

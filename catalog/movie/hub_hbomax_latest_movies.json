@@ -231,14 +231,14 @@
       "description": "A high octane, near future thriller about twins Bax and April. When April goes missing, Bax searches every dark corner of the post Soviet cityscape trying to find her, ultimately descending into madness."
     },
     {
-      "id": "tt30851137",
+      "id": "tt43704183",
       "type": "movie",
-      "name": "The Bride!",
-      "poster": "https://images.metahub.space/poster/medium/tt30851137/img",
+      "name": "They're Here",
+      "poster": "https://images.metahub.space/poster/medium/tt43704183/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "description": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined."
+      "imdbRating": "6.0",
+      "description": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti."
     },
     {
       "id": "tt39132432",
@@ -251,6 +251,16 @@
       "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution."
     },
     {
+      "id": "tt30851137",
+      "type": "movie",
+      "name": "The Bride!",
+      "poster": "https://images.metahub.space/poster/medium/tt30851137/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6",
+      "description": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined."
+    },
+    {
       "id": "tt39461889",
       "type": "movie",
       "name": "The Slightest Touch",
@@ -259,16 +269,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.9",
       "description": "Emma Fogarty lives with Epidermolysis Bullosa, a rare and extremely painful genetic condition that leaves her skin so fragile it blisters and tears at the slightest touch. As she turns 40, the age doctors predicted she would never reach, she takes up an offer from her long-time friend, Colin Farrell, to complete the Dublin Marathon together, with Farrell pushing her wheelchair for the final few miles."
-    },
-    {
-      "id": "tt43704183",
-      "type": "movie",
-      "name": "They're Here",
-      "poster": "https://images.metahub.space/poster/medium/tt43704183/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti."
     },
     {
       "id": "tt39640040",
@@ -301,16 +301,6 @@
       "description": "A 1983 Baltimore school murder led to 3 teens' wrongful imprisonment for 36 years. Ta-Nehisi Coates investigates how this case affected the accused, witnesses and their community."
     },
     {
-      "id": "tt45117594",
-      "type": "movie",
-      "name": "The Buffalo Miracle",
-      "poster": "https://images.metahub.space/poster/medium/tt45117594/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration."
-    },
-    {
       "id": "tt33474152",
       "type": "movie",
       "name": "Earth, Wind & Fire (To Be Celestial vs. That's the Weight of the World)",
@@ -319,6 +309,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.6",
       "description": "Examines the legacy, cultural impact, and body of work of American R&B/funk/jazz/soul/disco band Earth, Wind & Fire, and will feature exclusive access to the band’s archives of visual, audio, and written material, as well as the support of the estate of Maurice White and the band."
+    },
+    {
+      "id": "tt45117594",
+      "type": "movie",
+      "name": "The Buffalo Miracle",
+      "poster": "https://images.metahub.space/poster/medium/tt45117594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "A catastrophic blizzard buries Buffalo in snow and darkness, trapping residents at home and on roads, as strangers and neighbors unite in rescue and an unexpected Christmas Eve celebration."
     },
     {
       "id": "tt14850054",

@@ -171,6 +171,16 @@
       "description": "A wind has swept the Earth taking all the memories from everyone. No one knows who they are, how to speak, or how to use the tools of modern civilization. Two years later, a young man who has been re-educated travels across America on a mysterious journey."
     },
     {
+      "id": "tt1183732",
+      "type": "movie",
+      "name": "Tokyo Gore Police",
+      "poster": "https://images.metahub.space/poster/medium/tt1183732/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "5.9",
+      "description": "In a futuristic Tokyo where police have been privatized and bitter self-mutilation is so casual that advertising is often specially geared to the 'cutter' demographic, Ruka is on a mission to avenge her father's assassination. Ruka is a cop from a squad whose goal is to destroy homicidal mutant humans known as 'engineers', that possess the ability to transform any injury to a weapon in and of itself."
+    },
+    {
       "id": "tt1690483",
       "type": "movie",
       "name": "King of Thorn",
@@ -321,10 +331,10 @@
       "description": "All Might and Deku accept an invitation to go abroad to a floating and mobile manmade city, called 'I-Island', where they research quirks as well as hero supplemental items at the special 'I-Expo' convention that is currently being held on the island. During that time, suddenly, despite an iron wall of security surrounding the island, the system is breached by a villain, and the only ones able to stop him are the students of Class 1-A."
     },
     {
-      "id": "tt24145526",
+      "id": "tt2263944",
       "type": "movie",
       "name": "Dragon Ball Z: Battle of Gods",
-      "poster": "https://images.metahub.space/poster/medium/tt24145526/img",
+      "poster": "https://images.metahub.space/poster/medium/tt2263944/img",
       "posterShape": "poster",
       "releaseInfo": "2013",
       "imdbRating": "7.1",
@@ -719,16 +729,6 @@
       "releaseInfo": "2017",
       "imdbRating": "6.9",
       "description": "Dragon Cry is a magical artifact of deadly power, formed into a staff by the fury and despair of dragons long gone. Now, this power has been stolen from the hands of the Fiore kingdom by the nefarious traitor Zash Caine, who flees with it to the small island nation of Stella. Frightened that the power has fallen into the wrong hands, the King of Fiore hastily sends Fairy Tail to retrieve the staff. But this task proves frightening as a shadowy secret lies in the heart of the kingdom of Stella. Dragon Cry follows their story as they muster up all their strength to recover the stolen staff and save both kingdoms."
-    },
-    {
-      "id": "tt6475250",
-      "type": "movie",
-      "name": "Assassination Classroom the Movie: 365 Days' Time",
-      "poster": "https://images.metahub.space/poster/medium/tt6475250/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "5.5",
-      "description": "The killer class is back in session—sort of. Relive every moment through the eyes of the top two students: Nagisa and Karma!"
     },
     {
       "id": "tt4219130",

@@ -33,6 +33,11 @@
           "name": "Popular Horror — Series"
         },
         {
+          "type": "movie",
+          "catalogId": "hub_genre-horror_top_movies",
+          "name": "Top Rated Horror — Movies"
+        },
+        {
           "type": "series",
           "catalogId": "hub_genre-horror_top_shows",
           "name": "Top Rated Horror — Series"

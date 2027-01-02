@@ -11,26 +11,6 @@
       "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down."
     },
     {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Nocturne",
-      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler."
-    },
-    {
-      "id": "tt18224594",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "description": "Takes place fifty years after the events of \"Blade Runner 2049.\""
-    },
-    {
       "id": "tt11691774",
       "type": "series",
       "name": "Only Murders in the Building",
@@ -41,6 +21,16 @@
       "description": "Charles, Oliver and Mabel, three eccentric neighbors, find purpose and chaos in solving murders that hit close to home through their true-crime podcast, turning their New York apartment building into a playground of mystery and mischief."
     },
     {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Nocturne",
+      "poster": "https://images.metahub.space/poster/medium/tt26598805/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "When a victim of serial killer Jurek Walter turns up alive, detective Jonah Lynn races to find the one person still missing, while his protégé Saga Bauer goes undercover for answers from the killer himself. Based on the bestselling novel by Lars Kepler."
+    },
+    {
       "id": "tt15203646",
       "type": "series",
       "name": "Bad Monkey",
@@ -49,6 +39,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.4",
       "description": "A detective turned restaurant inspector in Key West is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey."
+    },
+    {
+      "id": "tt18224594",
+      "type": "series",
+      "name": "Blade Runner 2099",
+      "poster": "https://images.metahub.space/poster/medium/tt18224594/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Takes place fifty years after the events of \"Blade Runner 2049.\""
     },
     {
       "id": "tt11041332",
@@ -77,7 +77,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.9",
+      "imdbRating": "6.0",
       "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe."
     },
     {
@@ -91,16 +91,6 @@
       "description": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami."
     },
     {
-      "id": "tt37433759",
-      "type": "series",
-      "name": "Trinity",
-      "poster": "https://images.metahub.space/poster/medium/tt37433759/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.1",
-      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat."
-    },
-    {
       "id": "tt6151526",
       "type": "series",
       "name": "The Rainmaker",
@@ -111,14 +101,14 @@
       "description": "Fresh out of law school, Rudy Baylor goes head to head with courtroom lion Leo Drummond as well as his law school girlfriend, Sarah. Rudy, along with his boss, Bruiser, and her disheveled paralegal, Deck, uncovers two connected conspiracies surrounding the mysterious death of their client's son."
     },
     {
-      "id": "tt31038430",
+      "id": "tt37433759",
       "type": "series",
-      "name": "The Hunting Wives",
-      "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
+      "name": "Trinity",
+      "poster": "https://images.metahub.space/poster/medium/tt37433759/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets."
+      "releaseInfo": "2026",
+      "imdbRating": "5.1",
+      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat."
     },
     {
       "id": "tt4276618",
@@ -141,14 +131,14 @@
       "description": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance."
     },
     {
-      "id": "tt31842126",
+      "id": "tt36303968",
       "type": "series",
-      "name": "The Good Daughter",
-      "poster": "https://images.metahub.space/poster/medium/tt31842126/img",
+      "name": "Furious",
+      "poster": "https://images.metahub.space/poster/medium/tt36303968/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "description": "Sisters Samantha and Charlotte Quinn have spent the last 28 years trying to piece together the lives that were fractured by a single night of violence."
+      "imdbRating": "7.8",
+      "description": "FBI agent Alice Black is on the hunt for a mysterious and calculating female serial killer. Both walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur."
     },
     {
       "id": "tt5875444",
@@ -161,14 +151,24 @@
       "description": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces."
     },
     {
-      "id": "tt36303968",
+      "id": "tt31038430",
       "type": "series",
-      "name": "Furious",
-      "poster": "https://images.metahub.space/poster/medium/tt36303968/img",
+      "name": "The Hunting Wives",
+      "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets."
+    },
+    {
+      "id": "tt31842126",
+      "type": "series",
+      "name": "The Good Daughter",
+      "poster": "https://images.metahub.space/poster/medium/tt31842126/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "description": "FBI agent Alice Black is on the hunt for a mysterious and calculating female serial killer. Both walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur."
+      "imdbRating": "7.6",
+      "description": "Sisters Samantha and Charlotte Quinn have spent the last 28 years trying to piece together the lives that were fractured by a single night of violence."
     },
     {
       "id": "tt33332385",
@@ -211,24 +211,14 @@
       "description": "In the midst of an international crisis, Kate Wyler, a career diplomat, lands in a high-profile job for which she is not suited, with tectonic implications for her marriage and her political future."
     },
     {
-      "id": "tt21952924",
+      "id": "tt0052520",
       "type": "series",
-      "name": "Phony",
-      "poster": "https://images.metahub.space/poster/medium/tt21952924/img",
+      "name": "The Twilight Zone",
+      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "description": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor."
-    },
-    {
-      "id": "tt13111078",
-      "type": "series",
-      "name": "Lioness",
-      "poster": "https://images.metahub.space/poster/medium/tt13111078/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9",
-      "description": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives."
+      "releaseInfo": "1959",
+      "imdbRating": "9.0",
+      "description": "Ordinary people face uncanny and impossible events in standalone tales of science fiction, fantasy, horror and suspense."
     },
     {
       "id": "tt31614143",
@@ -241,24 +231,24 @@
       "description": "A wealthy couple's seemingly idyllic life crumbles when disaster strikes on Christmas 1996. The series examines their relationship, parenting, and the carefully constructed image of perfection they maintained before everything changed."
     },
     {
-      "id": "tt1196946",
+      "id": "tt13111078",
       "type": "series",
-      "name": "The Mentalist",
-      "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+      "name": "Lioness",
+      "poster": "https://images.metahub.space/poster/medium/tt13111078/img",
       "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "8.2",
-      "description": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation."
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "description": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives."
     },
     {
-      "id": "tt0052520",
+      "id": "tt21952924",
       "type": "series",
-      "name": "The Twilight Zone",
-      "poster": "https://images.metahub.space/poster/medium/tt0052520/img",
+      "name": "Phony",
+      "poster": "https://images.metahub.space/poster/medium/tt21952924/img",
       "posterShape": "poster",
-      "releaseInfo": "1959",
-      "imdbRating": "9.0",
-      "description": "Ordinary people face uncanny and impossible events in standalone tales of science fiction, fantasy, horror and suspense."
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor."
     },
     {
       "id": "tt2149175",
@@ -269,6 +259,16 @@
       "releaseInfo": "2013",
       "imdbRating": "8.4",
       "description": "Set during the Cold War period in the 1980s, The Americans is the story of Elizabeth and Philip Jennings, two Soviet KGB officers posing as an American married couple in the suburbs of Washington D.C. and their neighbor, Stan Beeman, an FBI Counterintelligence agent."
+    },
+    {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "The Mentalist",
+      "poster": "https://images.metahub.space/poster/medium/tt1196946/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "8.2",
+      "description": "Patrick Jane, a former celebrity psychic medium, uses his razor sharp skills of observation and expertise at \"reading\" people to solve serious crimes with the California Bureau of Investigation."
     },
     {
       "id": "tt14466018",
@@ -301,16 +301,6 @@
       "description": "A young programmer, Elliot, suffers from a debilitating anti-social disorder and decides that he can only connect to people by hacking them. He wields his skills as a weapon to protect the people that he cares about. Elliot finds himself in the intersection between a cybersecurity firm he works for and the underworld organizations that are recruiting him to bring down corporate America."
     },
     {
-      "id": "tt37972251",
-      "type": "series",
-      "name": "War",
-      "poster": "https://images.metahub.space/poster/medium/tt37972251/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "description": "Two top London law firms clash over a shocking divorce case that rocks the legal world, with elite attorneys from Cathcarts and Taylor and Byrne battling for supremacy."
-    },
-    {
       "id": "tt0098936",
       "type": "series",
       "name": "Twin Peaks",
@@ -319,6 +309,16 @@
       "releaseInfo": "1990",
       "imdbRating": "8.7",
       "description": "The body of Laura Palmer is washed up on a beach near the small Washington state town of Twin Peaks. FBI Special Agent Dale Cooper is called in to investigate her strange demise only to uncover a web of mystery that ultimately leads him deep into the heart of the surrounding woodland and his very own soul."
+    },
+    {
+      "id": "tt10405370",
+      "type": "series",
+      "name": "Rogue Heroes",
+      "poster": "https://images.metahub.space/poster/medium/tt10405370/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "description": "The dramatised account of how the world’s greatest Special Forces unit, the SAS, was formed under extraordinary circumstances in the darkest days of World War Two."
     },
     {
       "id": "tt0460681",
@@ -341,16 +341,6 @@
       "description": "The magical and mundane unfold in a suburban shed as a lonely man stumbles on the supernatural."
     },
     {
-      "id": "tt0773262",
-      "type": "series",
-      "name": "Dexter",
-      "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.6",
-      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice."
-    },
-    {
       "id": "tt6256484",
       "type": "series",
       "name": "While You Were Sleeping",
@@ -361,24 +351,24 @@
       "description": "Nam Hong Ju, endowed with the ability to foresee events, resides with her widowed mother who runs a small restaurant. Despite her gift, she often finds herself powerless to change the outcomes. On the other side of the street, Jung Jae Chan, a rookie prosecutor, and his younger brother Seung Won become their new neighbors. An unusual dream involving Hong Ju, ruthless attorney Lee Yu Beom, and a life-saving intervention leads Jae Chan to realize their destinies are intertwined, as they begin sharing dreams and connecting in mysterious ways."
     },
     {
-      "id": "tt10946316",
+      "id": "tt0773262",
       "type": "series",
-      "name": "The Institute",
-      "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
+      "name": "Dexter",
+      "poster": "https://images.metahub.space/poster/medium/tt0773262/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide."
+      "releaseInfo": "2006",
+      "imdbRating": "8.6",
+      "description": "Dexter Morgan, a blood spatter pattern analyst for the Miami Metro Police also leads a secret life as a serial killer, hunting down criminals who have slipped through the cracks of justice."
     },
     {
-      "id": "tt11743610",
+      "id": "tt37972251",
       "type": "series",
-      "name": "The Terminal List",
-      "poster": "https://images.metahub.space/poster/medium/tt11743610/img",
+      "name": "War",
+      "poster": "https://images.metahub.space/poster/medium/tt37972251/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.9",
-      "description": "A former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission."
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "Two top London law firms clash over a shocking divorce case that rocks the legal world, with elite attorneys from Cathcarts and Taylor and Byrne battling for supremacy."
     },
     {
       "id": "tt27846061",
@@ -391,16 +381,6 @@
       "description": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts."
     },
     {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "NCIS",
-      "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "7.8",
-      "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position."
-    },
-    {
       "id": "tt0106179",
       "type": "series",
       "name": "The X-Files",
@@ -411,14 +391,44 @@
       "description": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases."
     },
     {
-      "id": "tt10405370",
+      "id": "tt10946316",
       "type": "series",
-      "name": "Rogue Heroes",
-      "poster": "https://images.metahub.space/poster/medium/tt10405370/img",
+      "name": "The Institute",
+      "poster": "https://images.metahub.space/poster/medium/tt10946316/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "When 14 year old genius Luke Ellis is kidnapped, he awakens at The Institute, a facility full of children who all got there the same way he did, and who are all possessed of unusual abilities. In a nearby town, haunted former police officer Tim Jamieson has come looking to start a new life, but the peace and quiet won’t last, as his story and Luke’s are destined to collide."
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "poster": "https://images.metahub.space/poster/medium/tt0364845/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "7.8",
+      "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position."
+    },
+    {
+      "id": "tt11743610",
+      "type": "series",
+      "name": "The Terminal List",
+      "poster": "https://images.metahub.space/poster/medium/tt11743610/img",
       "posterShape": "poster",
       "releaseInfo": "2022",
-      "imdbRating": "8.2",
-      "description": "The dramatised account of how the world’s greatest Special Forces unit, the SAS, was formed under extraordinary circumstances in the darkest days of World War Two."
+      "imdbRating": "7.9",
+      "description": "A former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission."
+    },
+    {
+      "id": "tt2802850",
+      "type": "series",
+      "name": "Fargo",
+      "poster": "https://images.metahub.space/poster/medium/tt2802850/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014",
+      "imdbRating": "8.8",
+      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota."
     },
     {
       "id": "tt0203259",
@@ -441,14 +451,14 @@
       "description": "Two intergalactic cops, new recruit John Stewart and Lantern legend Hal Jordan, are drawn into a dark, Earth-based mystery as they investigate a murder in the American heartland."
     },
     {
-      "id": "tt2802850",
+      "id": "tt11218290",
       "type": "series",
-      "name": "Fargo",
-      "poster": "https://images.metahub.space/poster/medium/tt2802850/img",
+      "name": "Sweetpea",
+      "poster": "https://images.metahub.space/poster/medium/tt11218290/img",
       "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "8.8",
-      "description": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota."
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "description": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?"
     },
     {
       "id": "tt19231492",
@@ -461,46 +471,6 @@
       "description": "Jason Dessen is abducted into an alternate version of his life. To get back to his real family, he embarks on a harrowing journey to save them from the most terrifying foe imaginable: himself."
     },
     {
-      "id": "tt35515227",
-      "type": "series",
-      "name": "CIA",
-      "poster": "https://images.metahub.space/poster/medium/tt35515227/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "Follows a partnership between a C.I.A Case Officer and an F.B.I. Special Agent who work together on a clandestine task force to prevent domestic terrorism in New York."
-    },
-    {
-      "id": "tt39980704",
-      "type": "series",
-      "name": "YAGA",
-      "poster": "https://images.metahub.space/poster/medium/tt39980704/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic."
-    },
-    {
-      "id": "tt24053860",
-      "type": "series",
-      "name": "The Day of the Jackal",
-      "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "description": "The Jackal is an elusive assassin who makes his living carrying out hits for the highest fee. He soon meets his match in a tenacious British intelligence officer who tracks him down in a thrilling cat-and-mouse chase across Europe."
-    },
-    {
-      "id": "tt0903747",
-      "type": "series",
-      "name": "Breaking Bad",
-      "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "9.5",
-      "description": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime."
-    },
-    {
       "id": "tt13589004",
       "type": "series",
       "name": "The Twelve",
@@ -509,16 +479,6 @@
       "releaseInfo": "2022",
       "imdbRating": "7.0",
       "description": "Behind the facade of their anonymity of jury duty twelve ordinary people bring with them their own histories. Lives that are as complex as the trial, full of fractured dreams, shameful secrets, hope, fears, personal trauma and prejudice."
-    },
-    {
-      "id": "tt11218290",
-      "type": "series",
-      "name": "Sweetpea",
-      "poster": "https://images.metahub.space/poster/medium/tt11218290/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "description": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?"
     },
     {
       "id": "tt0086759",
@@ -531,34 +491,34 @@
       "description": "The story of the Miami Police Department's vice squad and its efforts to end drug trafficking and prostitution, centered on the unlikely partnership of Sonny Crockett and Ricardo Tubbs - who first meet when Tubbs is undercover in a drug cartel."
     },
     {
-      "id": "tt7491982",
+      "id": "tt0903747",
       "type": "series",
-      "name": "FBI",
-      "poster": "https://images.metahub.space/poster/medium/tt7491982/img",
+      "name": "Breaking Bad",
+      "poster": "https://images.metahub.space/poster/medium/tt0903747/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.1",
-      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe."
+      "releaseInfo": "2008",
+      "imdbRating": "9.5",
+      "description": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime."
     },
     {
-      "id": "tt23148340",
+      "id": "tt24053860",
       "type": "series",
-      "name": "Crystal Lake",
-      "poster": "https://images.metahub.space/poster/medium/tt23148340/img",
+      "name": "The Day of the Jackal",
+      "poster": "https://images.metahub.space/poster/medium/tt24053860/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "description": "The Jackal is an elusive assassin who makes his living carrying out hits for the highest fee. He soon meets his match in a tenacious British intelligence officer who tracks him down in a thrilling cat-and-mouse chase across Europe."
+    },
+    {
+      "id": "tt35515227",
+      "type": "series",
+      "name": "CIA",
+      "poster": "https://images.metahub.space/poster/medium/tt35515227/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "description": "Single mother Pam Voorhees has been unable to shake her grief after her young, sickly son Jason tragically drowned in the town lake almost a year before. When two strangers arrive at Pam's door digging into her past, a disturbing chain of events is set into motion, leaving the townspeople of Crystal Lake wondering: just who is Pam Voorhees?"
-    },
-    {
-      "id": "tt3647998",
-      "type": "series",
-      "name": "Taboo",
-      "poster": "https://images.metahub.space/poster/medium/tt3647998/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "8.3",
-      "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father."
+      "imdbRating": "6.3",
+      "description": "Follows a partnership between a C.I.A Case Officer and an F.B.I. Special Agent who work together on a clandestine task force to prevent domestic terrorism in New York."
     },
     {
       "id": "tt3230854",
@@ -571,44 +531,24 @@
       "description": "A thriller set two hundred years in the future following the case of a missing young woman who brings a hardened detective and a rogue ship's captain together in a race across the solar system to expose the greatest conspiracy in human history."
     },
     {
-      "id": "tt0092455",
+      "id": "tt23148340",
       "type": "series",
-      "name": "Star Trek: The Next Generation",
-      "poster": "https://images.metahub.space/poster/medium/tt0092455/img",
-      "posterShape": "poster",
-      "releaseInfo": "1987",
-      "imdbRating": "8.7",
-      "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds."
-    },
-    {
-      "id": "tt35934755",
-      "type": "series",
-      "name": "Below",
-      "poster": "https://images.metahub.space/poster/medium/tt35934755/img",
+      "name": "Crystal Lake",
+      "poster": "https://images.metahub.space/poster/medium/tt23148340/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life."
+      "imdbRating": "7.5",
+      "description": "Single mother Pam Voorhees has been unable to shake her grief after her young, sickly son Jason tragically drowned in the town lake almost a year before. When two strangers arrive at Pam's door digging into her past, a disturbing chain of events is set into motion, leaving the townspeople of Crystal Lake wondering: just who is Pam Voorhees?"
     },
     {
-      "id": "tt2708480",
+      "id": "tt39980704",
       "type": "series",
-      "name": "The Terror",
-      "poster": "https://images.metahub.space/poster/medium/tt2708480/img",
+      "name": "YAGA",
+      "poster": "https://images.metahub.space/poster/medium/tt39980704/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8",
-      "description": "A chilling anthology series featuring stories of people in terrifying situations inspired by true historical events."
-    },
-    {
-      "id": "tt5753856",
-      "type": "series",
-      "name": "Dark",
-      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "8.7",
-      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "While a private investigator probes the disappearance of the young heir to a powerful fishery, he finds himself at odds with an apprehensive local detective, a charismatic university professor with a taste for younger men, and a labyrinth of enigmatic suspects, secret lives, and ancient magic."
     },
     {
       "id": "tt34385331",
@@ -621,16 +561,6 @@
       "description": "A love triangle among three adults experiencing middle-age malaise leads to one of them ending up dead."
     },
     {
-      "id": "tt13623608",
-      "type": "series",
-      "name": "The Curse",
-      "poster": "https://images.metahub.space/poster/medium/tt13623608/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.1",
-      "description": "An alleged curse disturbs the relationship of a newly married couple as they try to conceive a child while co-starring on their problematic new HGTV show."
-    },
-    {
       "id": "tt0306414",
       "type": "series",
       "name": "The Wire",
@@ -639,6 +569,26 @@
       "releaseInfo": "2002",
       "imdbRating": "9.3",
       "description": "Told from the points of view of both the Baltimore homicide and narcotics detectives and their targets, the series captures a universe in which the national war on drugs has become a permanent, self-sustaining bureaucracy, and distinctions between good and evil are routinely obliterated."
+    },
+    {
+      "id": "tt7491982",
+      "type": "series",
+      "name": "FBI",
+      "poster": "https://images.metahub.space/poster/medium/tt7491982/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.1",
+      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe."
+    },
+    {
+      "id": "tt2708480",
+      "type": "series",
+      "name": "The Terror",
+      "poster": "https://images.metahub.space/poster/medium/tt2708480/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "description": "A chilling anthology series featuring stories of people in terrifying situations inspired by true historical events."
     },
     {
       "id": "tt2356777",
@@ -651,16 +601,6 @@
       "description": "An American anthology police detective series utilizing multiple timelines in which investigations seem to unearth personal and professional secrets of those involved, both within or outside the law."
     },
     {
-      "id": "tt43613803",
-      "type": "series",
-      "name": "Fool Night",
-      "poster": "https://images.metahub.space/poster/medium/tt43613803/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "description": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy."
-    },
-    {
       "id": "tt3148266",
       "type": "series",
       "name": "12 Monkeys",
@@ -669,6 +609,85 @@
       "releaseInfo": "2015",
       "imdbRating": "7.7",
       "description": "Follows the journey of a time traveler from the post-apocalyptic future who appears in present day on a mission to locate and eradicate the source of a deadly plague that will nearly destroy the human race."
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "poster": "https://images.metahub.space/poster/medium/tt5753856/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.7",
+      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
+    },
+    {
+      "id": "tt0092455",
+      "type": "series",
+      "name": "Star Trek: The Next Generation",
+      "poster": "https://images.metahub.space/poster/medium/tt0092455/img",
+      "posterShape": "poster",
+      "releaseInfo": "1987",
+      "imdbRating": "8.7",
+      "description": "Follow the intergalactic adventures of Capt. Jean-Luc Picard and his loyal crew aboard the all-new USS Enterprise NCC-1701D, as they explore new worlds."
+    },
+    {
+      "id": "tt3647998",
+      "type": "series",
+      "name": "Taboo",
+      "poster": "https://images.metahub.space/poster/medium/tt3647998/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.3",
+      "description": "Adventurer James Keziah Delaney returns to London from Africa in 1814 along with fourteen stolen diamonds to seek vengeance after the death of his father."
+    },
+    {
+      "id": "tt13016388",
+      "type": "series",
+      "name": "3 Body Problem",
+      "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges."
+    },
+    {
+      "id": "tt35934755",
+      "type": "series",
+      "name": "Below",
+      "poster": "https://images.metahub.space/poster/medium/tt35934755/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life."
+    },
+    {
+      "id": "tt33270279",
+      "type": "series",
+      "name": "The Spot",
+      "poster": "https://images.metahub.space/poster/medium/tt33270279/img",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "description": "A surgeon's suspicion of causing a child's accidental death unravels dark secrets, testing her marriage and exposing potential guilt and betrayal."
+    },
+    {
+      "id": "tt10574236",
+      "type": "series",
+      "name": "Station Eleven",
+      "poster": "https://images.metahub.space/poster/medium/tt10574236/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
+      "description": "A post apocalyptic saga spanning multiple timelines, telling the stories of survivors of a devastating flu as they attempt to rebuild and reimagine the world anew while holding on to the best of what's been lost."
+    },
+    {
+      "id": "tt2951788",
+      "type": "series",
+      "name": "Death Comes to Pemberley",
+      "poster": "https://images.metahub.space/poster/medium/tt2951788/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "7.1",
+      "description": "A British television drama based on P. D. James' novel of the same name, a murder mystery sequel to Jane Austen's Pride and Prejudice. Six years after the union of Elizabeth Bennet and Mr. Darcy, Lydia Wickham barges into Pemberley screaming that her husband has been murdered."
     },
     {
       "id": "tt0098844",
@@ -681,24 +700,14 @@
       "description": "A two-part drama that focuses on the New York criminal-justice system by showing a violent crime investigated by police detectives in the first half and then the trial of the accused in court by prosecutors in the second half."
     },
     {
-      "id": "tt0412142",
+      "id": "tt13623608",
       "type": "series",
-      "name": "House",
-      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
+      "name": "The Curse",
+      "poster": "https://images.metahub.space/poster/medium/tt13623608/img",
       "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
-    },
-    {
-      "id": "tt2951788",
-      "type": "series",
-      "name": "Death Comes to Pemberley",
-      "poster": "https://images.metahub.space/poster/medium/tt2951788/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
+      "releaseInfo": "2023",
       "imdbRating": "7.1",
-      "description": "A British television drama based on P. D. James' novel of the same name, a murder mystery sequel to Jane Austen's Pride and Prejudice. Six years after the union of Elizabeth Bennet and Mr. Darcy, Lydia Wickham barges into Pemberley screaming that her husband has been murdered."
+      "description": "An alleged curse disturbs the relationship of a newly married couple as they try to conceive a child while co-starring on their problematic new HGTV show."
     },
     {
       "id": "tt0411008",
@@ -721,44 +730,14 @@
       "description": "Within the DGSE (General Directorate for External Security), a department called the Office Of Legends (BDL) forms and remote pilot the most important agents of the French intelligence services: Clandestine. Immersion in hostile country, their mission is to identify individuals who may be recruited as sources of information. Operating \"under caption\", that is to say in a fabricated identity from scratch, they live for many years in a permanent duplicity. Our hero just returned from a clandestine mission six years in Damascus. But contrary to what is required by safety rules, he does not abandon his legend and the identity under which he lived in Syria, thus putting in danger the whole system."
     },
     {
-      "id": "tt10574236",
+      "id": "tt0412142",
       "type": "series",
-      "name": "Station Eleven",
-      "poster": "https://images.metahub.space/poster/medium/tt10574236/img",
+      "name": "House",
+      "poster": "https://images.metahub.space/poster/medium/tt0412142/img",
       "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "7.5",
-      "description": "A post apocalyptic saga spanning multiple timelines, telling the stories of survivors of a devastating flu as they attempt to rebuild and reimagine the world anew while holding on to the best of what's been lost."
-    },
-    {
-      "id": "tt13016388",
-      "type": "series",
-      "name": "3 Body Problem",
-      "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "description": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges."
-    },
-    {
-      "id": "tt2249364",
-      "type": "series",
-      "name": "Broadchurch",
-      "poster": "https://images.metahub.space/poster/medium/tt2249364/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.3",
-      "description": "The murder of a young boy in a small coastal town brings a media frenzy, which threatens to tear the community apart."
-    },
-    {
-      "id": "tt26656917",
-      "type": "series",
-      "name": "The Agency",
-      "poster": "https://images.metahub.space/poster/medium/tt26656917/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "description": "A covert CIA agent is ordered to abandon his undercover life and return to his Station; when the love he left behind reappears, romance reignites."
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "description": "Dr. Gregory House, a drug-addicted, unconventional, misanthropic medical genius, leads a team of diagnosticians at the fictional Princeton–Plainsboro Teaching Hospital in New Jersey."
     },
     {
       "id": "tt1475582",
@@ -771,14 +750,24 @@
       "description": "A modern update finds the famous sleuth and his doctor partner solving crime in 21st century London."
     },
     {
-      "id": "tt0452046",
+      "id": "tt1399664",
       "type": "series",
-      "name": "Criminal Minds",
-      "poster": "https://images.metahub.space/poster/medium/tt0452046/img",
+      "name": "The Night Manager",
+      "poster": "https://images.metahub.space/poster/medium/tt1399664/img",
       "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "8.1",
-      "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub."
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "description": "Former British soldier Jonathan Pine navigates the shadowy recesses of Whitehall and Washington where an unholy alliance operates between the intelligence community and the secret arms trade. To infiltrate the inner circle of lethal arms dealer Richard Onslow Roper, Pine must himself become a criminal."
+    },
+    {
+      "id": "tt35618070",
+      "type": "series",
+      "name": "Sterling Point",
+      "poster": "https://images.metahub.space/poster/medium/tt35618070/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "After discovering she's inherited a remote island in Canada from the estranged grandfather she was never allowed to meet, 17-year-old Annie Jacobson decides to investigate, pulling her into a world of buried secrets, unexpected sisterhood, and the complicated family history she was never meant to find."
     },
     {
       "id": "tt22091076",
@@ -791,14 +780,24 @@
       "description": "Morgan is a single mom with an exceptional mind, whose unconventional knack for solving crimes leads to an unusual and unstoppable partnership with a by-the-book seasoned detective."
     },
     {
-      "id": "tt35618070",
+      "id": "tt35768911",
       "type": "series",
-      "name": "Sterling Point",
-      "poster": "https://images.metahub.space/poster/medium/tt35618070/img",
+      "name": "Tip Toe",
+      "poster": "https://images.metahub.space/poster/medium/tt35768911/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "description": "After discovering she's inherited a remote island in Canada from the estranged grandfather she was never allowed to meet, 17-year-old Annie Jacobson decides to investigate, pulling her into a world of buried secrets, unexpected sisterhood, and the complicated family history she was never meant to find."
+      "imdbRating": "8.2",
+      "description": "An ordinary Manchester suburb becomes a minefield of lies and violence when Leo gives neighbour Clive his spare key."
+    },
+    {
+      "id": "tt6271042",
+      "type": "series",
+      "name": "McMafia",
+      "poster": "https://images.metahub.space/poster/medium/tt6271042/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018",
+      "imdbRating": "7.6",
+      "description": "Alex Godman, the English-raised son of Russian mafia exiles, has spent his life trying to escape the shadow of their past, building his own legitimate business and forging a life with his girlfriend Rebecca. But when a murder forces his family's past to return to threaten them, Alex is drawn into the criminal underworld and must confront his values to protect those he loves."
     }
   ]
 }

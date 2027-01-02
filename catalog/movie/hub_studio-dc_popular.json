@@ -176,20 +176,20 @@
       "releaseInfo": "2009"
     },
     {
-      "id": "tt1569923",
-      "type": "movie",
-      "name": "Batman: Under the Red Hood",
-      "poster": "https://images.metahub.space/poster/medium/tt1569923/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010"
-    },
-    {
       "id": "tt5822564",
       "type": "movie",
       "name": "The Kitchen",
       "poster": "https://images.metahub.space/poster/medium/tt5822564/img",
       "posterShape": "poster",
       "releaseInfo": "2019"
+    },
+    {
+      "id": "tt1569923",
+      "type": "movie",
+      "name": "Batman: Under the Red Hood",
+      "poster": "https://images.metahub.space/poster/medium/tt1569923/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
     },
     {
       "id": "tt0934706",
@@ -248,14 +248,6 @@
       "releaseInfo": "2019"
     },
     {
-      "id": "tt1384590",
-      "type": "movie",
-      "name": "Green Lantern: First Flight",
-      "poster": "https://images.metahub.space/poster/medium/tt1384590/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009"
-    },
-    {
       "id": "tt2027128",
       "type": "movie",
       "name": "Justice League: Doom",
@@ -264,12 +256,28 @@
       "releaseInfo": "2012"
     },
     {
+      "id": "tt1384590",
+      "type": "movie",
+      "name": "Green Lantern: First Flight",
+      "poster": "https://images.metahub.space/poster/medium/tt1384590/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009"
+    },
+    {
       "id": "tt2494376",
       "type": "movie",
       "name": "Justice League Dark",
       "poster": "https://images.metahub.space/poster/medium/tt2494376/img",
       "posterShape": "poster",
       "releaseInfo": "2017"
+    },
+    {
+      "id": "tt2820466",
+      "type": "movie",
+      "name": "Justice League: The Flashpoint Paradox",
+      "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013"
     },
     {
       "id": "tt3139072",
@@ -288,12 +296,20 @@
       "releaseInfo": "2015"
     },
     {
-      "id": "tt2820466",
+      "id": "tt0902272",
       "type": "movie",
-      "name": "Justice League: The Flashpoint Paradox",
-      "poster": "https://images.metahub.space/poster/medium/tt2820466/img",
+      "name": "Justice League: The New Frontier",
+      "poster": "https://images.metahub.space/poster/medium/tt0902272/img",
       "posterShape": "poster",
-      "releaseInfo": "2013"
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt2224455",
+      "type": "movie",
+      "name": "Superman vs. The Elite",
+      "poster": "https://images.metahub.space/poster/medium/tt2224455/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012"
     },
     {
       "id": "tt0816671",
@@ -310,22 +326,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt0800226/img",
       "posterShape": "poster",
       "releaseInfo": "2006"
-    },
-    {
-      "id": "tt0902272",
-      "type": "movie",
-      "name": "Justice League: The New Frontier",
-      "poster": "https://images.metahub.space/poster/medium/tt0902272/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tt2224455",
-      "type": "movie",
-      "name": "Superman vs. The Elite",
-      "poster": "https://images.metahub.space/poster/medium/tt2224455/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012"
     },
     {
       "id": "tt4324302",
@@ -368,6 +368,14 @@
       "releaseInfo": "2018"
     },
     {
+      "id": "tt10985510",
+      "type": "movie",
+      "name": "Superman: Red Son",
+      "poster": "https://images.metahub.space/poster/medium/tt10985510/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020"
+    },
+    {
       "id": "tt4729754",
       "type": "movie",
       "name": "Batman Unlimited: Monster Mayhem",
@@ -384,36 +392,12 @@
       "releaseInfo": "2016"
     },
     {
-      "id": "tt10985510",
+      "id": "tt15352516",
       "type": "movie",
-      "name": "Superman: Red Son",
-      "poster": "https://images.metahub.space/poster/medium/tt10985510/img",
+      "name": "Merry Little Batman",
+      "poster": "https://images.metahub.space/poster/medium/tt15352516/img",
       "posterShape": "poster",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt1701223",
-      "type": "movie",
-      "name": "Superman/Shazam!: The Return of Black Adam",
-      "poster": "https://images.metahub.space/poster/medium/tt1701223/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010"
-    },
-    {
-      "id": "tt4189294",
-      "type": "movie",
-      "name": "Lego DC Comics: Batman Be-Leaguered",
-      "poster": "https://images.metahub.space/poster/medium/tt4189294/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014"
-    },
-    {
-      "id": "tt3468260",
-      "type": "movie",
-      "name": "JLA Adventures: Trapped in Time",
-      "poster": "https://images.metahub.space/poster/medium/tt3468260/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014"
+      "releaseInfo": "2023"
     },
     {
       "id": "tt1663633",
@@ -432,12 +416,36 @@
       "releaseInfo": "2015"
     },
     {
-      "id": "tt15352516",
+      "id": "tt4189294",
       "type": "movie",
-      "name": "Merry Little Batman",
-      "poster": "https://images.metahub.space/poster/medium/tt15352516/img",
+      "name": "Lego DC Comics: Batman Be-Leaguered",
+      "poster": "https://images.metahub.space/poster/medium/tt4189294/img",
       "posterShape": "poster",
-      "releaseInfo": "2023"
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt3468260",
+      "type": "movie",
+      "name": "JLA Adventures: Trapped in Time",
+      "poster": "https://images.metahub.space/poster/medium/tt3468260/img",
+      "posterShape": "poster",
+      "releaseInfo": "2014"
+    },
+    {
+      "id": "tt1701223",
+      "type": "movie",
+      "name": "Superman/Shazam!: The Return of Black Adam",
+      "poster": "https://images.metahub.space/poster/medium/tt1701223/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt5012504",
+      "type": "movie",
+      "name": "Injustice",
+      "poster": "https://images.metahub.space/poster/medium/tt5012504/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021"
     },
     {
       "id": "tt1606600",
@@ -456,12 +464,12 @@
       "releaseInfo": "2016"
     },
     {
-      "id": "tt5012504",
+      "id": "tt15248702",
       "type": "movie",
-      "name": "Injustice",
-      "poster": "https://images.metahub.space/poster/medium/tt5012504/img",
+      "name": "Catwoman: Hunted",
+      "poster": "https://images.metahub.space/poster/medium/tt15248702/img",
       "posterShape": "poster",
-      "releaseInfo": "2021"
+      "releaseInfo": "2022"
     },
     {
       "id": "tt1601188",
@@ -470,14 +478,6 @@
       "poster": "https://images.metahub.space/poster/medium/tt1601188/img",
       "posterShape": "poster",
       "releaseInfo": "2010"
-    },
-    {
-      "id": "tt4189260",
-      "type": "movie",
-      "name": "Lego DC Comics Super Heroes: Justice League vs. Bizarro League",
-      "poster": "https://images.metahub.space/poster/medium/tt4189260/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015"
     }
   ]
 }

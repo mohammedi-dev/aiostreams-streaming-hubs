@@ -41,10 +41,10 @@
       "description": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life."
     },
     {
-      "id": "tt2531252",
+      "id": "tt0095327",
       "type": "movie",
       "name": "Grave of the Fireflies",
-      "poster": "https://images.metahub.space/poster/medium/tt2531252/img",
+      "poster": "https://images.metahub.space/poster/medium/tt0095327/img",
       "posterShape": "poster",
       "releaseInfo": "1988",
       "imdbRating": "8.5",
@@ -81,10 +81,10 @@
       "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
     },
     {
-      "id": "tt0910970",
+      "id": "tt14055868",
       "type": "movie",
       "name": "WALL·E",
-      "poster": "https://images.metahub.space/poster/medium/tt0910970/img",
+      "poster": "https://images.metahub.space/poster/medium/tt14055868/img",
       "posterShape": "poster",
       "releaseInfo": "2008",
       "imdbRating": "8.4",
@@ -111,26 +111,6 @@
       "description": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other."
     },
     {
-      "id": "tt30472557",
-      "type": "movie",
-      "name": "Chainsaw Man - The Movie: Reze Arc",
-      "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "8.3",
-      "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
-    },
-    {
-      "id": "tt0119698",
-      "type": "movie",
-      "name": "Princess Mononoke",
-      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.3",
-      "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict."
-    },
-    {
       "id": "tt0114709",
       "type": "movie",
       "name": "Toy Story",
@@ -149,6 +129,26 @@
       "releaseInfo": "2026",
       "imdbRating": "8.3",
       "description": "A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition."
+    },
+    {
+      "id": "tt0119698",
+      "type": "movie",
+      "name": "Princess Mononoke",
+      "poster": "https://images.metahub.space/poster/medium/tt0119698/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict."
+    },
+    {
+      "id": "tt30472557",
+      "type": "movie",
+      "name": "Chainsaw Man - The Movie: Reze Arc",
+      "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
     },
     {
       "id": "tt5613056",
@@ -191,10 +191,10 @@
       "description": "Woody, Buzz, and the rest of Andy's toys haven't been played with in years. With Andy about to go to college, the gang find themselves accidentally left at a nefarious day care center. The toys must band together to escape and return home to Andy."
     },
     {
-      "id": "tt11404286",
+      "id": "tt0060345",
       "type": "movie",
       "name": "How the Grinch Stole Christmas!",
-      "poster": "https://images.metahub.space/poster/medium/tt11404286/img",
+      "poster": "https://images.metahub.space/poster/medium/tt0060345/img",
       "posterShape": "poster",
       "releaseInfo": "1966",
       "imdbRating": "8.3",
@@ -251,6 +251,16 @@
       "description": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more along the way."
     },
     {
+      "id": "tt0347149",
+      "type": "movie",
+      "name": "Hauru no ugoku shiro",
+      "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.2",
+      "description": "When an unconfident young woman is cursed with an old body by a spiteful witch, her only chance of breaking the spell lies with a self-indulgent yet insecure young wizard and his companions in his legged, walking castle."
+    },
+    {
       "id": "tt4729430",
       "type": "movie",
       "name": "Klaus",
@@ -269,16 +279,6 @@
       "releaseInfo": "2016",
       "imdbRating": "8.2",
       "description": "Shouya Ishida starts bullying the new girl in class, Shouko Nishimiya, because she is deaf. But as the teasing continues, the rest of the class starts to turn on Shouya for his lack of compassion. When they leave elementary school, Shouko and Shouya do not speak to each other again... until an older, wiser Shouya, tormented by his past behaviour, decides he must see Shouko once more. He wants to atone for his sins, but is it already too late...?"
-    },
-    {
-      "id": "tt0347149",
-      "type": "movie",
-      "name": "Hauru no ugoku shiro",
-      "poster": "https://images.metahub.space/poster/medium/tt0347149/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.2",
-      "description": "When an unconfident young woman is cursed with an old body by a spiteful witch, her only chance of breaking the spell lies with a self-indulgent yet insecure young wizard and his companions in his legged, walking castle."
     },
     {
       "id": "tt11032374",
@@ -321,10 +321,10 @@
       "description": "In the small town of Rockwell, Maine in October 1957, a giant metal machine befriends a nine-year-old boy and ultimately finds its humanity by unselfishly saving people from their own fears and prejudices."
     },
     {
-      "id": "tt15446248",
+      "id": "tt0060550",
       "type": "movie",
       "name": "It's the Great Pumpkin, Charlie Brown",
-      "poster": "https://images.metahub.space/poster/medium/tt15446248/img",
+      "poster": "https://images.metahub.space/poster/medium/tt0060550/img",
       "posterShape": "poster",
       "releaseInfo": "1966",
       "imdbRating": "8.1",
@@ -361,6 +361,16 @@
       "description": "As the son of a Viking leader on the cusp of manhood, shy Hiccup Horrendous Haddock III faces a rite of passage: he must kill a dragon to prove his warrior mettle. But after downing a feared dragon, he realizes that he no longer wants to destroy it, and instead befriends the beast – which he names Toothless – much to the chagrin of his warrior father."
     },
     {
+      "id": "tt0382932",
+      "type": "movie",
+      "name": "Ratatouille",
+      "poster": "https://images.metahub.space/poster/medium/tt0382932/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "description": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down."
+    },
+    {
       "id": "tt0198781",
       "type": "movie",
       "name": "Monsters, Inc.",
@@ -381,16 +391,6 @@
       "description": "After a shipwreck, an intelligent robot called Roz is stranded on an uninhabited island. To survive the harsh environment, Roz bonds with the island's animals and cares for an orphaned baby goose."
     },
     {
-      "id": "tt0382932",
-      "type": "movie",
-      "name": "Ratatouille",
-      "poster": "https://images.metahub.space/poster/medium/tt0382932/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "description": "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious chain of events that turns the City of Lights upside down."
-    },
-    {
       "id": "tt2096673",
       "type": "movie",
       "name": "Inside Out",
@@ -399,16 +399,6 @@
       "releaseInfo": "2015",
       "imdbRating": "8.1",
       "description": "When 11-year-old Riley moves to a new city, her Emotions team up to help her through the transition. Joy, Fear, Anger, Disgust and Sadness work together, but when Joy and Sadness get lost, they must journey through unfamiliar places to get back home."
-    },
-    {
-      "id": "tt0169858",
-      "type": "movie",
-      "name": "Neon Genesis Evangelion: The End of Evangelion",
-      "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.1",
-      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity."
     },
     {
       "id": "tt2140203",
@@ -421,14 +411,14 @@
       "description": "After her werewolf lover unexpectedly dies in an accident, a woman must find a way to raise the son and daughter that she had with him. However, their inheritance of their father's traits prove to be a challenge for her."
     },
     {
-      "id": "tt0096283",
+      "id": "tt0169858",
       "type": "movie",
-      "name": "My Neighbor Totoro",
-      "poster": "https://images.metahub.space/poster/medium/tt0096283/img",
+      "name": "Neon Genesis Evangelion: The End of Evangelion",
+      "poster": "https://images.metahub.space/poster/medium/tt0169858/img",
       "posterShape": "poster",
-      "releaseInfo": "1988",
+      "releaseInfo": "1997",
       "imdbRating": "8.1",
-      "description": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her."
+      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity."
     },
     {
       "id": "tt0978762",
@@ -441,24 +431,14 @@
       "description": "A tale of friendship between two unlikely pen pals: Mary, a lonely, eight-year-old girl living in the suburbs of Melbourne, and Max, a forty-four-year old, severely obese man living in New York."
     },
     {
-      "id": "tt2576852",
+      "id": "tt0096283",
       "type": "movie",
-      "name": "The Tale of The Princess Kaguya",
-      "poster": "https://images.metahub.space/poster/medium/tt2576852/img",
+      "name": "My Neighbor Totoro",
+      "poster": "https://images.metahub.space/poster/medium/tt0096283/img",
       "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.0",
-      "description": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate."
-    },
-    {
-      "id": "tt1569923",
-      "type": "movie",
-      "name": "Batman: Under the Red Hood",
-      "poster": "https://images.metahub.space/poster/medium/tt1569923/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.0",
-      "description": "One part vigilante, one part criminal kingpin, Red Hood begins cleaning up Gotham with the efficiency of Batman, but without following the same ethical code."
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
+      "description": "Two sisters move to the country with their father in order to be closer to their hospitalized mother, and discover the surrounding trees are inhabited by Totoros, magical spirits of the forest. When the youngest runs away from home, the older sister seeks help from the spirits to find her."
     },
     {
       "id": "tt1185616",
@@ -471,14 +451,24 @@
       "description": "A film director from Israel interviews fellow veterans of the 1982 invasion of Lebanon to reconstruct his own memories of his term of service in that conflict."
     },
     {
-      "id": "tt0408664",
+      "id": "tt1569923",
       "type": "movie",
-      "name": "Nobody Knows",
-      "poster": "https://images.metahub.space/poster/medium/tt0408664/img",
+      "name": "Batman: Under the Red Hood",
+      "poster": "https://images.metahub.space/poster/medium/tt1569923/img",
       "posterShape": "poster",
-      "releaseInfo": "2004",
+      "releaseInfo": "2010",
       "imdbRating": "8.0",
-      "description": "In a small Tokyo apartment, twelve-year-old Akira must care for his younger siblings after their mother leaves them and shows no sign of returning."
+      "description": "One part vigilante, one part criminal kingpin, Red Hood begins cleaning up Gotham with the efficiency of Batman, but without following the same ethical code."
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "The Tale of The Princess Kaguya",
+      "poster": "https://images.metahub.space/poster/medium/tt2576852/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0",
+      "description": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate."
     },
     {
       "id": "tt0092067",
@@ -501,14 +491,24 @@
       "description": "Follow the adventures of Belle, a bright young woman who finds herself in the castle of a prince who's been turned into a mysterious beast. With the help of the castle's enchanted staff, Belle soon learns the most important lesson of all -- that true beauty comes from within."
     },
     {
-      "id": "tt5198068",
+      "id": "tt0408664",
       "type": "movie",
-      "name": "Wolfwalkers",
-      "poster": "https://images.metahub.space/poster/medium/tt5198068/img",
+      "name": "Nobody Knows",
+      "poster": "https://images.metahub.space/poster/medium/tt0408664/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
+      "releaseInfo": "2004",
       "imdbRating": "8.0",
-      "description": "In a time of superstition and magic, when wolves are seen as demonic and nature an evil to be tamed, a young apprentice hunter comes to Ireland with her father to wipe out the last pack. But when she saves a wild native girl, their friendship leads her to discover the world of the Wolfwalkers and transform her into the very thing her father is tasked to destroy."
+      "description": "In a small Tokyo apartment, twelve-year-old Akira must care for his younger siblings after their mother leaves them and shows no sign of returning."
+    },
+    {
+      "id": "tt0094625",
+      "type": "movie",
+      "name": "Akira",
+      "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+      "posterShape": "poster",
+      "releaseInfo": "1988",
+      "imdbRating": "8.0",
+      "description": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop."
     },
     {
       "id": "tt0156887",
@@ -521,14 +521,14 @@
       "description": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia."
     },
     {
-      "id": "tt0094625",
+      "id": "tt5198068",
       "type": "movie",
-      "name": "Akira",
-      "poster": "https://images.metahub.space/poster/medium/tt0094625/img",
+      "name": "Wolfwalkers",
+      "poster": "https://images.metahub.space/poster/medium/tt5198068/img",
       "posterShape": "poster",
-      "releaseInfo": "1988",
+      "releaseInfo": "2020",
       "imdbRating": "8.0",
-      "description": "A secret military project endangers Neo-Tokyo when it turns a biker gang member into a rampaging psychic psychopath that only two teenagers and a group of psychics can stop."
+      "description": "In a time of superstition and magic, when wolves are seen as demonic and nature an evil to be tamed, a young apprentice hunter comes to Ireland with her father to wipe out the last pack. But when she saves a wild native girl, their friendship leads her to discover the world of the Wolfwalkers and transform her into the very thing her father is tasked to destroy."
     },
     {
       "id": "tt0317705",
@@ -591,14 +591,14 @@
       "description": "After a global war, the seaside kingdom known as the Valley of the Wind remains one of the last strongholds on Earth untouched by a poisonous jungle and the powerful insects that guard it. Led by the courageous Princess Nausicaä, the people of the Valley engage in an epic struggle to restore the bond between humanity and Earth."
     },
     {
-      "id": "tt0808417",
+      "id": "tt0058536",
       "type": "movie",
-      "name": "Persepolis",
-      "poster": "https://images.metahub.space/poster/medium/tt0808417/img",
+      "name": "Rudolph the Red-Nosed Reindeer",
+      "poster": "https://images.metahub.space/poster/medium/tt0058536/img",
       "posterShape": "poster",
-      "releaseInfo": "2007",
+      "releaseInfo": "1964",
       "imdbRating": "8.0",
-      "description": "In 1970s Iran, Marjane 'Marji' Satrapi watches events through her young eyes and her idealistic family of a long dream being fulfilled of the hated Shah's defeat in the Iranian Revolution of 1979. However as Marji grows up, she witnesses first hand how the new Iran, now ruled by Islamic fundamentalists, has become a repressive tyranny on its own."
+      "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector."
     }
   ]
 }

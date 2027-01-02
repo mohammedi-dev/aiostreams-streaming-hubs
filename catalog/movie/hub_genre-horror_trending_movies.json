@@ -1,16 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt35514120",
-      "type": "movie",
-      "name": "Werwulf",
-      "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
-    },
-    {
       "id": "tt35538033",
       "type": "movie",
       "name": "Resident Evil",
@@ -19,6 +9,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "description": "Described as a revamp that will return to the franchise's horror roots and be more faithful to the initial games."
+    },
+    {
+      "id": "tt35514120",
+      "type": "movie",
+      "name": "Werwulf",
+      "poster": "https://images.metahub.space/poster/medium/tt35514120/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within."
     },
     {
       "id": "tt34206385",
@@ -71,26 +71,6 @@
       "description": "When police discover a corpse beside a crime scene, their only lead is the man's estranged daughter, who must unravel the secret her father thought he took to the grave."
     },
     {
-      "id": "tt4263482",
-      "type": "movie",
-      "name": "The Witch",
-      "poster": "https://images.metahub.space/poster/medium/tt4263482/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.0",
-      "description": "In 1630, a farmer relocates his family to a remote plot of land on the edge of a forest where strange, unsettling things happen. With suspicion and paranoia mounting, each family member's faith, loyalty and love are tested in shocking ways."
-    },
-    {
-      "id": "tt5040012",
-      "type": "movie",
-      "name": "Nosferatu",
-      "poster": "https://images.metahub.space/poster/medium/tt5040012/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.1",
-      "description": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake."
-    },
-    {
       "id": "tt37281055",
       "type": "movie",
       "name": "Buddy",
@@ -101,24 +81,14 @@
       "description": "Inside the colorful world of \"It's Buddy!\", a group of children spend their days singing, dancing, and helping Buddy - bright orange unicorn - spread happiness. But when one child refuses to play along, Buddy is not pleased and cracks begin to appear in this seemingly perfect world."
     },
     {
-      "id": "tt32268691",
+      "id": "tt4263482",
       "type": "movie",
-      "name": "Onslaught",
-      "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
+      "name": "The Witch",
+      "poster": "https://images.metahub.space/poster/medium/tt4263482/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.4",
-      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter."
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms",
-      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "description": "A strange doorway appears in the basement of a furniture showroom."
+      "releaseInfo": "2015",
+      "imdbRating": "7.0",
+      "description": "In 1630, a farmer relocates his family to a remote plot of land on the edge of a forest where strange, unsettling things happen. With suspicion and paranoia mounting, each family member's faith, loyalty and love are tested in shocking ways."
     },
     {
       "id": "tt34890576",
@@ -131,14 +101,34 @@
       "description": "Rising Hollywood star Matt Hagen descends into a horrifying revenge-filled monster when scientific ambition strips him of his identity and humanity."
     },
     {
-      "id": "tt7984734",
+      "id": "tt26657236",
       "type": "movie",
-      "name": "The Lighthouse",
-      "poster": "https://images.metahub.space/poster/medium/tt7984734/img",
+      "name": "Backrooms",
+      "poster": "https://images.metahub.space/poster/medium/tt26657236/img",
       "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "7.3",
-      "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s."
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "A strange doorway appears in the basement of a furniture showroom."
+    },
+    {
+      "id": "tt5040012",
+      "type": "movie",
+      "name": "Nosferatu",
+      "poster": "https://images.metahub.space/poster/medium/tt5040012/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "description": "A gothic tale of obsession between a haunted young woman and the terrifying vampire infatuated with her, causing untold horror in its wake."
+    },
+    {
+      "id": "tt32268691",
+      "type": "movie",
+      "name": "Onslaught",
+      "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.4",
+      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter."
     },
     {
       "id": "tt34384661",
@@ -151,14 +141,14 @@
       "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here."
     },
     {
-      "id": "tt35222590",
+      "id": "tt7984734",
       "type": "movie",
-      "name": "Exit 8",
-      "poster": "https://images.metahub.space/poster/medium/tt35222590/img",
+      "name": "The Lighthouse",
+      "poster": "https://images.metahub.space/poster/medium/tt7984734/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.5",
-      "description": "A man trapped in an endless sterile subway passageway sets out to find Exit 8. The rules of his quest are simple: do not overlook anything out of the ordinary. If you discover an anomaly, turn back immediately. If you don’t, carry on. Then leave from Exit 8. But even a single oversight will send him back to the beginning. Will he ever reach his goal and escape this infinite corridor?"
+      "releaseInfo": "2019",
+      "imdbRating": "7.3",
+      "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s."
     },
     {
       "id": "tt27369017",
@@ -169,16 +159,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.5",
       "description": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions."
-    },
-    {
-      "id": "tt35939341",
-      "type": "movie",
-      "name": "Split Rock",
-      "poster": "https://images.metahub.space/poster/medium/tt35939341/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "4.3",
-      "description": "Geologists Lauren and Ben investigate a strange anomaly discovered deep within the rocky depths of the Canadian Badlands. After unearthing an ancient force hidden in the hills, the couple must face a series of ever-intensifying horrors."
     },
     {
       "id": "tt36586020",
@@ -201,6 +181,36 @@
       "description": "A traveling psychic who helps lost souls cross over encounters a powerful entity at a remote house. While investigating its origins, she uncovers dark secrets and faces a deadly threat from an unexpected source."
     },
     {
+      "id": "tt35519455",
+      "type": "movie",
+      "name": "It Ends",
+      "poster": "https://images.metahub.space/poster/medium/tt35519455/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "A group of recent grads head out on a late night drive for grub, hoping to enjoy one final hangout before their paths diverge. Instead, they accidentally turn onto a never-ending, two-lane hellscape surrounded by untold horrors and cosmic forces beyond their understanding. Cramped together inside a Jeep Cherokee and with the miles stretching infinitely ahead, they face a choice: embrace their new existence or fight to escape it."
+    },
+    {
+      "id": "tt35222590",
+      "type": "movie",
+      "name": "Exit 8",
+      "poster": "https://images.metahub.space/poster/medium/tt35222590/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.5",
+      "description": "A man trapped in an endless sterile subway passageway sets out to find Exit 8. The rules of his quest are simple: do not overlook anything out of the ordinary. If you discover an anomaly, turn back immediately. If you don’t, carry on. Then leave from Exit 8. But even a single oversight will send him back to the beginning. Will he ever reach his goal and escape this infinite corridor?"
+    },
+    {
+      "id": "tt35939341",
+      "type": "movie",
+      "name": "Split Rock",
+      "poster": "https://images.metahub.space/poster/medium/tt35939341/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.3",
+      "description": "Geologists Lauren and Ben investigate a strange anomaly discovered deep within the rocky depths of the Canadian Badlands. After unearthing an ancient force hidden in the hills, the couple must face a series of ever-intensifying horrors."
+    },
+    {
       "id": "tt30691214",
       "type": "movie",
       "name": "Forbidden Fruits",
@@ -219,16 +229,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.7",
       "description": "Two colleagues become stranded on a deserted island, the only survivors of a plane crash. On the island, they must overcome past grievances and work together to survive, but ultimately, it's a battle of wills and wits to make it out alive."
-    },
-    {
-      "id": "tt35519455",
-      "type": "movie",
-      "name": "It Ends",
-      "poster": "https://images.metahub.space/poster/medium/tt35519455/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "description": "A group of recent grads head out on a late night drive for grub, hoping to enjoy one final hangout before their paths diverge. Instead, they accidentally turn onto a never-ending, two-lane hellscape surrounded by untold horrors and cosmic forces beyond their understanding. Cramped together inside a Jeep Cherokee and with the miles stretching infinitely ahead, they face a choice: embrace their new existence or fight to escape it."
     },
     {
       "id": "tt9213874",
@@ -261,6 +261,16 @@
       "description": "A seductive stranger prowls the streets of Glasgow in search of prey: unsuspecting men who fall under her spell."
     },
     {
+      "id": "tt31192372",
+      "type": "movie",
+      "name": "Fall 2: Deadpoint",
+      "poster": "https://images.metahub.space/poster/medium/tt31192372/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.2",
+      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
+    },
+    {
       "id": "tt30955489",
       "type": "movie",
       "name": "Until Dawn",
@@ -271,15 +281,6 @@
       "description": "A group of friends trapped in a time loop, where mysterious foes chase and kill them in gruesome ways, must survive until dawn to escape it."
     },
     {
-      "id": "tt38120758",
-      "type": "movie",
-      "name": "Anything but Ghosts",
-      "poster": "https://images.metahub.space/poster/medium/tt38120758/img",
-      "posterShape": "poster",
-      "releaseInfo": "2027",
-      "description": "When a group of fame-seeking wannabe \"ghosthunters\" find themselves in over their heads, things spiral wildly and terrifyingly out of control."
-    },
-    {
       "id": "tt19858164",
       "type": "movie",
       "name": "Little Bone Lodge",
@@ -288,16 +289,6 @@
       "releaseInfo": "2023",
       "imdbRating": "6.0",
       "description": "During a stormy night in the Scottish Highlands, two criminal brothers on the run seek refuge in a desolate farmhouse. But after taking the resident family captive, they find the house holds even darker secrets of its own."
-    },
-    {
-      "id": "tt31192372",
-      "type": "movie",
-      "name": "Fall 2: Deadpoint",
-      "poster": "https://images.metahub.space/poster/medium/tt31192372/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.2",
-      "description": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
     },
     {
       "id": "tt39143902",
@@ -320,14 +311,24 @@
       "description": "Dr. Kelson finds himself in a shocking new relationship - with consequences that could change the world as they know it - and Spike's encounter with Jimmy Crystal becomes a nightmare he can't escape."
     },
     {
-      "id": "tt27218960",
+      "id": "tt23289160",
       "type": "movie",
-      "name": "Y2K",
-      "poster": "https://images.metahub.space/poster/medium/tt27218960/img",
+      "name": "Godzilla Minus One",
+      "poster": "https://images.metahub.space/poster/medium/tt23289160/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "4.7",
-      "description": "Two high school nobodies make the decision to crash the last major celebration before the new millennium on New Year's Eve 1999. The night becomes even crazier than they could have ever dreamed when the clock strikes midnight."
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror."
+    },
+    {
+      "id": "tt35674521",
+      "type": "movie",
+      "name": "Rose of Nevada",
+      "poster": "https://images.metahub.space/poster/medium/tt35674521/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "Mysterious boat returns to a village 30 years after vanishing. Two men join its crew hoping for better fortune. After one voyage, they find themselves transported back in time, mistaken for the original crew."
     },
     {
       "id": "tt0063350",
@@ -350,34 +351,24 @@
       "description": "Two children wake up in the middle of the night to find their father is missing, and all the windows and doors in their home have vanished."
     },
     {
-      "id": "tt23289160",
+      "id": "tt43704183",
       "type": "movie",
-      "name": "Godzilla Minus One",
-      "poster": "https://images.metahub.space/poster/medium/tt23289160/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "description": "In postwar Japan, Godzilla brings new devastation to an already scorched landscape. With no military intervention or government help in sight, the survivors must join together in the face of despair and fight back against an unrelenting horror."
-    },
-    {
-      "id": "tt35674521",
-      "type": "movie",
-      "name": "Rose of Nevada",
-      "poster": "https://images.metahub.space/poster/medium/tt35674521/img",
+      "name": "They're Here",
+      "poster": "https://images.metahub.space/poster/medium/tt43704183/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "Mysterious boat returns to a village 30 years after vanishing. Two men join its crew hoping for better fortune. After one voyage, they find themselves transported back in time, mistaken for the original crew."
+      "imdbRating": "6.0",
+      "description": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti."
     },
     {
-      "id": "tt1448754",
+      "id": "tt17526714",
       "type": "movie",
-      "name": "Thanksgiving",
-      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
+      "name": "The Substance",
+      "poster": "https://images.metahub.space/poster/medium/tt17526714/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan."
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "description": "A fading celebrity takes a black-market drug: a cell-replicating substance that helps her create a younger, better version of herself."
     },
     {
       "id": "tt26581740",
@@ -390,14 +381,24 @@
       "description": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance."
     },
     {
-      "id": "tt40311603",
+      "id": "tt0066993",
       "type": "movie",
-      "name": "Ghosts: The Possession of Button House",
-      "poster": "https://images.metahub.space/poster/medium/tt40311603/img",
+      "name": "The Devils",
+      "poster": "https://images.metahub.space/poster/medium/tt0066993/img",
+      "posterShape": "poster",
+      "releaseInfo": "1971",
+      "imdbRating": "7.8",
+      "description": "In 17th-century Loudun, charismatic priest Father Grandier becomes the target of a political and religious conspiracy when Sister Jeanne’s obsession sparks accusations of possession and witchcraft, unleashing mass hysteria and a shocking struggle for power."
+    },
+    {
+      "id": "tt34374553",
+      "type": "movie",
+      "name": "Victorian Psycho",
+      "poster": "https://images.metahub.space/poster/medium/tt34374553/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "description": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts."
+      "imdbRating": "6.0",
+      "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine."
     }
   ]
 }

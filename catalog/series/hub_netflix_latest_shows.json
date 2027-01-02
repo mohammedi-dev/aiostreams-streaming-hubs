@@ -11,16 +11,6 @@
       "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell."
     },
     {
-      "id": "tt37433759",
-      "type": "series",
-      "name": "Trinity",
-      "poster": "https://images.metahub.space/poster/medium/tt37433759/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.1",
-      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat."
-    },
-    {
       "id": "tt36475261",
       "type": "series",
       "name": "Pride and Prejudice",
@@ -29,6 +19,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.6",
       "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love."
+    },
+    {
+      "id": "tt37433759",
+      "type": "series",
+      "name": "Trinity",
+      "poster": "https://images.metahub.space/poster/medium/tt37433759/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.1",
+      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat."
     },
     {
       "id": "tt21097264",
@@ -121,6 +121,15 @@
       "description": "It revolves around Sikandar, a Harvard law student who experiences a life-changing incident that makes him keep others at bay, and Liza, a talented artist who is bursting with life but has had a troubled past. They meet in Italy."
     },
     {
+      "id": "tt30495117",
+      "type": "series",
+      "name": "The Twin",
+      "poster": "https://images.metahub.space/poster/medium/tt30495117/img",
+      "posterShape": "poster",
+      "releaseInfo": "2027",
+      "description": "Suffocating in her marriage, Nicola's life changes when her husband's twin Lee returns, reigniting a past romance. A fateful accident leads to a week of secrecy and passion as they struggle with their feelings."
+    },
+    {
       "id": "tt33265765",
       "type": "series",
       "name": "Legends",
@@ -139,15 +148,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.2",
       "description": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard."
-    },
-    {
-      "id": "tt26459667",
-      "type": "series",
-      "name": "The Audacity",
-      "poster": "https://images.metahub.space/poster/medium/tt26459667/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
     },
     {
       "id": "tt41559886",
@@ -180,16 +180,6 @@
       "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son."
     },
     {
-      "id": "tt39751377",
-      "type": "series",
-      "name": "Balaraw: Blood Island",
-      "poster": "https://images.metahub.space/poster/medium/tt39751377/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "description": "Years after her mother vanished, Sabina follows a mysterious clue to an uncharted island, where she confronts hidden dark secrets within her own family."
-    },
-    {
       "id": "tt27557666",
       "type": "series",
       "name": "Lord of the Flies",
@@ -198,6 +188,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.6",
       "description": "After a plane crash, a group of schoolboys find themselves stranded on a tropical island without adults. Ralph is elected leader and, with the help of the intelligent Piggy, strives to maintain order and civilization. Jack, responsible for the signal fire, becomes increasingly focused on hunting and power struggles. This leads to tensions within the group, gradually pushing the boys from hope and structure into chaos and tragedy."
+    },
+    {
+      "id": "tt39751377",
+      "type": "series",
+      "name": "Balaraw: Blood Island",
+      "poster": "https://images.metahub.space/poster/medium/tt39751377/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "description": "Years after her mother vanished, Sabina follows a mysterious clue to an uncharted island, where she confronts hidden dark secrets within her own family."
     },
     {
       "id": "tt27557289",
@@ -210,16 +210,6 @@
       "description": "In a seemingly perfect retirement community, a crew of unlikely heroes must stop an otherworldly threat from stealing the one thing they don't have: time."
     },
     {
-      "id": "tt34771210",
-      "type": "series",
-      "name": "I Will Find You",
-      "poster": "https://images.metahub.space/poster/medium/tt34771210/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "description": "Wrongfully imprisoned for murdering his own son, a father sets out on a desperate rescue mission after learning the boy may still be alive."
-    },
-    {
       "id": "tt33035373",
       "type": "series",
       "name": "HIS & HERS",
@@ -230,14 +220,14 @@
       "description": "Two estranged spouses — one a detective, the other a news reporter — vie to solve a murder in which each believes the other is a prime suspect."
     },
     {
-      "id": "tt33004920",
+      "id": "tt34771210",
       "type": "series",
-      "name": "The Trials of Karen Read",
-      "poster": "https://images.metahub.space/poster/medium/tt33004920/img",
+      "name": "I Will Find You",
+      "poster": "https://images.metahub.space/poster/medium/tt34771210/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "A docuseries examining Boston cop John O'Keefe's death and girlfriend Karen Read's controversial trial for his murder. The case ended in a hung jury in 2024, with prosecutors seeking a retrial while Read's defense aimed to dismiss charges."
+      "imdbRating": "7.1",
+      "description": "Wrongfully imprisoned for murdering his own son, a father sets out on a desperate rescue mission after learning the boy may still be alive."
     },
     {
       "id": "tt37762350",
@@ -248,6 +238,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.7",
       "description": "Caught in the crossfire, hostages, militaries and guerrillas are swept into a tragedy that brings turmoil to Colombia."
+    },
+    {
+      "id": "tt33004920",
+      "type": "series",
+      "name": "The Trials of Karen Read",
+      "poster": "https://images.metahub.space/poster/medium/tt33004920/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "description": "A docuseries examining Boston cop John O'Keefe's death and girlfriend Karen Read's controversial trial for his murder. The case ended in a hung jury in 2024, with prosecutors seeking a retrial while Read's defense aimed to dismiss charges."
     },
     {
       "id": "tt37352716",

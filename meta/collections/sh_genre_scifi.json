@@ -11,7 +11,38 @@
     "collection": {
       "layout": "rows",
       "showAll": false,
-      "sources": []
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-scifi_trending_movies",
+          "name": "Trending Sci-Fi — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-scifi_trending_shows",
+          "name": "Trending Sci-Fi — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-scifi_popular_movies",
+          "name": "Popular Sci-Fi — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-scifi_popular_shows",
+          "name": "Popular Sci-Fi — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-scifi_top_movies",
+          "name": "Top Rated Sci-Fi — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-scifi_top_shows",
+          "name": "Top Rated Sci-Fi — Series"
+        }
+      ]
     }
   }
 }

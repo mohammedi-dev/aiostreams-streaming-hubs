@@ -181,16 +181,6 @@
       "description": "With the help of the powerful Dragonballs, a team of fighters led by the saiyan warrior Goku defend the planet earth from extraterrestrial enemies."
     },
     {
-      "id": "tt0062588",
-      "type": "series",
-      "name": "Mister Rogers' Neighborhood",
-      "poster": "https://images.metahub.space/poster/medium/tt0062588/img",
-      "posterShape": "poster",
-      "releaseInfo": "1967",
-      "imdbRating": "8.8",
-      "description": "Mister Rogers' Neighborhood is an American children's television series that was created and hosted by namesake Fred Rogers. The series originated in 1963 as Misterogers on CBC Television, and was later debuted in 1966 as Misterogers' Neighborhood on the regional Eastern Educational Network, followed by its US network debut on February 19, 1968, and it aired on NET and its successor, PBS, until August 31, 2001. The series is aimed primarily at preschool ages 2 to 5, but has been stated by PBS as \"appropriate for all ages\". Mister Rogers' Neighborhood was produced by Pittsburgh, Pennsylvania, USA public broadcaster WQED and Rogers' non-profit production company Family Communications, Inc.; previously known as Small World Enterprises prior to 1971, the company was renamed The Fred Rogers Company after Rogers' death."
-    },
-    {
       "id": "tt27446493",
       "type": "series",
       "name": "Banjjagineun Woteomellon",
@@ -199,6 +189,16 @@
       "releaseInfo": "2023",
       "imdbRating": "8.8",
       "description": "\"Sparkling Watermelon\" will tell the story of a boy living a double life between a model student and a band member who gets to time slip and meets his 18-year-old father. The two will build friendships there."
+    },
+    {
+      "id": "tt0062588",
+      "type": "series",
+      "name": "Mister Rogers' Neighborhood",
+      "poster": "https://images.metahub.space/poster/medium/tt0062588/img",
+      "posterShape": "poster",
+      "releaseInfo": "1967",
+      "imdbRating": "8.8",
+      "description": "Mister Rogers' Neighborhood is an American children's television series that was created and hosted by namesake Fred Rogers. The series originated in 1963 as Misterogers on CBC Television, and was later debuted in 1966 as Misterogers' Neighborhood on the regional Eastern Educational Network, followed by its US network debut on February 19, 1968, and it aired on NET and its successor, PBS, until August 31, 2001. The series is aimed primarily at preschool ages 2 to 5, but has been stated by PBS as \"appropriate for all ages\". Mister Rogers' Neighborhood was produced by Pittsburgh, Pennsylvania, USA public broadcaster WQED and Rogers' non-profit production company Family Communications, Inc.; previously known as Small World Enterprises prior to 1971, the company was renamed The Fred Rogers Company after Rogers' death."
     },
     {
       "id": "tt6741278",
@@ -321,16 +321,6 @@
       "description": "A caveman and a dinosaur bond over unfortunate tragedies and become each other's only hope of survival in a treacherous world."
     },
     {
-      "id": "tt8050756",
-      "type": "series",
-      "name": "The Owl House",
-      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.6",
-      "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
-    },
-    {
       "id": "tt1641384",
       "type": "series",
       "name": "Young Justice",
@@ -339,6 +329,16 @@
       "releaseInfo": "2010",
       "imdbRating": "8.6",
       "description": "Teenage superheroes strive to prove themselves as members of the Justice League."
+    },
+    {
+      "id": "tt8050756",
+      "type": "series",
+      "name": "The Owl House",
+      "poster": "https://images.metahub.space/poster/medium/tt8050756/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
+      "description": "Luz, a self-assured teenage human girl, accidentally stumbles upon a portal to a magical new world where she befriends a rebellious witch, Eda, and an adorably tiny warrior, King."
     },
     {
       "id": "tt4574334",
@@ -351,16 +351,6 @@
       "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl."
     },
     {
-      "id": "tt8111088",
-      "type": "series",
-      "name": "The Mandalorian",
-      "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.6",
-      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter."
-    },
-    {
       "id": "tt1710308",
       "type": "series",
       "name": "Regular Show",
@@ -369,6 +359,16 @@
       "releaseInfo": "2010",
       "imdbRating": "8.6",
       "description": "The surreal misadventures of two best friends - a blue jay and a raccoon - as they seek to liven up their mundane jobs as groundskeepers at the local park."
+    },
+    {
+      "id": "tt8111088",
+      "type": "series",
+      "name": "The Mandalorian",
+      "poster": "https://images.metahub.space/poster/medium/tt8111088/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.6",
+      "description": "After the fall of the Galactic Empire, lawlessness has spread throughout the galaxy. A lone gunfighter makes his way through the outer reaches, earning his keep as a bounty hunter."
     },
     {
       "id": "tt4508902",
@@ -391,6 +391,16 @@
       "description": "Hunter × Hunter is a 1999 television series and is part of the Hunter × Hunter media franchise. The story focuses on a young boy named Gon Freecss, who one day discovers that the father he had always been told was dead is in fact alive and well. He learns that his father, Ging, is a famous &#34;Hunter&#34;: an individual who has proven themself an elite member of humanity. Despite the fact that Ging left his son with his relatives in order to pursue his own dreams, Gon becomes determined to follow in his father&#39;s footsteps, pass the rigorous &#34;Hunter Examination&#34;, and eventually find his father to become a Hunter in his own right.\n\nHunter × Hunter was produced by Nippon Animation and directed by Kazuhiro Furuhashi. A total of 62 episodes were broadcast on Fuji Television from October 16, 1999 to March 31, 2001. The series has additionally aired on the satellite television station Animax. Marvelous Entertainment has released all episodes of the series in Japan on DVD in 13 separate volumes between September 20, 2000 and September 19, 2001.\n\nViz Media licensed the Hunter × Hunter anime for distribution in the Region 1 market, where it was released across four DVD boxed-sets. The first set was released on December 9, 2008 and the final was released on December 1, 2009. Starting with the second volume, Viz partnered with Warner Home Video in distributing the DVDs. Hunter × Hunter began airing in the United States on the Funimation Channel in the spring of 2009."
     },
     {
+      "id": "tt15248880",
+      "type": "series",
+      "name": "Adventure Time: Fionna and Cake",
+      "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "description": "Fionna and Cake – with the help of the former Ice King, Simon Petrikov - embark on a multiverse-hopping adventure and journey of self-discovery. All the while a powerful new antagonist determined to track them down and erase them from existence, lurks in the shadows."
+    },
+    {
       "id": "tt0417373",
       "type": "series",
       "name": "The Venture Bros.",
@@ -411,14 +421,14 @@
       "description": "A century before the events of Game of Thrones, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incomparable friends."
     },
     {
-      "id": "tt15248880",
+      "id": "tt5320412",
       "type": "series",
-      "name": "Adventure Time: Fionna and Cake",
-      "poster": "https://images.metahub.space/poster/medium/tt15248880/img",
+      "name": "Scarlet Heart: Ryeo",
+      "poster": "https://images.metahub.space/poster/medium/tt5320412/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
+      "releaseInfo": "2016",
       "imdbRating": "8.6",
-      "description": "Fionna and Cake – with the help of the former Ice King, Simon Petrikov - embark on a multiverse-hopping adventure and journey of self-discovery. All the while a powerful new antagonist determined to track them down and erase them from existence, lurks in the shadows."
+      "description": "A story of a 25-year-old Go Hajin who is transported back in time to the Goryeo Dynasty. She then wakes up in the body of Lady Hae Soo and finds herself amongst the ruling princes of the Wang Family."
     },
     {
       "id": "tt11165358",
@@ -431,16 +441,6 @@
       "description": "Four hour-long specials that explore the unseen corners of the world of Adventure Time with both familiar and exciting brand-new characters."
     },
     {
-      "id": "tt5320412",
-      "type": "series",
-      "name": "Scarlet Heart: Ryeo",
-      "poster": "https://images.metahub.space/poster/medium/tt5320412/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
-      "description": "A story of a 25-year-old Go Hajin who is transported back in time to the Goryeo Dynasty. She then wakes up in the body of Lady Hae Soo and finds herself amongst the ruling princes of the Wang Family."
-    },
-    {
       "id": "tt1230180",
       "type": "series",
       "name": "The Angry Video Game Nerd",
@@ -449,16 +449,6 @@
       "releaseInfo": "2004",
       "imdbRating": "8.5",
       "description": "The Angry Video Game Nerd is an adult web television series of comedic retrogaming video reviews created by and starring James Rolfe. The show's format revolves around his commentary and review of older, but unsuccessful video games which are deemed to be of particularly low-quality, unfair difficulty or poor design.\n\nThe series began as a feature on YouTube and later became a program on ScrewAttack Entertainment before moving to GameTrailers exclusively. The show was renamed The Angry Video Game Nerd to prevent any trademark issues with Nintendo and due to the fact he started reviewing games from non-Nintendo consoles such as those made by Atari and Sega.\n\nRolfe's character, \"The Nerd\" is a short-tempered and foul-mouthed video game fanatic. He derives comic appeal from excessive and inventive use of anger, profanity, and habitual consumption of alcohol while reviewing video games."
-    },
-    {
-      "id": "tt12074628",
-      "type": "series",
-      "name": "Smiling Friends",
-      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "8.5",
-      "description": "Smiling Friends Inc. is a small company whose main purpose is to bring happiness and make people smile. The series follows the day-to-day lives and misadventures of its representatives, the lazy, cynical Charlie, and the cheerful, optimistic Pim, as they try to cheer up and comfort the troubled people who call their company's hotline. They receive seemingly simple requests but the jobs turn out to be more complicated than they seem, making it difficult to bring happiness to the world."
     },
     {
       "id": "tt5897304",
@@ -481,6 +471,16 @@
       "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
     },
     {
+      "id": "tt12074628",
+      "type": "series",
+      "name": "Smiling Friends",
+      "poster": "https://images.metahub.space/poster/medium/tt12074628/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "description": "Smiling Friends Inc. is a small company whose main purpose is to bring happiness and make people smile. The series follows the day-to-day lives and misadventures of its representatives, the lazy, cynical Charlie, and the cheerful, optimistic Pim, as they try to cheer up and comfort the troubled people who call their company's hotline. They receive seemingly simple requests but the jobs turn out to be more complicated than they seem, making it difficult to bring happiness to the world."
+    },
+    {
       "id": "tt0458290",
       "type": "series",
       "name": "Star Wars: The Clone Wars",
@@ -489,16 +489,6 @@
       "releaseInfo": "2008",
       "imdbRating": "8.5",
       "description": "Yoda, Obi-Wan Kenobi, Anakin Skywalker, Mace Windu and other Jedi Knights lead the Grand Army of the Republic against the droid army of the Separatists."
-    },
-    {
-      "id": "tt7908628",
-      "type": "series",
-      "name": "What We Do in the Shadows",
-      "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "description": "A look into the nightly lives of four vampires who have lived together on Staten Island for over a century."
     },
     {
       "id": "tt13400006",
@@ -511,14 +501,14 @@
       "description": "A modern chef suddenly becomes trapped inside the body of a queen from the Joseon era, which causes chaos for everyone involved."
     },
     {
-      "id": "tt5994364",
+      "id": "tt7908628",
       "type": "series",
-      "name": "Guardian: The Lonely and Great God",
-      "poster": "https://images.metahub.space/poster/medium/tt5994364/img",
+      "name": "What We Do in the Shadows",
+      "poster": "https://images.metahub.space/poster/medium/tt7908628/img",
       "posterShape": "poster",
-      "releaseInfo": "2016",
+      "releaseInfo": "2019",
       "imdbRating": "8.5",
-      "description": "In his quest for a bride to break his immortal curse, a 939-year-old guardian of souls meets a grim reaper and a sprightly student with a tragic past."
+      "description": "A look into the nightly lives of four vampires who have lived together on Staten Island for over a century."
     },
     {
       "id": "tt0278238",
@@ -529,6 +519,26 @@
       "releaseInfo": "2001",
       "imdbRating": "8.5",
       "description": "A samurai, sent through time, fights to return home and save the world."
+    },
+    {
+      "id": "tt5994364",
+      "type": "series",
+      "name": "Guardian: The Lonely and Great God",
+      "poster": "https://images.metahub.space/poster/medium/tt5994364/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5",
+      "description": "In his quest for a bride to break his immortal curse, a 939-year-old guardian of souls meets a grim reaper and a sprightly student with a tragic past."
+    },
+    {
+      "id": "tt0397150",
+      "type": "series",
+      "name": "Garth Marenghi's Darkplace",
+      "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "8.5",
+      "description": "When the Hellmouth opens beneath Darkplace Hospital in downtown Romford, kiddy doctor, Vietnam veteran and ex-warlock Dr. Rick Dagless M.D. is the only man who can close it. Joined by best buddy Dr. Lucien Sanchez, fiery hospital boss Thornton Reed, and woman Liz Asher, Dagless must fight the forces of Darkness while dealing with the burden of day-to-day admin. From the chilling pen of best-selling horror writer Garth Marenghi comes this lost masterpiece of televisual terror. Dare you enter Garth's Darkplace?"
     },
     {
       "id": "tt0421357",
@@ -551,16 +561,6 @@
       "description": "The long-awaited rebirth of the greatest superhero team of all time: Batman, Superman, Wonder Woman, The Flash, Hawkgirl, Green Lantern, and Martian Manhunter."
     },
     {
-      "id": "tt0397150",
-      "type": "series",
-      "name": "Garth Marenghi's Darkplace",
-      "poster": "https://images.metahub.space/poster/medium/tt0397150/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.5",
-      "description": "When the Hellmouth opens beneath Darkplace Hospital in downtown Romford, kiddy doctor, Vietnam veteran and ex-warlock Dr. Rick Dagless M.D. is the only man who can close it. Joined by best buddy Dr. Lucien Sanchez, fiery hospital boss Thornton Reed, and woman Liz Asher, Dagless must fight the forces of Darkness while dealing with the burden of day-to-day admin. From the chilling pen of best-selling horror writer Garth Marenghi comes this lost masterpiece of televisual terror. Dare you enter Garth's Darkplace?"
-    },
-    {
       "id": "tt0185133",
       "type": "series",
       "name": "Yu Yu Hakusho",
@@ -581,16 +581,6 @@
       "description": "Follow Oswald \"Oz\" Cobb’s quest for control as he seeks to fill the power vacuum left by the death of Carmine Falcone, transforming from a disfigured nobody to a noted mobster in Gotham City."
     },
     {
-      "id": "tt21209876",
-      "type": "series",
-      "name": "Solo Leveling",
-      "poster": "https://images.metahub.space/poster/medium/tt21209876/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.5",
-      "description": "Follows the adventures of Sung Jinwoo in a world that is constantly threatened by monsters and evil forces. In his battles Sung transforms himself from the weakest hunter of all mankind to one of the strongest hunters in existence."
-    },
-    {
       "id": "tt0088509",
       "type": "series",
       "name": "Dragon Ball",
@@ -599,6 +589,16 @@
       "releaseInfo": "1986",
       "imdbRating": "8.5",
       "description": "A young martial artist named Goku teams up with inventor Bulma and other quirky allies on a globe-trotting quest to find the seven Dragon Balls, mystical orbs that can summon a wish-granting dragon."
+    },
+    {
+      "id": "tt21209876",
+      "type": "series",
+      "name": "Solo Leveling",
+      "poster": "https://images.metahub.space/poster/medium/tt21209876/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
+      "description": "Follows the adventures of Sung Jinwoo in a world that is constantly threatened by monsters and evil forces. In his battles Sung transforms himself from the weakest hunter of all mankind to one of the strongest hunters in existence."
     }
   ]
 }

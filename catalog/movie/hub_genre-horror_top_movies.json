@@ -161,16 +161,6 @@
       "description": "Notorious killer whale Tilikum is responsible for the deaths of three individuals, including a top killer whale trainer. Blackfish shows the sometimes devastating consequences of keeping such intelligent and sentient creatures in captivity."
     },
     {
-      "id": "tt0073195",
-      "type": "movie",
-      "name": "Jaws",
-      "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
-      "posterShape": "poster",
-      "releaseInfo": "1975",
-      "imdbRating": "8.1",
-      "description": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again."
-    },
-    {
       "id": "tt0070047",
       "type": "movie",
       "name": "The Exorcist",
@@ -179,6 +169,16 @@
       "releaseInfo": "1973",
       "imdbRating": "8.1",
       "description": "When a demonic entity possesses a young girl, her mother seeks the help of two Catholic priests to save her life."
+    },
+    {
+      "id": "tt0073195",
+      "type": "movie",
+      "name": "Jaws",
+      "poster": "https://images.metahub.space/poster/medium/tt0073195/img",
+      "posterShape": "poster",
+      "releaseInfo": "1975",
+      "imdbRating": "8.1",
+      "description": "When the seaside community of Amity finds itself under attack by a dangerous great white shark, the town's chief of police, a young marine biologist, and a grizzled shark hunter embark on a desperate quest to kill the beast before it strikes again."
     },
     {
       "id": "tt0169858",
@@ -311,6 +311,16 @@
       "description": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast."
     },
     {
+      "id": "tt0365748",
+      "type": "movie",
+      "name": "Shaun of the Dead",
+      "poster": "https://images.metahub.space/poster/medium/tt0365748/img",
+      "posterShape": "poster",
+      "releaseInfo": "2004",
+      "imdbRating": "7.8",
+      "description": "Shaun lives a supremely uneventful life, which revolves around his girlfriend, his mother, and, above all, his local pub. This gentle routine is threatened when the dead return to life and make strenuous attempts to snack on ordinary Londoners."
+    },
+    {
       "id": "tt0093773",
       "type": "movie",
       "name": "Predator",
@@ -319,16 +329,6 @@
       "releaseInfo": "1987",
       "imdbRating": "7.8",
       "description": "A team of elite commandos on a secret mission in a Central American jungle come to find themselves hunted by an extraterrestrial warrior."
-    },
-    {
-      "id": "tt0085794",
-      "type": "movie",
-      "name": "The King of Comedy",
-      "poster": "https://images.metahub.space/poster/medium/tt0085794/img",
-      "posterShape": "poster",
-      "releaseInfo": "1982",
-      "imdbRating": "7.8",
-      "description": "Aspiring comic Rupert Pupkin attempts to achieve success in show business by stalking his idol, a late night talk-show host who craves his own privacy."
     },
     {
       "id": "tt34384661",
@@ -341,14 +341,14 @@
       "description": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here."
     },
     {
-      "id": "tt0365748",
+      "id": "tt0085794",
       "type": "movie",
-      "name": "Shaun of the Dead",
-      "poster": "https://images.metahub.space/poster/medium/tt0365748/img",
+      "name": "The King of Comedy",
+      "poster": "https://images.metahub.space/poster/medium/tt0085794/img",
       "posterShape": "poster",
-      "releaseInfo": "2004",
+      "releaseInfo": "1982",
       "imdbRating": "7.8",
-      "description": "Shaun lives a supremely uneventful life, which revolves around his girlfriend, his mother, and, above all, his local pub. This gentle routine is threatened when the dead return to life and make strenuous attempts to snack on ordinary Londoners."
+      "description": "Aspiring comic Rupert Pupkin attempts to achieve success in show business by stalking his idol, a late night talk-show host who craves his own privacy."
     },
     {
       "id": "tt1588170",
@@ -361,16 +361,6 @@
       "description": "Kyung-chul is a dangerous psychopath who kills for pleasure. Soo-hyeon, a top-secret agent, decides to track down the murderer himself. He promises himself that he will do everything in his power to take vengeance against the killer, even if it means that he must become a monster himself."
     },
     {
-      "id": "tt5052448",
-      "type": "movie",
-      "name": "Get Out",
-      "poster": "https://images.metahub.space/poster/medium/tt5052448/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
-      "description": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined."
-    },
-    {
       "id": "tt0013442",
       "type": "movie",
       "name": "Nosferatu",
@@ -379,6 +369,16 @@
       "releaseInfo": "1922",
       "imdbRating": "7.8",
       "description": "The mysterious Count Orlok summons a happily married real estate agent to his castle, located up in the Transylvanian mountains, to finalise a terrifying deal."
+    },
+    {
+      "id": "tt5052448",
+      "type": "movie",
+      "name": "Get Out",
+      "poster": "https://images.metahub.space/poster/medium/tt5052448/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "description": "Chris and his girlfriend Rose go upstate to visit her parents for the weekend. At first, Chris reads the family's overly accommodating behavior as nervous attempts to deal with their daughter's interracial relationship, but as the weekend progresses, a series of increasingly disturbing discoveries lead him to a truth that he never could have imagined."
     },
     {
       "id": "tt0327597",
@@ -421,16 +421,6 @@
       "description": "In 17th-century Loudun, charismatic priest Father Grandier becomes the target of a political and religious conspiracy when Sister Jeanne’s obsession sparks accusations of possession and witchcraft, unleashing mass hysteria and a shocking struggle for power."
     },
     {
-      "id": "tt1139797",
-      "type": "movie",
-      "name": "Let the Right One In",
-      "poster": "https://images.metahub.space/poster/medium/tt1139797/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "7.8",
-      "description": "When Oskar, a sensitive, bullied 12-year-old boy, meets his new neighbor, the mysterious and moody Eli, they strike up a friendship. Initially reserved with each other, Oskar and Eli slowly form a close bond, but it soon becomes apparent that she is no ordinary young girl."
-    },
-    {
       "id": "tt0107692",
       "type": "movie",
       "name": "Ninja Scroll",
@@ -439,6 +429,16 @@
       "releaseInfo": "1993",
       "imdbRating": "7.8",
       "description": "Jubei is a masterless ninja who travels the land alone, lending his services to those with gold—or a worthy cause. His fearsome abilities have served him well, but a plot to overthrow the government threatens to end his wandering ways—and possibly his life."
+    },
+    {
+      "id": "tt1139797",
+      "type": "movie",
+      "name": "Let the Right One In",
+      "poster": "https://images.metahub.space/poster/medium/tt1139797/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8",
+      "description": "When Oskar, a sensitive, bullied 12-year-old boy, meets his new neighbor, the mysterious and moody Eli, they strike up a friendship. Initially reserved with each other, Oskar and Eli slowly form a close bond, but it soon becomes apparent that she is no ordinary young girl."
     },
     {
       "id": "tt0022913",
@@ -511,16 +511,6 @@
       "description": "In a mid-19th century Essex country house, a young governess for two children becomes convinced that the house and grounds are haunted by ghosts and that the children are being possessed."
     },
     {
-      "id": "tt0049366",
-      "type": "movie",
-      "name": "Invasion of the Body Snatchers",
-      "poster": "https://images.metahub.space/poster/medium/tt0049366/img",
-      "posterShape": "poster",
-      "releaseInfo": "1956",
-      "imdbRating": "7.7",
-      "description": "A small-town doctor learns that the population of his community is being replaced by emotionless alien duplicates."
-    },
-    {
       "id": "tt11079148",
       "type": "movie",
       "name": "Justice League Dark: Apokolips War",
@@ -541,6 +531,26 @@
       "description": "After a flight back home, Sam Hendrix returns with a doll he innocently acquired along the way. As it turns out, the doll is actually stuffed with heroin, and a group of criminals led by the ruthless Roat has followed Hendrix back to his place to retrieve it. When Hendrix leaves for business, the crooks make their move -- and find his blind wife, Susy, alone in the apartment. Soon, a life-threatening game begins between Susy and the thugs."
     },
     {
+      "id": "tt0049366",
+      "type": "movie",
+      "name": "Invasion of the Body Snatchers",
+      "poster": "https://images.metahub.space/poster/medium/tt0049366/img",
+      "posterShape": "poster",
+      "releaseInfo": "1956",
+      "imdbRating": "7.7",
+      "description": "A small-town doctor learns that the population of his community is being replaced by emotionless alien duplicates."
+    },
+    {
+      "id": "tt0230600",
+      "type": "movie",
+      "name": "The Others",
+      "poster": "https://images.metahub.space/poster/medium/tt0230600/img",
+      "posterShape": "poster",
+      "releaseInfo": "2001",
+      "imdbRating": "7.6",
+      "description": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions."
+    },
+    {
       "id": "tt1590089",
       "type": "movie",
       "name": "Confessions",
@@ -559,16 +569,6 @@
       "releaseInfo": "2004",
       "imdbRating": "7.6",
       "description": "Two men awaken to find themselves on the opposite sides of a dead body, each with specific instructions to kill the other, escape or face the consequences. These two are the latest contestants in Jigsaw's games."
-    },
-    {
-      "id": "tt0230600",
-      "type": "movie",
-      "name": "The Others",
-      "poster": "https://images.metahub.space/poster/medium/tt0230600/img",
-      "posterShape": "poster",
-      "releaseInfo": "2001",
-      "imdbRating": "7.6",
-      "description": "Grace is a religious woman who lives in an old house kept dark because her two children, Anne and Nicholas, have a rare sensitivity to light. When the family begins to suspect the house is haunted, Grace fights to protect her children at any cost in the face of strange events and disturbing visions."
     },
     {
       "id": "tt0092991",

@@ -72,17 +72,17 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt35676401",
-      "type": "series",
-      "name": "The Yogurt Shop Murders",
-      "poster": "https://images.metahub.space/poster/medium/tt35676401/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt35926686",
       "type": "series",
       "name": "It Gets Worse",
       "poster": "https://images.metahub.space/poster/medium/tt35926686/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35676401",
+      "type": "series",
+      "name": "The Yogurt Shop Murders",
+      "poster": "https://images.metahub.space/poster/medium/tt35676401/img",
       "posterShape": "poster"
     },
     {

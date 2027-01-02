@@ -11,7 +11,38 @@
     "collection": {
       "layout": "rows",
       "showAll": false,
-      "sources": []
+      "sources": [
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-fantasy_trending_movies",
+          "name": "Trending Fantasy — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-fantasy_trending_shows",
+          "name": "Trending Fantasy — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-fantasy_popular_movies",
+          "name": "Popular Fantasy — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-fantasy_popular_shows",
+          "name": "Popular Fantasy — Series"
+        },
+        {
+          "type": "movie",
+          "catalogId": "hub_genre-fantasy_top_movies",
+          "name": "Top Rated Fantasy — Movies"
+        },
+        {
+          "type": "series",
+          "catalogId": "hub_genre-fantasy_top_shows",
+          "name": "Top Rated Fantasy — Series"
+        }
+      ]
     }
   }
 }

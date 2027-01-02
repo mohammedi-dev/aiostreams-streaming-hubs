@@ -131,10 +131,10 @@
       "description": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family."
     },
     {
-      "id": "tt29868974",
+      "id": "tt0103064",
       "type": "movie",
       "name": "Terminator 2: Judgment Day",
-      "poster": "https://images.metahub.space/poster/medium/tt29868974/img",
+      "poster": "https://images.metahub.space/poster/medium/tt0103064/img",
       "posterShape": "poster",
       "releaseInfo": "1991",
       "imdbRating": "8.6",
@@ -241,16 +241,6 @@
       "description": "Bombs tear through Bombay in 1993, wreaking havoc and polarising the citizens. With perpetrators at large, the state launches a massive man-hunt to unmask the perpetrators behind these events."
     },
     {
-      "id": "tt9900782",
-      "type": "movie",
-      "name": "Kaithi",
-      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
-      "posterShape": "poster",
-      "releaseInfo": "2019",
-      "imdbRating": "8.4",
-      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
-    },
-    {
       "id": "tt5959980",
       "type": "movie",
       "name": "Vada Chennai",
@@ -261,6 +251,16 @@
       "description": "Anbu, a young carrom player in North Chennai becomes inadvertently involved in an ongoing conflict between two local gangsters."
     },
     {
+      "id": "tt9900782",
+      "type": "movie",
+      "name": "Kaithi",
+      "poster": "https://images.metahub.space/poster/medium/tt9900782/img",
+      "posterShape": "poster",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4",
+      "description": "Dilli, a convicted criminal, is out on parole to meet his daughter. However, a drug bust sets him off on a mission to save the life of police officers."
+    },
+    {
       "id": "tt1345836",
       "type": "movie",
       "name": "The Dark Knight Rises",
@@ -269,16 +269,6 @@
       "releaseInfo": "2012",
       "imdbRating": "8.4",
       "description": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy."
-    },
-    {
-      "id": "tt0078788",
-      "type": "movie",
-      "name": "Apocalypse Now",
-      "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
-      "posterShape": "poster",
-      "releaseInfo": "1979",
-      "imdbRating": "8.4",
-      "description": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory."
     },
     {
       "id": "tt0090605",
@@ -301,6 +291,26 @@
       "description": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store."
     },
     {
+      "id": "tt0078788",
+      "type": "movie",
+      "name": "Apocalypse Now",
+      "poster": "https://images.metahub.space/poster/medium/tt0078788/img",
+      "posterShape": "poster",
+      "releaseInfo": "1979",
+      "imdbRating": "8.4",
+      "description": "At the height of the Vietnam war, Captain Benjamin Willard is sent on a dangerous mission that, officially, \"does not exist, nor will it ever exist.\" His goal is to locate - and eliminate - a mysterious Green Beret Colonel named Walter Kurtz, who has been leading his personal army on illegal guerrilla missions into enemy territory."
+    },
+    {
+      "id": "tt0376127",
+      "type": "movie",
+      "name": "Anniyan",
+      "poster": "https://images.metahub.space/poster/medium/tt0376127/img",
+      "posterShape": "poster",
+      "releaseInfo": "2005",
+      "imdbRating": "8.4",
+      "description": "Unable to tolerate society's injustices and devastated by rejection from the woman he loves, a meek lawyer develops a split personality: one side a vengeful vigilante killer punishing evildoers, the other a dashing playboy capable of winning her heart. Complications arise when the three sides begin to collide."
+    },
+    {
       "id": "tt15239678",
       "type": "movie",
       "name": "Dune: Part Two",
@@ -319,16 +329,6 @@
       "releaseInfo": "2018",
       "imdbRating": "8.4",
       "description": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension."
-    },
-    {
-      "id": "tt0376127",
-      "type": "movie",
-      "name": "Anniyan",
-      "poster": "https://images.metahub.space/poster/medium/tt0376127/img",
-      "posterShape": "poster",
-      "releaseInfo": "2005",
-      "imdbRating": "8.4",
-      "description": "Unable to tolerate society's injustices and devastated by rejection from the woman he loves, a meek lawyer develops a split personality: one side a vengeful vigilante killer punishing evildoers, the other a dashing playboy capable of winning her heart. Complications arise when the three sides begin to collide."
     },
     {
       "id": "tt2380307",
@@ -371,16 +371,6 @@
       "description": "When Sarpatta Parambarai is challenged to a do-or-die match, Kabilan, a young labourer, must choose whether to put on the gloves himself and lead his clan to victory, or be dissuaded by his disapproving mother and dangerous politics."
     },
     {
-      "id": "tt0082971",
-      "type": "movie",
-      "name": "Raiders of the Lost Ark",
-      "poster": "https://images.metahub.space/poster/medium/tt0082971/img",
-      "posterShape": "poster",
-      "releaseInfo": "1981",
-      "imdbRating": "8.4",
-      "description": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime."
-    },
-    {
       "id": "tt4154756",
       "type": "movie",
       "name": "Avengers: Infinity War",
@@ -389,6 +379,16 @@
       "releaseInfo": "2018",
       "imdbRating": "8.4",
       "description": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain."
+    },
+    {
+      "id": "tt0082971",
+      "type": "movie",
+      "name": "Raiders of the Lost Ark",
+      "poster": "https://images.metahub.space/poster/medium/tt0082971/img",
+      "posterShape": "poster",
+      "releaseInfo": "1981",
+      "imdbRating": "8.4",
+      "description": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime."
     },
     {
       "id": "tt5074352",
@@ -421,6 +421,16 @@
       "description": "Obsessive master thief Neil McCauley leads a top-notch crew on various daring heists throughout Los Angeles while determined detective Vincent Hanna pursues him without rest. Each man recognizes and respects the ability and the dedication of the other even though they are aware their cat-and-mouse game may end in violence."
     },
     {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Wildwood",
+      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "description": "A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition."
+    },
+    {
       "id": "tt7060344",
       "type": "movie",
       "name": "Ratsasan",
@@ -429,16 +439,6 @@
       "releaseInfo": "2018",
       "imdbRating": "8.3",
       "description": "A serial killer is murdering school girls, and a newbie cop has to track him down before the victim count increases."
-    },
-    {
-      "id": "tt30472557",
-      "type": "movie",
-      "name": "Chainsaw Man - The Movie: Reze Arc",
-      "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "8.3",
-      "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
     },
     {
       "id": "tt0119698",
@@ -451,14 +451,14 @@
       "description": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict."
     },
     {
-      "id": "tt2056785",
+      "id": "tt30472557",
       "type": "movie",
-      "name": "Wildwood",
-      "poster": "https://images.metahub.space/poster/medium/tt2056785/img",
+      "name": "Chainsaw Man - The Movie: Reze Arc",
+      "poster": "https://images.metahub.space/poster/medium/tt30472557/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
+      "releaseInfo": "2025",
       "imdbRating": "8.3",
-      "description": "A headstrong teenager sets off to a forest outside Portland to find her kidnapped brother and navigates a world of talking animals, bandits, and powerful figures driven by grief and ambition."
+      "description": "In a world where devils are born from humanity’s fears, Denji has only ever dreamed of living a simple life, eating good food, finding happiness, and experiencing the warmth of being loved. Then, one rainy afternoon, fate leads him to Reze, a mysterious girl working at a small café. With her disarming smile, playful charm, and unexpected kindness, she offers Denji something he has rarely known—a glimpse of an ordinary life beyond bloodshed and chaos."
     },
     {
       "id": "tt26548265",
@@ -471,16 +471,6 @@
       "description": "A barber seeks vengeance after his home is burglarized, cryptically telling police his \"lakshmi\" has been taken, leaving them uncertain if it's a person or object. His quest to recover the elusive \"lakshmi\" unfolds."
     },
     {
-      "id": "tt0364569",
-      "type": "movie",
-      "name": "Oldboy",
-      "poster": "https://images.metahub.space/poster/medium/tt0364569/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "8.3",
-      "description": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors."
-    },
-    {
       "id": "tt1049413",
       "type": "movie",
       "name": "Up",
@@ -489,6 +479,16 @@
       "releaseInfo": "2009",
       "imdbRating": "8.3",
       "description": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life."
+    },
+    {
+      "id": "tt0364569",
+      "type": "movie",
+      "name": "Oldboy",
+      "poster": "https://images.metahub.space/poster/medium/tt0364569/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.3",
+      "description": "With no clue how he came to be imprisoned, drugged and tortured for 15 years, a desperate man seeks revenge on his captors."
     },
     {
       "id": "tt0056172",
@@ -501,14 +501,14 @@
       "description": "During World War I, English officer Thomas Edward 'T.E.' Lawrence sets out to unite and lead the diverse, often warring, Arab tribes to fight the Turks."
     },
     {
-      "id": "tt0082096",
+      "id": "tt0062622",
       "type": "movie",
-      "name": "Das Boot",
-      "poster": "https://images.metahub.space/poster/medium/tt0082096/img",
+      "name": "2001: A Space Odyssey",
+      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
       "posterShape": "poster",
-      "releaseInfo": "1981",
+      "releaseInfo": "1968",
       "imdbRating": "8.3",
-      "description": "A German submarine hunts allied ships during the Second World War, but it soon becomes the hunted. The crew tries to survive below the surface, while stretching both the boat and themselves to their limits."
+      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
     },
     {
       "id": "tt33764258",
@@ -521,14 +521,24 @@
       "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point."
     },
     {
-      "id": "tt0062622",
+      "id": "tt0082096",
       "type": "movie",
-      "name": "2001: A Space Odyssey",
-      "poster": "https://images.metahub.space/poster/medium/tt0062622/img",
+      "name": "Das Boot",
+      "poster": "https://images.metahub.space/poster/medium/tt0082096/img",
       "posterShape": "poster",
-      "releaseInfo": "1968",
+      "releaseInfo": "1981",
       "imdbRating": "8.3",
-      "description": "Humanity finds a mysterious object buried beneath the lunar surface and sets off to find its origins with the help of HAL 9000, the world's most advanced super computer."
+      "description": "A German submarine hunts allied ships during the Second World War, but it soon becomes the hunted. The crew tries to survive below the surface, while stretching both the boat and themselves to their limits."
+    },
+    {
+      "id": "tt0086190",
+      "type": "movie",
+      "name": "Return of the Jedi",
+      "poster": "https://images.metahub.space/poster/medium/tt0086190/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
+      "description": "Luke Skywalker leads a mission to rescue his friend Han Solo from the clutches of Jabba the Hutt, the Emperor prepares to crush the Rebellion with a more powerful Death Star, and the Rebel fleet mounts a massive attack on the space station. Luke Skywalker confronts Darth Vader in a final climactic duel before the evil Emperor."
     },
     {
       "id": "tt9179430",
@@ -551,16 +561,6 @@
       "description": "Batman has stopped the reign of terror that The Mutants had cast upon his city.  Now an old foe wants a reunion and the government wants The Man of Steel to put a stop to Batman."
     },
     {
-      "id": "tt0086190",
-      "type": "movie",
-      "name": "Return of the Jedi",
-      "poster": "https://images.metahub.space/poster/medium/tt0086190/img",
-      "posterShape": "poster",
-      "releaseInfo": "1983",
-      "imdbRating": "8.3",
-      "description": "Luke Skywalker leads a mission to rescue his friend Han Solo from the clutches of Jabba the Hutt, the Emperor prepares to crush the Rebellion with a more powerful Death Star, and the Rebel fleet mounts a massive attack on the space station. Luke Skywalker confronts Darth Vader in a final climactic duel before the evil Emperor."
-    },
-    {
       "id": "tt32820897",
       "type": "movie",
       "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
@@ -569,6 +569,16 @@
       "releaseInfo": "2025",
       "imdbRating": "8.3",
       "description": "The Demon Slayer Corps are drawn into the Infinity Castle, where Tanjiro, Nezuko, and the Hashira face terrifying Upper Rank demons in a desperate fight as the final battle against Muzan Kibutsuji begins."
+    },
+    {
+      "id": "tt0266543",
+      "type": "movie",
+      "name": "Finding Nemo",
+      "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
+      "posterShape": "poster",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
+      "description": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more along the way."
     },
     {
       "id": "tt0095016",
@@ -589,16 +599,6 @@
       "releaseInfo": "2017",
       "imdbRating": "8.2",
       "description": "When Mahendra, the son of Bāhubali, learns about his heritage, he begins to look for answers. His story is juxtaposed with past events that unfolded in the Mahishmati Kingdom."
-    },
-    {
-      "id": "tt0266543",
-      "type": "movie",
-      "name": "Finding Nemo",
-      "poster": "https://images.metahub.space/poster/medium/tt0266543/img",
-      "posterShape": "poster",
-      "releaseInfo": "2003",
-      "imdbRating": "8.2",
-      "description": "Nemo, an adventurous young clownfish, is unexpectedly taken from his Great Barrier Reef home to a dentist's office aquarium. It's up to his worrisome father Marlin and a friendly but forgetful fish Dory to bring Nemo home -- meeting vegetarian sharks, surfer dude turtles, hypnotic jellyfish, hungry seagulls, and more along the way."
     }
   ]
 }

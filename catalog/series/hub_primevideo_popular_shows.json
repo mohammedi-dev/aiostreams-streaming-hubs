@@ -181,16 +181,6 @@
       "description": "A former Navy SEAL officer investigates why his entire platoon was ambushed during a high-stakes covert mission."
     },
     {
-      "id": "tt13589004",
-      "type": "series",
-      "name": "The Twelve",
-      "poster": "https://images.metahub.space/poster/medium/tt13589004/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
-      "description": "Behind the facade of their anonymity of jury duty twelve ordinary people bring with them their own histories. Lives that are as complex as the trial, full of fractured dreams, shameful secrets, hope, fears, personal trauma and prejudice."
-    },
-    {
       "id": "tt4687880",
       "type": "series",
       "name": "Goliath",
@@ -199,6 +189,16 @@
       "releaseInfo": "2016",
       "imdbRating": "8.1",
       "description": "Once a powerful lawyer, Billy McBride is now burned out and washed up, spending more time in a bar than a courtroom. When he reluctantly agrees to pursue a wrongful death lawsuit against the biggest client of Cooperman & McBride, the massive law firm he helped create, Billy and his ragtag team uncover a vast and deadly conspiracy, pitting them all in a life or death trial against the ultimate Goliath."
+    },
+    {
+      "id": "tt13589004",
+      "type": "series",
+      "name": "The Twelve",
+      "poster": "https://images.metahub.space/poster/medium/tt13589004/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "description": "Behind the facade of their anonymity of jury duty twelve ordinary people bring with them their own histories. Lives that are as complex as the trial, full of fractured dreams, shameful secrets, hope, fears, personal trauma and prejudice."
     },
     {
       "id": "tt27792190",
@@ -301,16 +301,6 @@
       "description": "To save her family, Persephone marries a cold, distant duke - never expecting to awaken a love that could change them both forever."
     },
     {
-      "id": "tt35618070",
-      "type": "series",
-      "name": "Sterling Point",
-      "poster": "https://images.metahub.space/poster/medium/tt35618070/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "description": "After discovering she's inherited a remote island in Canada from the estranged grandfather she was never allowed to meet, 17-year-old Annie Jacobson decides to investigate, pulling her into a world of buried secrets, unexpected sisterhood, and the complicated family history she was never meant to find."
-    },
-    {
       "id": "tt31812476",
       "type": "series",
       "name": "Beast Games",
@@ -331,6 +321,16 @@
       "description": "Former British soldier Jonathan Pine navigates the shadowy recesses of Whitehall and Washington where an unholy alliance operates between the intelligence community and the secret arms trade. To infiltrate the inner circle of lethal arms dealer Richard Onslow Roper, Pine must himself become a criminal."
     },
     {
+      "id": "tt35618070",
+      "type": "series",
+      "name": "Sterling Point",
+      "poster": "https://images.metahub.space/poster/medium/tt35618070/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "description": "After discovering she's inherited a remote island in Canada from the estranged grandfather she was never allowed to meet, 17-year-old Annie Jacobson decides to investigate, pulling her into a world of buried secrets, unexpected sisterhood, and the complicated family history she was never meant to find."
+    },
+    {
       "id": "tt4955642",
       "type": "series",
       "name": "The Good Place",
@@ -339,6 +339,16 @@
       "releaseInfo": "2016",
       "imdbRating": "8.2",
       "description": "Eleanor Shellstrop, an ordinary woman who, through an extraordinary string of events, enters the afterlife where she comes to realize that she hasn't been a very good person. With the help of her wise afterlife mentor, she's determined to shed her old way of living and discover the awesome (or at least the pretty good) person within."
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob SquarePants",
+      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
+      "posterShape": "poster",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
+      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
     },
     {
       "id": "tt5687612",
@@ -351,6 +361,16 @@
       "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights."
     },
     {
+      "id": "tt15428778",
+      "type": "series",
+      "name": "Mayfair Witches",
+      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
+    },
+    {
       "id": "tt0452046",
       "type": "series",
       "name": "Criminal Minds",
@@ -361,16 +381,6 @@
       "description": "A group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub."
     },
     {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob SquarePants",
-      "poster": "https://images.metahub.space/poster/medium/tt0206512/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.3",
-      "description": "Deep down in the Pacific Ocean in the subterranean city of Bikini Bottom lives a square yellow sponge named SpongeBob SquarePants. SpongeBob lives in a pineapple with his pet snail, Gary, loves his job as a fry cook at the Krusty Krab, and has a knack for getting into all kinds of trouble without really trying. When he's not getting on the nerves of his cranky next door neighbor Squidward, SpongeBob can usually be found smack in the middle of all sorts of strange situations with his best buddy, the simple yet lovable starfish, Patrick, or his thrill-seeking surfer-girl squirrel pal, Sandy Cheeks."
-    },
-    {
       "id": "tt1839578",
       "type": "series",
       "name": "Person of Interest",
@@ -379,16 +389,6 @@
       "releaseInfo": "2011",
       "imdbRating": "8.4",
       "description": "John Reese, former CIA paramilitary operative, is presumed dead and teams up with reclusive billionaire Finch to prevent violent crimes in New York City by initiating their own type of justice. With the special training that Reese has had in Covert Operations and Finch's genius software inventing mind, the two are a perfect match for the job that they have to complete. With the help of surveillance equipment, they work \"outside the law\" and get the right criminal behind bars. "
-    },
-    {
-      "id": "tt0096639",
-      "type": "series",
-      "name": "Lonesome Dove",
-      "poster": "https://images.metahub.space/poster/medium/tt0096639/img",
-      "posterShape": "poster",
-      "releaseInfo": "1989",
-      "imdbRating": "8.6",
-      "description": "A pair of longtime friends and former Texas Rangers crave one last adventure before hanging-up their spurs. After stealing over a thousand head of cattle from rustlers south of the border, they recruit an unlikely crew of hands to drive the herd 3,000 miles north to the grasslands of Montana."
     },
     {
       "id": "tt2661044",
@@ -411,34 +411,14 @@
       "description": "A group of vigilantes known informally as “The Boys” set out to take down corrupt superheroes with no more than blue-collar grit and a willingness to fight dirty."
     },
     {
-      "id": "tt15428778",
+      "id": "tt0096639",
       "type": "series",
-      "name": "Mayfair Witches",
-      "poster": "https://images.metahub.space/poster/medium/tt15428778/img",
+      "name": "Lonesome Dove",
+      "poster": "https://images.metahub.space/poster/medium/tt0096639/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
-    },
-    {
-      "id": "tt1844624",
-      "type": "series",
-      "name": "American Horror Story",
-      "poster": "https://images.metahub.space/poster/medium/tt1844624/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "7.9",
-      "description": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp."
-    },
-    {
-      "id": "tt12637874",
-      "type": "series",
-      "name": "Fallout",
-      "poster": "https://images.metahub.space/poster/medium/tt12637874/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
-      "description": "The story of haves and have-nots in a world in which there's almost nothing left to have. 200 years after the apocalypse, the gentle denizens of luxury fallout shelters are forced to return to the irradiated hellscape their ancestors left behind — and are shocked to discover an incredibly complex, gleefully weird, and highly violent universe waiting for them."
+      "releaseInfo": "1989",
+      "imdbRating": "8.6",
+      "description": "A pair of longtime friends and former Texas Rangers crave one last adventure before hanging-up their spurs. After stealing over a thousand head of cattle from rustlers south of the border, they recruit an unlikely crew of hands to drive the herd 3,000 miles north to the grasslands of Montana."
     },
     {
       "id": "tt0182576",
@@ -451,14 +431,14 @@
       "description": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues."
     },
     {
-      "id": "tt8270592",
+      "id": "tt12637874",
       "type": "series",
-      "name": "Miss Scarlet",
-      "poster": "https://images.metahub.space/poster/medium/tt8270592/img",
+      "name": "Fallout",
+      "poster": "https://images.metahub.space/poster/medium/tt12637874/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "7.7",
-      "description": "When Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner... step forward a detective known as the Duke. Eliza and The Duke strike up a mismatched, fiery relationship as they team up to solve crime in the murkiest depths of 1880’s London."
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "description": "The story of haves and have-nots in a world in which there's almost nothing left to have. 200 years after the apocalypse, the gentle denizens of luxury fallout shelters are forced to return to the irradiated hellscape their ancestors left behind — and are shocked to discover an incredibly complex, gleefully weird, and highly violent universe waiting for them."
     },
     {
       "id": "tt0487831",
@@ -471,6 +451,26 @@
       "description": "The comedic misadventures of Roy, Moss, and their grifting supervisor Jen, a 'motley crew' of IT support workers at a large corporation headed by a hotheaded yuppie."
     },
     {
+      "id": "tt1844624",
+      "type": "series",
+      "name": "American Horror Story",
+      "poster": "https://images.metahub.space/poster/medium/tt1844624/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "7.9",
+      "description": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp."
+    },
+    {
+      "id": "tt8270592",
+      "type": "series",
+      "name": "Miss Scarlet",
+      "poster": "https://images.metahub.space/poster/medium/tt8270592/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "7.7",
+      "description": "When Eliza Scarlet's father dies, he leaves her penniless, but she resolves to continue his detective agency. To operate in a male-dominated world, though, she needs a partner... step forward a detective known as the Duke. Eliza and The Duke strike up a mismatched, fiery relationship as they team up to solve crime in the murkiest depths of 1880’s London."
+    },
+    {
       "id": "tt0491738",
       "type": "series",
       "name": "Psych",
@@ -479,6 +479,26 @@
       "releaseInfo": "2006",
       "imdbRating": "8.4",
       "description": "When a novice sleuth convinces the police he has psychic powers, he and his reluctant best friend are hired on as consultants to help solve complicated cases."
+    },
+    {
+      "id": "tt2303687",
+      "type": "series",
+      "name": "Line of Duty",
+      "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.7",
+      "description": "British crime drama series following a team of elite detectives tasked with investigating police corruption."
+    },
+    {
+      "id": "tt0071042",
+      "type": "series",
+      "name": "The Rockford Files",
+      "poster": "https://images.metahub.space/poster/medium/tt0071042/img",
+      "posterShape": "poster",
+      "releaseInfo": "1974",
+      "imdbRating": "8.2",
+      "description": "Cranky but likable L.A. PI Jim Rockford pulls no punches (but takes plenty of them). An ex-con sent to the slammer for a crime he didn't commit, Rockford takes on cases others don't want, aided by his tough old man, his lawyer girlfriend and some shady associates from his past."
     },
     {
       "id": "tt33539520",
@@ -511,16 +531,6 @@
       "description": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the Intelligence Unit that combats the city's major offenses - organized crime, drug trafficking, high profile murders and beyond."
     },
     {
-      "id": "tt2303687",
-      "type": "series",
-      "name": "Line of Duty",
-      "poster": "https://images.metahub.space/poster/medium/tt2303687/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "8.7",
-      "description": "British crime drama series following a team of elite detectives tasked with investigating police corruption."
-    },
-    {
       "id": "tt41939482",
       "type": "series",
       "name": "Sacred Jewel",
@@ -529,26 +539,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.3",
       "description": "Set in the year 1258 during the Goryeo Dynasty, as a 30-year war with the Mongols nears defeat, a convoy sets out on a perilous mission to recover the sacred national relic, the Avalokitesvara Jewel."
-    },
-    {
-      "id": "tt0071042",
-      "type": "series",
-      "name": "The Rockford Files",
-      "poster": "https://images.metahub.space/poster/medium/tt0071042/img",
-      "posterShape": "poster",
-      "releaseInfo": "1974",
-      "imdbRating": "8.2",
-      "description": "Cranky but likable L.A. PI Jim Rockford pulls no punches (but takes plenty of them). An ex-con sent to the slammer for a crime he didn't commit, Rockford takes on cases others don't want, aided by his tough old man, his lawyer girlfriend and some shady associates from his past."
-    },
-    {
-      "id": "tt1119644",
-      "type": "series",
-      "name": "Fringe",
-      "poster": "https://images.metahub.space/poster/medium/tt1119644/img",
-      "posterShape": "poster",
-      "releaseInfo": "2008",
-      "imdbRating": "8.4",
-      "description": "An F.B.I. agent is forced to work with an institutionalized scientist and his son in order to rationalize a brewing storm of unexplained phenomena."
     },
     {
       "id": "tt0106004",
@@ -561,14 +551,14 @@
       "description": "After many years spent at the “Cheers” bar, Frasier moves back home to Seattle to work as a radio psychiatrist after his policeman father gets shot in the hip on duty."
     },
     {
-      "id": "tt15017118",
+      "id": "tt33305711",
       "type": "series",
-      "name": "Dark Winds",
-      "poster": "https://images.metahub.space/poster/medium/tt15017118/img",
+      "name": "Amandaland",
+      "poster": "https://images.metahub.space/poster/medium/tt33305711/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.7",
-      "description": "Follows Leaphorn and Chee, two Navajo police officers in the 1970s Southwest that are forced to challenge their own spiritual beliefs when they search for clues in a double murder case."
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "description": "Post her divorce, Amanda has had to downsize and up sticks to South Harlesden, or as the Estate Agent calls it SoHa (definitely not the area around Wormwood Scrubs prison). With both Manus and Georgie now at secondary school, Amanda has to try and get her head around raising teenagers, dealing with modern motherhood horrors like teenage drinking, fake Instagram accounts and eco anxiety. Spin off from Motherland."
     },
     {
       "id": "tt0758745",
@@ -581,14 +571,24 @@
       "description": "The trials and triumphs of life in the small town of Dillon, Texas, where high school football is everything."
     },
     {
-      "id": "tt33305711",
+      "id": "tt1119644",
       "type": "series",
-      "name": "Amandaland",
-      "poster": "https://images.metahub.space/poster/medium/tt33305711/img",
+      "name": "Fringe",
+      "poster": "https://images.metahub.space/poster/medium/tt1119644/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "description": "Post her divorce, Amanda has had to downsize and up sticks to South Harlesden, or as the Estate Agent calls it SoHa (definitely not the area around Wormwood Scrubs prison). With both Manus and Georgie now at secondary school, Amanda has to try and get her head around raising teenagers, dealing with modern motherhood horrors like teenage drinking, fake Instagram accounts and eco anxiety. Spin off from Motherland."
+      "releaseInfo": "2008",
+      "imdbRating": "8.4",
+      "description": "An F.B.I. agent is forced to work with an institutionalized scientist and his son in order to rationalize a brewing storm of unexplained phenomena."
+    },
+    {
+      "id": "tt15017118",
+      "type": "series",
+      "name": "Dark Winds",
+      "poster": "https://images.metahub.space/poster/medium/tt15017118/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "description": "Follows Leaphorn and Chee, two Navajo police officers in the 1970s Southwest that are forced to challenge their own spiritual beliefs when they search for clues in a double murder case."
     },
     {
       "id": "tt4803766",
@@ -621,6 +621,16 @@
       "description": "Los Angeles homicide detective, Lieutenant Columbo, uses his humble ways and ingenuous demeanor to root out even the most well-concealed crimes."
     },
     {
+      "id": "tt2243973",
+      "type": "series",
+      "name": "Hannibal",
+      "poster": "https://images.metahub.space/poster/medium/tt2243973/img",
+      "posterShape": "poster",
+      "releaseInfo": "2013",
+      "imdbRating": "8.5",
+      "description": "Explores the early relationship between renowned psychiatrist Hannibal Lecter and a young FBI criminal profiler who is haunted by his ability to empathize with serial killers."
+    },
+    {
       "id": "tt0437005",
       "type": "series",
       "name": "Hell's Kitchen",
@@ -641,36 +651,6 @@
       "description": "A century-old vampire from New Orleans reunites with an ailing journalist to recount his life of bloodlust and his tumultuous relationship with the rakish Frenchman who turned him."
     },
     {
-      "id": "tt2243973",
-      "type": "series",
-      "name": "Hannibal",
-      "poster": "https://images.metahub.space/poster/medium/tt2243973/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.5",
-      "description": "Explores the early relationship between renowned psychiatrist Hannibal Lecter and a young FBI criminal profiler who is haunted by his ability to empathize with serial killers."
-    },
-    {
-      "id": "tt13833978",
-      "type": "series",
-      "name": "The Lincoln Lawyer",
-      "poster": "https://images.metahub.space/poster/medium/tt13833978/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
-      "description": "Hotshot LA defense attorney Mickey Haller will do whatever it takes to win as he navigates the criminal justice system from his trademark Lincoln."
-    },
-    {
-      "id": "tt32409123",
-      "type": "series",
-      "name": "Death Valley",
-      "poster": "https://images.metahub.space/poster/medium/tt32409123/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "description": "Thrown together by the murder of John's neighbour, John and Janie are an odd, yet hilarious duo with opposing instincts. Every week, they get to the bottom of gripping murders, with various stunning Welsh locations providing a backdrop to their investigations."
-    },
-    {
       "id": "tt0303461",
       "type": "series",
       "name": "Firefly",
@@ -681,14 +661,14 @@
       "description": "In the year 2517, the universe is a vast frontier where lawlessness reigns and adventure awaits! Join Captain Malcolm Reynolds and his ragtag crew aboard the spaceship Serenity as they navigate the fringes of society, battling the oppressive Alliance and facing off against ruthless bounty hunters."
     },
     {
-      "id": "tt6741278",
+      "id": "tt32409123",
       "type": "series",
-      "name": "INVINCIBLE",
-      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
+      "name": "Death Valley",
+      "poster": "https://images.metahub.space/poster/medium/tt32409123/img",
       "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7",
-      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "Thrown together by the murder of John's neighbour, John and Janie are an odd, yet hilarious duo with opposing instincts. Every week, they get to the bottom of gripping murders, with various stunning Welsh locations providing a backdrop to their investigations."
     },
     {
       "id": "tt30460310",
@@ -711,6 +691,26 @@
       "description": "London detectives investigate crimes from the past, unravelling secrets left buried for years."
     },
     {
+      "id": "tt13833978",
+      "type": "series",
+      "name": "The Lincoln Lawyer",
+      "poster": "https://images.metahub.space/poster/medium/tt13833978/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "description": "Hotshot LA defense attorney Mickey Haller will do whatever it takes to win as he navigates the criminal justice system from his trademark Lincoln."
+    },
+    {
+      "id": "tt6741278",
+      "type": "series",
+      "name": "INVINCIBLE",
+      "poster": "https://images.metahub.space/poster/medium/tt6741278/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
+    },
+    {
       "id": "tt1442464",
       "type": "series",
       "name": "The Middle",
@@ -719,55 +719,6 @@
       "releaseInfo": "2009",
       "imdbRating": "7.7",
       "description": "The daily mishaps of a married woman and her semi-dysfunctional family and their attempts to survive life in general in the city of Orson, Indiana."
-    },
-    {
-      "id": "tt1219024",
-      "type": "series",
-      "name": "Castle",
-      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
-      "posterShape": "poster",
-      "releaseInfo": "2009",
-      "imdbRating": "8.1",
-      "description": "Successful author Richard Castle teams up with NYPD Detective Kate Beckett to solve complex murder cases."
-    },
-    {
-      "id": "tt3455408",
-      "type": "series",
-      "name": "The Curse of Oak Island",
-      "poster": "https://images.metahub.space/poster/medium/tt3455408/img",
-      "posterShape": "poster",
-      "releaseInfo": "2014",
-      "imdbRating": "6.8",
-      "description": "Follow brothers Marty and Rick Lagina through their effort to find the speculated - and as of yet undiscovered - buried treasure believed to have been concealed through extraordinary means on Oak Island."
-    },
-    {
-      "id": "tt26459667",
-      "type": "series",
-      "name": "The Audacity",
-      "poster": "https://images.metahub.space/poster/medium/tt26459667/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
-    },
-    {
-      "id": "tt0115167",
-      "type": "series",
-      "name": "Everybody Loves Raymond",
-      "poster": "https://images.metahub.space/poster/medium/tt0115167/img",
-      "posterShape": "poster",
-      "releaseInfo": "1996",
-      "imdbRating": "7.3",
-      "description": "Ray Barone is a successful sportswriter living on Long Island with his wife Debra, daughter Ally, and twin sons, Geoffrey and Michael. Ray's meddling parents, Frank and Marie, and brother, Robert, live directly across the street."
-    },
-    {
-      "id": "tt14016500",
-      "type": "series",
-      "name": "The Summer I Turned Pretty",
-      "poster": "https://images.metahub.space/poster/medium/tt14016500/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.2",
-      "description": "A love triangle between one girl and two brothers. A story about first love, first heartbreak, and the magic of that one perfect summer."
     },
     {
       "id": "tt21444192",
@@ -780,6 +731,45 @@
       "description": "On their way from Egypt to the promised land, Moses and his family struggle to manage the hardest part of their nation's journey: the people."
     },
     {
+      "id": "tt1219024",
+      "type": "series",
+      "name": "Castle",
+      "poster": "https://images.metahub.space/poster/medium/tt1219024/img",
+      "posterShape": "poster",
+      "releaseInfo": "2009",
+      "imdbRating": "8.1",
+      "description": "Successful author Richard Castle teams up with NYPD Detective Kate Beckett to solve complex murder cases."
+    },
+    {
+      "id": "tt0115167",
+      "type": "series",
+      "name": "Everybody Loves Raymond",
+      "poster": "https://images.metahub.space/poster/medium/tt0115167/img",
+      "posterShape": "poster",
+      "releaseInfo": "1996",
+      "imdbRating": "7.3",
+      "description": "Ray Barone is a successful sportswriter living on Long Island with his wife Debra, daughter Ally, and twin sons, Geoffrey and Michael. Ray's meddling parents, Frank and Marie, and brother, Robert, live directly across the street."
+    },
+    {
+      "id": "tt26459667",
+      "type": "series",
+      "name": "The Audacity",
+      "poster": "https://images.metahub.space/poster/medium/tt26459667/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "description": "Inside the bubble of Silicon Valley, a data-mining CEO strives to turn insight and influence into profit and power in this darkly comedic look at the warped dreams, outsized egos, and ethical lapses of the self-styled inventors of the future."
+    },
+    {
+      "id": "tt31259038",
+      "type": "series",
+      "name": "I, Jack Wright",
+      "poster": "https://images.metahub.space/poster/medium/tt31259038/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "description": "When Jack's will reveals his fortune largely excluded his third wife and sons, detectives Morgan and Jones suspect murder. The Wright family feud intensifies as all become suspects."
+    },
+    {
       "id": "tt2375692",
       "type": "series",
       "name": "Black Sails",
@@ -790,14 +780,24 @@
       "description": "The pirate adventures of Captain Flint and his men twenty years prior to Robert Louis Stevenson’s classic “Treasure Island.” Flint, the most brilliant and most feared pirate captain of his day, takes on a fast-talking young addition to his crew who goes by the name John Silver. Threatened with extinction on all sides, they fight for the survival of New Providence Island, the most notorious criminal haven of its day – a debauched paradise teeming with pirates, prostitutes, thieves and fortune seekers, a place defined by both its enlightened ideals and its stunning brutality."
     },
     {
-      "id": "tt12004706",
+      "id": "tt3455408",
       "type": "series",
-      "name": "Panchayat",
-      "poster": "https://images.metahub.space/poster/medium/tt12004706/img",
+      "name": "The Curse of Oak Island",
+      "poster": "https://images.metahub.space/poster/medium/tt3455408/img",
       "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "9.0",
-      "description": "A comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a Panchayat office in a remote village of Uttar Pradesh."
+      "releaseInfo": "2014",
+      "imdbRating": "6.8",
+      "description": "Follow brothers Marty and Rick Lagina through their effort to find the speculated - and as of yet undiscovered - buried treasure believed to have been concealed through extraordinary means on Oak Island."
+    },
+    {
+      "id": "tt14016500",
+      "type": "series",
+      "name": "The Summer I Turned Pretty",
+      "poster": "https://images.metahub.space/poster/medium/tt14016500/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
+      "description": "A love triangle between one girl and two brothers. A story about first love, first heartbreak, and the magic of that one perfect summer."
     }
   ]
 }

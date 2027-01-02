@@ -21,16 +21,6 @@
       "description": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame."
     },
     {
-      "id": "tt32268691",
-      "type": "movie",
-      "name": "Onslaught",
-      "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.4",
-      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter."
-    },
-    {
       "id": "tt26657236",
       "type": "movie",
       "name": "Backrooms",
@@ -41,14 +31,24 @@
       "description": "A strange doorway appears in the basement of a furniture showroom."
     },
     {
-      "id": "tt27403986",
+      "id": "tt1160419",
       "type": "movie",
-      "name": "Juror #2",
-      "poster": "https://images.metahub.space/poster/medium/tt27403986/img",
+      "name": "Dune",
+      "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "description": "While serving as a juror in a high profile murder trial, family man Justin Kemp finds himself struggling with a serious moral dilemma…one he could use to sway the jury verdict and potentially convict—or free—the accused killer."
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive."
+    },
+    {
+      "id": "tt32268691",
+      "type": "movie",
+      "name": "Onslaught",
+      "poster": "https://images.metahub.space/poster/medium/tt32268691/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.4",
+      "description": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter."
     },
     {
       "id": "tt27165187",
@@ -71,6 +71,16 @@
       "description": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails."
     },
     {
+      "id": "tt1598822",
+      "type": "movie",
+      "name": "New Year's Eve",
+      "poster": "https://images.metahub.space/poster/medium/tt1598822/img",
+      "posterShape": "poster",
+      "releaseInfo": "2011",
+      "imdbRating": "5.6",
+      "description": "The lives of several couples and singles in New York intertwine over the course of New Year's Eve."
+    },
+    {
       "id": "tt33095251",
       "type": "movie",
       "name": "Tony",
@@ -79,16 +89,6 @@
       "releaseInfo": "2026",
       "imdbRating": "7.2",
       "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life."
-    },
-    {
-      "id": "tt0066999",
-      "type": "movie",
-      "name": "Dirty Harry",
-      "poster": "https://images.metahub.space/poster/medium/tt0066999/img",
-      "posterShape": "poster",
-      "releaseInfo": "1971",
-      "imdbRating": "7.7",
-      "description": "When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath."
     },
     {
       "id": "tt0113497",
@@ -111,6 +111,26 @@
       "description": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed."
     },
     {
+      "id": "tt27403986",
+      "type": "movie",
+      "name": "Juror #2",
+      "poster": "https://images.metahub.space/poster/medium/tt27403986/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "description": "While serving as a juror in a high profile murder trial, family man Justin Kemp finds himself struggling with a serious moral dilemma…one he could use to sway the jury verdict and potentially convict—or free—the accused killer."
+    },
+    {
+      "id": "tt15239678",
+      "type": "movie",
+      "name": "Dune: Part Two",
+      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
+      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee."
+    },
+    {
       "id": "tt17490712",
       "type": "movie",
       "name": "Mortal Kombat II",
@@ -121,14 +141,14 @@
       "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
     },
     {
-      "id": "tt1598822",
+      "id": "tt0066999",
       "type": "movie",
-      "name": "New Year's Eve",
-      "poster": "https://images.metahub.space/poster/medium/tt1598822/img",
+      "name": "Dirty Harry",
+      "poster": "https://images.metahub.space/poster/medium/tt0066999/img",
       "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "5.6",
-      "description": "The lives of several couples and singles in New York intertwine over the course of New Year's Eve."
+      "releaseInfo": "1971",
+      "imdbRating": "7.7",
+      "description": "When a madman dubbed 'Scorpio' terrorizes San Francisco, hard-nosed cop, Harry Callahan – famous for his take-no-prisoners approach to law enforcement – is tasked with hunting down the psychopath."
     },
     {
       "id": "tt32332915",
@@ -149,16 +169,6 @@
       "releaseInfo": "2025",
       "imdbRating": "6.7",
       "description": "Millie, a struggling young woman, becomes a live-in maid for a wealthy couple, Nina and Andrew. She enters a mansion of secrets, manipulation, and escalating psychological games that pull her into a dangerous relationship dynamic."
-    },
-    {
-      "id": "tt1160419",
-      "type": "movie",
-      "name": "Dune",
-      "poster": "https://images.metahub.space/poster/medium/tt1160419/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive."
     },
     {
       "id": "tt0063350",
@@ -191,14 +201,14 @@
       "description": "Washed-up revolutionary Bob exists in a state of stoned paranoia, surviving off-grid with his spirited, self-reliant daughter, Willa. When his evil nemesis resurfaces after 16 years and she goes missing, the former radical scrambles to find her, father and daughter both battling the consequences of his past."
     },
     {
-      "id": "tt30850718",
+      "id": "tt32588798",
       "type": "movie",
-      "name": "April X",
-      "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
+      "name": "Practical Magic 2",
+      "poster": "https://images.metahub.space/poster/medium/tt32588798/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "4.5",
-      "description": "A high octane, near future thriller about twins Bax and April. When April goes missing, Bax searches every dark corner of the post Soviet cityscape trying to find her, ultimately descending into madness."
+      "imdbRating": "5.9",
+      "description": "The Owens sisters must confront the dark curse that threatens to unravel their family once and for all."
     },
     {
       "id": "tt32916440",
@@ -211,14 +221,24 @@
       "description": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness."
     },
     {
-      "id": "tt1448754",
+      "id": "tt43704183",
       "type": "movie",
-      "name": "Thanksgiving",
-      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
+      "name": "They're Here",
+      "poster": "https://images.metahub.space/poster/medium/tt43704183/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.2",
-      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan."
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "description": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti."
+    },
+    {
+      "id": "tt30850718",
+      "type": "movie",
+      "name": "April X",
+      "poster": "https://images.metahub.space/poster/medium/tt30850718/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "4.5",
+      "description": "A high octane, near future thriller about twins Bax and April. When April goes missing, Bax searches every dark corner of the post Soviet cityscape trying to find her, ultimately descending into madness."
     },
     {
       "id": "tt26581740",
@@ -231,44 +251,14 @@
       "description": "When all but one child from the same class mysteriously vanish on the same night at exactly the same time, a community is left questioning who or what is behind their disappearance."
     },
     {
-      "id": "tt43704183",
+      "id": "tt1448754",
       "type": "movie",
-      "name": "They're Here",
-      "poster": "https://images.metahub.space/poster/medium/tt43704183/img",
+      "name": "Thanksgiving",
+      "poster": "https://images.metahub.space/poster/medium/tt1448754/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti."
-    },
-    {
-      "id": "tt32397687",
-      "type": "movie",
-      "name": "Harry Potter and the Chamber of Secrets",
-      "poster": "https://images.metahub.space/poster/medium/tt32397687/img",
-      "posterShape": "poster",
-      "releaseInfo": "2002",
-      "imdbRating": "7.5",
-      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage."
-    },
-    {
-      "id": "tt39132432",
-      "type": "movie",
-      "name": "Seized",
-      "poster": "https://images.metahub.space/poster/medium/tt39132432/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution."
-    },
-    {
-      "id": "tt32588798",
-      "type": "movie",
-      "name": "Practical Magic 2",
-      "poster": "https://images.metahub.space/poster/medium/tt32588798/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "description": "The Owens sisters must confront the dark curse that threatens to unravel their family once and for all."
+      "releaseInfo": "2023",
+      "imdbRating": "6.2",
+      "description": "After a Black Friday riot ends in tragedy, a mysterious Thanksgiving-inspired killer terrorizes Plymouth, Massachusetts - the birthplace of the holiday. Picking off residents one by one, what begins as random revenge killings are soon revealed to be part of a larger, sinister holiday plan."
     },
     {
       "id": "tt31193180",
@@ -281,54 +271,24 @@
       "description": "Trying to leave their troubled lives behind, twin brothers return to their hometown to start again, only to discover that an even greater evil is waiting to welcome them back."
     },
     {
-      "id": "tt32897959",
+      "id": "tt39132432",
       "type": "movie",
-      "name": "Wuthering Heights",
-      "poster": "https://images.metahub.space/poster/medium/tt32897959/img",
+      "name": "Seized",
+      "poster": "https://images.metahub.space/poster/medium/tt39132432/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "description": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England."
+      "imdbRating": "7.1",
+      "description": "When the small town of Marion, Kansas, is thrust into the international spotlight after a police raid on the Marion County Record and the death of its 98-year-old co-owner, a fierce debate ignites about the abuse of power, journalistic ethics, local journalism, and the United States Constitution."
     },
     {
-      "id": "tt32321317",
+      "id": "tt0082971",
       "type": "movie",
-      "name": "Pillion",
-      "poster": "https://images.metahub.space/poster/medium/tt32321317/img",
+      "name": "Raiders of the Lost Ark",
+      "poster": "https://images.metahub.space/poster/medium/tt0082971/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "description": "A directionless man is swept off his feet when an enigmatic, impossibly handsome biker takes him on as his submissive."
-    },
-    {
-      "id": "tt0089218",
-      "type": "movie",
-      "name": "The Goonies",
-      "poster": "https://images.metahub.space/poster/medium/tt0089218/img",
-      "posterShape": "poster",
-      "releaseInfo": "1985",
-      "imdbRating": "7.7",
-      "description": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition. However, on their quest to find the treasure, they run into a family of recently escaped criminals, determined to capture the kids and reach the treasure first."
-    },
-    {
-      "id": "tt31189814",
-      "type": "movie",
-      "name": "Fuze",
-      "poster": "https://images.metahub.space/poster/medium/tt31189814/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.3",
-      "description": "An unexploded WWII bomb is discovered on a busy construction site in the centre of London. Chaos ensues as the military and police begin a mass evacuation against a ticking clock."
-    },
-    {
-      "id": "tt0304141",
-      "type": "movie",
-      "name": "Harry Potter and the Prisoner of Azkaban",
-      "poster": "https://images.metahub.space/poster/medium/tt0304141/img",
-      "posterShape": "poster",
-      "releaseInfo": "2004",
-      "imdbRating": "8.0",
-      "description": "Year three at Hogwarts means new fun and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all."
+      "releaseInfo": "1981",
+      "imdbRating": "8.4",
+      "description": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime."
     },
     {
       "id": "tt5027774",
@@ -339,6 +299,16 @@
       "releaseInfo": "2017",
       "imdbRating": "8.1",
       "description": "After seven months have passed without a culprit in her daughter's murder case, Mildred Hayes makes a bold move, painting three signs leading into her town with a controversial message directed at Bill Willoughby, the town's revered chief of police. When his second-in-command Officer Jason Dixon, an immature mother's boy with a penchant for violence, gets involved, the battle between Mildred and Ebbing's law enforcement is only exacerbated."
+    },
+    {
+      "id": "tt0089218",
+      "type": "movie",
+      "name": "The Goonies",
+      "poster": "https://images.metahub.space/poster/medium/tt0089218/img",
+      "posterShape": "poster",
+      "releaseInfo": "1985",
+      "imdbRating": "7.7",
+      "description": "Young teen Mikey Walsh and his friends set off on a quest to find Pirate One-Eyed Willie's treasure in hopes of saving their homes from demolition. However, on their quest to find the treasure, they run into a family of recently escaped criminals, determined to capture the kids and reach the treasure first."
     },
     {
       "id": "tt3544112",
@@ -361,14 +331,34 @@
       "description": "Cal Weaver is living the American dream. He has a good job, a beautiful house, great children and a beautiful wife, named Emily. Cal's seemingly perfect life unravels, however, when he learns that Emily has been unfaithful and wants a divorce. Over 40 and suddenly single, Cal is adrift in the fickle world of dating. Enter, Jacob Palmer, a self-styled player who takes Cal under his wing and teaches him how to be a hit with the ladies."
     },
     {
-      "id": "tt31728330",
+      "id": "tt32397687",
       "type": "movie",
-      "name": "They Will Kill You",
-      "poster": "https://images.metahub.space/poster/medium/tt31728330/img",
+      "name": "Harry Potter and the Chamber of Secrets",
+      "poster": "https://images.metahub.space/poster/medium/tt32397687/img",
+      "posterShape": "poster",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
+      "description": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage."
+    },
+    {
+      "id": "tt0102057",
+      "type": "movie",
+      "name": "Hook",
+      "poster": "https://images.metahub.space/poster/medium/tt0102057/img",
+      "posterShape": "poster",
+      "releaseInfo": "1991",
+      "imdbRating": "6.8",
+      "description": "The boy who wasn't supposed to grow up—Peter Pan—does just that, becoming a soulless corporate lawyer whose workaholism could cost him his wife and kids. During his trip to see Granny Wendy in London, the vengeful Capt. Hook kidnaps Peter's kids and forces Peter to return to Neverland."
+    },
+    {
+      "id": "tt27200708",
+      "type": "movie",
+      "name": "Mother Mary",
+      "poster": "https://images.metahub.space/poster/medium/tt27200708/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "A woman answers a help wanted ad to be a housekeeper in a mysterious New York City high-rise, unaware that she is entering a community that has seen a number of disappearances over the years and may be under the grip of a Satanic cult."
+      "imdbRating": "5.4",
+      "description": "Long-buried wounds rise to the surface when iconic pop star Mother Mary reunites with her estranged best friend and former costume designer Sam Anselm on the eve of her comeback performance."
     },
     {
       "id": "tt8814476",
@@ -381,24 +371,34 @@
       "description": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice."
     },
     {
-      "id": "tt0082971",
+      "id": "tt32897959",
       "type": "movie",
-      "name": "Raiders of the Lost Ark",
-      "poster": "https://images.metahub.space/poster/medium/tt0082971/img",
+      "name": "Wuthering Heights",
+      "poster": "https://images.metahub.space/poster/medium/tt32897959/img",
       "posterShape": "poster",
-      "releaseInfo": "1981",
-      "imdbRating": "8.4",
-      "description": "When Dr. Indiana Jones – the tweed-suited professor who just happens to be a celebrated archaeologist – is hired by the government to locate the legendary Ark of the Covenant, he finds himself up against the entire Nazi regime."
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England."
     },
     {
-      "id": "tt15239678",
+      "id": "tt1485796",
       "type": "movie",
-      "name": "Dune: Part Two",
-      "poster": "https://images.metahub.space/poster/medium/tt15239678/img",
+      "name": "The Greatest Showman",
+      "poster": "https://images.metahub.space/poster/medium/tt1485796/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "8.4",
-      "description": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee."
+      "releaseInfo": "2017",
+      "imdbRating": "7.5",
+      "description": "The story of American showman P.T. Barnum, founder of the circus that became the famous traveling Ringling Bros. and Barnum & Bailey Circus."
+    },
+    {
+      "id": "tt0903624",
+      "type": "movie",
+      "name": "The Hobbit: An Unexpected Journey",
+      "poster": "https://images.metahub.space/poster/medium/tt0903624/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "description": "Bilbo Baggins, a hobbit enjoying his quiet life, is swept into an epic quest by Gandalf the Grey and thirteen dwarves who seek to reclaim their mountain home from Smaug, the dragon."
     }
   ]
 }

@@ -11,16 +11,6 @@
       "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down."
     },
     {
-      "id": "tt8962124",
-      "type": "series",
-      "name": "Emily in Paris",
-      "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
-      "posterShape": "poster",
-      "releaseInfo": "2020",
-      "imdbRating": "6.8",
-      "description": "A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things."
-    },
-    {
       "id": "tt11041332",
       "type": "series",
       "name": "Yellowjackets",
@@ -29,6 +19,16 @@
       "releaseInfo": "2021",
       "imdbRating": "7.6",
       "description": "A wildly talented girls' high school soccer team become the unlucky survivors of a plane crash deep in the Canadian wilderness."
+    },
+    {
+      "id": "tt8962124",
+      "type": "series",
+      "name": "Emily in Paris",
+      "poster": "https://images.metahub.space/poster/medium/tt8962124/img",
+      "posterShape": "poster",
+      "releaseInfo": "2020",
+      "imdbRating": "6.8",
+      "description": "A young American woman from the Midwest is hired by a marketing firm in Paris to provide them with an American perspective on things."
     },
     {
       "id": "tt4687880",
@@ -41,6 +41,16 @@
       "description": "Once a powerful lawyer, Billy McBride is now burned out and washed up, spending more time in a bar than a courtroom. When he reluctantly agrees to pursue a wrongful death lawsuit against the biggest client of Cooperman & McBride, the massive law firm he helped create, Billy and his ragtag team uncover a vast and deadly conspiracy, pitting them all in a life or death trial against the ultimate Goliath."
     },
     {
+      "id": "tt23664162",
+      "type": "series",
+      "name": "The Åre Murders",
+      "poster": "https://images.metahub.space/poster/medium/tt23664162/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre."
+    },
+    {
       "id": "tt10405370",
       "type": "series",
       "name": "Rogue Heroes",
@@ -51,14 +61,13 @@
       "description": "The dramatised account of how the world’s greatest Special Forces unit, the SAS, was formed under extraordinary circumstances in the darkest days of World War Two."
     },
     {
-      "id": "tt23664162",
+      "id": "tt30495117",
       "type": "series",
-      "name": "The Åre Murders",
-      "poster": "https://images.metahub.space/poster/medium/tt23664162/img",
+      "name": "The Twin",
+      "poster": "https://images.metahub.space/poster/medium/tt30495117/img",
       "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "description": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre."
+      "releaseInfo": "2027",
+      "description": "Suffocating in her marriage, Nicola's life changes when her husband's twin Lee returns, reigniting a past romance. A fateful accident leads to a week of secrecy and passion as they struggle with their feelings."
     },
     {
       "id": "tt8014982",
@@ -71,16 +80,6 @@
       "description": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires, and ghostly visions when an initiation goes to hell."
     },
     {
-      "id": "tt21097264",
-      "type": "series",
-      "name": "East of Eden",
-      "poster": "https://images.metahub.space/poster/medium/tt21097264/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations."
-    },
-    {
       "id": "tt27995113",
       "type": "series",
       "name": "Black Doves",
@@ -91,14 +90,14 @@
       "description": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance."
     },
     {
-      "id": "tt13016388",
+      "id": "tt21097264",
       "type": "series",
-      "name": "3 Body Problem",
-      "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
+      "name": "East of Eden",
+      "poster": "https://images.metahub.space/poster/medium/tt21097264/img",
       "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "description": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges."
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "description": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations."
     },
     {
       "id": "tt15428778",
@@ -111,6 +110,16 @@
       "description": "An intuitive young neurosurgeon discovers that she is the unlikely heir to a family of witches. As she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations."
     },
     {
+      "id": "tt13016388",
+      "type": "series",
+      "name": "3 Body Problem",
+      "poster": "https://images.metahub.space/poster/medium/tt13016388/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "Across continents and decades, five brilliant friends make earth-shattering discoveries as the laws of science unravel and an existential threat emerges."
+    },
+    {
       "id": "tt37433759",
       "type": "series",
       "name": "Trinity",
@@ -119,6 +128,16 @@
       "releaseInfo": "2026",
       "imdbRating": "5.1",
       "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat."
+    },
+    {
+      "id": "tt36475261",
+      "type": "series",
+      "name": "Pride and Prejudice",
+      "poster": "https://images.metahub.space/poster/medium/tt36475261/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love."
     },
     {
       "id": "tt21376524",
@@ -139,16 +158,6 @@
       "releaseInfo": "2023",
       "imdbRating": "8.1",
       "description": "In the midst of an international crisis, Kate Wyler, a career diplomat, lands in a high-profile job for which she is not suited, with tectonic implications for her marriage and her political future."
-    },
-    {
-      "id": "tt36475261",
-      "type": "series",
-      "name": "Pride and Prejudice",
-      "poster": "https://images.metahub.space/poster/medium/tt36475261/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "description": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love."
     },
     {
       "id": "tt13210838",
@@ -181,14 +190,14 @@
       "description": "Follows the unexpected relationship between a rogue rabbi and an irascible, loud, agnostic woman."
     },
     {
-      "id": "tt35934755",
+      "id": "tt31038430",
       "type": "series",
-      "name": "Below",
-      "poster": "https://images.metahub.space/poster/medium/tt35934755/img",
+      "name": "The Hunting Wives",
+      "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life."
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets."
     },
     {
       "id": "tt36885662",
@@ -201,26 +210,6 @@
       "description": "Martin Best is a brilliant surgeon who abruptly leaves his illustrious career in Boston to become the general practitioner in a quaint East Coast fishing village where he spent summers as a child. Unfortunately, Martin's blunt and borderline rude bedside manner rubs the quirky, needy locals the wrong way, and he quickly alienates the town, even though he's all they’ve got."
     },
     {
-      "id": "tt18347622",
-      "type": "series",
-      "name": "Bodies",
-      "poster": "https://images.metahub.space/poster/medium/tt18347622/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
-      "description": "One victim, found dead on a London street. Four detectives, in four different time periods, must solve the mystery to protect Britain's future."
-    },
-    {
-      "id": "tt31038430",
-      "type": "series",
-      "name": "The Hunting Wives",
-      "poster": "https://images.metahub.space/poster/medium/tt31038430/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "description": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets."
-    },
-    {
       "id": "tt5753856",
       "type": "series",
       "name": "Dark",
@@ -229,6 +218,16 @@
       "releaseInfo": "2017",
       "imdbRating": "8.7",
       "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations."
+    },
+    {
+      "id": "tt35934755",
+      "type": "series",
+      "name": "Below",
+      "poster": "https://images.metahub.space/poster/medium/tt35934755/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "description": "When a mysterious sea creature terrorizes a remote town, a fisherman must fight to protect his family, his community, and his way of life."
     },
     {
       "id": "tt0903747",
@@ -241,34 +240,14 @@
       "description": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime."
     },
     {
-      "id": "tt7829834",
+      "id": "tt38201907",
       "type": "series",
-      "name": "My Next Guest Needs No Introduction with David Letterman",
-      "poster": "https://images.metahub.space/poster/medium/tt7829834/img",
+      "name": "Six Kings Slam",
+      "poster": "https://images.metahub.space/poster/medium/tt38201907/img",
       "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8",
-      "description": "Late-night TV legend David Letterman hosts an intimate talk show featuring insightful conversations and fun-filled excursions with notable figures."
-    },
-    {
-      "id": "tt0200276",
-      "type": "series",
-      "name": "The West Wing",
-      "poster": "https://images.metahub.space/poster/medium/tt0200276/img",
-      "posterShape": "poster",
-      "releaseInfo": "1999",
-      "imdbRating": "8.9",
-      "description": "The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life."
-    },
-    {
-      "id": "tt52775411",
-      "type": "series",
-      "name": "High Korea: Under the Influence",
-      "poster": "https://images.metahub.space/poster/medium/tt52775411/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "description": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries."
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "description": "Six Kings. One crown. The world's top-ranked men's players take the court in Riyadh, Saudi Arabia for a star-studded, live tennis showcase."
     },
     {
       "id": "tt23640964",
@@ -281,34 +260,24 @@
       "description": "Join Ash accompanied by his partner Pikachu, as he travels through many regions, meets new friends and faces new challenges on his quest to become a Pokémon Master."
     },
     {
-      "id": "tt1983079",
+      "id": "tt0200276",
       "type": "series",
-      "name": "Call the Midwife",
-      "poster": "https://images.metahub.space/poster/medium/tt1983079/img",
+      "name": "The West Wing",
+      "poster": "https://images.metahub.space/poster/medium/tt0200276/img",
       "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "8.6",
-      "description": "Drama following the lives of a group of midwives working in the poverty-stricken East End of London during the 1950s, based on the best-selling memoirs of Jennifer Worth."
+      "releaseInfo": "1999",
+      "imdbRating": "8.9",
+      "description": "The West Wing provides a glimpse into presidential politics in the nation's capital as it tells the stories of the members of a fictional presidential administration. These interesting characters have humor and dedication that touches the heart while the politics that they discuss touch on everyday life."
     },
     {
-      "id": "tt33265765",
+      "id": "tt7829834",
       "type": "series",
-      "name": "Legends",
-      "poster": "https://images.metahub.space/poster/medium/tt33265765/img",
+      "name": "My Next Guest Needs No Introduction with David Letterman",
+      "poster": "https://images.metahub.space/poster/medium/tt7829834/img",
       "posterShape": "poster",
-      "releaseInfo": "2026",
+      "releaseInfo": "2018",
       "imdbRating": "7.8",
-      "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation."
-    },
-    {
-      "id": "tt4803766",
-      "type": "series",
-      "name": "Alone",
-      "poster": "https://images.metahub.space/poster/medium/tt4803766/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "8.4",
-      "description": "Hardcore survivalists are put by themselves in the Vancouver Island wilderness, without camera crews, teams, or producers – on a single mission to stay alive for as long as possible."
+      "description": "Late-night TV legend David Letterman hosts an intimate talk show featuring insightful conversations and fun-filled excursions with notable figures."
     },
     {
       "id": "tt0364845",
@@ -321,14 +290,94 @@
       "description": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position."
     },
     {
-      "id": "tt38201907",
+      "id": "tt1983079",
       "type": "series",
-      "name": "Six Kings Slam",
-      "poster": "https://images.metahub.space/poster/medium/tt38201907/img",
+      "name": "Call the Midwife",
+      "poster": "https://images.metahub.space/poster/medium/tt1983079/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.6",
+      "description": "Drama following the lives of a group of midwives working in the poverty-stricken East End of London during the 1950s, based on the best-selling memoirs of Jennifer Worth."
+    },
+    {
+      "id": "tt4803766",
+      "type": "series",
+      "name": "Alone",
+      "poster": "https://images.metahub.space/poster/medium/tt4803766/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "8.4",
+      "description": "Hardcore survivalists are put by themselves in the Vancouver Island wilderness, without camera crews, teams, or producers – on a single mission to stay alive for as long as possible."
+    },
+    {
+      "id": "tt33035373",
+      "type": "series",
+      "name": "HIS & HERS",
+      "poster": "https://images.metahub.space/poster/medium/tt33035373/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "description": "Two estranged spouses — one a detective, the other a news reporter — vie to solve a murder in which each believes the other is a prime suspect."
+    },
+    {
+      "id": "tt18347622",
+      "type": "series",
+      "name": "Bodies",
+      "poster": "https://images.metahub.space/poster/medium/tt18347622/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "description": "One victim, found dead on a London street. Four detectives, in four different time periods, must solve the mystery to protect Britain's future."
+    },
+    {
+      "id": "tt26748321",
+      "type": "series",
+      "name": "Doc",
+      "poster": "https://images.metahub.space/poster/medium/tt26748321/img",
       "posterShape": "poster",
       "releaseInfo": "2025",
-      "imdbRating": "8.6",
-      "description": "Six Kings. One crown. The world's top-ranked men's players take the court in Riyadh, Saudi Arabia for a star-studded, live tennis showcase."
+      "imdbRating": "7.3",
+      "description": "Dr. Amy Larsen must navigate an unfamiliar world after a brain injury erases the last eight years of her life. She can rely only on her estranged 17-year-old daughter, whom she remembers as a 9-year-old, and a handful of devoted friends, as she struggles to continue practicing medicine, despite having lost nearly a decade of knowledge and experience."
+    },
+    {
+      "id": "tt36786185",
+      "type": "series",
+      "name": "The Altruists",
+      "poster": "https://images.metahub.space/poster/medium/tt36786185/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde."
+    },
+    {
+      "id": "tt52775411",
+      "type": "series",
+      "name": "High Korea: Under the Influence",
+      "poster": "https://images.metahub.space/poster/medium/tt52775411/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "Drugs delivered on demand — and in just 30 minutes. Discover the stark reality behind South Korea's alarming drug crisis in this chilling docuseries."
+    },
+    {
+      "id": "tt22248376",
+      "type": "series",
+      "name": "Frieren: Beyond Journey's End",
+      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.9",
+      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
+    },
+    {
+      "id": "tt33265765",
+      "type": "series",
+      "name": "Legends",
+      "poster": "https://images.metahub.space/poster/medium/tt33265765/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "description": "Customs agents go undercover to infiltrate Britain's most dangerous drug gangs, following a thrilling criminal investigation based on extensive research and interviews with those involved in the top-secret operation."
     },
     {
       "id": "tt27557666",
@@ -349,56 +398,6 @@
       "releaseInfo": "2014",
       "imdbRating": "8.3",
       "description": "Honeymooning in 1945 Scotland, a combat nurse is suddenly transported back to the 1700s."
-    },
-    {
-      "id": "tt2183404",
-      "type": "series",
-      "name": "Rectify",
-      "poster": "https://images.metahub.space/poster/medium/tt2183404/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
-      "imdbRating": "8.3",
-      "description": "After 19 years on Death Row for the rape and murder of his teenage girlfriend, Daniel Holden is going home. His conviction has been vacated due to new DNA evidence. Now he has to return to a world he no longer knows and his reentry into the outside world may be as unforgiving as prison. Daniel is haunted by the past, dogged by the present, and uncertain of the future. As he struggles to adapt to his new life, his homecoming reignites the fears of a small town and threatens to shatter his family’s fragile peace. Daniel’s alleged crime divided a community. Will his freedom tear it in half?"
-    },
-    {
-      "id": "tt36786185",
-      "type": "series",
-      "name": "The Altruists",
-      "poster": "https://images.metahub.space/poster/medium/tt36786185/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "description": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde."
-    },
-    {
-      "id": "tt32378211",
-      "type": "series",
-      "name": "Mistletoe Murders",
-      "poster": "https://images.metahub.space/poster/medium/tt32378211/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "description": "Emily Lane is a good-natured Christmas shop owner with a secret past. When local murders begin to pop up in Fletcher’s Grove, Emily can’t help but to use her unique talents from her past life to help solve murders that affect people in her new life. She crosses paths with Detective Sam Wilner who she starts to make a connection with, until he comes to learn there is more to Emily than meets the eye."
-    },
-    {
-      "id": "tt1586680",
-      "type": "series",
-      "name": "Shameless",
-      "poster": "https://images.metahub.space/poster/medium/tt1586680/img",
-      "posterShape": "poster",
-      "releaseInfo": "2011",
-      "imdbRating": "8.5",
-      "description": "Chicagoan Frank Gallagher is the proud single dad of six smart, industrious, independent kids, who without him would be... perhaps better off. When Frank's not at the bar spending what little money they have, he's passed out on the floor. But the kids have found ways to grow up in spite of him. They may not be like any family you know, but they make no apologies for being exactly who they are."
-    },
-    {
-      "id": "tt22248376",
-      "type": "series",
-      "name": "Frieren: Beyond Journey's End",
-      "poster": "https://images.metahub.space/poster/medium/tt22248376/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.9",
-      "description": "Elf mage Frieren and her fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her?"
     }
   ]
 }

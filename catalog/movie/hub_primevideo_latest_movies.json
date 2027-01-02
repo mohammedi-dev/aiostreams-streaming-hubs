@@ -37,7 +37,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "6.6",
       "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within."
     },
     {
@@ -121,6 +121,16 @@
       "description": "A young man on Earth discovers a fabulous secret legacy as the prince of an alien planet, and must recover a magic sword and return home to protect his kingdom."
     },
     {
+      "id": "tt36271247",
+      "type": "movie",
+      "name": "Clean Hands",
+      "poster": "https://images.metahub.space/poster/medium/tt36271247/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond."
+    },
+    {
       "id": "tt17490712",
       "type": "movie",
       "name": "Mortal Kombat II",
@@ -169,16 +179,6 @@
       "releaseInfo": "2026",
       "imdbRating": "4.9",
       "description": "A group of holidaymakers must fight for their lives against a rampaging hippo on the loose after becoming lost in the Louisiana swamplands."
-    },
-    {
-      "id": "tt36271247",
-      "type": "movie",
-      "name": "Clean Hands",
-      "poster": "https://images.metahub.space/poster/medium/tt36271247/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "description": "Based on a true story, a veteran narcotics officer turned recovery advocate and his daughter, who struggles with addiction, confront the American drug crisis from opposing sides of the law while navigating their complicated family bond."
     },
     {
       "id": "tt34381258",
@@ -251,16 +251,6 @@
       "description": "A 10-year-old girl begins to believe her parents are trying to kill her. Convinced a sinister spirit is to blame, she spirals into a haunting fantasy world that mirrors her deepest fears."
     },
     {
-      "id": "tt43655467",
-      "type": "movie",
-      "name": "Ali G: Who Iz I?",
-      "poster": "https://images.metahub.space/poster/medium/tt43655467/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "description": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory… but soon encounters adversaries who will ultimately threaten his and his child's very existence."
-    },
-    {
       "id": "tt41162785",
       "type": "movie",
       "name": "10 Good Men",
@@ -271,6 +261,16 @@
       "description": "The B-17 Flying Fortress became an icon of American air power in World War II, but its legacy is written by the stories of the crews who flew it. Today, of the more than 100,000 veterans who flew on board of B-17 bombers during the war, there are only a handful remaining-but through years of searching, a few of the final survivors were brought together to tell this story one more time."
     },
     {
+      "id": "tt43655467",
+      "type": "movie",
+      "name": "Ali G: Who Iz I?",
+      "poster": "https://images.metahub.space/poster/medium/tt43655467/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "description": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory… but soon encounters adversaries who will ultimately threaten his and his child's very existence."
+    },
+    {
       "id": "tt30851137",
       "type": "movie",
       "name": "The Bride!",
@@ -279,6 +279,16 @@
       "releaseInfo": "2026",
       "imdbRating": "5.6",
       "description": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined."
+    },
+    {
+      "id": "tt33028778",
+      "type": "movie",
+      "name": "Primate",
+      "poster": "https://images.metahub.space/poster/medium/tt33028778/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "description": "A group of friends' tropical vacation turns into a terrifying, primal tale of horror and survival."
     },
     {
       "id": "tt28682323",
@@ -299,16 +309,6 @@
       "releaseInfo": "2026",
       "imdbRating": "5.6",
       "description": "A young mechanic fakes an engagement with racing's most scandalous star — officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything — including what's already become so much more than just a deal."
-    },
-    {
-      "id": "tt33028778",
-      "type": "movie",
-      "name": "Primate",
-      "poster": "https://images.metahub.space/poster/medium/tt33028778/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "description": "A group of friends' tropical vacation turns into a terrifying, primal tale of horror and survival."
     },
     {
       "id": "tt31145438",
@@ -351,16 +351,6 @@
       "description": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows."
     },
     {
-      "id": "tt36870725",
-      "type": "movie",
-      "name": "Terrestrial",
-      "poster": "https://images.metahub.space/poster/medium/tt36870725/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.0",
-      "description": "A reunion weekend spirals out of control for four college friends when the host - a science fiction writer on the verge of newfound success - fights to maintain his sense of reality in the face of sudden, uncanny dangers."
-    },
-    {
       "id": "tt33363428",
       "type": "movie",
       "name": "DRAGN",
@@ -379,6 +369,16 @@
       "releaseInfo": "2026",
       "imdbRating": "5.4",
       "description": "After her mysterious kidnapping in NYC, Spanish tycoon's daughter Marfil Cortés gets bodyguard Sebastián Moore. Despite clashing personalities, attraction grows as they face escalating threats in Spain, where appearances deceive."
+    },
+    {
+      "id": "tt36870725",
+      "type": "movie",
+      "name": "Terrestrial",
+      "poster": "https://images.metahub.space/poster/medium/tt36870725/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "5.0",
+      "description": "A reunion weekend spirals out of control for four college friends when the host - a science fiction writer on the verge of newfound success - fights to maintain his sense of reality in the face of sudden, uncanny dangers."
     },
     {
       "id": "tt26452616",

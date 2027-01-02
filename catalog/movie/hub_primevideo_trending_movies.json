@@ -11,6 +11,16 @@
       "description": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy."
     },
     {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within."
+    },
+    {
       "id": "tt12042730",
       "type": "movie",
       "name": "Project Hail Mary",
@@ -19,36 +29,6 @@
       "releaseInfo": "2026",
       "imdbRating": "8.2",
       "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
-    },
-    {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "poster": "https://images.metahub.space/poster/medium/tt35856037/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him – and the beliefs threatening to unravel within."
-    },
-    {
-      "id": "tt0095016",
-      "type": "movie",
-      "name": "Die Hard",
-      "poster": "https://images.metahub.space/poster/medium/tt0095016/img",
-      "posterShape": "poster",
-      "releaseInfo": "1988",
-      "imdbRating": "8.2",
-      "description": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got."
-    },
-    {
-      "id": "tt0038650",
-      "type": "movie",
-      "name": "It's a Wonderful Life",
-      "poster": "https://images.metahub.space/poster/medium/tt0038650/img",
-      "posterShape": "poster",
-      "releaseInfo": "1946",
-      "imdbRating": "8.6",
-      "description": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin."
     },
     {
       "id": "tt2283362",
@@ -71,16 +51,6 @@
       "description": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers."
     },
     {
-      "id": "tt3236120",
-      "type": "movie",
-      "name": "I'll See You in My Dreams",
-      "poster": "https://images.metahub.space/poster/medium/tt3236120/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "6.7",
-      "description": "A sudden loss disrupts Carol’s orderly life, propelling her into the dating world for the first time in 20 years. Finally living in the present tense, she finds herself swept up in not one, but two unexpected relationships that challenge her assumptions about what it means to grow old."
-    },
-    {
       "id": "tt15314262",
       "type": "movie",
       "name": "The Beekeeper",
@@ -89,6 +59,16 @@
       "releaseInfo": "2024",
       "imdbRating": "6.3",
       "description": "One man's campaign for vengeance takes on national stakes after he is revealed to be a former operative of a powerful and clandestine organization known as Beekeepers."
+    },
+    {
+      "id": "tt3236120",
+      "type": "movie",
+      "name": "I'll See You in My Dreams",
+      "poster": "https://images.metahub.space/poster/medium/tt3236120/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "6.7",
+      "description": "A sudden loss disrupts Carol’s orderly life, propelling her into the dating world for the first time in 20 years. Finally living in the present tense, she finds herself swept up in not one, but two unexpected relationships that challenge her assumptions about what it means to grow old."
     },
     {
       "id": "tt17490712",
@@ -101,26 +81,6 @@
       "description": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders."
     },
     {
-      "id": "tt34379307",
-      "type": "movie",
-      "name": "Is God Is",
-      "poster": "https://images.metahub.space/poster/medium/tt34379307/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "description": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths."
-    },
-    {
-      "id": "tt0482629",
-      "type": "movie",
-      "name": "The Ultimate Gift",
-      "poster": "https://images.metahub.space/poster/medium/tt0482629/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "7.3",
-      "description": "When his wealthy grandfather finally dies, Jason Stevens fully expects to benefit when it comes to the reading of the will. But instead of a sizable inheritance, Jason receives a test, a series of tasks he must complete before he can get any money."
-    },
-    {
       "id": "tt0053604",
       "type": "movie",
       "name": "The Apartment",
@@ -131,14 +91,14 @@
       "description": "Bud Baxter is a minor clerk in a huge New York insurance company, until he discovers a quick way to climb the corporate ladder. He lends out his apartment to the executives as a place to take their mistresses. Although he often has to deal with the aftermath of their visits, one night he's left with a major problem to solve."
     },
     {
-      "id": "tt19858164",
+      "id": "tt34379307",
       "type": "movie",
-      "name": "Little Bone Lodge",
-      "poster": "https://images.metahub.space/poster/medium/tt19858164/img",
+      "name": "Is God Is",
+      "poster": "https://images.metahub.space/poster/medium/tt34379307/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.0",
-      "description": "During a stormy night in the Scottish Highlands, two criminal brothers on the run seek refuge in a desolate farmhouse. But after taking the resident family captive, they find the house holds even darker secrets of its own."
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "description": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths."
     },
     {
       "id": "tt5691670",
@@ -151,6 +111,36 @@
       "description": "Young and disenchanted Sam meets a mysterious and beautiful woman who's swimming in his building's pool one night. When she suddenly vanishes the next morning, Sam embarks on a surreal quest across Los Angeles to decode the secret behind her disappearance, leading him into the murkiest depths of mystery, scandal and conspiracy."
     },
     {
+      "id": "tt0482629",
+      "type": "movie",
+      "name": "The Ultimate Gift",
+      "poster": "https://images.metahub.space/poster/medium/tt0482629/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "7.3",
+      "description": "When his wealthy grandfather finally dies, Jason Stevens fully expects to benefit when it comes to the reading of the will. But instead of a sizable inheritance, Jason receives a test, a series of tasks he must complete before he can get any money."
+    },
+    {
+      "id": "tt19858164",
+      "type": "movie",
+      "name": "Little Bone Lodge",
+      "poster": "https://images.metahub.space/poster/medium/tt19858164/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.0",
+      "description": "During a stormy night in the Scottish Highlands, two criminal brothers on the run seek refuge in a desolate farmhouse. But after taking the resident family captive, they find the house holds even darker secrets of its own."
+    },
+    {
+      "id": "tt1856101",
+      "type": "movie",
+      "name": "Blade Runner 2049",
+      "poster": "https://images.metahub.space/poster/medium/tt1856101/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0",
+      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
+    },
+    {
       "id": "tt32357218",
       "type": "movie",
       "name": "Shelter",
@@ -161,24 +151,14 @@
       "description": "A man living in self-imposed exile on a remote island rescues a young girl from a violent storm, setting off a chain of events that forces him out of seclusion to protect her from enemies tied to his past."
     },
     {
-      "id": "tt22302170",
+      "id": "tt2194499",
       "type": "movie",
-      "name": "This is Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt22302170/img",
+      "name": "About Time",
+      "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
       "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "7.1",
-      "description": "Follow Adam and Emma on their daily commute from the village of Langton to London, where they meet the same passengers every day. One morning, Adam breaks the unspoken taboo of talking to strangers on a train and invites the entire carriage to hold their own Christmas party together."
-    },
-    {
-      "id": "tt0075988",
-      "type": "movie",
-      "name": "Emmet Otter's Jug-Band Christmas",
-      "poster": "https://images.metahub.space/poster/medium/tt0075988/img",
-      "posterShape": "poster",
-      "releaseInfo": "1977",
-      "imdbRating": "8.1",
-      "description": "A poor otter family risks everything for the chance to win the cash prize of a talent contest for Christmas."
+      "releaseInfo": "2013",
+      "imdbRating": "7.8",
+      "description": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what happens and has happened in their own lives. Thus begins the start of a lesson in learning to appreciate life itself as it is, as it comes, and most importantly, the people living alongside us."
     },
     {
       "id": "tt1985949",
@@ -201,14 +181,24 @@
       "description": "Owing to a genetic mix-up involving stem cell research, the recently founded company Infinity Baby is able to offer a service for aspiring parents who never want to leave the baby bubble — infants that do not age."
     },
     {
-      "id": "tt23736044",
+      "id": "tt22302170",
       "type": "movie",
-      "name": "Monster",
-      "poster": "https://images.metahub.space/poster/medium/tt23736044/img",
+      "name": "This is Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt22302170/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "7.8",
-      "description": "After an outburst at school involving her son, a concerned single mother demands answers, triggering a sequence of deepening suspicion and turmoil."
+      "releaseInfo": "2022",
+      "imdbRating": "7.1",
+      "description": "Follow Adam and Emma on their daily commute from the village of Langton to London, where they meet the same passengers every day. One morning, Adam breaks the unspoken taboo of talking to strangers on a train and invites the entire carriage to hold their own Christmas party together."
+    },
+    {
+      "id": "tt0075988",
+      "type": "movie",
+      "name": "Emmet Otter's Jug-Band Christmas",
+      "poster": "https://images.metahub.space/poster/medium/tt0075988/img",
+      "posterShape": "poster",
+      "releaseInfo": "1977",
+      "imdbRating": "8.1",
+      "description": "A poor otter family risks everything for the chance to win the cash prize of a talent contest for Christmas."
     },
     {
       "id": "tt38133398",
@@ -221,94 +211,14 @@
       "description": "Secrets, lies, sex games and the making of a serial killer are unearthed when a jealous mother hires a hapless conman to murder her daughter-in-law."
     },
     {
-      "id": "tt1856101",
+      "id": "tt23736044",
       "type": "movie",
-      "name": "Blade Runner 2049",
-      "poster": "https://images.metahub.space/poster/medium/tt1856101/img",
+      "name": "Monster",
+      "poster": "https://images.metahub.space/poster/medium/tt23736044/img",
       "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "8.0",
-      "description": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years."
-    },
-    {
-      "id": "tt0105017",
-      "type": "movie",
-      "name": "Noises Off...",
-      "poster": "https://images.metahub.space/poster/medium/tt0105017/img",
-      "posterShape": "poster",
-      "releaseInfo": "1992",
-      "imdbRating": "7.4",
-      "description": "Hired to helm an Americanized take on a British play, director Lloyd Fellowes does his best to control an eccentric group of stage actors. With a star actress quickly passing her prime, a male lead with no confidence, and a bit actor that's rarely sober, chaos ensues in the lead up to a Broadway premiere."
-    },
-    {
-      "id": "tt5294550",
-      "type": "movie",
-      "name": "All the Money in the World",
-      "poster": "https://images.metahub.space/poster/medium/tt5294550/img",
-      "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.8",
-      "description": "The story of the kidnapping of 16-year-old John Paul Getty III and the desperate attempt by his devoted mother to convince his billionaire grandfather Jean Paul Getty to pay the ransom."
-    },
-    {
-      "id": "tt2194499",
-      "type": "movie",
-      "name": "About Time",
-      "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
-      "posterShape": "poster",
-      "releaseInfo": "2013",
+      "releaseInfo": "2023",
       "imdbRating": "7.8",
-      "description": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what happens and has happened in their own lives. Thus begins the start of a lesson in learning to appreciate life itself as it is, as it comes, and most importantly, the people living alongside us."
-    },
-    {
-      "id": "tt9893084",
-      "type": "movie",
-      "name": "Italian Studies",
-      "poster": "https://images.metahub.space/poster/medium/tt9893084/img",
-      "posterShape": "poster",
-      "releaseInfo": "2022",
-      "imdbRating": "4.6",
-      "description": "A mysterious woman wanders the streets of Manhattan in a confused state. Finding herself inexplicably drawn to a group of teenagers she embarks on an adventure with them through the cityscape and into the unknown. As the night progresses, she approaches something intangible on the journey back to herself."
-    },
-    {
-      "id": "tt0119217",
-      "type": "movie",
-      "name": "Good Will Hunting",
-      "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
-      "posterShape": "poster",
-      "releaseInfo": "1997",
-      "imdbRating": "8.4",
-      "description": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life. After one too many run-ins with the law, Will's last chance is a psychology professor, who might be the only man who can reach him."
-    },
-    {
-      "id": "tt16995302",
-      "type": "movie",
-      "name": "The Man with the Bag",
-      "poster": "https://images.metahub.space/poster/medium/tt16995302/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6",
-      "description": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives."
-    },
-    {
-      "id": "tt1853728",
-      "type": "movie",
-      "name": "Django Unchained",
-      "poster": "https://images.metahub.space/poster/medium/tt1853728/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "8.5",
-      "description": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner."
-    },
-    {
-      "id": "tt36590996",
-      "type": "movie",
-      "name": "Jebus",
-      "poster": "https://images.metahub.space/poster/medium/tt36590996/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "description": "A divine comedy about a beach bum named Jebus returning to teach America how to love during politically divisive times. A satirical second coming mocking political and religious hypocrisy."
+      "description": "After an outburst at school involving her son, a concerned single mother demands answers, triggering a sequence of deepening suspicion and turmoil."
     },
     {
       "id": "tt12818328",
@@ -321,6 +231,66 @@
       "description": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers."
     },
     {
+      "id": "tt9893084",
+      "type": "movie",
+      "name": "Italian Studies",
+      "poster": "https://images.metahub.space/poster/medium/tt9893084/img",
+      "posterShape": "poster",
+      "releaseInfo": "2022",
+      "imdbRating": "4.6",
+      "description": "A mysterious woman wanders the streets of Manhattan in a confused state. Finding herself inexplicably drawn to a group of teenagers she embarks on an adventure with them through the cityscape and into the unknown. As the night progresses, she approaches something intangible on the journey back to herself."
+    },
+    {
+      "id": "tt0105017",
+      "type": "movie",
+      "name": "Noises Off...",
+      "poster": "https://images.metahub.space/poster/medium/tt0105017/img",
+      "posterShape": "poster",
+      "releaseInfo": "1992",
+      "imdbRating": "7.4",
+      "description": "Hired to helm an Americanized take on a British play, director Lloyd Fellowes does his best to control an eccentric group of stage actors. With a star actress quickly passing her prime, a male lead with no confidence, and a bit actor that's rarely sober, chaos ensues in the lead up to a Broadway premiere."
+    },
+    {
+      "id": "tt1853728",
+      "type": "movie",
+      "name": "Django Unchained",
+      "poster": "https://images.metahub.space/poster/medium/tt1853728/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "8.5",
+      "description": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner."
+    },
+    {
+      "id": "tt0119217",
+      "type": "movie",
+      "name": "Good Will Hunting",
+      "poster": "https://images.metahub.space/poster/medium/tt0119217/img",
+      "posterShape": "poster",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "description": "Will Hunting is a headstrong, working-class genius who is failing the lessons of life. After one too many run-ins with the law, Will's last chance is a psychology professor, who might be the only man who can reach him."
+    },
+    {
+      "id": "tt5294550",
+      "type": "movie",
+      "name": "All the Money in the World",
+      "poster": "https://images.metahub.space/poster/medium/tt5294550/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.8",
+      "description": "The story of the kidnapping of 16-year-old John Paul Getty III and the desperate attempt by his devoted mother to convince his billionaire grandfather Jean Paul Getty to pay the ransom."
+    },
+    {
+      "id": "tt4712810",
+      "type": "movie",
+      "name": "Now You See Me: Now You Don't",
+      "poster": "https://images.metahub.space/poster/medium/tt4712810/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "5.9",
+      "description": "The Four Horsemen reunite and team up with a new generation of young illusionists to expose a diamond heiress's global money laundering scheme for criminals."
+    },
+    {
       "id": "tt0077838",
       "type": "movie",
       "name": "The Last Waltz",
@@ -331,14 +301,24 @@
       "description": "Martin Scorsese's documentary intertwines footage from The Band's incredible farewell tour with probing backstage interviews and featured performances by Bob Dylan, Joni Mitchell, Van Morrison, Eric Clapton, and other rock legends."
     },
     {
-      "id": "tt1691916",
+      "id": "tt32430579",
       "type": "movie",
-      "name": "Before I Fall",
-      "poster": "https://images.metahub.space/poster/medium/tt1691916/img",
+      "name": "Crime 101",
+      "poster": "https://images.metahub.space/poster/medium/tt32430579/img",
       "posterShape": "poster",
-      "releaseInfo": "2017",
-      "imdbRating": "6.4",
-      "description": "Samantha Kingston has everything. Then, everything changes. After one fateful night, she wakes up with no future at all. Trapped into reliving the same day over and over, she begins to question just how perfect her life really was."
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "description": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher."
+    },
+    {
+      "id": "tt9362722",
+      "type": "movie",
+      "name": "Spider-Man: Across the Spider-Verse",
+      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
     },
     {
       "id": "tt31145438",
@@ -351,14 +331,34 @@
       "description": "A struggling musician takes a last-resort job mentoring a group of misfit campers at her childhood summer camp, where she and her friends must overcome their differences to unite the community and save the camp from closure."
     },
     {
-      "id": "tt4712810",
+      "id": "tt36590996",
       "type": "movie",
-      "name": "Now You See Me: Now You Don't",
-      "poster": "https://images.metahub.space/poster/medium/tt4712810/img",
+      "name": "Jebus",
+      "poster": "https://images.metahub.space/poster/medium/tt36590996/img",
       "posterShape": "poster",
       "releaseInfo": "2025",
-      "imdbRating": "5.9",
-      "description": "The Four Horsemen reunite and team up with a new generation of young illusionists to expose a diamond heiress's global money laundering scheme for criminals."
+      "imdbRating": "6.5",
+      "description": "A divine comedy about a beach bum named Jebus returning to teach America how to love during politically divisive times. A satirical second coming mocking political and religious hypocrisy."
+    },
+    {
+      "id": "tt0427340",
+      "type": "movie",
+      "name": "Masters of the Universe",
+      "poster": "https://images.metahub.space/poster/medium/tt0427340/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "description": "A young man on Earth discovers a fabulous secret legacy as the prince of an alien planet, and must recover a magic sword and return home to protect his kingdom."
+    },
+    {
+      "id": "tt1691916",
+      "type": "movie",
+      "name": "Before I Fall",
+      "poster": "https://images.metahub.space/poster/medium/tt1691916/img",
+      "posterShape": "poster",
+      "releaseInfo": "2017",
+      "imdbRating": "6.4",
+      "description": "Samantha Kingston has everything. Then, everything changes. After one fateful night, she wakes up with no future at all. Trapped into reliving the same day over and over, she begins to question just how perfect her life really was."
     },
     {
       "id": "tt15426294",
@@ -381,24 +381,24 @@
       "description": "The B-17 Flying Fortress became an icon of American air power in World War II, but its legacy is written by the stories of the crews who flew it. Today, of the more than 100,000 veterans who flew on board of B-17 bombers during the war, there are only a handful remaining-but through years of searching, a few of the final survivors were brought together to tell this story one more time."
     },
     {
-      "id": "tt9362722",
+      "id": "tt0338013",
       "type": "movie",
-      "name": "Spider-Man: Across the Spider-Verse",
-      "poster": "https://images.metahub.space/poster/medium/tt9362722/img",
+      "name": "Eternal Sunshine of the Spotless Mind",
+      "poster": "https://images.metahub.space/poster/medium/tt0338013/img",
       "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
-      "description": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most."
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
+      "description": "Joel Barish, heartbroken that his girlfriend underwent a procedure to erase him from her memory, decides to do the same. However, as he watches his memories of her fade away, he realises that he still loves her, and may be too late to correct his mistake."
     },
     {
-      "id": "tt0039190",
+      "id": "tt32897959",
       "type": "movie",
-      "name": "The Bishop's Wife",
-      "poster": "https://images.metahub.space/poster/medium/tt0039190/img",
+      "name": "Wuthering Heights",
+      "poster": "https://images.metahub.space/poster/medium/tt32897959/img",
       "posterShape": "poster",
-      "releaseInfo": "1947",
-      "imdbRating": "7.6",
-      "description": "An Episcopal Bishop, Henry Brougham, has been working for months on the plans for an elaborate new cathedral which he hopes will be paid for primarily by a wealthy, stubborn widow. He is losing sight of his family and of why he became a churchman in the first place. Enter Dudley, an angel sent to help him. Dudley does help everyone he meets, but not necessarily in the way they would have preferred. With the exception of Henry, everyone loves him, but Henry begins to believe that Dudley is there to replace him, both at work and in his family's affections, as Christmas approaches."
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "description": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England."
     }
   ]
 }

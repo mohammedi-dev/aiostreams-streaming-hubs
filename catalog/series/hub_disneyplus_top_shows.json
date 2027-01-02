@@ -11,10 +11,10 @@
       "description": "Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience."
     },
     {
-      "id": "tt0111893",
+      "id": "tt39150449",
       "type": "series",
       "name": "The Beatles Anthology",
-      "poster": "https://images.metahub.space/poster/medium/tt0111893/img",
+      "poster": "https://images.metahub.space/poster/medium/tt39150449/img",
       "posterShape": "poster",
       "releaseInfo": "1995",
       "imdbRating": "9.1",
@@ -31,10 +31,10 @@
       "description": "Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer helping their great uncle Stan run a tourist trap in the mysterious town of Gravity Falls, Oregon."
     },
     {
-      "id": "tt9735318",
+      "id": "tt11950984",
       "type": "series",
       "name": "The Beatles: Get Back",
-      "poster": "https://images.metahub.space/poster/medium/tt9735318/img",
+      "poster": "https://images.metahub.space/poster/medium/tt11950984/img",
       "posterShape": "poster",
       "releaseInfo": "2021",
       "imdbRating": "8.9",
@@ -321,16 +321,6 @@
       "description": "Schoolhouse Rock! is an American interstitial programming series of animated musical educational short films that aired during the Saturday morning children's programming on the U.S. television network ABC. The topics covered included grammar, science, economics, history, mathematics, and civics. The series' original run lasted from 1973 to 1985, and was later revived with both old and new episodes airing from 1993 to 1999. Additional episodes were produced as recently as 2009 for direct-to-video release."
     },
     {
-      "id": "tt0852863",
-      "type": "series",
-      "name": "Phineas and Ferb",
-      "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
-      "posterShape": "poster",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz."
-    },
-    {
       "id": "tt1812523",
       "type": "series",
       "name": "Tron: Uprising",
@@ -349,6 +339,16 @@
       "releaseInfo": "2022",
       "imdbRating": "8.1",
       "description": "Journey into the lives of two distinctly different Jedi from the prequel era – Ahsoka Tano and Count Dooku. Each will be put to the test as they make choices that will define their destinies."
+    },
+    {
+      "id": "tt0852863",
+      "type": "series",
+      "name": "Phineas and Ferb",
+      "poster": "https://images.metahub.space/poster/medium/tt0852863/img",
+      "posterShape": "poster",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "description": "Phineas and Ferb invent, scheme, and stay one step ahead of their bratty sister. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz."
     },
     {
       "id": "tt2768802",
@@ -451,6 +451,16 @@
       "description": "In Scotland, 994 A.D. Goliath and his clan of gargoyles defend a medieval castle. In present day, David Xanatos buys the castle and moves it to New York City. When the castle is attacked the gargoyles are awakened from a 1000 year curse."
     },
     {
+      "id": "tt9140560",
+      "type": "series",
+      "name": "WandaVision",
+      "poster": "https://images.metahub.space/poster/medium/tt9140560/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "description": "Wanda Maximoff and Vision—two super-powered beings living idealized suburban lives—begin to suspect that everything is not as it seems."
+    },
+    {
       "id": "tt0361243",
       "type": "series",
       "name": "Star Wars: Clone Wars",
@@ -521,16 +531,6 @@
       "description": "The 'Bad Batch' of elite and experimental clones make their way through an ever-changing galaxy in the immediate aftermath of the Clone Wars."
     },
     {
-      "id": "tt3475734",
-      "type": "series",
-      "name": "Marvel's Agent Carter",
-      "poster": "https://images.metahub.space/poster/medium/tt3475734/img",
-      "posterShape": "poster",
-      "releaseInfo": "2015",
-      "imdbRating": "7.8",
-      "description": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers."
-    },
-    {
       "id": "tt2357547",
       "type": "series",
       "name": "Marvel's Jessica Jones",
@@ -541,6 +541,16 @@
       "description": "After a tragic ending to her short-lived super hero stint, Jessica Jones is rebuilding her personal life and career as a detective who gets pulled into cases involving people with extraordinary abilities in New York City."
     },
     {
+      "id": "tt3475734",
+      "type": "series",
+      "name": "Marvel's Agent Carter",
+      "poster": "https://images.metahub.space/poster/medium/tt3475734/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "imdbRating": "7.8",
+      "description": "It's 1946, and peace has dealt Peggy Carter a serious blow as she finds herself marginalized when the men return home from fighting abroad. Working for the covert SSR (Strategic Scientific Reserve), Peggy must balance doing administrative work and going on secret missions for Howard Stark all while trying to navigate life as a single woman in America, in the wake of losing the love of her life - Steve Rogers."
+    },
+    {
       "id": "tt4902964",
       "type": "series",
       "name": "Rapunzel's Tangled Adventure",
@@ -549,16 +559,6 @@
       "releaseInfo": "2017",
       "imdbRating": "7.7",
       "description": "Set between “Tangled” and “Tangled Ever After,” this animated adventure/comedy series unfolds as Rapunzel acquaints herself with her parents, her kingdom and the people of Corona."
-    },
-    {
-      "id": "tt1943524",
-      "type": "series",
-      "name": "The Finder",
-      "poster": "https://images.metahub.space/poster/medium/tt1943524/img",
-      "posterShape": "poster",
-      "releaseInfo": "2012",
-      "imdbRating": "7.7",
-      "description": "Walter Sherman, an Iraq War veteran, has the extraordinary ability to help people find the unfindable."
     },
     {
       "id": "tt18970038",
@@ -581,6 +581,16 @@
       "description": "Special Agent Will Trent was abandoned at birth and endured a harsh coming-of-age in Atlanta's overwhelmed foster-care system. Determined to make sure that nobody else feels as he did, he now has the highest clearance rate."
     },
     {
+      "id": "tt1943524",
+      "type": "series",
+      "name": "The Finder",
+      "poster": "https://images.metahub.space/poster/medium/tt1943524/img",
+      "posterShape": "poster",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
+      "description": "Walter Sherman, an Iraq War veteran, has the extraordinary ability to help people find the unfindable."
+    },
+    {
       "id": "tt0165052",
       "type": "series",
       "name": "The New Adventures of Winnie the Pooh",
@@ -589,16 +599,6 @@
       "releaseInfo": "1988",
       "imdbRating": "7.6",
       "description": "An American animated children's television series inspired by A. A. Milne's Winnie-the-Pooh stories."
-    },
-    {
-      "id": "tt7165904",
-      "type": "series",
-      "name": "Big City Greens",
-      "poster": "https://images.metahub.space/poster/medium/tt7165904/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018",
-      "imdbRating": "7.6",
-      "description": "The adventurous life of Cricket Green, a country boy who moves with his family from their rural farm to a modern metropolis."
     }
   ]
 }

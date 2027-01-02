@@ -191,6 +191,16 @@
       "description": "A British sketch comedy series with the shows being composed of surreality, risqué or innuendo-laden humour, sight gags and observational sketches without punchlines."
     },
     {
+      "id": "tt5687612",
+      "type": "series",
+      "name": "Fleabag",
+      "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
+      "posterShape": "poster",
+      "releaseInfo": "2016",
+      "imdbRating": "8.7",
+      "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights."
+    },
+    {
       "id": "tt0286486",
       "type": "series",
       "name": "The Shield",
@@ -211,16 +221,6 @@
       "description": "Mark Grayson is a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his seventeenth birthday, Mark begins to develop powers of his own and enters into his father's tutelage."
     },
     {
-      "id": "tt5687612",
-      "type": "series",
-      "name": "Fleabag",
-      "poster": "https://images.metahub.space/poster/medium/tt5687612/img",
-      "posterShape": "poster",
-      "releaseInfo": "2016",
-      "imdbRating": "8.7",
-      "description": "A portrait into the mind of a dry-witted, sexual, angry, porn-watching, grief-riddled woman, trying to make sense of the world. As she hurls herself headlong at modern living, Fleabag is thrown roughly up against the walls of contemporary London, with all its frenetic energy, late nights, and bright lights."
-    },
-    {
       "id": "tt2303687",
       "type": "series",
       "name": "Line of Duty",
@@ -231,14 +231,14 @@
       "description": "British crime drama series following a team of elite detectives tasked with investigating police corruption."
     },
     {
-      "id": "tt5712554",
+      "id": "tt3718778",
       "type": "series",
-      "name": "The Grand Tour",
-      "poster": "https://images.metahub.space/poster/medium/tt5712554/img",
+      "name": "Over the Garden Wall",
+      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
       "posterShape": "poster",
-      "releaseInfo": "2016",
+      "releaseInfo": "2014",
       "imdbRating": "8.7",
-      "description": "Jeremy Clarkson, Richard Hammond and James May are back with a show about adventure, excitement and friendship... as long as you accept that the people you call friends are also the ones you find extremely annoying. Sometimes it's even a show about cars. Follow them on their global adventure."
+      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
     },
     {
       "id": "tt26493973",
@@ -251,14 +251,14 @@
       "description": "Succeeding 'Youn's Kitchen', Lee Seo Jin will be running a new franchise restaurant abroad that specializes in Korean street food. The show features fellow actors Lee, Jung Yu-mi, Park Seo-joon, Choi Woo-shik and world star BTS V."
     },
     {
-      "id": "tt3718778",
+      "id": "tt5712554",
       "type": "series",
-      "name": "Over the Garden Wall",
-      "poster": "https://images.metahub.space/poster/medium/tt3718778/img",
+      "name": "The Grand Tour",
+      "poster": "https://images.metahub.space/poster/medium/tt5712554/img",
       "posterShape": "poster",
-      "releaseInfo": "2014",
+      "releaseInfo": "2016",
       "imdbRating": "8.7",
-      "description": "Two brothers, Wirt and Greg, find themselves lost in the Unknown; a strange forest adrift in time. With the help of a wise old Woodsman and a foul-tempered bluebird named Beatrice, Wirt and Greg must travel across this strange land, in hope of finding their way home. Join them as they encounter surprises and obstacles on their journey through the wood."
+      "description": "Jeremy Clarkson, Richard Hammond and James May are back with a show about adventure, excitement and friendship... as long as you accept that the people you call friends are also the ones you find extremely annoying. Sometimes it's even a show about cars. Follow them on their global adventure."
     },
     {
       "id": "tt0387764",
@@ -311,16 +311,6 @@
       "description": "In a magical world of inter-clan rivalry, two soulmates face treacherous schemes and uncover a dark mystery linked to a tragic event in the past."
     },
     {
-      "id": "tt1606375",
-      "type": "series",
-      "name": "Downton Abbey",
-      "poster": "https://images.metahub.space/poster/medium/tt1606375/img",
-      "posterShape": "poster",
-      "releaseInfo": "2010",
-      "imdbRating": "8.7",
-      "description": "A chronicle of the lives of the aristocratic Crawley family and their servants in the post-Edwardian era—with great events in history having an effect on their lives and on the British social hierarchy."
-    },
-    {
       "id": "tt0758745",
       "type": "series",
       "name": "Friday Night Lights",
@@ -329,6 +319,16 @@
       "releaseInfo": "2006",
       "imdbRating": "8.7",
       "description": "The trials and triumphs of life in the small town of Dillon, Texas, where high school football is everything."
+    },
+    {
+      "id": "tt1606375",
+      "type": "series",
+      "name": "Downton Abbey",
+      "poster": "https://images.metahub.space/poster/medium/tt1606375/img",
+      "posterShape": "poster",
+      "releaseInfo": "2010",
+      "imdbRating": "8.7",
+      "description": "A chronicle of the lives of the aristocratic Crawley family and their servants in the post-Edwardian era—with great events in history having an effect on their lives and on the British social hierarchy."
     },
     {
       "id": "tt0061240",
@@ -431,16 +431,6 @@
       "description": "From the planets to the stars and out to the edge of the unknown, history and science collide in a wondrous yet deadly adventure through space and time."
     },
     {
-      "id": "tt0111958",
-      "type": "series",
-      "name": "Father Ted",
-      "poster": "https://images.metahub.space/poster/medium/tt0111958/img",
-      "posterShape": "poster",
-      "releaseInfo": "1995",
-      "imdbRating": "8.6",
-      "description": "A crazy comedy about three rather strange parish priests exiled to Craggy Island, a remote island off the Irish west coast."
-    },
-    {
       "id": "tt4156586",
       "type": "series",
       "name": "Permanent Roommates",
@@ -449,6 +439,16 @@
       "releaseInfo": "2014",
       "imdbRating": "8.6",
       "description": "A couple, who were in a long distance relationship for 3 years, face the prospect of getting married."
+    },
+    {
+      "id": "tt0111958",
+      "type": "series",
+      "name": "Father Ted",
+      "poster": "https://images.metahub.space/poster/medium/tt0111958/img",
+      "posterShape": "poster",
+      "releaseInfo": "1995",
+      "imdbRating": "8.6",
+      "description": "A crazy comedy about three rather strange parish priests exiled to Craggy Island, a remote island off the Irish west coast."
     },
     {
       "id": "tt9860664",
@@ -491,16 +491,6 @@
       "description": "Sherlock Holmes, along with his friend Dr Watson, uses his abilities to take on cases by private clients and those that the Scotland Yard are unable to solve."
     },
     {
-      "id": "tt0096639",
-      "type": "series",
-      "name": "Lonesome Dove",
-      "poster": "https://images.metahub.space/poster/medium/tt0096639/img",
-      "posterShape": "poster",
-      "releaseInfo": "1989",
-      "imdbRating": "8.6",
-      "description": "A pair of longtime friends and former Texas Rangers crave one last adventure before hanging-up their spurs. After stealing over a thousand head of cattle from rustlers south of the border, they recruit an unlikely crew of hands to drive the herd 3,000 miles north to the grasslands of Montana."
-    },
-    {
       "id": "tt0096657",
       "type": "series",
       "name": "Mr. Bean",
@@ -511,6 +501,16 @@
       "description": "Bumbling, childlike Mr. Bean has trouble completing the simplest of day-to-day tasks, but his perseverance and resourcefulness frequently allow him to find ingenious ways around problems."
     },
     {
+      "id": "tt0096639",
+      "type": "series",
+      "name": "Lonesome Dove",
+      "poster": "https://images.metahub.space/poster/medium/tt0096639/img",
+      "posterShape": "poster",
+      "releaseInfo": "1989",
+      "imdbRating": "8.6",
+      "description": "A pair of longtime friends and former Texas Rangers crave one last adventure before hanging-up their spurs. After stealing over a thousand head of cattle from rustlers south of the border, they recruit an unlikely crew of hands to drive the herd 3,000 miles north to the grasslands of Montana."
+    },
+    {
       "id": "tt0840979",
       "type": "series",
       "name": "The Whitest Kids U' Know",
@@ -519,6 +519,16 @@
       "releaseInfo": "2007",
       "imdbRating": "8.5",
       "description": "The New York-based sketch comedy ensemble takes it's act to the small screen in this outrageous cable series. Led by Trevor Moore and Zach Cregger, the troupe takes on every stereotype, foible, and irony found in everyday life, no matter how un-PC the results."
+    },
+    {
+      "id": "tt13634792",
+      "type": "series",
+      "name": "Mouse",
+      "poster": "https://images.metahub.space/poster/medium/tt13634792/img",
+      "posterShape": "poster",
+      "releaseInfo": "2021",
+      "imdbRating": "8.5",
+      "description": "A psychopath's ruthless serial murders have left the entire nation gripped by fear and chaos. An honest, justice-seeking rookie police officer and a veteran detective with a tragic past, face off against the killer. After their encounter with the psychopath, their lives change completely."
     },
     {
       "id": "tt1190634",
@@ -541,16 +551,6 @@
       "description": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself."
     },
     {
-      "id": "tt13634792",
-      "type": "series",
-      "name": "Mouse",
-      "poster": "https://images.metahub.space/poster/medium/tt13634792/img",
-      "posterShape": "poster",
-      "releaseInfo": "2021",
-      "imdbRating": "8.5",
-      "description": "A psychopath's ruthless serial murders have left the entire nation gripped by fear and chaos. An honest, justice-seeking rookie police officer and a veteran detective with a tragic past, face off against the killer. After their encounter with the psychopath, their lives change completely."
-    },
-    {
       "id": "tt11407524",
       "type": "series",
       "name": "Hostel Daze",
@@ -571,24 +571,14 @@
       "description": "Indian classical singer Radhe and pop star Tamanna. Despite their contrasting personalities, the two \"set out together on a journey of self-discovery to see if opposites, though they might attract, can also adapt and go the long haul."
     },
     {
-      "id": "tt3502248",
+      "id": "tt0278238",
       "type": "series",
-      "name": "Bosch",
-      "poster": "https://images.metahub.space/poster/medium/tt3502248/img",
+      "name": "Samurai Jack",
+      "poster": "https://images.metahub.space/poster/medium/tt0278238/img",
       "posterShape": "poster",
-      "releaseInfo": "2015",
+      "releaseInfo": "2001",
       "imdbRating": "8.5",
-      "description": "Harry Bosch, an LAPD homicide detective, stands trial for the fatal shooting of a serial murder suspect. A cold case involving the remains of a missing boy forces Bosch to confront his past. As daring recruit Julia Brasher catches his eye and departmental politics heat up, Bosch will pursue justice at all costs."
-    },
-    {
-      "id": "tt0487831",
-      "type": "series",
-      "name": "The IT Crowd",
-      "poster": "https://images.metahub.space/poster/medium/tt0487831/img",
-      "posterShape": "poster",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "description": "The comedic misadventures of Roy, Moss, and their grifting supervisor Jen, a 'motley crew' of IT support workers at a large corporation headed by a hotheaded yuppie."
+      "description": "A samurai, sent through time, fights to return home and save the world."
     },
     {
       "id": "tt3230854",
@@ -599,6 +589,16 @@
       "releaseInfo": "2015",
       "imdbRating": "8.5",
       "description": "A thriller set two hundred years in the future following the case of a missing young woman who brings a hardened detective and a rogue ship's captain together in a race across the solar system to expose the greatest conspiracy in human history."
+    },
+    {
+      "id": "tt0487831",
+      "type": "series",
+      "name": "The IT Crowd",
+      "poster": "https://images.metahub.space/poster/medium/tt0487831/img",
+      "posterShape": "poster",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "description": "The comedic misadventures of Roy, Moss, and their grifting supervisor Jen, a 'motley crew' of IT support workers at a large corporation headed by a hotheaded yuppie."
     }
   ]
 }

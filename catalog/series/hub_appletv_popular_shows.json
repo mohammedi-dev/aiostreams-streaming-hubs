@@ -37,7 +37,7 @@
       "poster": "https://images.metahub.space/poster/medium/tt32375763/img",
       "posterShape": "poster",
       "releaseInfo": "2026",
-      "imdbRating": "5.9",
+      "imdbRating": "6.0",
       "description": "Three intertwined timelines follow the planning and execution of a daring heist in Zurich and its aftermath as an FBI agent pursues a master criminal across Europe."
     },
     {
@@ -141,16 +141,6 @@
       "description": "Mark leads a team of office workers whose memories have been surgically divided between their work and personal lives. When a mysterious colleague appears outside of work, it begins a journey to discover the truth about their jobs."
     },
     {
-      "id": "tt34866681",
-      "type": "series",
-      "name": "Lucky",
-      "poster": "https://images.metahub.space/poster/medium/tt34866681/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "description": "When a multi-million-dollar heist goes sideways, con artist Lucky is forced to go on the run. Pursued by both the FBI and a ruthless crime boss, Lucky must fight for her life—and a way out."
-    },
-    {
       "id": "tt7772588",
       "type": "series",
       "name": "For All Mankind",
@@ -159,6 +149,16 @@
       "releaseInfo": "2019",
       "imdbRating": "8.1",
       "description": "Explore an aspirational world where NASA and the space program remained a priority and a focal point of our hopes and dreams as told through the lives of NASA astronauts, engineers, and their families."
+    },
+    {
+      "id": "tt34866681",
+      "type": "series",
+      "name": "Lucky",
+      "poster": "https://images.metahub.space/poster/medium/tt34866681/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "description": "When a multi-million-dollar heist goes sideways, con artist Lucky is forced to go on the run. Pursued by both the FBI and a ruthless crime boss, Lucky must fight for her life—and a way out."
     },
     {
       "id": "tt31137273",
@@ -211,16 +211,6 @@
       "description": "A horrific murder upends the Chicago Prosecuting Attorney's' office when one of its own is suspected of the crime."
     },
     {
-      "id": "tt23649128",
-      "type": "series",
-      "name": "The Studio",
-      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "8.0",
-      "description": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant."
-    },
-    {
       "id": "tt35946742",
       "type": "series",
       "name": "Maximum Pleasure Guaranteed",
@@ -229,6 +219,16 @@
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "description": "A divorced mom gets caught up in a perilous web of blackmail, murder, and youth soccer."
+    },
+    {
+      "id": "tt23649128",
+      "type": "series",
+      "name": "The Studio",
+      "poster": "https://images.metahub.space/poster/medium/tt23649128/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "description": "Desperate for celebrity approval, the newly appointed head of a movie studio and his executive team at Continental Studios must juggle corporate demands with creative ambitions as they try to keep movies alive and relevant."
     },
     {
       "id": "tt32140872",
@@ -281,6 +281,16 @@
       "description": "In 1979 Manhattan, a young man is arrested for a shocking crime — and an unlikely investigator must solve the mystery behind it."
     },
     {
+      "id": "tt30444310",
+      "type": "series",
+      "name": "Murderbot",
+      "poster": "https://images.metahub.space/poster/medium/tt30444310/img",
+      "posterShape": "poster",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "description": "In a high-tech future, a rogue security robot secretly gains free will. To stay hidden, it reluctantly joins a new mission protecting scientists on a dangerous planet... even though it just wants to binge soap operas."
+    },
+    {
       "id": "tt13911628",
       "type": "series",
       "name": "Lessons in Chemistry",
@@ -331,6 +341,16 @@
       "description": "After surviving Godzilla's attack on San Francisco, Cate is shaken yet again by a shocking secret. Amid monstrous threats, she embarks on a globetrotting adventure to learn the truth about her family—and the mysterious organization known as Monarch."
     },
     {
+      "id": "tt16294384",
+      "type": "series",
+      "name": "Disclaimer",
+      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
+      "posterShape": "poster",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret."
+    },
+    {
       "id": "tt38992068",
       "type": "series",
       "name": "Awkwafina: The Unlikely Cook",
@@ -339,16 +359,6 @@
       "releaseInfo": "2026",
       "imdbRating": "6.7",
       "description": "Follows Awkwafina as she embarks on a deeply personal cross-country journey exploring contemporary Asian American cuisine, starting with her family's own legacy, despite growing up in the family business but being unable to cook at all."
-    },
-    {
-      "id": "tt30444310",
-      "type": "series",
-      "name": "Murderbot",
-      "poster": "https://images.metahub.space/poster/medium/tt30444310/img",
-      "posterShape": "poster",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "description": "In a high-tech future, a rogue security robot secretly gains free will. To stay hidden, it reluctantly joins a new mission protecting scientists on a dangerous planet... even though it just wants to binge soap operas."
     },
     {
       "id": "tt15469618",
@@ -369,16 +379,6 @@
       "releaseInfo": "2024",
       "imdbRating": "7.8",
       "description": "During World War II, airmen risk their lives with the 100th Bomb Group, a brotherhood forged by courage, loss, and triumph."
-    },
-    {
-      "id": "tt16294384",
-      "type": "series",
-      "name": "Disclaimer",
-      "poster": "https://images.metahub.space/poster/medium/tt16294384/img",
-      "posterShape": "poster",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story—one that exposes her darkest secret."
     },
     {
       "id": "tt10982034",
@@ -611,16 +611,6 @@
       "description": "From the voyage of the Mayflower to the bold exploration of outer space, join the Peanuts gang as they take you on a timeless journey through American history! Groove along with Charlie Brown and Snoopy as they discover the beginnings of jazz and ragtime music, accompanied by Lucy's speech about American heroes. So all aboard with Peanuts because This Is America, Charlie Brown!"
     },
     {
-      "id": "tt6867482",
-      "type": "series",
-      "name": "Drops of God",
-      "poster": "https://images.metahub.space/poster/medium/tt6867482/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "8.0",
-      "description": "While the world of wine mourns the death of Alexandre Léger, his estranged daughter, Camille, learns his extraordinary collection is now hers. But before she can claim her inheritance, Camille must best Alexandre's protégé, Issei, in a test of their senses."
-    },
-    {
       "id": "tt18225192",
       "type": "series",
       "name": "Omnivore",
@@ -629,6 +619,16 @@
       "releaseInfo": "2024",
       "imdbRating": "7.5",
       "description": "From Peruvian salt flats to Rwandan coffee forests, explore and celebrate the ingredients that built societies, shaped beliefs, and forever altered the tapestry of humanity."
+    },
+    {
+      "id": "tt6867482",
+      "type": "series",
+      "name": "Drops of God",
+      "poster": "https://images.metahub.space/poster/medium/tt6867482/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "description": "While the world of wine mourns the death of Alexandre Léger, his estranged daughter, Camille, learns his extraordinary collection is now hers. But before she can claim her inheritance, Camille must best Alexandre's protégé, Issei, in a test of their senses."
     },
     {
       "id": "tt13820498",
@@ -711,16 +711,6 @@
       "description": "In 1969, an ambitious woman aspires to cross the line between the haves and have-nots to secure her seat at America's most exclusive, fashionable, and treacherous table: Palm Beach high society."
     },
     {
-      "id": "tt14596212",
-      "type": "series",
-      "name": "Hello Tomorrow!",
-      "poster": "https://images.metahub.space/poster/medium/tt14596212/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.3",
-      "description": "In a retro-futuristic world, charismatic salesman Jack Billings leads a team of fellow sales associates determined to revitalize their customers' lives by hawking timeshares on the moon."
-    },
-    {
       "id": "tt14271498",
       "type": "series",
       "name": "Loot",
@@ -729,6 +719,16 @@
       "releaseInfo": "2022",
       "imdbRating": "6.8",
       "description": "After divorcing her husband of 20 years, Molly Novak must figure out what to do with her $87 billion settlement. She decides to reengage with her charitable foundation and reconnect with the real world—finding herself along the way."
+    },
+    {
+      "id": "tt14596212",
+      "type": "series",
+      "name": "Hello Tomorrow!",
+      "poster": "https://images.metahub.space/poster/medium/tt14596212/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.3",
+      "description": "In a retro-futuristic world, charismatic salesman Jack Billings leads a team of fellow sales associates determined to revitalize their customers' lives by hawking timeshares on the moon."
     },
     {
       "id": "tt40822983",
@@ -751,16 +751,6 @@
       "description": "When a fatal accident occurs on board the International Space Station, a lone astronaut makes the heroic journey back to Earth, only to discover key pieces of her life—including her young daughter—have changed."
     },
     {
-      "id": "tt21377088",
-      "type": "series",
-      "name": "The Enfield Poltergeist",
-      "poster": "https://images.metahub.space/poster/medium/tt21377088/img",
-      "posterShape": "poster",
-      "releaseInfo": "2023",
-      "imdbRating": "6.6",
-      "description": "Experience the chilling true story of the world's most famous poltergeist case through original audio recordings made inside the house as the events unfolded."
-    },
-    {
       "id": "tt24163532",
       "type": "series",
       "name": "Smoke",
@@ -779,6 +769,16 @@
       "releaseInfo": "2024",
       "imdbRating": "5.7",
       "description": "New school. New family. New superpower. It's a season of change for 12-year-old Ben Vasani when he discovers that he can transform into anyone he meets. As a shapeshifter, Ben must figure out who he is and who he wants to be."
+    },
+    {
+      "id": "tt21377088",
+      "type": "series",
+      "name": "The Enfield Poltergeist",
+      "poster": "https://images.metahub.space/poster/medium/tt21377088/img",
+      "posterShape": "poster",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
+      "description": "Experience the chilling true story of the world's most famous poltergeist case through original audio recordings made inside the house as the events unfolded."
     },
     {
       "id": "tt28529513",

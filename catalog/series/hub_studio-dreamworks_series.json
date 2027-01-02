@@ -16,17 +16,17 @@
       "releaseInfo": "2012"
     },
     {
-      "id": "tt3807022",
-      "type": "series",
-      "name": "All Hail King Julien",
-      "poster": "https://images.metahub.space/poster/medium/tt3807022/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt1545214",
       "type": "series",
       "name": "Kung Fu Panda: Legends of Awesomeness",
       "poster": "https://images.metahub.space/poster/medium/tt1545214/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3807022",
+      "type": "series",
+      "name": "All Hail King Julien",
+      "poster": "https://images.metahub.space/poster/medium/tt3807022/img",
       "posterShape": "poster"
     },
     {
@@ -44,17 +44,17 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt5580664",
-      "type": "series",
-      "name": "Voltron: Legendary Defender",
-      "poster": "https://images.metahub.space/poster/medium/tt5580664/img",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt1734135",
       "type": "series",
       "name": "Trollhunters: Tales of Arcadia",
       "poster": "https://images.metahub.space/poster/medium/tt1734135/img",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5580664",
+      "type": "series",
+      "name": "Voltron: Legendary Defender",
+      "poster": "https://images.metahub.space/poster/medium/tt5580664/img",
       "posterShape": "poster"
     },
     {
@@ -80,14 +80,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt7736544",
-      "type": "series",
-      "name": "3Below: Tales of Arcadia",
-      "poster": "https://images.metahub.space/poster/medium/tt7736544/img",
-      "posterShape": "poster",
-      "releaseInfo": "2018"
-    },
-    {
       "id": "tt6710836",
       "type": "series",
       "name": "Spirit Riding Free",
@@ -101,6 +93,14 @@
       "poster": "https://images.metahub.space/poster/medium/tt18783984/img",
       "posterShape": "poster",
       "releaseInfo": "2022"
+    },
+    {
+      "id": "tt7736544",
+      "type": "series",
+      "name": "3Below: Tales of Arcadia",
+      "poster": "https://images.metahub.space/poster/medium/tt7736544/img",
+      "posterShape": "poster",
+      "releaseInfo": "2018"
     },
     {
       "id": "tt7539608",

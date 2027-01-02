@@ -31,16 +31,6 @@
       "description": "The story of Nick Saban's remarkable career, highlighted by his 17 seasons at Alabama, where he led the Crimson Tide to six national championships and reestablished the program as the preeminent force in college football."
     },
     {
-      "id": "tt50930548",
-      "type": "series",
-      "name": "Animal Oddballs",
-      "poster": "https://images.metahub.space/poster/medium/tt50930548/img",
-      "posterShape": "poster",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
-    },
-    {
       "id": "tt43337681",
       "type": "series",
       "name": "Star Wars: Visions Presents - The Ninth Jedi",
@@ -49,6 +39,16 @@
       "releaseInfo": "2026",
       "imdbRating": "6.8",
       "description": "Kara and her ragtag Jedi crew seek out to find worthy Jedi to fight against an increasingly powerful warlord."
+    },
+    {
+      "id": "tt50930548",
+      "type": "series",
+      "name": "Animal Oddballs",
+      "poster": "https://images.metahub.space/poster/medium/tt50930548/img",
+      "posterShape": "poster",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "description": "Follows nature's quirkiest creatures, including vegetarian spiders, tantrum-throwing baboons, rock-sliding penguins and self-decapitating sea slugs, revealing their unconventional paths to survival in the wild."
     },
     {
       "id": "tt36594331",
